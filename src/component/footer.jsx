@@ -17,10 +17,11 @@ export default function Footer() {
           <div className="flex flex-col items-center md:items-start mb-6 md:mb-0 md:w-1/3">
             <div className="flex items-center mb-4">
               {/* Replace with your actual logo */}
-              <div className="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center text-white font-bold mr-2">
-                CN
-              </div>
-              <span className="text-xl font-bold text-gray-800">Chem Novaa</span>
+              <img
+              alt=""
+              src="./assets/chemnovaa_logo.png"
+              className="h-12 w-auto"
+            />
             </div>
             <p className="text-sm text-gray-500 text-center md:text-left">
               Providing innovative chemical solutions for a sustainable future. Our commitment to excellence drives
