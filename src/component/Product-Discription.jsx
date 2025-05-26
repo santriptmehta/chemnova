@@ -66,7 +66,7 @@ export default function ProductDescription({ product, onBack }) {
     if (productData.typical_properties) {
       if (typeof productData.typical_properties === "string") {
         // Split by period to separate logical blocks
-        const blocks = productData.typical_properties.split(".").map(block => block.trim()).filter(Boolean);
+        const blocks = productData.typical_properties.split(",").map(block => block.trim()).filter(Boolean);
 
         blocks.forEach((block) => {
           // If block contains key-value pairs (identified by colon)
@@ -105,18 +105,7 @@ export default function ProductDescription({ product, onBack }) {
     return productData.applications
   }
 
-  // Extract safety information from the product data
-  const extractSafety = () => {
-    if (product && product.safety) {
-      if (Array.isArray(product.safety)) {
-        return product.safety
-      } else if (typeof product.safety === "string") {
-        // If safety is a string, convert it to our expected format
-        return [{ key: "Safety Information", value: product.safety }]
-      }
-    }
-    return productData.safety
-  }
+  
 
   const extractPacking = () => {
     if (productData.packing && productData.packing.trim() !== "") {
@@ -238,7 +227,6 @@ export default function ProductDescription({ product, onBack }) {
   useEffect(() => {
     setProperties(extractProperties())
     setApplications(extractApplications())
-    setSafety(extractSafety())
     setPacking(extractPacking())
     setIndustries(extractIndustries())
   }, [product])
@@ -582,7 +570,6 @@ export default function ProductDescription({ product, onBack }) {
             {[
               { id: "description", label: "Description" },
               { id: "properties", label: "Properties" },
-              { id: "safety", label: "Safety & Handling" },
               { id: "industries", label: "Industries" },
             ].map((tab) => (
               <button

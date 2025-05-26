@@ -116,7 +116,7 @@ export default function AboutUs() {
   const featureCards = [
     {
       id: "experience",
-      title: "19+ Years Experiences In Chemicals",
+      title: "19+ Years of Experience in Chemical Sourcing and Manufacturing",
       subtitle: "",
       icon: <Flask className="w-12 h-12 text-white" />,
     },
@@ -263,8 +263,7 @@ export default function AboutUs() {
             Why Partner With Chemnovaa?
           </h2>
           <p className="mt-4 text-lg text-gray-700 max-w-3xl mx-auto">
-            Chemnovaa Solution Private Limited delivers a strong value proposition for partners seeking reliable,
-            innovative, and sustainable chemical solutions.
+            Chemnovaa Solution offers a strong value proposition to partners who need reliable, innovative, and sustainable chemical solutions.
           </p>
         </motion.div>
       </div>

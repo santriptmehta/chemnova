@@ -105,7 +105,7 @@ function ProductListingContent() {
   "Organic Raw Materials": {
     data: OrganicRawMaterials,
   },
-  "Pharm and Intermediates": {
+  "Pharma Chemicals & Intermediates": {
     data: PharmIntermediates,
   },
   "Propanediol Ethers": {

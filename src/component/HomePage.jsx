@@ -85,6 +85,13 @@ const products = [
     button: "View Trips",
   },
   {
+    name: "Resin and Curing Agent",
+    description: "Diverse range of high-quality imported materials for Resin and Curing Agent.",
+    href: "/product/Other-Trading-Materials",
+    bg: "/assets/ResinCuringAgent.jpg",
+    button: "View Trips",
+  },
+  {
     name: "Other Trading Imported Materials",
     description: "Diverse range of high-quality imported materials for industrial trading needs.",
     href: "/product/Other-Trading-Materials",
