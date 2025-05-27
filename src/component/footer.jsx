@@ -41,7 +41,7 @@ export default function Footer() {
                 <strong>Phone:</strong> +91-6355380795
               </p>
               <p>
-                <strong>Email:</strong> info@chemnovaa.com
+                <strong>Email:</strong> info@chemnovaa.com, <br></br>sales@chemnovaa.com
               </p>
             </div>
             <div className="mt-4">
