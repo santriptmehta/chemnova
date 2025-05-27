@@ -1,0 +1,211 @@
+    {
+    "dataSections": [
+        {
+        "id": "Application_table",
+        "sectionTitle": "By Application Area",
+        "columnHeaders": ["Application Area", "Product Models"],
+        "items": [
+            {
+            "id": "area_001",
+            "categoryName": "Outdoor/Semi-Outdoor Wood Coatings",
+            "productModels": ["520", "522", "523", "535", "561", "561D"]
+            },
+            {
+            "id": "area_002",
+            "categoryName": "Waterborne Wood Coatings",
+            "productModels": ["381", "383", "333", "382T", "345"]
+            },
+            {
+            "id": "area_003",
+            "categoryName": "Plastic Coatings",
+            "productModels": ["5860", "5880", "1852", "6847", "6183"]
+            },
+            {
+            "id": "area_004",
+            "categoryName": "Inks",
+            "productModels": ["511", "512", "514", "6718", "6079", "5118", "5833", "5983", "5203"]
+            },
+            {
+            "id": "area_005",
+            "categoryName": "Industrial Baking Enamels",
+            "productModels": ["8326", "8159", "6942", "9114", "9114T", "442", "1666", "6828", "6928"]
+            },
+            {
+            "id": "area_006",
+            "categoryName": "Metal/Plastic Composites",
+            "productModels": ["6183", "6141", "4248", "4518", "4416", "4528"]
+            },
+            {
+            "id": "area_007",
+            "categoryName": "Automotive PP Substrates",
+            "productModels": ["6847"]
+            },
+            {
+            "id": "area_008",
+            "categoryName": "Soft-Touch/Elastic Coatings",
+            "productModels": ["8868", "8996", "6881"]
+            },
+            {
+            "id": "area_009",
+            "categoryName": "Corrosion-Resistant Coatings",
+            "productModels": ["7291", "1711", "1713", "1717", "7191", "7191A", "1814"]
+            },
+            {
+            "id": "area_010",
+            "categoryName": "Electroplating/Primers",
+            "productModels": ["1581", "1666", "10116", "3510"]
+            },
+            {
+            "id": "area_011",
+            "categoryName": "Toys/Special Applications",
+            "productModels": ["9322", "9323", "8324"]
+            }
+        ]
+        },
+        {
+        "id": "product_table",
+        "sectionTitle": "By Product Type",
+        "columnHeaders": ["Product Type", "Product Models"],
+        "items": [
+            {
+            "id": "type_001",
+            "categoryName": "Waterborne Acrylic Emulsions",
+            "productModels": ["520", "522", "523", "535", "561", "561D", "5860", "5880", "1852"]
+            },
+            {
+            "id": "type_002",
+            "categoryName": "Hydroxyl-Functional Acrylics",
+            "productModels": ["381", "383", "333", "382T", "345", "6183"]
+            },
+            {
+            "id": "type_003",
+            "categoryName": "Polyurethane Dispersions",
+            "productModels": ["1852", "5118", "5833", "5983", "5203"]
+            },
+            {
+            "id": "type_004",
+            "categoryName": "Epoxy Resins",
+            "productModels": ["7291", "1711", "1713", "1717", "6828", "6928", "6858", "6958"]
+            },
+            {
+            "id": "type_005",
+            "categoryName": "Thermoplastic Acrylic Resins",
+            "productModels": ["2482", "1609", "1593", "2238", "2322", "2323", "2226", "2270", "2483"]
+            },
+            {
+            "id": "type_006",
+            "categoryName": "Hydroxyl Acrylic Resins",
+            "productModels": ["4318", "6131", "6132", "6121", "6212", "4526", "4972", "4383"]
+            },
+            {
+            "id": "type_007",
+            "categoryName": "Polyester Baking Resins",
+            "productModels": ["8015", "9322", "9323", "8324", "8322", "8323"]
+            },
+            {
+            "id": "type_008",
+            "categoryName": "Blocked Isocyanates",
+            "productModels": ["5133-80"]
+            },
+            {
+            "id": "type_009",
+            "categoryName": "Epoxy Curing Agents",
+            "productModels": ["7191", "7191A", "1814", "1331-70", "1331-6"]
+            }
+        ]
+        },
+        {
+        "id": "specialized_table",
+        "sectionTitle": "Specialized Properties",
+        "columnHeaders": ["Property", "Product Models"],
+        "items": [
+            {
+            "id": "prop_001",
+            "categoryName": "Metallic Pigment Orientation",
+            "productModels": ["2482", "4318", "5651", "5652", "5653", "4297"]
+            },
+            {
+            "id": "prop_002",
+            "categoryName": "Soft-Touch/Elastic Films",
+            "productModels": ["8868", "8996", "6881", "1852"]
+            },
+            {
+            "id": "prop_003",
+            "categoryName": "UV/Weather Resistance",
+            "productModels": ["520", "523", "561", "561D", "5880", "7291"]
+            },
+            {
+            "id": "prop_004",
+            "categoryName": "High Gloss/Transparency",
+            "productModels": ["520", "382T", "514", "4297", "4416"]
+            },
+            {
+            "id": "prop_005",
+            "categoryName": "Low VOC",
+            "productModels": ["8326", "8159", "6942", "6079", "5833", "5983"]
+            }
+        ]
+        },
+        {
+        "id": "technical_table",
+        "sectionTitle": "By Technical Parameters",
+        "columnHeaders": ["Parameter", "Range/Value", "Product Models"],
+        "items": [
+            {
+            "id": "param_001",
+            "parameterName": "Solid Content (%)",
+            "parameterValue": ">70%",
+            "productModels": ["8326", "8159", "6942", "1666", "6828", "6928", "6858", "6958"]
+            },
+            {
+            "id": "param_002",
+            "parameterName": "Viscosity (cps, 25°C)",
+            "parameterValue": "<1000",
+            "productModels": ["6847", "6183", "6718", "6079", "7291"]
+            },
+            {
+            "id": "param_003",
+            "parameterName": "Glass Transition Temp. (°C)",
+            "parameterValue": ">50",
+            "productModels": ["561 (55)", "561D (55)", "5880 (80)", "345 (40)", "382T (45)"]
+            },
+            {
+            "id": "param_004",
+            "parameterName": "Hydroxyl Value (%)",
+            "parameterValue": "≥3%",
+            "productModels": ["382T (3.2%)", "345 (3.3%)", "6847 (16±4%)", "6183 (32±5%)"]
+            },
+            {
+            "id": "param_005",
+            "parameterName": "pH Range",
+            "parameterValue": "7.0–9.0",
+            "productModels": ["520", "523", "535", "5860", "5880", "511", "512", "514"]
+            },
+            {
+            "id": "param_006",
+            "parameterName": "Anti-Blocking/Adhesion",
+            "parameterValue": "High Performance",
+            "productModels": ["535", "561D", "6183", "6141", "4248"]
+            },
+            {
+            "id": "param_007",
+            "parameterName": "Drying Speed",
+            "parameterValue": "Fast",
+            "productModels": ["511", "512", "514", "5118", "3510", "8326"]
+            },
+            {
+            "id": "param_008",
+            "parameterName": "Chemical Resistance",
+            "parameterValue": "Excellent",
+            "productModels": ["561D", "382T", "345", "1666", "7291"]
+            },
+            {
+            "id": "param_009",
+            "parameterName": "Environmental Compliance",
+            "parameterValue": "Solvent-Free/Low-VOC",
+            "productModels": ["5880", "6079", "5833", "5983", "8326"]
+            }
+        ]
+        }
+    ]
+    }

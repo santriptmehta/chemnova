@@ -1,7 +1,7 @@
 "use client"
 
 import { useState, useEffect } from "react"
-import { ChevronDown, ChevronUp, Search, ChevronLeft, ChevronRight } from "lucide-react"
+import { ChevronDown, ChevronUp, Search, ChevronLeft, ChevronRight, X } from "lucide-react"
 import ProductCard from "./Product-CardView.jsx"
 import ProductDescription from "./Product-Discription.jsx"
 import { ProductProvider, useProductContext } from "./product-context"
@@ -27,7 +27,7 @@ import ResinsCuringAgent from "../data/resins_curing_agents.json"
 import RubberPlasticMaterial from "../data/rubber_plastic_material.json"
 import SpecialityMonomers from "../data/speciality_monomers.json"
 import Vitamins from "../data/vitamins.json"
-
+import tableData from "../data/table_data.json"
 
 export default function ProductListing() {
   return (
@@ -59,74 +59,78 @@ function ProductListingContent() {
   const [currentPage, setCurrentPage] = useState(1)
   const productsPerPage = 21
 
+  // Table modal states
+  const [isTableModalOpen, setIsTableModalOpen] = useState(false)
+  const [selectedTable, setSelectedTable] = useState(null)
+
   const DATA_SOURCES = {
-  "2 or 3 Functional Monomers": {
-    data: Functional_monomer_2_3,
-  },
-  "Adhesive Material": {
-    data: AdhesiveMaterial,
-  },
-  "Amines & Ketone": {
-    data: AminesKetone,
-  },
-  "Beauty and Personal Care": {
-    data: Beauty,
-  },
-  "Benzoic Acid Derivatives": {
-    data: benzoic_Acid_De,
-  },
-  "Construction Chemicals": {
-    data: ConstructionChemical,
-  },
-  "Ethyl Monol Ethers": {
-    data: EthyleMonolEther,
-  },
-  "Food and Feed Additives": {
-    data: FoodAndFeedData,
-  },
-  "Glycol Ether Capping": {
-    data: Glycol_Ether_Capping,
-  },
-  "Industrial Chemicals": {
-    data: IndustrialData,
-  },
-  "Inorganic Chemicals": {
-    data: InorganicChemicals,
-  },
-  "Inorganic Raw Materials": {
-    data: Inorganic_Raw_Material,
-  },
-  "Methyl & Acrylic Monomers": {
-    data: MethylAcrylicMonomers,
-  },
-  "Monomer": {
-    data: Monomers,
-  },
-  "Organic Raw Materials": {
-    data: OrganicRawMaterials,
-  },
-  "Pharma Chemicals & Intermediates": {
-    data: PharmIntermediates,
-  },
-  "Propanediol Ethers": {
-    data: PropanediolEther,
-  },
-  "Resins & Curing Agents": {
-    data: ResinsCuringAgent,
-  },
-  "Rubber & Plastic Material": {
-    data: RubberPlasticMaterial,
-  },
-  "Speciality Monomers": {
-    data: SpecialityMonomers,
-  },
-  "Vitamins": {
-    data: Vitamins,
-  },
-  "Other Trading Chemicals": {
-    data: OtherTradingChemical,
-  },
-};
+    "2 or 3 Functional Monomers": {
+      data: Functional_monomer_2_3,
+    },
+    "Adhesive Material": {
+      data: AdhesiveMaterial,
+    },
+    "Amines & Ketone": {
+      data: AminesKetone,
+    },
+    "Beauty and Personal Care": {
+      data: Beauty,
+    },
+    "Benzoic Acid Derivatives": {
+      data: benzoic_Acid_De,
+    },
+    "Construction Chemicals": {
+      data: ConstructionChemical,
+    },
+    "Ethyl Monol Ethers": {
+      data: EthyleMonolEther,
+    },
+    "Food and Feed Additives": {
+      data: FoodAndFeedData,
+    },
+    "Glycol Ether Capping": {
+      data: Glycol_Ether_Capping,
+    },
+    "Industrial Chemicals": {
+      data: IndustrialData,
+    },
+    "Inorganic Chemicals": {
+      data: InorganicChemicals,
+    },
+    "Inorganic Raw Materials": {
+      data: Inorganic_Raw_Material,
+    },
+    "Methyl & Acrylic Monomers": {
+      data: MethylAcrylicMonomers,
+    },
+    Monomer: {
+      data: Monomers,
+    },
+    "Organic Raw Materials": {
+      data: OrganicRawMaterials,
+    },
+    "Pharma Chemicals & Intermediates": {
+      data: PharmIntermediates,
+    },
+    "Propanediol Ethers": {
+      data: PropanediolEther,
+    },
+    "Resins & Curing Agents": {
+      data: ResinsCuringAgent,
+    },
+    "Rubber & Plastic Material": {
+      data: RubberPlasticMaterial,
+    },
+    "Speciality Monomers": {
+      data: SpecialityMonomers,
+    },
+    Vitamins: {
+      data: Vitamins,
+    },
+    "Other Trading Chemicals": {
+      data: OtherTradingChemical,
+    },
+  }
 
   useEffect(() => {
     // Reset states when component mounts
@@ -248,6 +252,90 @@ function ProductListingContent() {
     setCurrentPage(pageNumber)
     window.scrollTo({ top: 0, behavior: "smooth" })
   }
+
+  // Table modal functions
+  const openTableModal = () => setIsTableModalOpen(true)
+  const closeTableModal = () => {
+    setIsTableModalOpen(false)
+    setSelectedTable(null)
+  }
+  const selectTable = (table) => {
+    setSelectedTable(table)
+  }
+  const goBackToHeadings = () => {
+    setSelectedTable(null)
+  }
+
+  const renderTableData = (table) => {
+    if (table.id === "technical_table") {
+      return (
+        <div className="overflow-x-auto">
+          <table className="w-full border-collapse border border-gray-300">
+            <thead>
+              <tr className="bg-gray-100">
+                {table.columnHeaders.map((header, index) => (
+                  <th key={index} className="border border-gray-300 px-4 py-2 text-left font-semibold">
+                    {header}
+                  </th>
+                ))}
+              </tr>
+            </thead>
+            <tbody>
+              {table.items.map((item, index) => (
+                <tr key={item.id} className={index % 2 === 0 ? "bg-white" : "bg-gray-50"}>
+                  <td className="border border-gray-300 px-4 py-2">{item.parameterName}</td>
+                  <td className="border border-gray-300 px-4 py-2">{item.parameterValue}</td>
+                  <td className="border border-gray-300 px-4 py-2">
+                    <div className="flex flex-wrap gap-1">
+                      {item.productModels.map((model, modelIndex) => (
+                        <span key={modelIndex} className="bg-blue-100 text-blue-800 px-2 py-1 rounded text-sm">
+                          {model}
+                        </span>
+                      ))}
+                    </div>
+                  </td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      )
+    } else {
+      // Standard 2-column table for other sections
+      return (
+        <div className="overflow-x-auto">
+          <table className="w-full border-collapse border border-gray-300">
+            <thead>
+              <tr className="bg-gray-100">
+                {table.columnHeaders.map((header, index) => (
+                  <th key={index} className="border border-gray-300 px-4 py-2 text-left font-semibold">
+                    {header}
+                  </th>
+                ))}
+              </tr>
+            </thead>
+            <tbody>
+              {table.items.map((item, index) => (
+                <tr key={item.id} className={index % 2 === 0 ? "bg-white" : "bg-gray-50"}>
+                  <td className="border border-gray-300 px-4 py-2 font-medium">{item.categoryName}</td>
+                  <td className="border border-gray-300 px-4 py-2">
+                    <div className="flex flex-wrap gap-1">
+                      {item.productModels.map((model, modelIndex) => (
+                        <span key={modelIndex} className="bg-blue-100 text-blue-800 px-2 py-1 rounded text-sm">
+                          {model}
+                        </span>
+                      ))}
+                    </div>
+                  </td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      )
+    }
+  }
+
   const pageNumbers = []
   for (let i = 1; i <= totalPages; i++) {
     pageNumbers.push(i)
@@ -285,21 +373,31 @@ function ProductListingContent() {
         )}
       </div>
 
-      {/* Search Bar */}
+      {/* Search Bar with View Tables Button */}
       <div className="relative mb-8 max-w-3xl mx-auto">
-        <input
-          type="text"
-          placeholder="Enter CAS Number, Product name"
-          className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-1 focus:ring-gray-400"
-          value={searchQuery}
-          onChange={(e) => {
-            setSearchQuery(e.target.value)
-            setCurrentPage(1) // Reset to first page when searching
-          }}
-        />
-        <button className="absolute right-3 top-1/2 transform -translate-y-1/2">
-          <Search className="h-5 w-5 text-gray-500" />
-        </button>
+        <div className="flex gap-3 items-center">
+          <div className="relative flex-1">
+            <input
+              type="text"
+              placeholder="Enter CAS Number, Product name"
+              className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-1 focus:ring-gray-400"
+              value={searchQuery}
+              onChange={(e) => {
+                setSearchQuery(e.target.value)
+                setCurrentPage(1) // Reset to first page when searching
+              }}
+            />
+            <button className="absolute right-3 top-1/2 transform -translate-y-1/2">
+              <Search className="h-5 w-5 text-gray-500" />
+            </button>
+          </div>
+          <button
+            onClick={openTableModal}
+            className="bg-blue-600 hover:bg-blue-700 text-white font-semibold py-3 px-6 rounded-lg shadow-lg transition duration-200 whitespace-nowrap"
+          >
+            View Tables
+          </button>
+        </div>
       </div>
 
       <div className="flex flex-col md:flex-row gap-6">
@@ -381,41 +479,41 @@ function ProductListingContent() {
                 </button>
 
                 {(() => {
-                  const delta = 10;
-                  const range = [];
-                  const rangeWithDots = [];
+                  const delta = 10
+                  const range = []
+                  const rangeWithDots = []
 
-                  range.push(1);
-                  const start = Math.max(2, currentPage - delta);
-                  const end = Math.min(totalPages - 1, currentPage + delta);
+                  range.push(1)
+                  const start = Math.max(2, currentPage - delta)
+                  const end = Math.min(totalPages - 1, currentPage + delta)
 
-                  if(start > 2){
-                    rangeWithDots.push(1);
-                    rangeWithDots.push('...');
-                  }else{
-                    rangeWithDots.push(1);
+                  if (start > 2) {
+                    rangeWithDots.push(1)
+                    rangeWithDots.push("...")
+                  } else {
+                    rangeWithDots.push(1)
                   }
-                  for(let i = start; i<=end; i++){
-                    if(i != 1 && i != totalPages){
-                      rangeWithDots.push(i);
+                  for (let i = start; i <= end; i++) {
+                    if (i != 1 && i != totalPages) {
+                      rangeWithDots.push(i)
                     }
                   }
 
-                  if(end < totalPages - 1){
-                    rangeWithDots.push('...');
-                    rangeWithDots.push(totalPages);
-                  }else if(totalPages > 1){
-                    rangeWithDots.push(totalPages);
+                  if (end < totalPages - 1) {
+                    rangeWithDots.push("...")
+                    rangeWithDots.push(totalPages)
+                  } else if (totalPages > 1) {
+                    rangeWithDots.push(totalPages)
                   }
 
-                  const uniquePages = [...new Set(rangeWithDots)];
+                  const uniquePages = [...new Set(rangeWithDots)]
                   return uniquePages.map((pageNum, index) => {
-                    if (pageNum === '...'){
-                      return(
+                    if (pageNum === "...") {
+                      return (
                         <span key={`dots-${index}`} className="px-3 py-1 text-gray-500">
                           ...
                         </span>
-                      );
+                      )
                     }
                     return (
                       <button
@@ -427,9 +525,8 @@ function ProductListingContent() {
                       >
                         {pageNum}
                       </button>
-                    );
-                  });
-
+                    )
+                  })
                 })()}
 
                 <button
@@ -444,6 +541,54 @@ function ProductListingContent() {
           )}
         </div>
       </div>
+      {/* Table Modal */}
+      {isTableModalOpen && (
+        <div className="fixed inset-0 bg-black bg-opacity-50 flex items-center justify-center p-4 z-50">
+          <div className="bg-white rounded-lg shadow-xl w-full max-w-6xl max-h-[90vh] overflow-hidden">
+            {/* Modal Header */}
+            <div className="flex items-center justify-between p-6 border-b border-gray-200">
+              <h2 className="text-2xl font-bold text-gray-800">
+                {selectedTable ? selectedTable.sectionTitle : "Select a Table"}
+              </h2>
+              <button onClick={closeTableModal} className="text-gray-500 hover:text-gray-700 transition duration-200">
+                <X size={24} />
+              </button>
+            </div>
+
+            {/* Modal Content */}
+            <div className="p-6 overflow-y-auto max-h-[calc(90vh-120px)]">
+              {!selectedTable ? (
+                /* Table Headings */
+                <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+                  {tableData.dataSections.map((table) => (
+                    <button
+                      key={table.id}
+                      onClick={() => selectTable(table)}
+                      className="p-6 border-2 border-gray-200 rounded-lg hover:border-blue-500 hover:bg-blue-50 transition duration-200 text-left"
+                    >
+                      <h3 className="text-xl font-semibold text-gray-800 mb-2">{table.sectionTitle}</h3>
+                      <p className="text-gray-600">{table.items.length} items • Click to view details</p>
+                    </button>
+                  ))}
+                </div>
+              ) : (
+                /* Selected Table Data */
+                <div>
+                  <div className="mb-4">
+                    <button
+                      onClick={goBackToHeadings}
+                      className="text-blue-600 hover:text-blue-800 font-medium transition duration-200"
+                    >
+                      ← Back to Tables
+                    </button>
+                  </div>
+                  {renderTableData(selectedTable)}
+                </div>
+              )}
+            </div>
+          </div>
+        </div>
+      )}
     </div>
   )
 }

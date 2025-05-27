@@ -69,9 +69,7 @@ export default function ProductDescription({ product, onBack }) {
         const blocks = productData.typical_properties.split(",").map(block => block.trim()).filter(Boolean);
 
         blocks.forEach((block) => {
-          // If block contains key-value pairs (identified by colon)
           if (block.includes(":")) {
-            // Some blocks might have multiple comma-separated key-value pairs
             const items = block.split(",").map(item => item.trim());
             items.forEach((item) => {
               if (item.includes(":")) {
