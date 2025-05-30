@@ -41,7 +41,7 @@ function ProductListingContent() {
   const { showProductDetail, selectedProduct, goBackToListing } = useProductContext()
 
   const [expandedAccordions, setExpandedAccordions] = useState({
-    industry: true,
+    industry: false,
   })
 
   const [products, setProducts] = useState([])
@@ -103,7 +103,7 @@ function ProductListingContent() {
     "Methyl & Acrylic Monomers": {
       data: MethylAcrylicMonomers,
     },
-    Monomer: {
+    "Monomer": {
       data: Monomers,
     },
     "Organic Raw Materials": {

@@ -20,41 +20,117 @@ import { ChevronDownIcon, PhoneIcon, PlayCircleIcon } from "@heroicons/react/20/
 
 const products = [
   {
-    name: "Industrial Chemical",
-    description: "High-performance chemicals used across manufacturing and processing industries.",
-    href: "/product/Industrial-Chemical",
+    name: "2 or 3 Functional Monomers",
+    description: "Advanced monomers designed for enhanced polymer performance.",
+    href: "/product/2-or-3-Functional-Monomers",
   },
   {
-    name: "Construction Chemical",
-    description: "Enhancing durability, workability, and sustainability in building materials.",
-    href: "/product/Construction-Chemical",
+    name: "Adhesive Material",
+    description: "High-strength adhesive formulations for diverse applications.",
+    href: "/product/Adhesive-Material",
   },
   {
-    name: "Beauty & Personal Care",
+    name: "Amines & Ketone",
+    description: "Key chemical groups used in pharmaceuticals and industrial synthesis.",
+    href: "/product/Amines-Ketone",
+  },
+  {
+    name: "Beauty and Personal Care",
     description: "Ingredients and formulations that cater to skincare, haircare, and wellness.",
-    href: "/product/Beauty-Personal-Care",
+    href: "/product/Beauty-and-Personal-Care",
+  },
+  {
+    name: "Benzoic Acid Derivatives",
+    description: "Versatile intermediates used in food preservatives, plastics, and resins.",
+    href: "/product/Benzoic-Acid-Derivatives",
+  },
+  {
+    name: "Construction Chemicals",
+    description: "Enhancing durability, workability, and sustainability in building materials.",
+    href: "/product/Construction-Chemicals",
+  },
+  {
+    name: "Ethyl Monol Ethers",
+    description: "Effective solvents used in coatings, cleaners, and inks.",
+    href: "/product/Ethyl-Monol-Ethers",
   },
   {
     name: "Food and Feed Additives",
     description: "Nutritional and functional additives for safe and enriched food/feed production.",
-    href: "/product/Food-Feed-Additives",
+    href: "/product/Food-and-Feed-Additives",
   },
   {
-    name: "Speciality Chemicals",
-    description: "Tailored chemical solutions for specific industrial and consumer applications.",
-    href: "/product/Speciality-Chemicals",
+    name: "Glycol Ether Capping",
+    description: "Capping agents improving chemical stability and performance.",
+    href: "/product/Glycol-Ether-Capping",
   },
   {
-    name: "Pharma Intermediates",
+    name: "Industrial Chemicals",
+    description: "High-performance chemicals used across manufacturing and processing industries.",
+    href: "/product/Industrial-Chemicals",
+  },
+  {
+    name: "Inorganic Chemicals",
+    description: "Basic and specialty inorganics for wide industrial applications.",
+    href: "/product/Inorganic-Chemicals",
+  },
+  {
+    name: "Inorganic Raw Materials",
+    description: "Foundational raw materials for industrial and commercial production.",
+    href: "/product/Inorganic-Raw-Materials",
+  },
+  {
+    name: "Methyl & Acrylic Monomers",
+    description: "Reactive monomers used in adhesives, paints, and plastics.",
+    href: "/product/Methyl-Acrylic-Monomers",
+  },
+  {
+    name: "Monomer",
+    description: "Basic chemical units for polymer and resin synthesis.",
+    href: "/product/Monomer",
+  },
+  {
+    name: "Organic Raw Materials",
+    description: "Crucial organics used in chemical synthesis and formulation.",
+    href: "/product/Organic-Raw-Materials",
+  },
+  {
+    name: "Pharma Chemicals & Intermediates",
     description: "Essential building blocks used in the synthesis of active pharmaceutical ingredients.",
-    href: "/product/Pharma-Intermediates",
+    href: "/product/Pharma-Chemicals-Intermediates",
   },
   {
-    name: "Other Trading Imported Materials",
-    description: "Diverse range of high-quality imported materials for industrial trading needs.",
-    href: "/product/Other-Trading-Materials",
+    name: "Propanediol Ethers",
+    description: "Used in industrial cleaners, coatings, and hydraulic fluids.",
+    href: "/product/Propanediol-Ethers",
   },
-]
+  {
+    name: "Resins & Curing Agents",
+    description: "Critical in coatings, composites, and adhesives.",
+    href: "/product/Resins-Curing-Agents",
+  },
+  {
+    name: "Rubber & Plastic Material",
+    description: "Key compounds for the manufacture of flexible and durable goods.",
+    href: "/product/Rubber-Plastic-Material",
+  },
+  {
+    name: "Speciality Monomers",
+    description: "Custom-designed monomers for high-performance polymers.",
+    href: "/product/Speciality-Monomers",
+  },
+  {
+    name: "Vitamins",
+    description: "Essential nutrients for health, nutrition, and formulation.",
+    href: "/product/Vitamins",
+  },
+  {
+    name: "Other Trading Chemicals",
+    description: "Diverse range of high-quality imported materials for industrial trading needs.",
+    href: "/product/Other-Trading-Chemicals",
+  },
+];
+
 
 const callsToAction = [
   { name: "Watch demo", href: "#", icon: PlayCircleIcon },
