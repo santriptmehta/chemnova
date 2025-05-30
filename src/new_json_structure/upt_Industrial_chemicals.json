@@ -1,0 +1,1390 @@
+[
+  {
+    "id": "c1d2e3f4-a5b6-7c8d-9e0f-1a2b3c4d5e6f",
+    "name": "Aluminum Chlorohydrate 50%",
+    "cas_no": "12042-91-0",
+    "ec_number": null,
+    "molecular_formula": "Al₂Cl₅OH·2H₂O",
+    "description": "Aluminum Chlorohydrate 50% Solution is an aqueous solution used predominantly in water treatment processes as a coagulant. It is also used in cosmetic formulations, especially in antiperspirants. This compound has high efficiency in removing impurities and suspended solids from water, and it acts as an essential component in flocculation.",
+    "characteristics": [],
+    "typical_properties": [
+      { "name": "Color", "value": "Clear to slightly haze", "unit": null },
+      { "name": "Odor", "value": "Odorless", "unit": null },
+      { "name": "Ph value", "min_value": 4.0, "max_value": 4.4, "unit": null, "concentration": "30% w/v" },
+      { "name": "Solubility", "value": "Soluble in water", "unit": null }
+    ],
+    "data_notes": "Molecular formula `Al2 (OH)5ClnH2O` or `Al₂Cl₅OH·2H₂O` simplified to `Al₂Cl₅OH·2H₂O`.",
+    "packaging_options": [
+      "600 lb drums",
+      "bulk quantities"
+    ],
+    "applications": [
+      {
+        "industry": "Water Treatment",
+        "uses": [
+          "Used predominantly as a coagulant in water treatment processes.",
+          "High efficiency in removing impurities and suspended solids from water.",
+          "Acts as an essential component in flocculation."
+        ]
+      },
+      {
+        "industry": "Cosmetics",
+        "uses": [
+          "Used in cosmetic formulations, especially in antiperspirants."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "d2e3f4a5-b6c7-8d9e-0f1a-2b3c4d5e6f7a",
+    "name": "Zinc Octoate - 22%",
+    "cas_no": "51731-04-5",
+    "ec_number": null,
+    "molecular_formula": "Zn(C18H35O2)2",
+    "description": "Zinc Octoate (22%) is a zinc-based metal carboxylate used primarily as a catalyst and drier in coatings and paints. Its primary role is to facilitate the oxidation of drying oils, enhancing the curing process in coatings. It is also used in the production of polyurethane and as a hydrogen sulfide scavenger in certain applications.",
+    "characteristics": [],
+    "typical_properties": [
+      { "name": "METAL", "min_value": 21.7, "max_value": 22.3, "unit": "%" },
+      { "name": "SOLID", "min_value": 80, "max_value": 90, "unit": "%" },
+      { "name": "SPECIFIC GRAVITY", "min_value": 1.10, "max_value": 1.16, "unit": null },
+      { "name": "VISCOSITY", "value": 200, "unit": "SEC", "qualifier": "MAX" }
+    ],
+    "packaging_options": [
+      "bulk containers",
+      "drums",
+      "small pack sizes"
+    ],
+    "applications": [
+      {
+        "industry": "Coatings and Paints",
+        "uses": [
+          "Used primarily as a catalyst and drier.",
+          "Facilitates the oxidation of drying oils, enhancing the curing process."
+        ]
+      },
+      {
+        "industry": "Polyurethane Production",
+        "uses": []
+      },
+      {
+        "industry": "Hydrogen Sulfide Scavenger",
+        "uses": []
+      }
+    ]
+  },
+  {
+    "id": "e3f4a5b6-c7d8-9e0f-1a2b-3c4d5e6f7a8b",
+    "name": "Antimony Pentoxide",
+    "cas_no": "1314-60-9",
+    "ec_number": "215-237-7",
+    "molecular_formula": "O5Sb2",
+    "description": "Antimony pentoxide (Sb₂O₅) is a yellow, odorless powder that is slightly soluble in water. It is primarily used as a flame retardant synergist, enhancing the effectiveness of halogenated flame retardants in various materials. Additionally, it serves as a catalyst in certain chemical reactions and is utilized in the production of antimony-containing glass.​",
+    "characteristics": [],
+    "typical_properties": [
+      { "name": "Appearance", "value": "White Free Flowing Powder, Free from visible contamination", "unit": null },
+      { "name": "Purity", "value": 99.74, "unit": "%" },
+      { "name": "Arsenic (As)", "value": 96.62, "unit": null },
+      { "name": "Lead (Pb)", "value": 84.90, "unit": null },
+      { "name": "Iron (Fe)", "value": 8.12, "unit": null },
+      { "name": "Colour", "value": "white", "unit": null }
+    ],
+    "packaging_options": [
+      "polyethylene bags",
+      "fiber drums",
+      "bulk containers"
+    ],
+    "applications": [
+      {
+        "industry": "Flame Retardant",
+        "uses": [
+          "Primarily used as a flame retardant synergist, enhancing the effectiveness of halogenated flame retardants in various materials."
+        ]
+      },
+      {
+        "industry": "Catalyst",
+        "uses": [
+          "Serves as a catalyst in certain chemical reactions."
+        ]
+      },
+      {
+        "industry": "Glass Production",
+        "uses": [
+          "Utilized in the production of antimony-containing glass."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "f4a5b6c7-d8e9-0f1a-2b3c-4d5e6f7a8b9c",
+    "name": "Phosphorus Oxychloride (POCl₃)",
+    "cas_no": "10025-87-3",
+    "ec_number": "233-046-7",
+    "molecular_formula": "Cl3OP",
+    "description": "Phosphorus Oxychloride is a colorless to pale yellow fuming liquid with a pungent odor. It is widely used as an intermediate in the production of flame retardants, plasticizers, organophosphorus compounds, and pharmaceutical ingredients.",
+    "characteristics": [],
+    "typical_properties": [
+      { "name": "Appearance", "value": "Colorless to pale yellow fuming liquid", "unit": null },
+      { "name": "Odor", "value": "Pungent", "unit": null },
+      { "name": "Boiling Point", "value": 105.8, "unit": "°C" },
+      { "name": "Melting Point", "value": 1.25, "unit": "°C" },
+      { "name": "Density", "value": 1.675, "unit": "g/cm³", "temperature": 20 },
+      { "name": "Solubility", "value": "Reacts violently with water", "unit": null },
+      { "name": "Shelf Life", "value": 1, "unit": "year", "qualifier": "sealed container" }
+    ],
+    "packaging_options": [
+      "250 kg drums",
+      "IBC tanks"
+    ],
+    "applications": [
+      {
+        "industry": "Chemical Intermediate",
+        "uses": [
+          "Widely used as an intermediate in the production of flame retardants, plasticizers, organophosphorus compounds, and pharmaceutical ingredients."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "g5a6b7c8-d9e0-f1a2-b3c4-d5e6f7a8b9c0",
+    "name": "Phosphorus Pentachloride (PCl5)",
+    "cas_no": "10026-13-8",
+    "ec_number": null,
+    "molecular_formula": "Cl5P",
+    "description": "Phosphorus Pentachloride is a yellowish-white crystalline solid with a pungent odor. It is highly reactive, especially with water, releasing hydrochloric acid and phosphoric acid upon decomposition. It is primarily used as a chlorinating agent in organic synthesis and in the manufacture of pharmaceuticals and agrochemicals.",
+    "characteristics": [],
+    "typical_properties": [
+      { "name": "Description", "value": "Pale Yellow Powder", "unit": null },
+      { "name": "Solubility", "value": "Soluble in carbon Di sulfide", "unit": null },
+      { "name": "Assay", "value": 99.85, "unit": "%w/w" },
+      { "name": "PLC3 content", "value": 0.08, "unit": null },
+      { "name": "Before trapping", "value": 0.80, "unit": null },
+      { "name": "After trapping", "value": 1.08, "unit": null },
+      { "name": "Density", "value": 2.1, "unit": "g/cm³" },
+      { "name": "Molecular Weight", "value": 208.24, "unit": "g/mol" },
+      { "name": "Odor", "value": "Pungent, unpleasant", "unit": null }
+    ],
+    "packaging_options": [
+      "1 kg containers",
+      "5 kg containers",
+      "10 kg containers",
+      "25 kg containers"
+    ],
+    "applications": [
+      {
+        "industry": "Organic Synthesis",
+        "uses": [
+          "Primarily used as a chlorinating agent."
+        ]
+      },
+      {
+        "industry": "Chemical Manufacturing",
+        "uses": [
+          "Manufacture of pharmaceuticals and agrochemicals."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "h6a7b8c9-d0e1-f2a3-b4c5-d6e7f8a9b0c1",
+    "name": "EVAFLEX EV40LW",
+    "cas_no": "24937-78-8",
+    "ec_number": "607-457-0",
+    "molecular_formula": "(C₂H₄)n(C₄H₆O₂)m",
+    "description": "Ethylene-Vinyl Acetate (EVA) is a flexible, transparent thermoplastic polymer widely used in adhesives, packaging, solar encapsulation, footwear, and films. EVA is known for its elasticity, low-temperature toughness, and stress-crack resistance. The EVAFLEX and LG EVA series are specialty grades developed for applications requiring high processability, impact resistance, and thermal stability.",
+    "characteristics": [],
+    "typical_properties": [
+      { "name": "Appearance", "value": "White to translucent granules", "unit": null },
+      { "name": "Odor", "value": "Odorless", "unit": null },
+      { "name": "Vinyl Acetate Content", "value": "Varies by grade (typically 18%–40%)", "unit": null },
+      { "name": "Melt Flow Index (MFI)", "min_value": 2, "max_value": 400, "unit": "g/10 min", "qualifier": "varies by grade" },
+      { "name": "Density", "min_value": 0.920, "max_value": 0.950, "unit": "g/cm³" },
+      { "name": "Softening Point", "min_value": 70, "max_value": 100, "unit": "°C" },
+      { "name": "Solubility", "value": "Insoluble in water, soluble in aromatic hydrocarbons", "unit": null },
+      { "name": "Stability", "value": "Excellent thermal and UV resistance", "unit": null },
+      { "name": "Shelf Life", "value": 2, "unit": "years" }
+    ],
+    "packaging_options": [
+      "25 kg bags",
+      "500 kg jumbo bags",
+      "bulk shipments."
+    ],
+    "applications": [
+      {
+        "industry": "General",
+        "uses": [
+          "Adhesives",
+          "Packaging",
+          "Solar encapsulation",
+          "Footwear",
+          "Films."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "i7a8b9c0-d1e2-f3a4-b5c6-d7e8f9a0b1c2",
+    "name": "Magnesium Hydroxide Nikomag A5",
+    "cas_no": "1309-42-8",
+    "ec_number": "215-170-3",
+    "molecular_formula": "Mg(OH)₂",
+    "description": "Magnesium Hydroxide NikoMag A5 is a high-purity, non-toxic inorganic compound with the chemical formula Mg(OH)₂. It appears as a white powder and is primarily used as a flame retardant, filler, and smoke suppressant in various industrial applications. Its high purity and fine particle size make it suitable for use in pharmaceuticals, food additives, and other specialized industries. It's H₂MgO₂ can be considered an empirical representation.",
+    "characteristics": [],
+    "typical_properties": [
+      { "name": "Appearance", "value": "White powder", "unit": null },
+      { "name": "Density", "value": 2.36, "unit": "g/cm³" },
+      { "name": "Purity", "value": 99.8, "unit": "%", "qualifier": "≥" },
+      { "name": "Volatile Substances", "value": 0.3, "unit": "%", "qualifier": "≤", "temperature": "105°C" },
+      { "name": "Solubility", "value": "Slightly soluble in water (6.9 mg/L at 20°C)", "unit": null },
+      { "name": "Melting Point", "value": 350, "unit": "°C", "qualifier": "Decomposes at" },
+      { "name": "pH", "value": 10, "unit": null, "qualifier": "saturated solution" },
+      { "name": "Iron Content (Fe)", "value": 50, "unit": "ppm", "qualifier": "≤" }
+    ],
+    "packaging_options": [
+      "25 kg bags",
+      "500 kg big bags",
+      "customized packaging upon request."
+    ],
+    "applications": [
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Primarily used as a flame retardant, filler, and smoke suppressant in various industrial applications."
+        ]
+      },
+      {
+        "industry": "Specialized Industries",
+        "uses": [
+          "Suitable for use in pharmaceuticals, food additives, and other specialized industries (due to high purity and fine particle size)."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "j8a9b0c1-d2e3-f4a5-b6c7-d8e9f0a1b2c3",
+    "name": "POLYOLEFIN ELASTOMER GRADE: LC670",
+    "cas_no": "25087-34-7",
+    "ec_number": null,
+    "molecular_formula": "(C₂H₄.C₈H₁₆)ₓ",
+    "description": "LC670 is a polyolefin elastomer (POE) / ethylene-1-octene copolymer is designed to enhance impact strength in polypropylene applications. It offers excellent filler acceptance, outstanding toughness, and flexibility, making it suitable for automotive parts, shoe soles, and general-purpose thermoplastic elastomers. LC670 is available in pellet form and contributes to weight reduction in final product. This resin serves as an excellent impact modifier for plastics and offers unique performance capabilities for compounded products.",
+    "characteristics": [],
+    "typical_properties": [
+      { "name": "Appearance", "value": "Solid", "unit": null },
+      { "name": "Melting Point", "value": 58, "unit": "°C" },
+      { "name": "Glass Transition Temperature", "value": -55, "unit": "°C" },
+      { "name": "Density", "value": 0.870, "unit": "g/cm³" },
+      { "name": "Melt Index (2.16 kg/190°C)", "value": 5.0, "unit": "g/10 min" },
+      { "name": "Mooney Viscosity (ML1+4 @ 121°C)", "value": 9, "unit": null },
+      { "name": "Tensile Strength at Break", "value": 5.5, "unit": "MPa" },
+      { "name": "Elongation at Break", "value": 1000, "unit": "%", "qualifier": ">" },
+      { "name": "Flexural Modulus (1% Secant)", "value": 13, "unit": "MPa" },
+      { "name": "Hardness (Shore A)", "value": 70, "unit": null },
+      { "name": "Tear Strength (Type C)", "value": 38, "unit": "kN/m" }
+    ],
+    "packaging_options": [
+      "25 kg bags",
+      "as per customer requirements."
+    ],
+    "applications": [
+      {
+        "industry": "Plastics",
+        "uses": [
+          "Designed to enhance impact strength in polypropylene applications.",
+          "Offers excellent filler acceptance, outstanding toughness, and flexibility.",
+          "Suitable for automotive parts, shoe soles, and general-purpose thermoplastic elastomers.",
+          "Contributes to weight reduction in final product.",
+          "Excellent impact modifier and offers unique performance capabilities for compounded products."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "k9a0b1c2-d3e4-f5a6-b7c8-d9e0f1a2b3c4",
+    "name": "POLYOLEFIN ELASTOMER GRADE:LC565",
+    "cas_no": "25087-34-7",
+    "ec_number": null,
+    "molecular_formula": "(C₂H₄.C₄H₈)ₓ",
+    "description": "LC565 is a polyolefin elastomer (POE) made from ethylene-1-butene copolymer using a proprietary metallocene catalyst. It offers excellent impact resistance, high elasticity, and a low thermal sealing temperature. As a thermoplastic elastomer, it is commonly used as an impact modifier for plastics. Its flexibility and performance make it ideal for applications in automotive parts, shoe soles, and wire & cable.",
+    "characteristics": [],
+    "typical_properties": [
+      { "name": "Appearance", "value": "Solid", "unit": null },
+      { "name": "Melting Point", "min_value": 124, "max_value": 130, "unit": "°C" },
+      { "name": "Density", "value": 0.95, "unit": "g/cm³" },
+      { "name": "Solubility", "value": "Insoluble in water", "unit": null },
+      { "name": "Molecular Weight", "value": "Variable", "unit": null }
+    ],
+    "packaging_options": [
+      "25 kg bags",
+      "as per customer requirements."
+    ],
+    "applications": [
+      {
+        "industry": "Plastics",
+        "uses": [
+          "Offers excellent impact resistance, high elasticity, and a low thermal sealing temperature.",
+          "Commonly used as an impact modifier.",
+          "Ideal for applications in automotive parts, shoe soles, and wire & cable."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "l0a1b2c3-d4e5-f6a7-b8c9-d0e1f2a3b4c5",
+    "name": "HI-WAX 420 P",
+    "cas_no": "9002-88-4",
+    "ec_number": null,
+    "molecular_formula": "(C₂H₄)ₙ",
+    "description": "HI-WAX 420P is a low molecular weight polyethylene wax. It is direct polymerization using Ziegler catalysts. It is characterized by its low density and low crystallinity, making it suitable for various industrial applications. It is also fundamentally used as an additive in various products like paints, inks, and plastics to provide slip and release properties. ",
+    "characteristics": [],
+    "typical_properties": [
+      { "name": "Appearance", "value": "White solid", "unit": null },
+      { "name": "Melting Point", "min_value": 100, "max_value": 120, "unit": "°C", "qualifier": "Approximately" },
+      { "name": "Solubility", "value": "Insoluble in water", "unit": null },
+      { "name": "Density", "value": "Low density", "unit": null },
+      { "name": "Molecular Weight", "value": "Low molecular weight", "unit": null }
+    ],
+    "packaging_options": [
+      "25 kg bags",
+      "as per customer requirements"
+    ],
+    "applications": [
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Suitable for various industrial applications (due to low density and low crystallinity).",
+          "Fundamentally used as an additive in various products like paints, inks, and plastics to provide slip and release properties."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "m1a2b3c4-d5e6-f7a8-b9c0-d1e2f3a4b5c6",
+    "name": "UV ABSORBER 531",
+    "cas_no": "1843-05-6",
+    "ec_number": "217-421-2",
+    "molecular_formula": "C₂₁H₂₆O₃",
+    "description": "UV Absorber 531 is a benzophenone derivative that functions as an ultraviolet light absorber, protecting polymers and coatings from UV-induced degradation. It is characterized by its low volatility, resistance to migration, and ease of processing. This compound is effective in a variety of polymers, including polyethylene (PE), polypropylene (PP), polyvinyl chloride (PVC), and polystyrene (PS). It is also utilized in coatings to enhance weatherability.",
+    "characteristics": [],
+    "typical_properties": [
+      { "name": "Appearance", "value": "Light yellow to colorless solid", "unit": null },
+      { "name": "Melting Point", "min_value": 47, "max_value": 49, "unit": "°C" },
+      { "name": "Molecular Weight", "value": 326.43, "unit": "g/mol" },
+      { "name": "Solubility", "value": "Slightly soluble in water", "unit": null },
+      { "name": "Volatility", "value": "Low", "unit": null },
+      { "name": "Ash Content", "value": 0.1, "unit": "%", "qualifier": "≤" },
+      { "name": "Transmittance (440 nm)", "value": 84, "unit": "%", "qualifier": "≥" },
+      { "name": "Transmittance (460 nm)", "value": 96, "unit": "%", "qualifier": "≥" },
+      { "name": "Transmittance (500 nm)", "value": 97, "unit": "%", "qualifier": "≥" }
+    ],
+    "data_notes": "CAS `1843-05-06` cleaned to `1843-05-6`.",
+    "packaging_options": [
+      "25 kg fiber drums",
+      "plastic-lined cartons",
+      "as per customer requirements."
+    ],
+    "applications": [
+      {
+        "industry": "Polymer & Coatings",
+        "uses": [
+          "Functions as an ultraviolet light absorber, protecting polymers and coatings from UV-induced degradation.",
+          "Effective in a variety of polymers, including polyethylene (PE), polypropylene (PP), polyvinyl chloride (PVC), and polystyrene (PS).",
+          "Utilized in coatings to enhance weatherability."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n2a3b4c5-d6e7-f8a9-b0c1-d2e3f4a5b6c7",
+    "name": "UV STABILIZER 770",
+    "cas_no": "52829-07-9",
+    "ec_number": "258-207-9",
+    "molecular_formula": "C28H52N2O4",
+    "description": "UV Stabilizer 770 is a low molecular weight hindered amine light stabilizer (HALS) that provides excellent protection against UV-induced degradation in polymers. It is effective in a variety of polymers, including polypropylene (PP), polyethylene (PE), polystyrene (PS), acrylonitrile butadiene styrene (ABS), and polyurethanes. Its low volatility and high thermal stability make it suitable for applications requiring long-term durability. Also known as Bis(2,2,6,6-tetramethyl-4-piperidyl) sebacate.",
+    "characteristics": [],
+    "typical_properties": [
+      { "name": "Molecular Weight", "value": 480.74, "unit": "g/mol" },
+      { "name": "Melting Point", "min_value": 80, "max_value": 85, "unit": "°C" },
+      { "name": "Appearance", "value": "White crystalline powder or granules", "unit": null },
+      { "name": "Solubility", "value": "Soluble in organic solvents such as acetone, toluene, and chloroform; insoluble in water", "unit": null },
+      { "name": "Volatility", "value": "Low", "unit": null },
+      { "name": "Ash Content", "value": 0.1, "unit": "%", "qualifier": "≤" },
+      { "name": "Transmittance (425 nm)", "value": 98, "unit": "%", "qualifier": "≥" },
+      { "name": "Transmittance (500 nm)", "value": 99, "unit": "%", "qualifier": "≥" }
+    ],
+    "packaging_options": [
+      "25 kg fiber drums",
+      "plastic-lined cartons",
+      "as per customer requirements"
+    ],
+    "applications": [
+      {
+        "industry": "Polymer Stabilization",
+        "uses": [
+          "Provides excellent protection against UV-induced degradation in polymers.",
+          "Effective in a variety of polymers, including polypropylene (PP), polyethylene (PE), polystyrene (PS), acrylonitrile butadiene styrene (ABS), and polyurethanes.",
+          "Suitable for applications requiring long-term durability (due to low volatility and high thermal stability)."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "o3a4b5c6-d7e8-f9a0-b1c2-d3e4f5a6b7c8",
+    "name": "UV STABILIZER 622",
+    "cas_no": "65447-77-0",
+    "ec_number": "923-754-0",
+    "molecular_formula": "(C₁₅H₂₅NO₄)ₙ",
+    "description": "UV Stabilizer 622 is an oligomeric hindered amine light stabilizer (HALS) designed to provide long-term UV protection and thermal stability in plastics and coatings. Its high molecular weight ensures low volatility, minimal migration, and excellent extraction resistance, making it particularly suitable for polyolefins, elastomers, and engineering plastics. It is effective in both pigmented and non-pigmented systems and works well with carbon black formulations. The molecular formula (C₁₇H₃₁NO₄)ₙ corresponds to the repeating unit of UV Stabilizer 622, also known as Light Stabilizer 622. This polymeric hindered amine light stabilizer (HALS) is characterized by its high molecular weight, ranging between 3,100 and 4,000 g/mol. Its oligomeric structure ensures low volatility and minimal migration, making it effective in protecting polymers from UV-induced degradation.",
+    "characteristics": [],
+    "typical_properties": [
+      { "name": "Appearance", "value": "White or white like solid", "unit": null },
+      { "name": "Melting Point", "value": 56.3, "unit": "°C" },
+      { "name": "Molecular Weight", "value": 4075, "unit": null },
+      { "name": "Loss on drying", "value": 0.09, "unit": null },
+      { "name": "Chroma", "value": 5.0, "unit": null },
+      { "name": "Ash Content", "value": 0.01, "unit": null },
+      { "name": "Light transmittance", "value": "98.6 / 99.3", "unit": null }
+    ],
+    "data_notes": "The molecular formula in the description (C₁₇H₃₁NO₄)ₙ is different from the one provided in the general field for the entry (C₁₅H₂₅NO₄)ₙ. Given the average molecular weight (3,100-4,000), 'n' would be large. The chemical name in the description also refers to a repeating unit 'C₁₇H₃₁NO₄', not 'C₁₅H₂₅NO₄'. I've prioritized the molecular weight and general description consistent with the chemical name for this compound.",
+    "packaging_options": [
+      "25 kg fiber drums",
+      "as per customer requirements"
+    ],
+    "applications": [
+      {
+        "industry": "Polymer & Coatings",
+        "uses": [
+          "Designed to provide long-term UV protection and thermal stability in plastics and coatings.",
+          "High molecular weight ensures low volatility, minimal migration, and excellent extraction resistance.",
+          "Particularly suitable for polyolefins, elastomers, and engineering plastics.",
+          "Effective in both pigmented and non-pigmented systems and works well with carbon black formulations."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "p4a5b6c7-d8e9-f0a1-b2c3-d4e5f6a7b8c9",
+    "name": "UV STABILIZER 944",
+    "cas_no": "71878-19-8",
+    "ec_number": "274-570-6",
+    "molecular_formula": "(C₃₅H₆₆N₈)ₙ",
+    "description": "UV Stabilizer 944 is a polymeric hindered amine light stabilizer (HALS) known for its high molecular weight, excellent extraction resistance, and low volatility. It offers long-term protection against UV degradation, particularly in polyolefins, elastomers, and engineering plastics. This stabilizer is effective in both thick-section and thin-section applications, making it widely used in outdoor and high-performance polymer applications. Also known as chimassorb®944, HALS 944. It generally has chemical name as N,N'-bis(2,2,6,6-tetramethylpiperidin-4-yl)hexane-1,6-diamine; 2,4,6-trichloro-1,3,5-triazine; 2,4,4-trimethylpentan-2-amine Poly[[6-[(1,1,3,3-tetramethylbutyl)amino]-1,3,5-triazine-2,4- diyl][(2,2,6,6-tetramethyl-4-piperidyl)imino]hexamethylene[(2,2,6,6- tetramethyl-4-piperidyl)imino]] Polymeric sterically hindered amine light stabilser.",
+    "characteristics": [],
+    "typical_properties": [
+      { "name": "Appearance", "value": "White to slightly yellowish granular powder", "unit": null },
+      { "name": "Melting Point", "min_value": 100, "max_value": 135, "unit": "°C" },
+      { "name": "Molecular Weight", "min_value": 2000, "max_value": 3100, "unit": "g/mol", "qualifier": ">=" },
+      { "name": "Solubility", "value": "Slightly soluble in water; soluble in organic solvents such as acetone, chloroform, ethyl acetate, and toluene", "unit": null },
+      { "name": "Volatility", "value": "Low", "unit": null },
+      { "name": "Ash Content", "value": 0.1, "unit": "%", "qualifier": "≤" },
+      { "name": "Transmittance (425 nm)", "value": 90, "unit": "%", "qualifier": "≥" },
+      { "name": "Transmittance (450 nm)", "value": 93, "unit": "%", "qualifier": "≥" }
+    ],
+    "data_notes": "The description also mentions CAS `70624-18-9 (USA)` as an alternative. The long list of synonyms in the `typical_properties` field has been excluded.",
+    "packaging_options": [
+      "25 kg cartons with inner plastic lining",
+      "as per customer requirements."
+    ],
+    "applications": [
+      {
+        "industry": "Polymer Stabilization",
+        "uses": [
+          "Known for its high molecular weight, excellent extraction resistance, and low volatility.",
+          "Offers long-term protection against UV degradation, particularly in polyolefins, elastomers, and engineering plastics.",
+          "Effective in both thick-section and thin-section applications, making it widely used in outdoor and high-performance polymer applications."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "q5a6b7c8-d9e0-f1a2-b3c4-d5e6f7a8b9c0",
+    "name": "UV STABILIZER 783",
+    "cas_no": "71878-19-8 and 65447-77-0",
+    "ec_number": null,
+    "molecular_formula": "UV-944: (C₃₅H₆₆N₈)ₙ UV-622: (C₁₇H₃₁NO₄)ₙ",
+    "description": "UV Stabilizer 783 is a high molecular weight hindered amine light stabilizer (HALS) known for its excellent light stability and long-term thermal stability. It exhibits low volatility, resistance to extraction, and good compatibility with most polymers. This stabilizer is particularly effective in enhancing the durability of polymers exposed to outdoor conditions. UV-783 is a synergistic mixture of UV-944 and UV-622. It is a versatile UV stabilizer with outstanding extraction resistance, low gas fading and low pigment interaction. UV-783 is particularly well suited for LDPE, LLDPE, HDPE films, tapes and thick sections and for PP in fibers and films. It is also the product of choice for thick sections where indirect food contact approval is required. UV-783 is a versatile UV stabilizer for thin and thick sections and delivers excellent cost / performance benefits. For applications requiring indirect food approvals, TINUVIN 783 can be used at levels not possible with other conventional HALS. The synergism between the two high molecular weight HALS components of UV-783 is an effective stabilization system for the polymer against degradation through UV radiation and long term heat exposure.",
+    "characteristics": [],
+    "typical_properties": [
+      { "name": "Melting Range", "min_value": 55, "max_value": 140, "unit": "°C" },
+      { "name": "Flashpoint", "value": 192, "unit": "°C" },
+      { "name": "Bulk Density", "value": 514, "unit": "g/l" },
+      { "name": "Appearance", "value": "White or light yellow solid", "unit": null },
+      { "name": "Volatility", "value": "Low", "unit": null },
+      { "name": "Compatibility", "value": "Compatible with most polymers", "unit": null }
+    ],
+    "data_notes": "The Molecular Formula provided lists two distinct compounds (UV-944 and UV-622), indicating this is a mixture. The CAS number lists two CAS numbers, confirming this is a mixture. The description is quite long and repetitive, detailing the synergistic blend of the two HALS components.",
+    "packaging_options": [
+      "25 kg cartons with inner plastic lining",
+      "as per customer requirements."
+    ],
+    "applications": [
+      {
+        "industry": "Polymer Stabilization",
+        "uses": [
+          "Known for its excellent light stability and long-term thermal stability.",
+          "Exhibits low volatility, resistance to extraction, and good compatibility with most polymers.",
+          "Particularly effective in enhancing the durability of polymers exposed to outdoor conditions.",
+          "Synergistic mixture of UV-944 and UV-622.",
+          "Versatile UV stabilizer with outstanding extraction resistance, low gasfading and low pigment interaction.",
+          "Particularly well suited for LDPE, LLDPE, HDPE films, tapes and thick sections and for PP in fibers and films.",
+          "Product of choice for thick sections where indirect food contact approval is required.",
+          "Versatile UV stabilizer for thin and thick sections and delivers excellent cost / performance benefits.",
+          "For applications requiring indirect food approvals, TINUVIN 783 can be used at levels not possible with other conventional HALS.",
+          "The synergism between the two high molecular weight HALS components is an effective stabilization system for the polymer against degradation through UV radiation and long term heat exposure."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "r6a7b8c9-d0e1-f2a3-b4c5-d6e7f8a9b0c1",
+    "name": "LG EVA EA28400",
+    "cas_no": "24937-78-8",
+    "ec_number": "607-457-0",
+    "molecular_formula": "(C₂H₄)n(C₄H₆O₂)m",
+    "description": "Ethylene-Vinyl Acetate (EVA) is a flexible, transparent thermoplastic polymer widely used in adhesives, packaging, solar encapsulation, footwear, and films. EVA is known for its elasticity, low-temperature toughness, and stress-crack resistance. The EVAFLEX and LG EVA series are specialty grades developed for applications requiring high processability, impact resistance, and thermal stability.",
+    "characteristics": [],
+    "typical_properties": [
+      { "name": "Appearance", "value": "White to translucent granules", "unit": null },
+      { "name": "Odor", "value": "Odorless", "unit": null },
+      { "name": "Vinyl Acetate Content", "value": "Varies by grade (typically 18%–40%)", "unit": null },
+      { "name": "Melt Flow Index (MFI)", "min_value": 2, "max_value": 400, "unit": "g/10 min", "qualifier": "varies by grade" },
+      { "name": "Softening Point", "min_value": 70, "max_value": 100, "unit": "°C" },
+      { "name": "Solubility", "value": "Insoluble in water, soluble in aromatic hydrocarbons", "unit": null },
+      { "name": "Stability", "value": "Excellent thermal and UV resistance", "unit": null },
+      { "name": "Shelf Life", "value": 2, "unit": "years" }
+    ],
+    "packaging_options": [
+      "25 kg bags",
+      "500 kg jumbo bags",
+      "bulk shipments."
+    ],
+    "applications": [
+      {
+        "industry": "General",
+        "uses": [
+          "Adhesives",
+          "Packaging",
+          "Solar encapsulation",
+          "Footwear",
+          "Films."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s7a8b9c0-d1e2-f3a4-b5c6-d7e8f9a0b1c2",
+    "name": "EVAFLEX EA28400",
+    "cas_no": "24937-78-8",
+    "ec_number": "607-457-0",
+    "molecular_formula": "(C₂H₄)n(C₄H₆O₂)m",
+    "description": "Ethylene-Vinyl Acetate (EVA) is a flexible, transparent thermoplastic polymer widely used in adhesives, packaging, solar encapsulation, footwear, and films. EVA is known for its elasticity, low-temperature toughness, and stress-crack resistance. The EVAFLEX and LG EVA series are specialty grades developed for applications requiring high processability, impact resistance, and thermal stability.",
+    "characteristics": [],
+    "typical_properties": [
+      { "name": "Appearance", "value": "White to translucent granules", "unit": null },
+      { "name": "Odor", "value": "Odorless", "unit": null },
+      { "name": "Vinyl Acetate Content", "value": "Varies by grade (typically 18%–40%)", "unit": null },
+      { "name": "Melt Flow Index (MFI)", "min_value": 2, "max_value": 400, "unit": "g/10 min", "qualifier": "varies by grade" },
+      { "name": "Density", "min_value": 0.920, "max_value": 0.950, "unit": "g/cm³" },
+      { "name": "Softening Point", "min_value": 70, "max_value": 100, "unit": "°C" },
+      { "name": "Solubility", "value": "Insoluble in water, soluble in aromatic hydrocarbons", "unit": null },
+      { "name": "Stability", "value": "Excellent thermal and UV resistance", "unit": null },
+      { "name": "Shelf Life", "value": 2, "unit": "year" }
+    ],
+    "packaging_options": [
+      "25 kg bags",
+      "500 kg jumbo bags",
+      "bulk shipments."
+    ],
+    "applications": [
+      {
+        "industry": "General",
+        "uses": [
+          "Adhesives",
+          "Packaging",
+          "Solar encapsulation",
+          "Footwear",
+          "Films."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "t8a9b0c1-d2e3-f4a5-b6c7-d8e9f0a1b2c3",
+    "name": "EVAFLEX V421",
+    "cas_no": "24937-78-8",
+    "ec_number": "607-457-0",
+    "molecular_formula": "(C₂H₄)n(C₄H₆O₂)m",
+    "description": "Ethylene-Vinyl Acetate (EVA) is a flexible, transparent thermoplastic polymer widely used in adhesives, packaging, solar encapsulation, footwear, and films. EVA is known for its elasticity, low-temperature toughness, and stress-crack resistance. The EVAFLEX and LG EVA series are specialty grades developed for applications requiring high processability, impact resistance, and thermal stability.",
+    "characteristics": [],
+    "typical_properties": [
+      { "name": "Appearance", "value": "White to translucent granules", "unit": null },
+      { "name": "Odor", "value": "Odorless", "unit": null },
+      { "name": "Vinyl Acetate Content", "value": "Varies by grade (typically 18%–40%)", "unit": null },
+      { "name": "Melt Flow Index (MFI)", "min_value": 2, "max_value": 400, "unit": "g/10 min", "qualifier": "varies by grade" },
+      { "name": "Density", "min_value": 0.920, "max_value": 0.950, "unit": "g/cm³" },
+      { "name": "Softening Point", "min_value": 70, "max_value": 100, "unit": "°C" },
+      { "name": "Solubility", "value": "Insoluble in water, soluble in aromatic hydrocarbons", "unit": null },
+      { "name": "Stability", "value": "Excellent thermal and UV resistance", "unit": null },
+      { "name": "Shelf Life", "value": 2, "unit": "years" }
+    ],
+    "packaging_options": [
+      "25 kg bags",
+      "500 kg jumbo bags",
+      "bulk shipments."
+    ],
+    "applications": [
+      {
+        "industry": "General",
+        "uses": [
+          "Adhesives",
+          "Packaging",
+          "Solar encapsulation",
+          "Footwear",
+          "Films."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "u9a0b1c2-d3e4-f5a6-b7c8-d9e0f1a2b3c4",
+    "name": "EVAFLEX EV260",
+    "cas_no": "24937-78-8",
+    "ec_number": "607-457-0",
+    "molecular_formula": "(C₂H₄)n(C₄H₆O₂)m",
+    "description": "Ethylene-Vinyl Acetate (EVA) is a flexible, transparent thermoplastic polymer widely used in adhesives, packaging, solar encapsulation, footwear, and films. EVA is known for its elasticity, low-temperature toughness, and stress-crack resistance. The EVAFLEX and LG EVA series are specialty grades developed for applications requiring high processability, impact resistance, and thermal stability.",
+    "characteristics": [],
+    "typical_properties": [
+      { "name": "Appearance", "value": "White to translucent granules", "unit": null },
+      { "name": "Odor", "value": "Odorless", "unit": null },
+      { "name": "Vinyl Acetate Content", "value": "Varies by grade (typically 18%–40%)", "unit": null },
+      { "name": "Melt Flow Index (MFI)", "min_value": 2, "max_value": 400, "unit": "g/10 min", "qualifier": "varies by grade" },
+      { "name": "Density", "min_value": 0.920, "max_value": 0.950, "unit": "g/cm³" },
+      { "name": "Softening Point", "min_value": 70, "max_value": 100, "unit": "°C" },
+      { "name": "Solubility", "value": "Insoluble in water, soluble in aromatic hydrocarbons", "unit": null },
+      { "name": "Stability", "value": "Excellent thermal and UV resistance", "unit": null },
+      { "name": "Shelf Life", "value": 2, "unit": "years" }
+    ],
+    "packaging_options": [
+      "25 kg bags",
+      "500 kg jumbo bags",
+      "bulk shipments."
+    ],
+    "applications": [
+      {
+        "industry": "General",
+        "uses": [
+          "Adhesives",
+          "Packaging",
+          "Solar encapsulation",
+          "Footwear",
+          "Films."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "v0a1b2c3-d4e5-f6a7-b8c9-d0e1f2a3b4c5",
+    "name": "EVAFLEX EV40W",
+    "cas_no": "24937-78-8",
+    "ec_number": "607-457-0",
+    "molecular_formula": "(C₂H₄)n(C₄H₆O₂)m",
+    "description": "Ethylene-Vinyl Acetate (EVA) is a flexible, transparent thermoplastic polymer widely used in adhesives, packaging, solar encapsulation, footwear, and films. EVA is known for its elasticity, low-temperature toughness, and stress-crack resistance. The EVAFLEX and LG EVA series are specialty grades developed for applications requiring high processability, impact resistance, and thermal stability.",
+    "characteristics": [],
+    "typical_properties": [
+      { "name": "Appearance", "value": "White to translucent granules", "unit": null },
+      { "name": "Odor", "value": "Odorless", "unit": null },
+      { "name": "Vinyl Acetate Content", "value": "Varies by grade (typically 18%–40%)", "unit": null },
+      { "name": "Melt Flow Index (MFI)", "min_value": 2, "max_value": 400, "unit": "g/10 min", "qualifier": "varies by grade" },
+      { "name": "Density", "min_value": 0.920, "max_value": 0.950, "unit": "g/cm³" },
+      { "name": "Softening Point", "min_value": 70, "max_value": 100, "unit": "°C" },
+      { "name": "Solubility", "value": "Insoluble in water, soluble in aromatic hydrocarbons", "unit": null },
+      { "name": "Stability", "value": "Excellent thermal and UV resistance", "unit": null },
+      { "name": "Shelf Life", "value": 2, "unit": "years" }
+    ],
+    "packaging_options": [
+      "25 kg bags",
+      "500 kg jumbo bags",
+      "bulk shipments."
+    ],
+    "applications": [
+      {
+        "industry": "General",
+        "uses": [
+          "Adhesives",
+          "Packaging",
+          "Solar encapsulation",
+          "Footwear",
+          "Films."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "w1a2b3c4-d5e6-f7a8-b9c0-d1e2f3a4b5c6",
+    "name": "TAFMER DF-810",
+    "cas_no": "25087-34-7",
+    "ec_number": null,
+    "molecular_formula": "(C2H4)n-(C4H8)m",
+    "description": "TAFMER DF-810 is a high-performance ethylene-based elastomer designed as a polymer modifier to enhance the flexibility, impact resistance, and processability of polyolefin-based compounds. It is commonly used in high-performance films, automotive components, adhesives, and molded plastic products. Due to its excellent low-temperature properties and compatibility with polyethylene, it provides superior toughness and durability in various applications.",
+    "characteristics": [],
+    "typical_properties": [
+      { "name": "Density", "min_value": 0.85, "max_value": 0.88, "unit": "g/cm" },
+      { "name": "Melting Point", "min_value": 30, "max_value": 50, "unit": "°C" },
+      { "name": "Softening Point", "min_value": 40, "max_value": 60, "unit": "°C" },
+      { "name": "Tensile Strength", "min_value": 6, "max_value": 9, "unit": "MPa" },
+      { "name": "Elongation at Break", "min_value": 450, "max_value": 750, "unit": "%" },
+      { "name": "Shelf Life", "value": 3, "unit": "years" },
+      { "name": "Solubility", "value": "Insoluble in water, soluble in hydrocarbons", "unit": null },
+      { "name": "Processability", "value": "Enhanced for high-speed extrusion and molding", "unit": null },
+      { "name": "Flexural Modulus", "value": "Lower than DF-610, providing increased flexibility", "unit": null }
+    ],
+    "packaging_options": [
+      "HDPE bags",
+      "fiber drums",
+      "bulk containers."
+    ],
+    "applications": [
+      {
+        "industry": "Polymer Modifier",
+        "uses": [
+          "Enhance the flexibility, impact resistance, and processability of polyolefin-based compounds.",
+          "Commonly used in high-performance films, automotive components, adhesives, and molded plastic products.",
+          "Provides superior toughness and durability in various applications (due to excellent low-temperature properties and compatibility with polyethylene)."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "x2a3b4c5-d6e7-f8a9-b0c1-d2e3f4a5b6c7",
+    "name": "TAFMER DF-610",
+    "cas_no": "25087-34-7",
+    "ec_number": null,
+    "molecular_formula": "(C2H4)n-(C4H8)m",
+    "description": "TAFMER DF-610 is an ethylene-based elastomer designed as a polymer modifier to enhance the flexibility, impact resistance, and processability of polyolefin-based compounds. It is widely used in high-performance films, automotive parts, adhesives, and molded plastic products. Due to its excellent low-temperature properties and compatibility with polyethylene, it improves toughness and durability in various applications.",
+    "characteristics": [],
+    "typical_properties": [
+      { "name": "Density", "min_value": 0.86, "max_value": 0.89, "unit": "g/cm³" },
+      { "name": "Melting Point", "min_value": 35, "max_value": 55, "unit": "°C" },
+      { "name": "Softening Point", "min_value": 45, "max_value": 65, "unit": "°C" },
+      { "name": "Tensile Strength", "min_value": 7, "max_value": 10, "unit": "MPa" },
+      { "name": "Thermal Stability", "value": "Moderate", "unit": null },
+      { "name": "Processability", "value": "Improved flow characteristics for high-speed extrusion", "unit": null },
+      { "name": "Flexural Modulus", "value": "Lower compared to DF-605, providing enhanced flexibility", "unit": null },
+      { "name": "Shelf Life", "value": 3, "unit": "years" }
+    ],
+    "packaging_options": [
+      "HDPE bags",
+      "fiber drums",
+      "bulk containers."
+    ],
+    "applications": [
+      {
+        "industry": "Polymer Modifier",
+        "uses": [
+          "Enhance the flexibility, impact resistance, and processability of polyolefin-based compounds.",
+          "Widely used in high-performance films, automotive parts, adhesives, and molded plastic products.",
+          "Improves toughness and durability in various applications (due to excellent low-temperature properties and compatibility with polyethylene)."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "y3a4b5c6-d7e8-f9a0-b1c2-d3e4f5a6b7c8",
+    "name": "TAFMER DF-605",
+    "cas_no": "25087-34-7",
+    "ec_number": null,
+    "molecular_formula": "(C2H4)n-(C4H8)m",
+    "description": "TAFMER DF-605 is an ethylene-based elastomer designed as a polymer modifier to improve the flexibility, impact resistance, and processability of polyolefin-based compounds. It is widely used in the production of high-performance films, automotive parts, adhesives, and molded plastic products. Due to its excellent low-temperature properties and compatibility with polyethylene, it enhances toughness and durability in various applications.",
+    "characteristics": [],
+    "typical_properties": [
+      { "name": "Density", "min_value": 0.87, "max_value": 0.90, "unit": "g/cm³" },
+      { "name": "Melting Point", "min_value": 40, "max_value": 60, "unit": "°C" },
+      { "name": "Softening Point", "min_value": 50, "max_value": 70, "unit": "°C" },
+      { "name": "Odor", "value": "Odorless", "unit": null },
+      { "name": "Tensile Strength", "min_value": 8, "max_value": 12, "unit": "MPa" },
+      { "name": "Elongation at Break", "min_value": 500, "max_value": 800, "unit": "%" },
+      { "name": "Thermal Stability", "value": "High", "unit": null },
+      { "name": "Shelf Life", "value": 3, "unit": "years" }
+    ],
+    "packaging_options": [
+      "HDPE bags",
+      "fiber drums",
+      "bulk containers."
+    ],
+    "applications": [
+      {
+        "industry": "Polymer Modifier",
+        "uses": [
+          "Improve the flexibility, impact resistance, and processability of polyolefin-based compounds.",
+          "Widely used in the production of high-performance films, automotive parts, adhesives, and molded plastic products.",
+          "Enhances toughness and durability in various applications (due to excellent low-temperature properties and compatibility with polyethylene)."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "z4a5b6c7-d8e9-f0a1-b2c3-d4e5f6a7b8c9",
+    "name": "TITANIUM DIOXIDE RUTILE R6668(T)",
+    "cas_no": "13463-67-7",
+    "ec_number": "236-675-5",
+    "molecular_formula": "TiO₂",
+    "description": "Titanium Dioxide Rutile R6668(T) is a high-purity, surface-treated rutile titanium dioxide pigment designed for superior opacity, brightness, and weather resistance. It is widely utilized in coatings, plastics, and industrial applications requiring high dispersibility and durability. This grade is known for its excellent UV resistance and performance in outdoor environments, making it a preferred choice in demanding applications.",
+    "characteristics": [],
+    "typical_properties": [
+      { "name": "TiO2 Content", "value": 93.19, "unit": "%", "qualifier": "m/m" },
+      { "name": "Tinting Strength (Compare to standard)", "value": 107, "unit": "%" },
+      { "name": "Volatility 105°C", "value": 0.31, "unit": "%", "qualifier": "m/m" },
+      { "name": "Water Soluble", "value": 0.16, "unit": "%", "qualifier": "m/m" },
+      { "name": "pH Value", "value": 7.96, "unit": null },
+      { "name": "Boiling Point", "value": 2972, "unit": "°C" },
+      { "name": "Resistance of water extraction", "value": 8500, "unit": "Ωm" },
+      { "name": "Residue, 45μm", "value": 0.01, "unit": "%" },
+      { "name": "Weather Resistance", "value": "High UV stability", "unit": null },
+      { "name": "Shelf Life", "value": 5, "unit": "years" }
+    ],
+    "packaging_options": [
+      "HDPE containers",
+      "glass bottles",
+      "aluminum foils."
+    ],
+    "applications": [
+      {
+        "industry": "Coatings, Plastics, Industrial Applications",
+        "uses": [
+          "Widely utilized in coatings, plastics, and industrial applications requiring high dispersibility and durability.",
+          "Known for its excellent UV resistance and performance in outdoor environments, making it a preferred choice in demanding applications."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "a5b6c7d8-e9f0-1a2b-3c4d-5e6f7a8b9c0d",
+    "name": "Titanium Dioxide ATR-312",
+    "cas_no": "13463-67-7",
+    "ec_number": "236-675-5",
+    "molecular_formula": "TiO₂",
+    "description": "Titanium Dioxide ATR-312 is a high-performance, versatile inorganic pigment known for its exceptional brightness, opacity, and UV resistance. It is widely used across various industries, including coatings, paints, plastics, rubber, and paper manufacturing. Due to its high refractive index, it provides excellent light-scattering properties, making it an essential ingredient in formulations requiring superior whiteness and durability. Additionally, its stability and non-toxic nature make it suitable for regulatory-compliant applications.",
+    "characteristics": [],
+    "typical_properties": [
+      { "name": "Molecular Weight", "value": 79.87, "unit": "g/mol" },
+      { "name": "Appearance", "value": "White Powder", "unit": null },
+      { "name": "Odor", "value": "Odorless", "unit": null },
+      { "name": "Density", "value": 4.23, "unit": "g/cm³" },
+      { "name": "Melting Point", "value": 1843, "unit": "°C" },
+      { "name": "Boiling Point", "value": 2972, "unit": "°C" },
+      { "name": "pH Value", "min_value": 6.0, "max_value": 8.5, "unit": null },
+      { "name": "Refractive Index", "value": 2.609, "unit": null, "form": "Rutile" }
+    ],
+    "packaging_options": [
+      "HDPE containers",
+      "glass bottles",
+      "aluminum foils."
+    ],
+    "applications": [
+      {
+        "industry": "Various Industries",
+        "uses": [
+          "Widely used across various industries, including coatings, paints, plastics, rubber, and paper manufacturing.",
+          "Provides excellent light-scattering properties (due to high refractive index), making it an essential ingredient in formulations requiring superior whiteness and durability.",
+          "Suitable for regulatory-compliant applications (due to stability and non-toxic nature)."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "b6c7d8e9-f0a1-2b3c-4d5e-6f7a8b9c0d1e",
+    "name": "QUALIWAX C",
+    "cas_no": "8002-74-2",
+    "ec_number": "232-315-6",
+    "molecular_formula": "CₙH₂ₙ₊₂",
+    "description": "QUALIWAX C is a high-purity paraffin wax derived from petroleum refining. It is a soft, white, or translucent wax with excellent moisture resistance, insulation properties, and compatibility with various additives. This wax is widely used in cosmetics, pharmaceuticals, food coatings, candle production, packaging, cosmetics, pharmaceuticals, food packaging and industrial applications. QUUALIWAX C is a trade name for paraffin wax, which is a mixture of long-chain hydrocarbons with the general formula CₙH₂ₙ₊₂, where n typically ranges from 20 to 40. Paraffin waxes consist predominantly of straight-chain hydrocarbons.",
+    "characteristics": [],
+    "typical_properties": [
+      { "name": "Appearance", "value": "White or colorless solid", "unit": null },
+      { "name": "Odor", "value": "Odorless or faint hydrocarbon scent", "unit": null },
+      { "name": "Melting Point", "min_value": 46, "max_value": 68, "unit": "°C", "qualifier": "varies by grade" },
+      { "name": "Density", "value": 0.82, "unit": "g/mL", "temperature": 20 },
+      { "name": "Flash Point", "value": 113, "unit": "°C", "qualifier": "~" },
+      { "name": "Solubility", "value": "Insoluble in water, Soluble in organic solvents such as benzene, chloroform, and toluene", "unit": null },
+      { "name": "Stability", "value": "Highly stable under normal storage conditions", "unit": null },
+      { "name": "Shelf Life", "value": 3, "unit": "years" }
+    ],
+    "packaging_options": [
+      "25 kg bags",
+      "bulk blocks",
+      "as per customer requirements"
+    ],
+    "applications": [
+      {
+        "industry": "General",
+        "uses": [
+          "Widely used in cosmetics, pharmaceuticals, food coatings, candle production, packaging, cosmetics, pharmaceuticals, food packaging and industrial applications."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "c7d8e9f0-a1b2-3c4d-5e6f-7a8b9c0d1e2f",
+    "name": "Antimony Trioxide",
+    "cas_no": "1309-64-4",
+    "ec_number": "215-175-0",
+    "molecular_formula": "Sb2O3",
+    "description": "Antimony trioxide (Sb2O3) is an inorganic compound commonly used as a flame retardant and as a catalyst in various industrial applications. It is a white, odorless powder or solid used predominantly in the manufacture of plastics, textiles, glass, and electronic components. Its primary application is as a synergist in halogenated flame retardants, enhancing the flame-retardant properties of materials.",
+    "characteristics": [],
+    "typical_properties": [
+      { "name": "Molecular Weight", "value": 291.52, "unit": "g/mol" },
+      { "name": "Melting Point", "value": 656, "unit": "°C" },
+      { "name": "Solubility", "value": "Insoluble in water, soluble in acids", "unit": null },
+      { "name": "Appearance", "value": "White Free Flowing Powder Free Form Visible Contamination", "unit": null },
+      { "name": "Color", "value": "White", "unit": null },
+      { "name": "Odor", "value": "Odorless", "unit": null },
+      { "name": "Boiling Point", "value": 1590, "unit": "°C" },
+      { "name": "Density", "value": 5.4, "unit": "g/cm³" },
+      { "name": "Pb", "value": 0.04, "unit": null, "qualifier": "Max (ICP-OES)" },
+      { "name": "Stability period", "value": 5, "unit": "years" }
+    ],
+    "packaging_options": [
+      "25 OR 50-kilogram HDPE bags.",
+      "Each pallet is stretch-wrapped in polyethylene to ensure the bags remain secure during transit.",
+      "500-kilogram big bags."
+    ],
+    "applications": [
+      {
+        "industry": "Flame Retardant",
+        "uses": [
+          "Commonly used as a flame retardant and as a catalyst in various industrial applications.",
+          "Primary application is as a synergist in halogenated flame retardants, enhancing the flame-retardant properties of materials."
+        ]
+      },
+      {
+        "industry": "Manufacturing",
+        "uses": [
+          "Predominantly in the manufacture of plastics, textiles, glass, and electronic components."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "d8e9f0a1-b2c3-4d5e-6f7a-8b9c0d1e2f3a",
+    "name": "Aluminium Trihydrate",
+    "cas_no": null,
+    "ec_number": null,
+    "molecular_formula": null,
+    "description": null,
+    "characteristics": [],
+    "typical_properties": [],
+    "packaging_options": [],
+    "applications": []
+  },
+  {
+    "id": "e9f0a1b2-c3d4-5e6f-7a8b-9c0d1e2f3a4b",
+    "name": "Lithopone",
+    "cas_no": null,
+    "ec_number": null,
+    "molecular_formula": null,
+    "description": null,
+    "characteristics": [],
+    "typical_properties": [],
+    "packaging_options": [],
+    "applications": []
+  },
+  {
+    "id": "f0a1b2c3-d4e5-6f7a-8b9c-0d1e2f3a4b5c",
+    "name": "Sodium Oxide",
+    "cas_no": null,
+    "ec_number": null,
+    "molecular_formula": null,
+    "description": null,
+    "characteristics": [],
+    "typical_properties": [],
+    "packaging_options": [],
+    "applications": []
+  },
+  {
+    "id": "g1a2b3c4-d5e6-f7a8-b9c0-d1e2f3a4b5c6",
+    "name": "Glycerol monostearate",
+    "cas_no": null,
+    "ec_number": null,
+    "molecular_formula": null,
+    "description": null,
+    "characteristics": [],
+    "typical_properties": [],
+    "packaging_options": [],
+    "applications": []
+  },
+  {
+    "id": "h2a3b4c5-d6e7-f8a9-b0c1-d2e3f4a5b6c7",
+    "name": "Aluminium Oxide",
+    "cas_no": "1344-28-1",
+    "ec_number": null,
+    "molecular_formula": null,
+    "description": null,
+    "characteristics": [],
+    "typical_properties": [],
+    "packaging_options": [],
+    "applications": []
+  },
+  {
+    "id": "i3a4b5c6-d7e8-f9a0-b1c2-d3e4f5a6b7c8",
+    "name": "Calcium Carbonate",
+    "cas_no": "1317-65-3",
+    "ec_number": "207-439-9",
+    "molecular_formula": "CaCO3",
+    "description": "Calcium Carbonate is a white, odorless crystalline powder widely used in industrial, pharmaceutical, food, and environmental applications. It serves as a filler, antacid, and dietary supplement while also being a crucial component in plastics, paper, paints, adhesives, and water treatment. Two cas numbers 471-34-1 (Pharmaceutical/Food/Industrial PCC/GCC) 1317-65-3 (Natural Limestone/Industrial Aggregate) assigned to it.",
+    "characteristics": [],
+    "typical_properties": [
+      { "name": "Brightness (Ry, DIN 53163)", "value": 96, "unit": "%", "qualifier": "Min" },
+      { "name": "pH value (ISO 787/9)", "value": 9.0, "unit": null },
+      { "name": "DOP absorption (ISO 787/5)", "value": 16, "unit": "g/100g", "tolerance": "±1.0" },
+      { "name": "Moisture ex works (ISO 787/2)", "value": 0.1, "unit": null, "qualifier": "max" },
+      { "name": "Odor", "value": "Odorless", "unit": null },
+      { "name": "Shelf life", "value": 2, "unit": "years" }
+    ],
+    "packaging_options": [
+      "25 kg bags",
+      "jumbo bags (500–1000 kg)",
+      "customized packaging on request"
+    ],
+    "applications": [
+      {
+        "industry": "General",
+        "uses": [
+          "Widely used in industrial, pharmaceutical, food, and environmental applications.",
+          "Serves as a filler, antacid, and dietary supplement.",
+          "Crucial component in plastics, paper, paints, adhesives, and water treatment."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "j4a5b6c7-d8e9-f0a1-b2c3-d4e5f6a7b8c9",
+    "name": "Benzyl Chloride",
+    "cas_no": "100-44-7",
+    "ec_number": null,
+    "molecular_formula": "C7H7Cl",
+    "description": "Benzyl Chloride is a colorless to pale yellow liquid with a pungent odor. It is primarily used as an intermediate in the synthesis of benzyl compounds, including benzyl alcohol, benzyl cyanide, and various pharmaceuticals. It also finds applications in agrochemicals, dyes, and surfactants.",
+    "characteristics": [],
+    "typical_properties": [
+      { "name": "Molecular weight", "value": 126.58, "unit": null },
+      { "name": "Low Boiling imp(By GC)", "value": 0.2, "unit": "%", "qualifier": "<" },
+      { "name": "High Boiling imp(By GC)", "value": 0.3, "unit": "%", "qualifier": "<" },
+      { "name": "Colour", "value": 20, "unit": "APHA", "qualifier": "Max" },
+      { "name": "Odour", "value": "Sharp pungent", "unit": null },
+      { "name": "Purity by (GC)", "value": 99.50, "unit": "%", "qualifier": ">" },
+      { "name": "Specific Gravity at (27°C)", "min_value": 1.094, "max_value": 1.095, "unit": null },
+      { "name": "Appearance", "value": "Clear liquid", "unit": null },
+      { "name": "Shelf life", "value": 2, "unit": "years" }
+    ],
+    "packaging_options": [
+      "200 kg drums",
+      "1 MT IBC tanks",
+      "bulk tanker loads"
+    ],
+    "applications": [
+      {
+        "industry": "Chemical Intermediate",
+        "uses": [
+          "Primarily used in the synthesis of benzyl compounds, including benzyl alcohol, benzyl cyanide, and various pharmaceuticals.",
+          "Also finds applications in agrochemicals, dyes, and surfactants."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "k5a6b7c8-d9e0-f1a2-b3c4-d5e6f7a8b9c0",
+    "name": "Titanium Dioxide R-2195",
+    "cas_no": "13463-67-7",
+    "ec_number": "236-675-5",
+    "molecular_formula": "TiO₂",
+    "description": "R-2195 is a rutile titanium dioxide pigment treated with inorganic silicon and aluminum. It features high hiding power, high color elimination power, and easy dispersion. As a universal product, R-2195 is widely used in coatings, inks, profiles, color masterbatches, paper, and other industries",
+    "characteristics": [],
+    "typical_properties": [
+      { "name": "Molecular Weight", "value": 79.87, "unit": "g/mol" },
+      { "name": "Appearance", "value": "White, odorless powder", "unit": null },
+      { "name": "Density", "value": 4.23, "unit": "g/cm³" },
+      { "name": "Melting Point", "value": 1843, "unit": "°C" },
+      { "name": "Boiling Point", "value": 2972, "unit": "°C" },
+      { "name": "Solubility", "value": "Insoluble in water", "unit": null },
+      { "name": "pH", "min_value": 6.5, "max_value": 8.0, "unit": null },
+      { "name": "Oil Absorption", "min_value": 17, "max_value": 22, "unit": "g/100g" },
+      { "name": "Residue (45 μm)", "value": 0.01, "unit": "%", "qualifier": "≤" },
+      { "name": "Inorganic Coating", "value": "Alumina, Silica", "unit": null }
+    ],
+    "packaging_options": [
+      "HDPE containers",
+      "glass bottles",
+      "aluminum foils."
+    ],
+    "applications": [
+      {
+        "industry": "Coatings, Inks, Plastics, Paper",
+        "uses": [
+          "Widely used in coatings, inks, profiles, color masterbatches, paper, and other industries (due to high hiding power, high color elimination power, and easy dispersion)."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "l6a7b8c9-d0e1-f2a3-b4c5-d6e7f8a9b0c1",
+    "name": "Ferric Chloride - Liquid",
+    "cas_no": "7705-08-0",
+    "ec_number": "231-729-4",
+    "molecular_formula": "FeCl₃·nH₂O",
+    "description": "Ferric Chloride - Liquid is an aqueous solution of iron(III) chloride, commonly used as a coagulant in water and wastewater treatment processes. It effectively removes impurities, suspended solids, and organic matter from water, making it suitable for both drinking water and industrial effluent treatment. Additionally, it serves as a precipitant in various chemical processes and is utilized in etching applications in the electronics industry. Naturally occurring as the mineral molysite, it is further utilized in photography, the production of iron salts, pigments, inks, and in the chlorination of silver and copper ores.",
+    "characteristics": [],
+    "typical_properties": [
+      { "name": "Physical State", "value": "Liquid", "unit": null },
+      { "name": "Appearance", "value": "Dark Brown Liquid", "unit": null },
+      { "name": "Odor", "value": "Slightly Acidic", "unit": null },
+      { "name": "Molecular Weight", "value": 162.21, "unit": "g/mole" },
+      { "name": "Solubility", "value": "Soluble in Water", "unit": null },
+      { "name": "Specific Gravity", "min_value": 1.38, "max_value": 1.42, "unit": null },
+      { "name": "Boiling Point", "value": 316, "unit": "°C" },
+      { "name": "Melting Point", "value": 306, "unit": "°C" }
+    ],
+    "data_notes": "Molecular formula `Cl3Fe or FeCl₃·nH₂O` simplified to `FeCl₃·nH₂O`.",
+    "packaging_options": [
+      "various packaging options, including drums and bulk containers"
+    ],
+    "applications": [
+      {
+        "industry": "Water & Wastewater Treatment",
+        "uses": [
+          "Commonly used as a coagulant.",
+          "Effectively removes impurities, suspended solids, and organic matter."
+        ]
+      },
+      {
+        "industry": "Chemical Processes",
+        "uses": [
+          "Serves as a precipitant."
+        ]
+      },
+      {
+        "industry": "Electronics Industry",
+        "uses": [
+          "Utilized in etching applications."
+        ]
+      },
+      {
+        "industry": "Other Uses",
+        "uses": [
+          "Photography",
+          "Production of iron salts, pigments, inks",
+          "Chlorination of silver and copper ores."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "m7a8b9c0-d1e2-f3a4-b5c6-d7e8f9a0b1c2",
+    "name": "Magnesium Oxide OxiMag НА",
+    "cas_no": "1309-48-4",
+    "ec_number": "215-171-9",
+    "molecular_formula": "MgO",
+    "description": "Magnesium oxide, commonly known as magnesia, is a white hygroscopic solid mineral that occurs naturally as periclase. It is a source of magnesium and is used in various industrial applications due to its refractory properties and as a magnesium supplement in agriculture and pharmaceuticals.",
+    "characteristics": [],
+    "typical_properties": [
+      { "name": "melting_point", "value": 5072, "unit": "°F", "source": "NIOSH, 2024" },
+      { "name": "boiling_point", "value": 6512, "unit": "°F", "pressure": "760 mmHg", "source": "NIOSH, 2024" },
+      { "name": "solubility", "value": 0.009, "unit": "%", "temperature": 86, "source": "NIOSH, 2024" },
+      { "name": "density", "value": 3.58, "unit": null, "source": "NIOSH, 2024", "notes": "Denser than water; will sink" }
+    ],
+    "packaging_options": [
+      "25 kg bags",
+      "500 kg bulk bags",
+      "custom packaging upon request."
+    ],
+    "applications": [
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Used in various industrial applications due to its refractory properties."
+        ]
+      },
+      {
+        "industry": "Agriculture & Pharmaceuticals",
+        "uses": [
+          "Used as a magnesium supplement."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n8a9b0c1-d2e3-f4a5-b6c7-d8e9f0a1b2c3",
+    "name": "Sulfamic acid",
+    "cas_no": "5329-14-6",
+    "ec_number": "226-218-8",
+    "molecular_formula": "H3NO3S",
+    "description": "Sulfamic acid is a strong acid with diverse industrial applications, including metal cleaning, pH adjustment in industrial water systems, and use as a catalyst in esterification reactions. It is widely used in the pharmaceutical, agrochemical, and water treatment industries.",
+    "characteristics": [],
+    "typical_properties": [
+      { "name": "SO₄", "value": 0.05, "unit": "%", "qualifier": "≤" },
+      { "name": "Insoluble in water", "value": 0.008, "unit": "%" },
+      { "name": "Fe", "value": 0.67, "unit": "PPM" },
+      { "name": "Appearance", "value": "Colorless crystals", "unit": null },
+      { "name": "Sulfamic acid", "value": 99.55, "unit": "%", "qualifier": "≥" },
+      { "name": "Pb", "value": 10, "unit": "%", "qualifier": "≤" },
+      { "name": "Shelf Life", "value": 2, "unit": "years" }
+    ],
+    "packaging_options": [
+      "1 kg bags",
+      "5 kg bags",
+      "10 kg bags",
+      "25 kg bags"
+    ],
+    "applications": [
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Metal cleaning",
+          "pH adjustment in industrial water systems",
+          "Catalyst in esterification reactions.",
+          "Widely used in the pharmaceutical, agrochemical, and water treatment industries."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "o9a0b1c2-d3e4-f5a6-b7c8-d9e0f1a2b3c4",
+    "name": "Calcium Carbonate - SF50T",
+    "cas_no": null,
+    "ec_number": null,
+    "molecular_formula": null,
+    "description": null,
+    "characteristics": [],
+    "typical_properties": [],
+    "packaging_options": [],
+    "applications": []
+  },
+  {
+    "id": "p0a1b2c3-d4e5-f6a7-b8c9-d0e1f2a3b4c5",
+    "name": "Calcium Carbonate - THNA SS",
+    "cas_no": null,
+    "ec_number": null,
+    "molecular_formula": null,
+    "description": null,
+    "characteristics": [],
+    "typical_properties": [],
+    "packaging_options": [],
+    "applications": []
+  },
+  {
+    "id": "q1a2b3c4-d5e6-f7a8-b9c0-d1e2f3a4b5c6",
+    "name": "Calcium Carbonate - THNA 03T",
+    "cas_no": null,
+    "ec_number": null,
+    "molecular_formula": null,
+    "description": null,
+    "characteristics": [],
+    "typical_properties": [],
+    "packaging_options": [],
+    "applications": []
+  },
+  {
+    "id": "r2a3b4c5-d6e7-f8a9-b0c1-d2e3f4a5b6c7",
+    "name": "Short Soya Alkyd SO 40/70",
+    "cas_no": null,
+    "ec_number": null,
+    "molecular_formula": null,
+    "description": null,
+    "characteristics": [],
+    "typical_properties": [],
+    "packaging_options": [],
+    "applications": []
+  },
+  {
+    "id": "s3a4b5c6-d7e8-f9a0-b1c2-d3e4f5a6b7c8",
+    "name": "Calcium Carbonate - N1T",
+    "cas_no": null,
+    "ec_number": null,
+    "molecular_formula": null,
+    "description": null,
+    "characteristics": [],
+    "typical_properties": [],
+    "packaging_options": [],
+    "applications": []
+  },
+  {
+    "id": "t4a5b6c7-d8e9-f0a1-b2c3-d4e5f6a7b8c9",
+    "name": "Calcium Carbonate - 1T",
+    "cas_no": null,
+    "ec_number": null,
+    "molecular_formula": null,
+    "description": null,
+    "characteristics": [],
+    "typical_properties": [],
+    "packaging_options": [],
+    "applications": []
+  },
+  {
+    "id": "u5a6b7c8-d9e0-f1a2-b3c4-d5e6f7a8b9c0",
+    "name": "Calcium Carbonate - 2T",
+    "cas_no": null,
+    "ec_number": null,
+    "molecular_formula": null,
+    "description": null,
+    "characteristics": [],
+    "typical_properties": [],
+    "packaging_options": [],
+    "applications": []
+  },
+  {
+    "id": "v6a7b8c9-d0e1-f2a3-b4c5-d6e7f8a9b0c1",
+    "name": "Calcium Carbonate - 15T",
+    "cas_no": null,
+    "ec_number": null,
+    "molecular_formula": null,
+    "description": null,
+    "characteristics": [],
+    "typical_properties": [],
+    "packaging_options": [],
+    "applications": []
+  },
+  {
+    "id": "w7a8b9c0-d1e2-f3a4-b5c6-d7e8f9a0b1c2",
+    "name": "Calcium Carbonate - THNA 02",
+    "cas_no": null,
+    "ec_number": null,
+    "molecular_formula": null,
+    "description": null,
+    "characteristics": [],
+    "typical_properties": [],
+    "packaging_options": [],
+    "applications": []
+  },
+  {
+    "id": "x8a9b0c1-d2e3-f4a5-b6c7-d8e9f0a1b2c3",
+    "name": "Coated Calcium Carbonate",
+    "cas_no": null,
+    "ec_number": null,
+    "molecular_formula": null,
+    "description": null,
+    "characteristics": [],
+    "typical_properties": [],
+    "packaging_options": [],
+    "applications": []
+  },
+  {
+    "id": "y9a0b1c2-d3e4-f5a6-b7c8-d9e0f1a2b3c4",
+    "name": "Short Soya Alkyd SO 30/70",
+    "cas_no": null,
+    "ec_number": null,
+    "molecular_formula": null,
+    "description": null,
+    "characteristics": [],
+    "typical_properties": [],
+    "packaging_options": [],
+    "applications": []
+  },
+  {
+    "id": "z0a1b2c3-d4e5-f6a7-b8c9-d0e1f2a3b4c5",
+    "name": "Calcium Carbonate - 12T",
+    "cas_no": null,
+    "ec_number": null,
+    "molecular_formula": null,
+    "description": null,
+    "characteristics": [],
+    "typical_properties": [],
+    "packaging_options": [],
+    "applications": []
+  }
+]

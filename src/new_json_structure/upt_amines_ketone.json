@@ -1,0 +1,978 @@
+[
+  {
+    "id": "e1f2g3h4-i5j6-789a-bcde-f01234567890",
+    "name": "Ethanolamine (MEA)",
+    "cas_no": "141-43-5",
+    "ec_number": null,
+    "molecular_formula": "C2H7NO",
+    "description": "Ethanolamine (Monoethanolamine, MEA) is an organic chemical compound that is both a primary amine and a primary alcohol. It is a colorless, viscous liquid with an odor reminiscent of ammonia.",
+    "characteristics": [
+      "Colorless liquid."
+    ],
+    "typical_properties": [
+      { "name": "Formula Weight", "value": 61.1, "unit": null },
+      { "name": "Flash Point", "value": 93, "unit": "°C" },
+      { "name": "Boiling Point", "value": 170, "unit": "°C" },
+      { "name": "Vapour Pressure", "value": 0.2, "unit": "mmHg", "temperature": 25, "note": "from table" },
+      { "name": "Density", "value": 1.454, "unit": "g/cm³", "temperature": 20, "note": "Value from source. Likely refractive index or typo for actual density." },
+      { "name": "Surface Tension", "value": 40, "unit": "dynes/cm", "temperature": 25 }
+    ],
+    "packaging_options": [
+      "210 kg"
+    ],
+    "applications": [
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Used as a pH adjuster",
+          "emulsifier",
+          "in the synthesis of various pharmaceutical intermediates and APIs.",
+          "Can be used to form salts with acidic drugs to improve solubility or stability."
+        ]
+      },
+      {
+        "industry": "Gas Scrubbing",
+        "uses": [
+          "Removal of CO2 and H2S from natural gas and refinery streams"
+        ]
+      },
+      {
+        "industry": "Chemical Intermediate",
+        "uses": [
+          "For surfactants and detergents",
+          "production of ethylenediamine"
+        ]
+      },
+      {
+        "industry": "Textile Processing",
+        "uses": []
+      },
+      {
+        "industry": "Metalworking Fluids",
+        "uses": []
+      },
+      {
+        "industry": "Corrosion Inhibitors",
+        "uses": []
+      },
+      {
+        "industry": "Cement Grinding Aid",
+        "uses": []
+      }
+    ]
+  },
+  {
+    "id": "f2g3h4i5-j6k7-890a-bcde-f0123456789a",
+    "name": "Diethanolamine (DEA)",
+    "cas_no": "111-42-2",
+    "ec_number": null,
+    "molecular_formula": "C4H11NO2",
+    "description": "Diethanolamine is an organic compound that is both a secondary amine and a diol. Like other alkanolamines, DEA is used as a surfactant and a corrosion inhibitor. It is a colorless, viscous liquid or crystalline solid depending on temperature.",
+    "characteristics": [
+      "Colorless sticky liquid or crystals."
+    ],
+    "typical_properties": [
+      { "name": "Formula Weight", "value": 105.1, "unit": null },
+      { "name": "Flash Point", "value": 137, "unit": "°C" },
+      { "name": "Boiling Point", "value": 268, "unit": "°C" },
+      { "name": "Vapour Pressure", "value": 1.5, "unit": "mmHg", "temperature": 25, "note": "from table" },
+      { "name": "Density", "value": 1.477, "unit": "g/cm³", "temperature": 20, "note": "Value from source. Likely refractive index or typo for actual density." },
+      { "name": "Surface Tension", "value": 44, "unit": "dynes/cm", "temperature": 25 }
+    ],
+    "packaging_options": [
+      "215 kg",
+      "228 kg"
+    ],
+    "applications": [
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Used as an emulsifier",
+          "pH adjuster",
+          "solubilizer in pharmaceutical formulations, particularly topical preparations.",
+          "Used in the synthesis of pharmaceutical intermediates.",
+          "Regulatory scrutiny exists due to potential for nitrosamine formation."
+        ]
+      },
+      {
+        "industry": "Gas Sweetening",
+        "uses": [
+          "Removal of acid gases"
+        ]
+      },
+      {
+        "industry": "Chemical Intermediate",
+        "uses": [
+          "For surfactants (e.g., cocamide DEA)",
+          "detergents",
+          "textile finishing agents",
+          "agricultural chemicals"
+        ]
+      },
+      {
+        "industry": "Corrosion Inhibitors",
+        "uses": []
+      },
+      {
+        "industry": "Cutting Oils",
+        "uses": []
+      },
+      {
+        "industry": "Cosmetics",
+        "uses": [
+          "Emulsifier",
+          "foaming agent"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "g3h4i5j6-k7l8-90ab-cdef-0123456789ab",
+    "name": "Triethanolamine (TEA)",
+    "cas_no": "102-71-6",
+    "ec_number": null,
+    "molecular_formula": "C6H15NO3",
+    "description": "Triethanolamine is a tertiary amine and a triol. It is a viscous organic compound that is both a tertiary amine and a triol. It is a colorless to pale yellow liquid with a slight ammoniacal odor.",
+    "characteristics": [
+      "Colorless to yellowish viscous liquid."
+    ],
+    "typical_properties": [
+      { "name": "Formula Weight", "value": 149.2, "unit": null },
+      { "name": "Flash Point", "value": 185, "unit": "°C" },
+      { "name": "Boiling Point", "value": 360, "unit": "°C" },
+      { "name": "Vapour Pressure", "value": 0, "unit": "mmHg", "temperature": 25, "note": "from table, likely <0.01 mmHg" },
+      { "name": "Density", "value": 1.485, "unit": "g/cm³", "temperature": 20, "note": "Value from source. Likely refractive index or typo for actual density." },
+      { "name": "Surface Tension", "value": 55, "unit": "dynes/cm", "temperature": 25 }
+    ],
+    "packaging_options": [
+      "230 kg",
+      "232 kg"
+    ],
+    "applications": [
+      {
+        "industry": "Food Industry",
+        "uses": [
+          "Permitted as an indirect food additive (e.g., in adhesives or coatings in contact with food)",
+          "pH adjuster in some food processing applications, with limitations."
+        ]
+      },
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Widely used as an emulsifier",
+          "pH adjuster",
+          "buffering agent",
+          "solubilizer in pharmaceutical and cosmetic formulations, especially creams, lotions, and gels.",
+          "Forms stable emulsions and adjusts pH effectively."
+        ]
+      },
+      {
+        "industry": "Cement Grinding Aid",
+        "uses": []
+      },
+      {
+        "industry": "Surfactant Production",
+        "uses": []
+      },
+      {
+        "industry": "Corrosion Inhibitor",
+        "uses": []
+      },
+      {
+        "industry": "Dispersing Agent",
+        "uses": [
+          "For dyes and pigments"
+        ]
+      },
+      {
+        "industry": "Textile Processing",
+        "uses": []
+      },
+      {
+        "industry": "Metalworking Fluids",
+        "uses": []
+      },
+      {
+        "industry": "Cosmetics",
+        "uses": [
+          "Emulsifier",
+          "pH adjuster"
+        ]
+      },
+      {
+        "industry": "Photographic Developing Solutions",
+        "uses": []
+      }
+    ]
+  },
+  {
+    "id": "h4i5j6k7-l8m9-0abc-def0-123456789abc",
+    "name": "Methyl Monoethanolamine (MMEA)",
+    "cas_no": "109-83-1",
+    "ec_number": null,
+    "molecular_formula": "C3H9NO",
+    "description": "N-Methylethanolamine (Methyl Monoethanolamine) is an alkanolamine that is a precursor in the synthesis of various chemicals. It is a colorless liquid.",
+    "characteristics": [
+      "Colorless liquid."
+    ],
+    "typical_properties": [
+      { "name": "Formula Weight", "value": 75.109, "unit": null },
+      { "name": "Flash Point", "value": 73, "unit": "°C" },
+      { "name": "Boiling Point", "value": 159, "unit": "°C" },
+      { "name": "Vapour Pressure", "value": 0.5, "unit": "mmHg", "temperature": 25, "note": "from table" },
+      { "name": "Density", "value": 1.439, "unit": "g/cm³", "temperature": 20, "note": "Value from source. Likely refractive index or typo for actual density." },
+      { "name": "Surface Tension", "value": null, "unit": null, "temperature": 25, "note": "Not provided" }
+    ],
+    "packaging_options": [
+      "195 kg"
+    ],
+    "applications": [
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Used as an intermediate in the synthesis of pharmaceuticals, such as antihistamines and local anesthetics.",
+          "Also as a pH adjuster or buffering agent."
+        ]
+      },
+      {
+        "industry": "Chemical Intermediate",
+        "uses": [
+          "For surfactants",
+          "textile chemicals",
+          "corrosion inhibitors",
+          "coatings"
+        ]
+      },
+      {
+        "industry": "Gas Treating",
+        "uses": [
+          "CO2 removal"
+        ]
+      },
+      {
+        "industry": "Catalyst",
+        "uses": [
+          "In polyurethane foam production"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "i5j6k7l8-m9n0-abcd-ef01-23456789abcd",
+    "name": "N-Methyldiethanolamine (MDEA)",
+    "cas_no": "105-59-9",
+    "ec_number": null,
+    "molecular_formula": "C5H13NO2",
+    "description": "N-Methyldiethanolamine is a tertiary amine and a diol. It is a colorless to pale yellow liquid commonly used in gas treating applications.",
+    "characteristics": [
+      "Colorless or dark yellow oily liquid."
+    ],
+    "typical_properties": [
+      { "name": "Formula Weight", "value": 119.162, "unit": null },
+      { "name": "Flash Point", "value": 137, "unit": "°C" },
+      { "name": "Boiling Point", "value": 243, "unit": "°C" },
+      { "name": "Vapour Pressure", "value": 0.01, "unit": "mmHg", "temperature": 25, "note": "from table" },
+      { "name": "Density", "min_value": 1.4675, "max_value": 1.4695, "unit": null, "temperature": 20, "note": "Value from source. Likely refractive index or typo for actual density." },
+      { "name": "Surface Tension", "value": null, "unit": null, "temperature": 25, "note": "Not provided" }
+    ],
+    "packaging_options": [
+      "180 kg"
+    ],
+    "applications": [
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Used as an intermediate in the synthesis of certain pharmaceutical compounds.",
+          "Can function as a pH buffering agent or catalyst."
+        ]
+      },
+      {
+        "industry": "Gas Sweetening Processes",
+        "uses": [
+          "Primarily used for selective removal of H2S from gas streams containing CO2"
+        ]
+      },
+      {
+        "industry": "Catalyst",
+        "uses": [
+          "For polyurethane foams"
+        ]
+      },
+      {
+        "industry": "Chemical Intermediate",
+        "uses": [
+          "For fabric softeners",
+          "lubricants",
+          "surfactants"
+        ]
+      },
+      {
+        "industry": "Corrosion Inhibitor",
+        "uses": []
+      }
+    ]
+  },
+  {
+    "id": "j6k7l8m9-n0o1-2345-6789-abcdef012345",
+    "name": "N,N-Dimethylethanolamine (DMEA)",
+    "cas_no": "108-01-0",
+    "ec_number": null,
+    "molecular_formula": "C4H11NO",
+    "description": "N,N-Dimethylethanolamine (Dimethylethanolamine, DMAE) is an organic compound that is both a tertiary amine and a primary alcohol. It is a colorless to light yellow liquid with a fishy or ammonia-like odor.",
+    "characteristics": [
+      "Transparent to light yellow liquid."
+    ],
+    "typical_properties": [
+      { "name": "Formula Weight", "value": 89.136, "unit": null },
+      { "name": "Flash Point", "value": 40.6, "unit": "°C" },
+      { "name": "Boiling Point", "value": 135, "unit": "°C" },
+      { "name": "Vapour Pressure", "value": 3.4, "unit": "mmHg", "temperature": 25, "note": "from table" },
+      { "name": "Density", "value": 1.433, "unit": "g/cm³", "temperature": 20, "note": "Value from source. Likely refractive index or typo for actual density." },
+      { "name": "Surface Tension", "value": 30.6, "unit": "dynes/cm", "temperature": 25 }
+    ],
+    "packaging_options": [
+      "180 kg"
+    ],
+    "applications": [
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Used as a precursor in the synthesis of various pharmaceuticals (e.g., antihistamines, local anesthetics).",
+          "Also used in some dietary supplements and topical preparations marketed for cognitive function or skin firming, though scientific evidence varies."
+        ]
+      },
+      {
+        "industry": "Catalyst",
+        "uses": [
+          "In the production of polyurethane foams and epoxy resins"
+        ]
+      },
+      {
+        "industry": "Chemical Intermediate",
+        "uses": [
+          "For ion exchange resins",
+          "water treatment chemicals",
+          "corrosion inhibitors",
+          "coatings"
+        ]
+      },
+      {
+        "industry": "pH Control Agent",
+        "uses": []
+      }
+    ]
+  },
+  {
+    "id": "k7l8m9n0-o1p2-3456-789a-bcdef0123456",
+    "name": "N,N-Dimethylacetamide (DMAC)",
+    "cas_no": "127-19-5",
+    "ec_number": null,
+    "molecular_formula": "C4H9NO",
+    "description": "N,N-Dimethylacetamide is an organic compound, a colorless, high-boiling, polar aprotic solvent. It is miscible with water and many organic solvents.",
+    "characteristics": [
+      "Colorless liquid."
+    ],
+    "typical_properties": [
+      { "name": "Formula Weight", "value": 87.1, "unit": null },
+      { "name": "Flash Point", "value": 66, "unit": "°C" },
+      { "name": "Boiling Point", "value": 166, "unit": "°C" },
+      { "name": "Vapour Pressure", "value": 0.9, "unit": "mmHg", "temperature": 25, "note": "from table" },
+      { "name": "Density", "value": 1.436, "unit": "g/cm³", "temperature": 20, "note": "Value from source. Likely refractive index or typo for actual density." },
+      { "name": "Surface Tension", "value": 25, "unit": "dynes/cm", "temperature": 25 }
+    ],
+    "packaging_options": [
+      "185 kg"
+    ],
+    "applications": [
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Used as a solvent for reactions in pharmaceutical synthesis, particularly for compounds with low solubility in other solvents.",
+          "Used in the production of antibiotics and other APIs.",
+          "Solvent for polymer dissolution in drug delivery system manufacturing."
+        ]
+      },
+      {
+        "industry": "Industrial Solvent",
+        "uses": [
+          "For resins",
+          "polymers (e.g., polyacrylonitrile, PVC, polyamides)",
+          "synthetic fibers (e.g., Spandex)"
+        ]
+      },
+      {
+        "industry": "Paint Stripper",
+        "uses": []
+      },
+      {
+        "industry": "Catalyst",
+        "uses": [
+          "In some reactions"
+        ]
+      },
+      {
+        "industry": "Solvent for Electrolytes",
+        "uses": []
+      }
+    ]
+  },
+  {
+    "id": "l8m9n0o1-p2q3-4567-89ab-cdef01234567",
+    "name": "N,N-Dimethylformamide (DMF)",
+    "cas_no": "68-12-2",
+    "ec_number": null,
+    "molecular_formula": "C3H7NO",
+    "description": "N,N-Dimethylformamide is an organic compound, a common polar aprotic solvent. It is a colorless liquid miscible with water and the majority of organic liquids, possessing a faint amine odor.",
+    "characteristics": [
+      "Colorless liquid."
+    ],
+    "typical_properties": [
+      { "name": "Formula Weight", "value": 73.1, "unit": null },
+      { "name": "Flash Point", "value": 58, "unit": "°C" },
+      { "name": "Boiling Point", "value": 152.8, "unit": "°C" },
+      { "name": "Vapour Pressure", "value": 0.802, "unit": "mmHg", "temperature": 25, "note": "from table, likely at 20°C" },
+      { "name": "Density", "value": 1.4275, "unit": "g/cm³", "temperature": 20, "note": "Value from source. Likely refractive index or typo for actual density." },
+      { "name": "Surface Tension", "value": 26, "unit": "dynes/cm", "temperature": 25 }
+    ],
+    "packaging_options": [
+      "190 kg"
+    ],
+    "applications": [
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Widely used as a solvent in the synthesis of pharmaceuticals due to its high dielectric constant and ability to dissolve a wide range of organic and inorganic compounds.",
+          "Used in peptide synthesis and for processing polymers for medical applications."
+        ]
+      },
+      {
+        "industry": "Industrial Solvent",
+        "uses": [
+          "For polymers (e.g., polyacrylonitrile, PVC)",
+          "resins",
+          "synthetic fibers"
+        ]
+      },
+      {
+        "industry": "Chemical Reactions",
+        "uses": [
+          "Solvent (e.g., Vilsmeier-Haack reaction)"
+        ]
+      },
+      {
+        "industry": "Paint Stripper",
+        "uses": []
+      },
+      {
+        "industry": "Production of Pesticides and Adhesives",
+        "uses": []
+      }
+    ]
+  },
+  {
+    "id": "m9n0o1p2-q3r4-5678-9abc-def012345678",
+    "name": "Diethylenetriamine (DETA)",
+    "cas_no": "111-40-0",
+    "ec_number": null,
+    "molecular_formula": "C4H13N3",
+    "description": "Diethylenetriamine is an organic compound, a common member of the polyethylene amine family. It is a colorless to pale yellow, hygroscopic liquid with an ammonia-like odor.",
+    "characteristics": [
+      "Light yellow liquid."
+    ],
+    "typical_properties": [
+      { "name": "Formula Weight", "value": 103.17, "unit": null },
+      { "name": "Flash Point", "value": 102, "unit": "°C" },
+      { "name": "Boiling Point", "value": 207, "unit": "°C" },
+      { "name": "Vapour Pressure", "value": 0.08, "unit": "mmHg", "temperature": 25, "note": "from table" },
+      { "name": "Density", "value": 1.484, "unit": "g/cm³", "temperature": 20, "note": "Value from source. Likely refractive index or typo for actual density." },
+      { "name": "Surface Tension", "value": null, "unit": null, "temperature": 25, "note": "Not provided" }
+    ],
+    "packaging_options": [
+      "198.67 kg",
+      "195 kg"
+    ],
+    "applications": [
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Used as an intermediate in the synthesis of certain pharmaceutical compounds and chelating agents."
+        ]
+      },
+      {
+        "industry": "Curing Agent",
+        "uses": [
+          "For epoxy resins"
+        ]
+      },
+      {
+        "industry": "Chemical Intermediate",
+        "uses": [
+          "For chelating agents (e.g., DTPA)",
+          "surfactants",
+          "fabric softeners",
+          "corrosion inhibitors",
+          "fuel additives",
+          "asphalt additives"
+        ]
+      },
+      {
+        "industry": "Ion Exchange Resins",
+        "uses": []
+      },
+      {
+        "industry": "Solvent",
+        "uses": []
+      }
+    ]
+  },
+  {
+    "id": "n0o1p2q3-r4s5-6789-abcd-ef0123456789",
+    "name": "Triethylenetetramine (TETA)",
+    "cas_no": "112-24-3",
+    "ec_number": null,
+    "molecular_formula": "C6H18N4",
+    "description": "Triethylenetetramine is an organic compound from the polyethylene amine family. It is a colorless to yellowish oily liquid with a strong ammonia-like odor. Commercial TETA is often a mixture of linear, branched, and cyclic isomers.",
+    "characteristics": [
+      "Colorless or slightly yellow, viscous liquid."
+    ],
+    "typical_properties": [
+      { "name": "Formula Weight", "value": 146.23, "unit": null },
+      { "name": "Flash Point", "value": 143.3, "unit": "°C" },
+      { "name": "Boiling Point", "value": 267, "unit": "°C" },
+      { "name": "Vapour Pressure", "value": 0.5, "unit": "mmHg", "temperature": 25, "note": "from table" },
+      { "name": "Density", "value": 1.49, "unit": "g/cm³", "temperature": 20, "note": "Value from source. Likely refractive index or typo for actual density." },
+      { "name": "Surface Tension", "value": 40.4, "unit": "dynes/cm", "temperature": 25 }
+    ],
+    "packaging_options": [
+      "200 kg"
+    ],
+    "applications": [
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Used as a chelating agent (e.g., TETA dihydrochloride for Wilson's disease to remove copper).",
+          "Intermediate in the synthesis of some pharmaceutical agents."
+        ]
+      },
+      {
+        "industry": "Curing Agent",
+        "uses": [
+          "For epoxy resins"
+        ]
+      },
+      {
+        "industry": "Chemical Intermediate",
+        "uses": [
+          "For chelating agents",
+          "corrosion inhibitors",
+          "fuel additives",
+          "surfactants",
+          "asphalt additives",
+          "lube oil additives"
+        ]
+      },
+      {
+        "industry": "Ion Exchange Resins",
+        "uses": []
+      }
+    ]
+  },
+  {
+    "id": "o1p2q3r4-s5t6-789a-bcde-f0123456789a",
+    "name": "DL-1-Amino-2-propanol (MIPA)",
+    "cas_no": "78-96-6",
+    "ec_number": null,
+    "molecular_formula": "C3H9NO",
+    "description": "DL-1-Amino-2-propanol (Monoisopropanolamine) is an alkanolamine used as an emulsifier, stabilizer, and chemical intermediate. It's a colorless to slightly yellow liquid with a mild ammoniacal odor.",
+    "characteristics": [
+      "Colorless or slightly yellow liquid.",
+      "There is a slight smell of ammonia."
+    ],
+    "typical_properties": [
+      { "name": "Formula Weight", "value": 75.11, "unit": null },
+      { "name": "Flash Point", "value": 73.89, "unit": "°C" },
+      { "name": "Boiling Point", "value": 159.4, "unit": "°C" },
+      { "name": "Vapour Pressure", "value": 0.9, "unit": "mmHg", "temperature": 25, "note": "from table" },
+      { "name": "Density", "value": 1.4479, "unit": "g/cm³", "temperature": 20, "note": "Value from source. Likely refractive index or typo for actual density." },
+      { "name": "Surface Tension", "value": 35.7, "unit": "dynes/cm", "temperature": 25 }
+    ],
+    "packaging_options": [
+      "180 kg"
+    ],
+    "applications": [
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Used as an emulsifying agent",
+          "pH adjuster",
+          "stabilizer in pharmaceutical creams and lotions.",
+          "Intermediate in the synthesis of various APIs."
+        ]
+      },
+      {
+        "industry": "Emulsifier and Dispersing Agent",
+        "uses": [
+          "For cosmetics",
+          "metalworking fluids",
+          "agricultural chemicals"
+        ]
+      },
+      {
+        "industry": "Corrosion Inhibitor",
+        "uses": []
+      },
+      {
+        "industry": "Neutralizing Agent",
+        "uses": []
+      },
+      {
+        "industry": "Chemical Intermediate",
+        "uses": [
+          "For surfactants and textile auxiliaries"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "p2q3r4s5-t6u7-89ab-cdef-0123456789ab",
+    "name": "Isophorone (IP)",
+    "cas_no": "78-59-1",
+    "ec_number": null,
+    "molecular_formula": "C9H14O",
+    "description": "Isophorone (3,5,5-Trimethyl-2-cyclohexen-1-one) is an α,β-unsaturated cyclic ketone. It is a colorless to yellowish liquid with a characteristic peppermint-like odor.",
+    "characteristics": [
+      "Light yellow liquid."
+    ],
+    "typical_properties": [
+      { "name": "Formula Weight", "value": 138.2, "unit": null },
+      { "name": "Flash Point", "value": 85, "unit": "°C" },
+      { "name": "Boiling Point", "value": 213, "unit": "°C" },
+      { "name": "Vapour Pressure", "value": 0.4, "unit": "mmHg", "temperature": 25, "note": "from table" },
+      { "name": "Density", "value": 1.484, "unit": "g/cm³", "temperature": 20, "note": "Value from source. Likely refractive index or typo for actual density." },
+      { "name": "Surface Tension", "value": 32, "unit": "dynes/cm", "temperature": 25 }
+    ],
+    "packaging_options": [
+      "190 kg"
+    ],
+    "applications": [
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Used as an intermediate in the synthesis of some pharmaceutical compounds.",
+          "Can be a solvent in specific formulation processes."
+        ]
+      },
+      {
+        "industry": "Solvent",
+        "uses": [
+          "For paints",
+          "lacquers",
+          "varnishes",
+          "inks",
+          "adhesives"
+        ]
+      },
+      {
+        "industry": "Chemical Intermediate",
+        "uses": [
+          "In the synthesis of isophorone diamine (IPDA, a curing agent for epoxy resins)",
+          "isophorone diisocyanate (IPDI, for polyurethanes)",
+          "pesticides",
+          "fragrances"
+        ]
+      },
+      {
+        "industry": "Leveling Agent",
+        "uses": [
+          "In coatings"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "q3r4s5t6-u7v8-9abc-def0-123456789abc",
+    "name": "N-Methyl-2-pyrrolidone (NMP)",
+    "cas_no": "872-50-4",
+    "ec_number": null,
+    "molecular_formula": "C5H9NO",
+    "description": "N-Methyl-2-pyrrolidone is a polar aprotic solvent with high solvency and low volatility. It is a colorless liquid with a mild amine odor.",
+    "characteristics": [
+      "Colorless clear oil liquid, slightly amine smell."
+    ],
+    "typical_properties": [
+      { "name": "Formula Weight", "value": 99.13, "unit": null },
+      { "name": "Flash Point", "value": 91, "unit": "°C" },
+      { "name": "Boiling Point", "value": 204.3, "unit": "°C" },
+      { "name": "Vapour Pressure", "value": 0.3, "unit": "mmHg", "temperature": 25, "note": "from table" },
+      { "name": "Density", "value": 1.479, "unit": "g/cm³", "temperature": 20, "note": "Value from source. Likely refractive index or typo for actual density." },
+      { "name": "Surface Tension", "value": 33.7, "unit": "dynes/cm", "temperature": 25 }
+    ],
+    "packaging_options": [
+      "200 kg"
+    ],
+    "applications": [
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Used as a solvent in drug synthesis, purification, and formulation.",
+          "Particularly useful for dissolving poorly soluble APIs.",
+          "Solvent for transdermal drug delivery systems.",
+          "Regulatory bodies are increasing scrutiny due to reproductive toxicity concerns."
+        ]
+      },
+      {
+        "industry": "Solvent",
+        "uses": [
+          "For polymers (e.g., engineering plastics, PVC)",
+          "resins",
+          "coatings"
+        ]
+      },
+      {
+        "industry": "Paint Stripper",
+        "uses": []
+      },
+      {
+        "industry": "Degreasing Agent",
+        "uses": [
+          "In electronics industry"
+        ]
+      },
+      {
+        "industry": "Extraction Solvent",
+        "uses": [
+          "In petrochemical processing (e.g., BTX extraction)"
+        ]
+      },
+      {
+        "industry": "Lithium-ion Battery Manufacturing",
+        "uses": []
+      }
+    ]
+  },
+  {
+    "id": "r4s5t6u7-v8w9-0abc-def0-123456789abc",
+    "name": "4-Hydroxy-4-methyl-2-pentanone (DAA)",
+    "cas_no": "123-42-2",
+    "ec_number": null,
+    "molecular_formula": "C6H12O2",
+    "description": "4-Hydroxy-4-methyl-2-pentanone, commonly known as Diacetone Alcohol, is an organic compound that is both a ketone and an alcohol. It is a colorless liquid with a mild, pleasant odor.",
+    "characteristics": [
+      "Colorless liquid."
+    ],
+    "typical_properties": [
+      { "name": "Formula Weight", "value": 116.2, "unit": null },
+      { "name": "Flash Point", "value": 62, "unit": "°C" },
+      { "name": "Boiling Point", "value": 168, "unit": "°C" },
+      { "name": "Vapour Pressure", "value": 1.2, "unit": "mmHg", "temperature": 25, "note": "from table" },
+      { "name": "Density", "value": 1.424, "unit": "g/cm³", "temperature": 20, "note": "Value from source. Likely refractive index or typo for actual density." },
+      { "name": "Surface Tension", "value": 31, "unit": "dynes/cm", "temperature": 25 }
+    ],
+    "packaging_options": [
+      "195 kg"
+    ],
+    "applications": [
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Used as a solvent or intermediate in the synthesis of certain pharmaceutical compounds."
+        ]
+      },
+      {
+        "industry": "Solvent",
+        "uses": [
+          "For cellulose acetate",
+          "nitrocellulose",
+          "resins",
+          "oils",
+          "fats",
+          "waxes"
+        ]
+      },
+      {
+        "industry": "Component in Lacquers, Coatings, and Paint Strippers",
+        "uses": []
+      },
+      {
+        "industry": "Hydraulic Brake Fluids",
+        "uses": []
+      },
+      {
+        "industry": "Chemical Intermediate",
+        "uses": [
+          "For mesityl oxide and MIBK"
+        ]
+      },
+      {
+        "industry": "Extraction Solvent",
+        "uses": []
+      }
+    ]
+  },
+  {
+    "id": "s5t6u7v8-w9x0-abcd-ef01-23456789abcd",
+    "name": "4-Methyl-2-pentanone (MIBK)",
+    "cas_no": "108-10-1",
+    "ec_number": null,
+    "molecular_formula": "C6H12O",
+    "description": "4-Methyl-2-pentanone, also known as Methyl Isobutyl Ketone, is an organic compound used as a solvent. It is a colorless liquid with a faint, sweet, ketone-like odor.",
+    "characteristics": [
+      "Colorless liquid."
+    ],
+    "typical_properties": [
+      { "name": "Formula Weight", "value": 100.2, "unit": null },
+      { "name": "Flash Point", "value": 15.6, "unit": "°C" },
+      { "name": "Boiling Point", "value": 117, "unit": "°C" },
+      { "name": "Vapour Pressure", "value": 2.1, "unit": "mmHg", "temperature": 25, "note": "from table, likely at 20°C" },
+      { "name": "Density", "value": 1.395, "unit": "g/cm³", "temperature": 20, "note": "Value from source. Likely refractive index or typo for actual density." },
+      { "name": "Surface Tension", "value": 24, "unit": "dynes/cm", "temperature": 25 }
+    ],
+    "packaging_options": [
+      "165 kg"
+    ],
+    "applications": [
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Used as an extraction solvent for antibiotics and other pharmaceuticals.",
+          "Solvent in pharmaceutical manufacturing processes."
+        ]
+      },
+      {
+        "industry": "Solvent",
+        "uses": [
+          "For nitrocellulose",
+          "lacquers",
+          "resins",
+          "gums",
+          "coatings"
+        ]
+      },
+      {
+        "industry": "Extraction Solvent",
+        "uses": [
+          "For metals (e.g., gold, uranium)"
+        ]
+      },
+      {
+        "industry": "Dewaxing Agent",
+        "uses": [
+          "For mineral oils"
+        ]
+      },
+      {
+        "industry": "Production of Adhesives and Rubber Chemicals",
+        "uses": []
+      },
+      {
+        "industry": "Denaturant",
+        "uses": [
+          "For alcohol"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "t6u7v8w9-x0y1-abcd-ef01-23456789abcd",
+    "name": "2,6-Dimethyl-4-heptanone (DIBK)",
+    "cas_no": "108-83-8",
+    "ec_number": null,
+    "molecular_formula": "C9H18O",
+    "description": "2,6-Dimethyl-4-heptanone, also known as Diisobutyl Ketone, is an organic compound used as a solvent. It is a colorless liquid with a mild, sweet odor.",
+    "characteristics": [
+      "Colorless liquid."
+    ],
+    "typical_properties": [
+      { "name": "Formula Weight", "value": 142.2, "unit": null },
+      { "name": "Flash Point", "value": 49, "unit": "°C" },
+      { "name": "Boiling Point", "value": 169, "unit": "°C" },
+      { "name": "Vapour Pressure", "value": 1, "unit": "mmHg", "temperature": 25, "note": "from table" },
+      { "name": "Density", "value": 1.412, "unit": "g/cm³", "temperature": 20, "note": "Value from source. Likely refractive index or typo for actual density." },
+      { "name": "Surface Tension", "value": 25, "unit": "dynes/cm", "temperature": 25 }
+    ],
+    "packaging_options": [
+      "165 kg"
+    ],
+    "applications": [
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Used as a solvent in some pharmaceutical extraction or manufacturing processes where a less volatile ketone is required."
+        ]
+      },
+      {
+        "industry": "Solvent",
+        "uses": [
+          "For nitrocellulose",
+          "vinyl resins",
+          "lacquers",
+          "coatings",
+          "adhesives"
+        ]
+      },
+      {
+        "industry": "Extraction Solvent",
+        "uses": [
+          "For oils",
+          "fats",
+          "waxes"
+        ]
+      },
+      {
+        "industry": "Component in Specialty Cleaning Formulations",
+        "uses": []
+      },
+      {
+        "industry": "Intermediate in Organic Synthesis",
+        "uses": []
+      }
+    ]
+  },
+  {
+    "id": "u7v8w9x0-y1z2-abcd-ef01-23456789abcd",
+    "name": "Methyl Isopropyl Ketone (MIPK)",
+    "cas_no": "563-80-4",
+    "ec_number": null,
+    "molecular_formula": "C5H10O",
+    "description": "Methyl Isopropyl Ketone (3-Methyl-2-butanone) is an aliphatic ketone. It is a colorless liquid with a characteristic ketone odor.",
+    "characteristics": [
+      "Colorless to pale yellow liquid."
+    ],
+    "typical_properties": [
+      { "name": "Formula Weight", "value": 86.13, "unit": null },
+      { "name": "Flash Point", "value": -3, "unit": "°C" },
+      { "name": "Boiling Point", "value": 95, "unit": "°C" },
+      { "name": "Vapour Pressure", "value": 1.3, "unit": "mmHg", "temperature": 25, "note": "from table, likely at 20°C" },
+      { "name": "Density", "value": 1.3887, "unit": "g/cm³", "temperature": 20, "note": "Value from source. Likely refractive index or typo for actual density." },
+      { "name": "Surface Tension", "value": 26, "unit": "dynes/cm", "temperature": 25 }
+    ],
+    "packaging_options": [
+      "165 kg"
+    ],
+    "applications": [
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Can be used as a solvent or intermediate in pharmaceutical synthesis."
+        ]
+      },
+      {
+        "industry": "Solvent",
+        "uses": [
+          "For resins",
+          "lacquers",
+          "coatings",
+          "adhesives"
+        ]
+      },
+      {
+        "industry": "Intermediate in Organic Synthesis",
+        "uses": []
+      },
+      {
+        "industry": "Extraction Solvent",
+        "uses": []
+      }
+    ]
+  }
+]

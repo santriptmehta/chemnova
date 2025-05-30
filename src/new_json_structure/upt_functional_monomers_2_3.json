@@ -1,0 +1,390 @@
+[
+  {
+    "id": "a1b2c3d4-e5f6-7890-1234-567890abcdef",
+    "name": "1,4-Butanediol dimethacrylate (1,4-BDDMA)",
+    "cas_no": "2082-81-7",
+    "ec_number": null,
+    "molecular_formula": "C12H18O4",
+    "description": "1,4-Butanediol dimethacrylate is a difunctional methacrylate monomer used as a crosslinking agent in polymerization to improve mechanical properties and solvent resistance.",
+    "characteristics": [
+      "Colorless or light yellow liquid."
+    ],
+    "typical_properties": [
+      { "name": "Formula Weight", "value": 226.2689, "unit": null }
+    ],
+    "data_notes": "The original table provided CAS 148390-75-4 which is incorrect; corrected to 2082-81-7 based on compound name, MF, and FW.",
+    "packaging_options": [
+      "200 kg"
+    ],
+    "applications": [
+      {
+        "industry": "Pharmaceutical & Biomedical",
+        "uses": [
+          "Used in dental composites, adhesives, and other biomedical polymer applications as a crosslinker."
+        ]
+      },
+      {
+        "industry": "Polymerization",
+        "uses": [
+          "Crosslinking agent in free-radical polymerization (to improve mechanical properties and solvent resistance)"
+        ]
+      },
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Used in adhesives",
+          "coatings",
+          "elastomers",
+          "anaerobic sealants",
+          "dental resins (to enhance thermal stability, strength, and chemical resistance)."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "b2c3d4e5-f6a7-8901-2345-67890abcdef0",
+    "name": "1,3-Butanediol dimethacrylate (1,3-BDDMA)",
+    "cas_no": "1189-08-8",
+    "ec_number": null,
+    "molecular_formula": "C12H18O4",
+    "description": "1,3-Butanediol dimethacrylate is a difunctional methacrylate monomer used as a crosslinking agent in polymer systems.",
+    "characteristics": [
+      "Colorless or light yellow liquid."
+    ],
+    "typical_properties": [
+      { "name": "Formula Weight", "value": 226.2689, "unit": null }
+    ],
+    "packaging_options": [
+      "200 kg"
+    ],
+    "applications": [
+      {
+        "industry": "Pharmaceutical & Biomedical",
+        "uses": [
+          "Used in dental materials, adhesives, and other biomedical polymer applications as a crosslinker."
+        ]
+      },
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Crosslinking agent for anaerobic adhesives",
+          "sealants",
+          "coatings",
+          "in dental restorative materials (imparts hardness and chemical resistance)."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "c3d4e5f6-a7b8-9012-3456-7890abcdef01",
+    "name": "Ethylene dimethacrylate (EGDMA)",
+    "cas_no": "97-90-5",
+    "ec_number": null,
+    "molecular_formula": "C10H14O4",
+    "description": "Ethylene glycol dimethacrylate is a difunctional methacrylate monomer commonly used as a crosslinking agent in the production of polymers, providing network structures.",
+    "characteristics": [
+      "Colorless liquid."
+    ],
+    "typical_properties": [
+      { "name": "Formula Weight", "value": 198.216, "unit": null }
+    ],
+    "packaging_options": [
+      "200 kg"
+    ],
+    "applications": [
+      {
+        "industry": "Pharmaceutical & Biomedical",
+        "uses": [
+          "Widely used as a crosslinker in dental resins",
+          "bone cements",
+          "hydrogels for contact lenses and drug delivery systems",
+          "in chromatography column packings."
+        ]
+      },
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Crosslinking agent for acrylic resins",
+          "adhesives",
+          "coatings",
+          "ion-exchange resins",
+          "elastomers (improves hardness, solvent resistance, and thermal stability)."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "d4e5f6a7-b8c9-0123-4567-890abcdef012",
+    "name": "Allyl Methacrylate (AMA)",
+    "cas_no": "96-05-9",
+    "ec_number": null,
+    "molecular_formula": "C7H10O2",
+    "description": "Allyl Methacrylate is a bifunctional monomer containing both a methacrylate group and an allyl group, allowing for two distinct modes of polymerization or post-polymerization modification.",
+    "characteristics": [
+      "Colorless liquid."
+    ],
+    "typical_properties": [
+      { "name": "Formula Weight", "value": 126.153, "unit": null }
+    ],
+    "packaging_options": [
+      "180 kg"
+    ],
+    "applications": [
+      {
+        "industry": "Pharmaceutical & Biomedical",
+        "uses": [
+          "Used in specialty polymers for dental applications and other biomedical materials where controlled crosslinking or grafting is desired."
+        ]
+      },
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Crosslinking agent and comonomer for producing impact-resistant plastics",
+          "coatings",
+          "adhesives",
+          "optical resins (allows for air-drying or peroxide curing mechanisms through the allyl group)."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "e5f6a7b8-c9d0-1234-5678-90abcdef0123",
+    "name": "Poly(ethylene glycol) dimethacrylate (PEG200DMA)",
+    "cas_no": "25852-47-5",
+    "ec_number": null,
+    "molecular_formula": "C10H14O4",
+    "description": "Poly(ethylene glycol) dimethacrylate (PEGDM or PEGDMA) is a crosslinking agent where the length of the polyethylene glycol chain can vary.",
+    "characteristics": [
+      "Colorless or light yellow liquid."
+    ],
+    "typical_properties": [
+      { "name": "Formula Weight", "value": 198.215, "unit": null }
+    ],
+    "data_notes": "The CAS is general for these polymers. The provided MF and FW (C10H14O4, FW 198.215) correspond to the n=1 version, Ethylene glycol dimethacrylate (EGDMA). The 'PEG-2000' in the original table name entry might be part of a product series or indicate a different specific grade not reflected in the given MF/FW for this row.",
+    "packaging_options": [
+      "200 kg"
+    ],
+    "applications": [
+      {
+        "industry": "Pharmaceutical & Biomedical",
+        "uses": [
+          "PEG dimethacrylates (varying PEG chain lengths) are extensively used to form hydrogels for drug delivery",
+          "tissue engineering scaffolds",
+          "contact lenses",
+          "dental applications (due to their biocompatibility and tunable properties)."
+        ]
+      },
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Crosslinking agent in adhesives",
+          "coatings",
+          "inks",
+          "photopolymer resins (used to modify properties like flexibility, hydrophilicity, and swelling characteristics of polymers)."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "f6a7b8c9-d0e1-2345-6789-0abcdef01234",
+    "name": "Tri(propylene glycol) diacrylate (TPGDA)",
+    "cas_no": "42978-66-5",
+    "ec_number": null,
+    "molecular_formula": "C15H24O6",
+    "description": "Tri(propylene glycol) diacrylate is a difunctional acrylate monomer commonly used as a reactive diluent and crosslinker in UV/EB curable formulations.",
+    "characteristics": [
+      "Colorless or light yellow clear oily liquid."
+    ],
+    "typical_properties": [
+      { "name": "Formula Weight", "value": 300.3475, "unit": null }
+    ],
+    "packaging_options": [
+      "200 kg"
+    ],
+    "applications": [
+      {
+        "industry": "Pharmaceutical & Medical",
+        "uses": [
+          "May be used in specific formulations for medical adhesives or coatings if biocompatibility requirements are met."
+        ]
+      },
+      {
+        "industry": "Coatings, Inks, Adhesives",
+        "uses": [
+          "Reactive diluent and crosslinker in UV/EB curable coatings",
+          "inks",
+          "adhesives",
+          "photoresists (provides flexibility, good adhesion, and fast cure speed)."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "g7b8c9d0-e1f2-3456-7890-abcdef012345",
+    "name": "Di(propylene glycol) diacrylate (DPGDA)",
+    "cas_no": "57472-68-1",
+    "ec_number": null,
+    "molecular_formula": "C12H18O5",
+    "description": "Di(propylene glycol) diacrylate is a difunctional acrylate monomer used as a reactive diluent to reduce viscosity and as a crosslinker to improve properties of cured polymers.",
+    "characteristics": [
+      "Colorless or light yellow liquid."
+    ],
+    "typical_properties": [
+      { "name": "Formula Weight", "value": 242.2683, "unit": null }
+    ],
+    "data_notes": "Original table name 'n-Lauryl acrylate' was inconsistent with CAS, Abbr., MF, and FW for this entry.",
+    "packaging_options": [
+      "200 kg"
+    ],
+    "applications": [
+      {
+        "industry": "Coatings, Inks, Adhesives",
+        "uses": [
+          "Reactive diluent and crosslinker for UV/EB curable coatings",
+          "inks",
+          "adhesives (improves flexibility and adhesion)."
+        ]
+      },
+      {
+        "industry": "Printing Industry",
+        "uses": [
+          "Used in photopolymer printing plates."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "h8c9d0e1-f2g3-4567-8901-234567890abc",
+    "name": "1,4-Butanediol diacrylate (1,4-BDDA)",
+    "cas_no": "1070-70-8",
+    "ec_number": null,
+    "molecular_formula": "C12H20O6",
+    "description": "1,4-Butanediol diacrylate is a difunctional acrylate monomer used as a crosslinking agent.",
+    "characteristics": [
+      "Colorless or light yellow liquid."
+    ],
+    "typical_properties": [
+      { "name": "Formula Weight", "value": 260.2836, "unit": null }
+    ],
+    "data_notes": "The CAS 1070-70-8 is for standard BDDA (C10H14O4, FW~198). The MF C12H20O6 and FW 260.2836 provided in the table suggest a modified or extended form of BDDA for this specific entry.",
+    "packaging_options": [
+      "200 kg"
+    ],
+    "applications": [
+      {
+        "industry": "Coatings, Inks, Adhesives",
+        "uses": [
+          "Crosslinking agent and reactive diluent in UV/EB curable coatings",
+          "inks",
+          "adhesives",
+          "resins (provides fast cure response and good hardness)."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "i9d0e1f2-g3h4-5678-9012-34567890abcd",
+    "name": "1,6-hexanediol diacrylate (HDDA)",
+    "cas_no": "13048-33-4",
+    "ec_number": null,
+    "molecular_formula": "C12H18O4",
+    "description": "1,6-Hexanediol diacrylate is a low-viscosity, difunctional acrylate monomer widely used as a reactive diluent and crosslinker in radiation-curable systems.",
+    "characteristics": [
+      "Colorless or light yellow liquid."
+    ],
+    "typical_properties": [
+      { "name": "Formula Weight", "value": 226.27, "unit": null }
+    ],
+    "packaging_options": [
+      "200 kg"
+    ],
+    "applications": [
+      {
+        "industry": "Coatings, Inks, Adhesives",
+        "uses": [
+          "Reactive diluent and crosslinker for UV/EB curable coatings",
+          "inks",
+          "adhesives",
+          "plastics (improves flexibility, adhesion, and weather resistance)."
+        ]
+      },
+      {
+        "industry": "Specific Coatings",
+        "uses": [
+          "Common in overprint varnishes and wood coatings."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "j0e1f2g3-h4i5-6789-0123-4567890abcde",
+    "name": "Trimethylolpropane Trimethacrylate (TMPTMA)",
+    "cas_no": "3290-92-4",
+    "ec_number": null,
+    "molecular_formula": "C18H26O6",
+    "description": "Trimethylolpropane Trimethacrylate is a trifunctional methacrylate monomer used as a crosslinking agent to create highly crosslinked polymer networks with excellent hardness, chemical resistance, and thermal stability.",
+    "characteristics": [
+      "Colorless or light yellow clear liquid."
+    ],
+    "typical_properties": [
+      { "name": "Formula Weight", "value": 338.395, "unit": null }
+    ],
+    "packaging_options": [
+      "200 kg"
+    ],
+    "applications": [
+      {
+        "industry": "Pharmaceutical & Biomedical",
+        "uses": [
+          "Used as a crosslinker in dental composites and sealants",
+          "in other biomedical polymer applications requiring high mechanical strength."
+        ]
+      },
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Crosslinking agent for anaerobic adhesives",
+          "sealants",
+          "engineering plastics",
+          "rubber modification",
+          "coatings (UV/EB curable)",
+          "composites (imparts high hardness, scratch resistance, and solvent resistance)."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "k1f2g3h4-i5j6-7890-1234-567890abcdef",
+    "name": "1,1,1-Trimethylolpropane triacrylate (TMPTA)",
+    "cas_no": "15625-89-5",
+    "ec_number": null,
+    "molecular_formula": "C15H20O6",
+    "description": "1,1,1-Trimethylolpropane triacrylate is a trifunctional acrylate monomer that serves as an efficient crosslinking agent, providing fast cure speeds and high crosslink density.",
+    "characteristics": [
+      "Colorless or light yellow clear liquid."
+    ],
+    "typical_properties": [
+      { "name": "Formula Weight", "value": 296.316, "unit": null }
+    ],
+    "packaging_options": [
+      "200 kg"
+    ],
+    "applications": [
+      {
+        "industry": "Pharmaceutical & Biomedical",
+        "uses": [
+          "May be used in dental materials or specialized biomedical coatings where high crosslink density is desired."
+        ]
+      },
+      {
+        "industry": "Coatings, Inks, Adhesives",
+        "uses": [
+          "Crosslinking agent and reactive diluent in UV/EB curable coatings",
+          "inks",
+          "adhesives",
+          "photoresists (enhances cure speed, hardness, scratch resistance, and chemical resistance of polymers)."
+        ]
+      }
+    ]
+  }
+]

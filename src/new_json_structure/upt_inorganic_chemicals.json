@@ -1,0 +1,3011 @@
+[
+  {
+    "id": "e4f8d2c0-a7b1-4c3d-8e9f-0a1b2c3d4e5f",
+    "name": "Sodium Carbonate",
+    "cas_no": "497-19-8",
+    "ec_number": null,
+    "molecular_formula": "Na2CO3",
+    "description": "Sodium Carbonate (soda ash, washing soda) is an inorganic chemical compound. It is a white, odorless powder or granular material.",
+    "characteristics": [
+      "White odorless powder or particles (at room temperature)."
+    ],
+    "typical_properties": [
+      { "name": "Formula Weight", "value": 105.99, "unit": null }
+    ],
+    "packaging_options": [
+      "25 kg"
+    ],
+    "applications": [
+      {
+        "industry": "Food Industry",
+        "uses": [
+          "Used as a food additive (E500i) as a pH regulator, anti-caking agent, raising agent, and stabilizer.",
+          "Used in the production of some foods and beverages."
+        ]
+      },
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Used as an alkalizing agent, in effervescent tablet formulations, and as a pH adjuster in various pharmaceutical preparations."
+        ]
+      },
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Manufacturing of glass, detergents, soaps, paper, and chemicals",
+          "Water softening",
+          "pH regulation in various industrial processes",
+          "Textile industry",
+          "Metallurgy"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "f8d2c0e4-a7b1-4c3d-8e9f-0a1b2c3d4e5f",
+    "name": "Ammonium Chloride",
+    "cas_no": "12125-02-9",
+    "ec_number": null,
+    "molecular_formula": "NH4Cl",
+    "description": "Ammonium Chloride (sal ammoniac) is an inorganic compound, a white crystalline salt that is highly soluble in water.",
+    "characteristics": [
+      "The white knot is solid (for industrial/agricultural grade); White crystal solid (for agricultural grade)."
+    ],
+    "typical_properties": [
+      { "name": "Formula Weight", "value": 53.49, "unit": null }
+    ],
+    "packaging_options": [
+      "25 kg"
+    ],
+    "applications": [
+      {
+        "industry": "Food Industry",
+        "uses": [
+          "Used as a food additive (E510) as a yeast nutrient in breadmaking, an acidifier, and a flavoring agent (e.g., in licorice)."
+        ]
+      },
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Used as an expectorant in cough medicines, as a systemic acidifying agent, and in some diuretic therapies."
+        ]
+      },
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Fertilizer (source of nitrogen)",
+          "Flux in metal soldering and tinning",
+          "Dry cell batteries",
+          "Textile printing and dyeing",
+          "Leather tanning",
+          "Production of other ammonium compounds",
+          "Laboratory reagent"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "a7b1c3d4-e5f6-7890-1234-567890abcdef",
+    "name": "Sodium Bicarbonate",
+    "cas_no": "144-55-8",
+    "ec_number": null,
+    "molecular_formula": "CHNaO3",
+    "description": "Sodium Bicarbonate (baking soda) is a chemical compound, a white solid that is crystalline but often appears as a fine powder.",
+    "characteristics": [
+      "White powder or super flash spot crystals."
+    ],
+    "typical_properties": [
+      { "name": "Formula Weight", "value": 84.007, "unit": null }
+    ],
+    "packaging_options": [
+      "25 kg"
+    ],
+    "applications": [
+      {
+        "industry": "Food Industry",
+        "uses": [
+          "Widely used as a leavening agent in baking (baking soda)",
+          "pH buffering agent",
+          "Component of effervescent drinks and powders."
+        ]
+      },
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Used as an antacid to relieve heartburn and acid indigestion",
+          "Alkalinizing agent for treating metabolic acidosis",
+          "Component of effervescent formulations."
+        ]
+      },
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Cleaning agent",
+          "Fire extinguishers",
+          "pH buffering in swimming pools",
+          "Flue gas desulfurization",
+          "Textile processing"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "e5f6g7h8-i9j0-1234-5678-90abcdef1234",
+    "name": "Sodium Sulfate",
+    "cas_no": "7757-82-6",
+    "ec_number": null,
+    "molecular_formula": "Na2O4S",
+    "description": "Sodium Sulfate (Glauber's salt - decahydrate form) is an inorganic compound. Anhydrous form is a white crystalline solid.",
+    "characteristics": [
+      "White, crystalline powder."
+    ],
+    "typical_properties": [
+      { "name": "Formula Weight", "value": 142.042, "unit": null }
+    ],
+    "packaging_options": [
+      "25 kg"
+    ],
+    "applications": [
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Used as a laxative (osmotic effect).",
+          "Component of some bowel cleansing preparations before colonoscopy."
+        ]
+      },
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Manufacturing of detergents (as a filler), paper (Kraft process), glass, and textiles (dyeing)",
+          "Chemical intermediate."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "g7h8i9j0-k1l2-3456-7890-abcdef123456",
+    "name": "Sodium Thiosulfate",
+    "cas_no": "7772-98-7",
+    "ec_number": null,
+    "molecular_formula": "Na2O3S2",
+    "description": "Sodium Thiosulfate is an inorganic compound, typically available as the pentahydrate. It is a colorless crystalline solid, also known as sodium hyposulfite or 'hypo'.",
+    "characteristics": [
+      "Colorless crystals or white powder."
+    ],
+    "typical_properties": [
+      { "name": "Formula Weight", "value": 158.108, "unit": null }
+    ],
+    "packaging_options": [
+      "25 kg"
+    ],
+    "applications": [
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Used as an antidote for cyanide poisoning and cisplatin toxicity",
+          "Antifungal agent in some topical preparations",
+          "Used in some analytical procedures."
+        ]
+      },
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Photographic fixer",
+          "Dechlorinating agent in water treatment",
+          "Analytical reagent (iodometry)",
+          "Gold extraction",
+          "Leather tanning",
+          "Bleaching agent in paper and textile industries."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "h8i9j0k1-l2m3-4567-890a-bcdef1234567",
+    "name": "Urea",
+    "cas_no": "57-13-6",
+    "ec_number": null,
+    "molecular_formula": "CH4N2O",
+    "description": "Urea is an organic compound, a colorless, crystalline substance. It is the main nitrogen-containing compound in the urine of mammals.",
+    "characteristics": [
+      "White crystal powder."
+    ],
+    "typical_properties": [
+      { "name": "Formula Weight", "value": 60.055, "unit": null }
+    ],
+    "packaging_options": [
+      "25 kg"
+    ],
+    "applications": [
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Used topically as a moisturizer and keratolytic agent (for dry skin, psoriasis, eczema)",
+          "Osmotic diuretic",
+          "Used to reduce intracranial and intraocular pressure."
+        ]
+      },
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Widely used as a nitrogen-release fertilizer",
+          "Raw material for manufacturing urea-formaldehyde resins and melamine",
+          "Animal feed supplement",
+          "Deicing agent."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "i9j0k1l2-m3n4-5678-90ab-cdef12345678",
+    "name": "Sodium Metasilicate Pentahydrate",
+    "cas_no": "10213-79-3",
+    "ec_number": null,
+    "molecular_formula": "H10Na2O8Si",
+    "description": "Sodium Metasilicate Pentahydrate is an inorganic chemical, a hydrated form of sodium metasilicate. It is a white, granular or crystalline powder.",
+    "characteristics": [
+      "White square pattern of crystalline or spherical particles (for particle grade); White crystal powder (for powder grade)."
+    ],
+    "typical_properties": [
+      { "name": "Formula Weight", "value": 212.140, "unit": null }
+    ],
+    "packaging_options": [
+      "25 kg"
+    ],
+    "applications": [
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Component of detergents, soaps, and cleaning compounds (alkalinity, buffering, emulsification)",
+          "Cement and construction materials",
+          "Paper deinking",
+          "Textile processing (bleaching aid)",
+          "Metal cleaning",
+          "Corrosion inhibitor."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "j0k1l2m3-n4o5-6789-0abc-def123456789",
+    "name": "Sodium Metasilicate",
+    "cas_no": "6834-92-0",
+    "ec_number": null,
+    "molecular_formula": "Na2SiO3",
+    "description": "Sodium Metasilicate (anhydrous) is an inorganic compound. It is a white powder or granular material that is soluble in water, producing alkaline solutions.",
+    "characteristics": [
+      "White particles."
+    ],
+    "typical_properties": [
+      { "name": "Formula Weight", "value": 122.063, "unit": null }
+    ],
+    "packaging_options": [
+      "25 kg"
+    ],
+    "applications": [
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Key ingredient in detergents, soaps, and cleaning agents",
+          "Cement and concrete admixture",
+          "Adhesive for paper and cardboard",
+          "Pulp and paper industry (deinking, bleaching stabilizer)",
+          "Textile processing",
+          "Ceramics."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "k1l2m3n4-o5p6-7890-abcd-ef1234567890",
+    "name": "Aluminum Chlorohydrate",
+    "cas_no": "1327-41-9",
+    "ec_number": null,
+    "molecular_formula": "AlClH2O",
+    "description": "Aluminum Chlorohydrate is a group of specific aluminum salts. It is used in deodorants and antiperspirants and as a flocculant in water purification.",
+    "characteristics": [
+      "Brown-red powder, or crystal particles."
+    ],
+    "typical_properties": [
+      { "name": "Formula Weight", "value": 80.4498, "unit": null, "data_notes": "Formula listed as AlClH2O is simplified; actual structure is complex [Aln(OH)mCl(3n-m)]x." }
+    ],
+    "packaging_options": [
+      "25 kg"
+    ],
+    "applications": [
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Active ingredient in antiperspirants to reduce sweating."
+        ]
+      },
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Coagulant and flocculant in water and wastewater treatment (e.g., Polyaluminum Chloride)",
+          "Paper sizing agent."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "l2m3n4o5-p6q7-890a-bcde-f12345678901",
+    "name": "Sodium Tripolyphosphate",
+    "cas_no": "7758-29-4",
+    "ec_number": null,
+    "molecular_formula": "Na5O10P3",
+    "description": "Sodium Tripolyphosphate (STPP) is an inorganic compound, the sodium salt of the polyphosphate penta-anion. It is a white powder or granular material.",
+    "characteristics": [
+      "White crystals or in powder form."
+    ],
+    "typical_properties": [
+      { "name": "Formula Weight", "value": 367.864, "unit": null }
+    ],
+    "packaging_options": [
+      "25 kg"
+    ],
+    "applications": [
+      {
+        "industry": "Food Industry",
+        "uses": [
+          "Used as a preservative (E451i), emulsifier, and sequestrant in processed foods, particularly seafood, meats, and poultry to retain moisture and improve texture."
+        ]
+      },
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Major component of synthetic detergents (water softener, builder)",
+          "Water treatment",
+          "Ceramics",
+          "Leather tanning",
+          "Textile dyeing",
+          "Food processing aid."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "m3n4o5p6-q7r8-90ab-cdef-123456789012",
+    "name": "Sodium Metaphosphate",
+    "cas_no": "10124-56-8",
+    "ec_number": null,
+    "molecular_formula": "Na6O18P6",
+    "description": "Sodium Metaphosphate, often referring to Sodium Hexametaphosphate (SHMP), is a salt of composition (NaPO3)n. It is usually a white powder or glassy solid.",
+    "characteristics": [
+      "White powder crystallization, or colorless transparent glass sheet or block solid."
+    ],
+    "typical_properties": [
+      { "name": "Formula Weight", "value": 611.77, "unit": null }
+    ],
+    "packaging_options": [
+      "25 kg"
+    ],
+    "applications": [
+      {
+        "industry": "Food Industry",
+        "uses": [
+          "Used as an emulsifier, sequestrant, texturizer, and moisture retainer in various food products like processed cheese, dairy products, meats, and beverages."
+        ]
+      },
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Water softener and sequestrant in industrial water treatment and detergents",
+          "Dispersing agent for clays and pigments",
+          "Textile processing",
+          "Food processing aid."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n4o5p6q7-r8s9-0abc-def0-123456789012",
+    "name": "Tetrasodium Pyrophosphate",
+    "cas_no": "7722-88-5",
+    "ec_number": null,
+    "molecular_formula": "Na4O7P2",
+    "description": "Tetrasodium Pyrophosphate (TSPP), also known as sodium pyrophosphate, is an inorganic compound. It is a white, water-soluble solid.",
+    "characteristics": [
+      "White crystal powder."
+    ],
+    "typical_properties": [
+      { "name": "Formula Weight", "value": 265.902, "unit": null }
+    ],
+    "packaging_options": [
+      "25 kg"
+    ],
+    "applications": [
+      {
+        "industry": "Food Industry",
+        "uses": [
+          "Used as an emulsifier, buffering agent, sequestrant, and thickening agent in processed foods such as meats, poultry, seafood, puddings, and dairy products."
+        ]
+      },
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Used as a buffering agent and dispersing agent in some dental products like toothpaste."
+        ]
+      },
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Component of detergents and cleaning compounds",
+          "Water softener",
+          "Dispersing agent for pigments and clays",
+          "Metal cleaning",
+          "Textile processing."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "o5p6q7r8-s9t0-abcd-ef01-234567890123",
+    "name": "Trisodium Phosphate",
+    "cas_no": "7601-54-9",
+    "ec_number": null,
+    "molecular_formula": "H24Na3O16P",
+    "description": "Trisodium Phosphate (TSP) is an inorganic compound, a white, granular or crystalline solid, highly soluble in water, producing an alkaline solution.",
+    "characteristics": [
+      "White crystal powder (for industrial grade 98%); Colorless or white crystals (for industrial grade 93%, 96%); White crystal powder (for anhydrous food grade 99%)."
+    ],
+    "typical_properties": [
+      { "name": "Formula Weight", "value": 380.124, "unit": null, "data_notes": "Likely for dodecahydrate; commonly Na3PO4 for anhydrous, or Na3PO4·12H2O for dodecahydrate." }
+    ],
+    "packaging_options": [
+      "25 kg"
+    ],
+    "applications": [
+      {
+        "industry": "Food Industry",
+        "uses": [
+          "Used as an acidity regulator, emulsifier, sequestrant, and thickening agent in processed foods, dairy products, meats, and beverages."
+        ]
+      },
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Used as a buffering agent and pH adjuster in some pharmaceutical formulations.",
+          "Sometimes used as a laxative."
+        ]
+      },
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Heavy-duty cleaning agent, degreaser, stain remover",
+          "Water softener",
+          "Paint preparation (cleaning surfaces)",
+          "Flux for soldering."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "p6q7r8s9-t0u1-abcd-ef01-234567890123",
+    "name": "Sodium Dihydrogen Phosphate",
+    "cas_no": "7558-80-7",
+    "ec_number": null,
+    "molecular_formula": "H2NaPO4",
+    "description": "Sodium Dihydrogen Phosphate, also known as Monosodium Phosphate (MSP), is an inorganic compound of sodium with a dihydrogen phosphate anion. It is usually available as a white powder or granules.",
+    "characteristics": [
+      "White crystal powder."
+    ],
+    "typical_properties": [
+      { "name": "Formula Weight", "value": 119.959, "unit": null, "data_notes": "For NaH2PO4." }
+    ],
+    "packaging_options": [
+      "25 kg"
+    ],
+    "applications": [
+      {
+        "industry": "Food Industry",
+        "uses": [
+          "Used as an acidity regulator, sequestrant, emulsifier, and buffering agent in processed foods, baked goods, dairy products, and beverages."
+        ]
+      },
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Used as a buffering agent in pharmaceutical solutions",
+          "Component of some laxatives and enemas."
+        ]
+      },
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "pH control in water treatment",
+          "Boiler water treatment",
+          "Component of metal cleaning and phosphating solutions",
+          "Dyeing auxiliary."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "q7r8s9t0-u1v2-abcd-ef01-234567890123",
+    "name": "Disodium Hydrogenorthophosphate",
+    "cas_no": "7558-79-4",
+    "ec_number": null,
+    "molecular_formula": "HNa2O4P",
+    "description": "Disodium Hydrogenorthophosphate, also known as Disodium Phosphate (DSP), is an inorganic compound of sodium with a hydrogen phosphate anion. It is typically a white, hygroscopic powder.",
+    "characteristics": [
+      "White powder, sheet, or granular."
+    ],
+    "typical_properties": [
+      { "name": "Formula Weight", "value": 141.959, "unit": null }
+    ],
+    "packaging_options": [
+      "25 kg"
+    ],
+    "applications": [
+      {
+        "industry": "Food Industry",
+        "uses": [
+          "Used as an acidity regulator, sequestrant, emulsifier, stabilizer, and texturizer in processed foods, cheese, dairy products, meats, and beverages."
+        ]
+      },
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Used as a buffering agent in pharmaceutical preparations",
+          "Component of some laxatives and enemas."
+        ]
+      },
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Water treatment (corrosion control, pH adjustment)",
+          "Component of detergents",
+          "Dyeing auxiliary",
+          "Ceramic glazes."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "r8s9t0u1-v2w3-abcd-ef01-234567890123",
+    "name": "Ammonium Dihydrogen Phosphate",
+    "cas_no": "7722-76-1",
+    "ec_number": null,
+    "molecular_formula": "H6NO4P",
+    "description": "Ammonium Dihydrogen Phosphate, also known as Monoammonium Phosphate (MAP), is an inorganic compound formed when ammonia reacts with phosphoric acid. It is a white crystalline solid.",
+    "characteristics": [
+      "Colorless transparent testoidal crystal."
+    ],
+    "typical_properties": [
+      { "name": "Formula Weight", "value": 115.026, "unit": null }
+    ],
+    "packaging_options": [
+      "25 kg"
+    ],
+    "applications": [
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Major component of fertilizers (source of nitrogen and phosphorus)",
+          "Fire retardant (in dry chemical fire extinguishers and for treating materials)",
+          "Yeast nutrient in winemaking and brewing",
+          "Buffering agent."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s9t0u1v2-w3x4-abcd-ef01-234567890123",
+    "name": "Diammonium Phosphate",
+    "cas_no": "7783-28-0",
+    "ec_number": null,
+    "molecular_formula": "(NH4)2HPO4",
+    "description": "Diammonium Phosphate (DAP) is one of a series of water-soluble ammonium phosphate salts that can be produced when ammonia reacts with phosphoric acid.",
+    "characteristics": [
+      "Greyish-white or dark gray particles."
+    ],
+    "typical_properties": [
+      { "name": "Formula Weight", "value": null, "unit": null, "data_notes": "Incorrect Formula Weight in original data. For (NH4)2HPO4, FW is 132.06." }
+    ],
+    "packaging_options": [
+      "25 kg"
+    ],
+    "applications": [
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Widely used as a fertilizer (provides nitrogen and phosphorus)",
+          "Fire retardant (used in firefighting and for treating materials)",
+          "Yeast nutrient in winemaking and brewing",
+          "Metal finishing."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "t0u1v2w3-x4y5-abcd-ef01-234567890123",
+    "name": "Monopotassium Phosphate",
+    "cas_no": "7778-77-0",
+    "ec_number": null,
+    "molecular_formula": "KH2PO4",
+    "description": "Monopotassium Phosphate (MKP), also known as potassium dihydrogen phosphate, is a soluble salt of potassium and the dihydrogen phosphate ion.",
+    "characteristics": [
+      "Colorless square crystal or white crystalline powder."
+    ],
+    "typical_properties": [
+      { "name": "Formula Weight", "value": 136.085, "unit": null }
+    ],
+    "packaging_options": [
+      "25 kg"
+    ],
+    "applications": [
+      {
+        "industry": "Food Industry",
+        "uses": [
+          "Used as a buffering agent, sequestrant, emulsifier, and yeast nutrient in food products.",
+          "Common in sports drinks and processed foods."
+        ]
+      },
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Used as a buffering agent in pharmaceutical solutions and formulations.",
+          "Source of potassium and phosphate."
+        ]
+      },
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Component of fertilizers (soluble source of phosphorus and potassium)",
+          "Buffering agent in various applications",
+          "Nutrient in culture media."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "u1v2w3x4-y5z6-abcd-ef01-234567890123",
+    "name": "Sodium Gluconate",
+    "cas_no": "527-07-1",
+    "ec_number": null,
+    "molecular_formula": "C6H11NaO7",
+    "description": "Sodium Gluconate is the sodium salt of gluconic acid. It is a white, crystalline powder that is very soluble in water.",
+    "characteristics": [
+      "White or pale yellow crystalline powder."
+    ],
+    "typical_properties": [
+      { "name": "Formula Weight", "value": 218.137, "unit": null }
+    ],
+    "packaging_options": [
+      "25 kg"
+    ],
+    "applications": [
+      {
+        "industry": "Food Industry",
+        "uses": [
+          "Used as a sequestrant, chelating agent, and pH regulator in food products.",
+          "Helps prevent bitterness and improves texture."
+        ]
+      },
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Used as a chelating agent to bind metal ions",
+          "Component in some intravenous solutions",
+          "Used to stabilize pharmaceutical formulations."
+        ]
+      },
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Chelating agent in industrial cleaners, detergents, and concrete admixtures (retarder, water reducer)",
+          "Metal surface treatment",
+          "Textile dyeing",
+          "Bottle washing."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "v2w3x4y5-z6a7-bcde-f012-345678901234",
+    "name": "D(+)-Glucose",
+    "cas_no": "50-99-7",
+    "ec_number": null,
+    "molecular_formula": "C6H12O6",
+    "description": "D(+)-Glucose, commonly known as dextrose, is a simple sugar (monosaccharide) and an important carbohydrate in biology.",
+    "characteristics": [
+      "White crystal powder."
+    ],
+    "typical_properties": [
+      { "name": "Formula Weight", "value": 180.156, "unit": null }
+    ],
+    "packaging_options": [
+      "25 kg"
+    ],
+    "applications": [
+      {
+        "industry": "Food Industry",
+        "uses": [
+          "Widely used as a sweetener, humectant, texture modifier, and fermentation substrate in a vast range of food and beverage products.",
+          "Source of energy."
+        ]
+      },
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Used in intravenous solutions (dextrose solutions) for fluid and nutrient replenishment",
+          "Sweetening agent in oral medications",
+          "Excipient in tablets and powders."
+        ]
+      },
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Raw material for fermentation processes (e.g., production of ethanol, citric acid)",
+          "Reducing agent",
+          "Chemical intermediate."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "w3x4y5z6-a7b8-cdef-0123-456789012345",
+    "name": "D-Gluconic Acid",
+    "cas_no": "526-95-4",
+    "ec_number": null,
+    "molecular_formula": "C6H12O7",
+    "description": "D-Gluconic acid is an organic compound, a mild organic acid. It is typically produced by the oxidation of glucose. Often supplied as an aqueous solution.",
+    "characteristics": [
+      "Yellow to brown in the liquid."
+    ],
+    "typical_properties": [
+      { "name": "Formula Weight", "value": 196.155, "unit": null }
+    ],
+    "packaging_options": [
+      "25 kg"
+    ],
+    "applications": [
+      {
+        "industry": "Food Industry",
+        "uses": [
+          "Used as an acidulant, sequestrant, leavening agent, and curing agent in processed foods (often as glucono delta-lactone (GDL), E575, which hydrolyzes to gluconic acid)."
+        ]
+      },
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Used as a chelating agent",
+          "Its salts (e.g., calcium gluconate, iron gluconate) are used as mineral supplements."
+        ]
+      },
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Metal cleaning and pickling",
+          "Concrete admixture (retarder)",
+          "Component of industrial and household cleaners",
+          "Rust remover."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "x4y5z6a7-b8c9-def0-1234-567890123456",
+    "name": "Defoamer",
+    "cas_no": null,
+    "ec_number": null,
+    "molecular_formula": null,
+    "description": "Defoamers (or anti-foaming agents) are chemical additives that reduce and hinder the formation of foam in industrial process liquids. The P60, P70, P80 likely refer to specific product grades.",
+    "characteristics": [
+      "White viscous emulsion."
+    ],
+    "typical_properties": [
+      { "name": "Formula Weight", "value": null, "unit": null, "data_notes": "Not specified for generic 'Defoamer'." }
+    ],
+    "packaging_options": [
+      "25 kg"
+    ],
+    "applications": [
+      {
+        "industry": "Food Industry",
+        "uses": [
+          "Specific food-grade defoamers (e.g., silicones, sorbitan esters) are used in food processing to control foam during production (e.g., brewing, fermentation, frying)."
+        ]
+      },
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Used in pharmaceutical manufacturing processes (e.g., fermentation, mixing) to control foam formation."
+        ]
+      },
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Widely used in pulp and paper industry, paints and coatings, wastewater treatment, oil and gas processing, textiles, food processing, and chemical manufacturing to prevent or break down foam."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "y5z6a7b8-c9d0-ef12-3456-789012345678",
+    "name": "Sodium Metabisulfite",
+    "cas_no": "7681-57-4",
+    "ec_number": null,
+    "molecular_formula": "Na2O5S2",
+    "description": "Sodium Metabisulfite (SMBS) is an inorganic compound, a white crystalline or powder solid with a slight sulfur dioxide odor.",
+    "characteristics": [
+      "White crystal powder."
+    ],
+    "typical_properties": [
+      { "name": "Formula Weight", "value": 190.107, "unit": null }
+    ],
+    "packaging_options": [
+      "25 kg"
+    ],
+    "applications": [
+      {
+        "industry": "Food Industry",
+        "uses": [
+          "Used as a preservative, antioxidant, and bleaching agent in foods and beverages (e.g., dried fruits, wine, beer, potato products) to prevent spoilage and discoloration."
+        ]
+      },
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Used as an antioxidant and preservative in some pharmaceutical formulations, particularly injectables and ophthalmic solutions.",
+          "Reducing agent."
+        ]
+      },
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Water treatment (dechlorination, oxygen scavenger)",
+          "Preservative in photography developing solutions",
+          "Bleaching agent for pulp, paper, and textiles",
+          "Reducing agent in chemical synthesis",
+          "Food preservative",
+          "Leather tanning."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "z6a7b8c9-d0e1-f234-5678-901234567890",
+    "name": "Ammonium Sulfate",
+    "cas_no": "7783-20-2",
+    "ec_number": null,
+    "molecular_formula": "H8N2O4S",
+    "description": "Ammonium Sulfate is an inorganic salt with a number of commercial uses, most commonly as a soil fertilizer. It contains 21% nitrogen and 24% sulfur.",
+    "characteristics": [
+      "Pure product is colorless transparent orthorhombic crystal, odorless."
+    ],
+    "typical_properties": [
+      { "name": "Formula Weight", "value": 132.139, "unit": null }
+    ],
+    "packaging_options": [
+      "25 kg"
+    ],
+    "applications": [
+      {
+        "industry": "Food Industry",
+        "uses": [
+          "Used as a dough conditioner and yeast nutrient in baking (food grade, E517).",
+          "Acidity regulator."
+        ]
+      },
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Used in protein purification (precipitation by 'salting out')",
+          "Component of some vaccines",
+          "Adjuvant."
+        ]
+      },
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Major nitrogen and sulfur fertilizer",
+          "Flame retardant compositions",
+          "Chemical intermediate",
+          "Production of other ammonium salts",
+          "Tanning",
+          "Food additive."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "a7b8c9d0-e1f2-3456-7890-123456789012",
+    "name": "Oxalic Acid",
+    "cas_no": "144-62-7",
+    "ec_number": null,
+    "molecular_formula": "C2H2O4",
+    "description": "Oxalic Acid is an organic compound, a dicarboxylic acid. It is a white crystalline solid that forms a colorless solution in water.",
+    "characteristics": [
+      "Colorless monoclinic tablets, white powder."
+    ],
+    "typical_properties": [
+      { "name": "Formula Weight", "value": 90.035, "unit": null }
+    ],
+    "packaging_options": [
+      "25 kg"
+    ],
+    "applications": [
+      {
+        "industry": "Food Industry",
+        "uses": [
+          "Present naturally in many foods.",
+          "Used in small amounts in some food processing applications (e.g., clarifying agent), but generally limited due to toxicity at higher concentrations."
+        ]
+      },
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Used as a reagent in pharmaceutical synthesis",
+          "Its salts (oxalates) can be intermediates.",
+          "Limited direct therapeutic use."
+        ]
+      },
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Bleaching agent for wood and textiles",
+          "Rust remover and metal cleaner",
+          "Mordant in dyeing processes",
+          "Reducing agent",
+          "Marble polishing",
+          "Production of other chemicals (e.g., oxalates)."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "b8c9d0e1-f234-5678-9012-345678901234",
+    "name": "Sodium Lignosulfonate",
+    "cas_no": "8061-51-6",
+    "ec_number": null,
+    "molecular_formula": "C20H24Na2O10S2",
+    "description": "Sodium Lignosulfonate is a water-soluble anionic polyelectrolyte polymer, a byproduct of the sulfite pulping process. It is a brown amorphous powder.",
+    "characteristics": [
+      "Brown powder."
+    ],
+    "typical_properties": [
+      { "name": "Formula Weight", "value": 534.508, "unit": null }
+    ],
+    "packaging_options": [
+      "25 kg"
+    ],
+    "applications": [
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Dispersing agent, binder, and emulsifier.",
+          "Used in concrete admixtures (water reducer, retarder), animal feed pellet binders, dust suppressants, agricultural chemicals (dispersant for pesticides), dye dispersant, gypsum board production, leather tanning."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "c9d0e1f2-g3h4-5678-9012-345678901234",
+    "name": "Calcium Chloride",
+    "cas_no": "10043-52-4",
+    "ec_number": null,
+    "molecular_formula": "CaCl2",
+    "description": "Calcium Chloride is an inorganic compound, a salt of calcium and chlorine. It is a white crystalline solid at room temperature, highly soluble in water, and hygroscopic.",
+    "characteristics": [
+      "White or off-white solid (granular, massive, or pink)."
+    ],
+    "typical_properties": [
+      { "name": "Formula Weight", "value": 110.984, "unit": null }
+    ],
+    "packaging_options": [
+      "25 kg"
+    ],
+    "applications": [
+      {
+        "industry": "Food Industry",
+        "uses": [
+          "Used as a firming agent (e.g., in canned vegetables, tofu), sequestrant, electrolyte in sports drinks, and to adjust mineral content in brewing.",
+          "Also used in cheese making."
+        ]
+      },
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Used in electrolyte solutions for treating hypocalcemia",
+          "Source of calcium ions.",
+          "Desiccant."
+        ]
+      },
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Deicing agent for roads",
+          "Dust control",
+          "Desiccant (drying agent)",
+          "Brine for refrigeration plants",
+          "Concrete accelerator",
+          "Oil and gas drilling fluids",
+          "Water treatment."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "d0e1f2g3-h4i5-6789-0123-456789012345",
+    "name": "Sodium Sulfite",
+    "cas_no": "7757-83-7",
+    "ec_number": null,
+    "molecular_formula": "Na2O3S",
+    "description": "Sodium Sulfite is an inorganic compound, a soluble sodium salt of sulfurous acid. It is a white, odorless powder.",
+    "characteristics": [
+      "White as a crystal or as a powder."
+    ],
+    "typical_properties": [
+      { "name": "Formula Weight", "value": 126.043, "unit": null }
+    ],
+    "packaging_options": [
+      "25 kg"
+    ],
+    "applications": [
+      {
+        "industry": "Food Industry",
+        "uses": [
+          "Used as a preservative and antioxidant in some foods and beverages (e.g., dried fruits, wine) to prevent spoilage and discoloration.",
+          "Also used as a dough conditioner."
+        ]
+      },
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Used as an antioxidant and preservative in some pharmaceutical formulations, particularly injectables."
+        ]
+      },
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Oxygen scavenger in water treatment (boiler water)",
+          "Photographic developing solutions",
+          "Reducing agent",
+          "Dechlorinating agent",
+          "Pulp and paper manufacturing",
+          "Textile industry (bleaching, dechlorinating)."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "e1f2g3h4-i5j6-7890-1234-567890abcdef",
+    "name": "Citric Acid Monohydrate",
+    "cas_no": "5949-29-1",
+    "ec_number": null,
+    "molecular_formula": "C6H10O8",
+    "description": "Citric Acid Monohydrate is a tricarboxylic acid found naturally in citrus fruits. It is a white crystalline powder containing one molecule of water per molecule of citric acid.",
+    "characteristics": [
+      "White as a crystal or as a powder."
+    ],
+    "typical_properties": [
+      { "name": "Formula Weight", "value": 210.139, "unit": null }
+    ],
+    "packaging_options": [
+      "25 kg"
+    ],
+    "applications": [
+      {
+        "industry": "Food Industry",
+        "uses": [
+          "Widely used as an acidulant, flavoring agent, preservative, and sequestrant in foods and beverages (e.g., soft drinks, jams, candies, dairy products)."
+        ]
+      },
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Used as an acidulant, pH adjuster, buffering agent, antioxidant, and chelating agent in pharmaceutical formulations.",
+          "Component of effervescent tablets."
+        ]
+      },
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Cleaning agent (descaler, rust remover)",
+          "Metal chelator",
+          "Cosmetics (pH adjustment, antioxidant)",
+          "Biodegradable plastics."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "f2g3h4i5-j6k7-890a-bcde-f0123456789a",
+    "name": "Citric Acid",
+    "cas_no": "77-92-9",
+    "ec_number": null,
+    "molecular_formula": "C6H8O7",
+    "description": "Anhydrous Citric Acid is a tricarboxylic acid. It is a white crystalline powder and a common, weak organic acid.",
+    "characteristics": [
+      "White crystal powder."
+    ],
+    "typical_properties": [
+      { "name": "Formula Weight", "value": 192.124, "unit": null }
+    ],
+    "packaging_options": [
+      "25 kg"
+    ],
+    "applications": [
+      {
+        "industry": "Food Industry",
+        "uses": [
+          "Acidulant, flavoring agent, preservative, sequestrant in foods and beverages."
+        ]
+      },
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Acidulant, pH adjuster, buffering agent, antioxidant, chelating agent in pharmaceutical formulations.",
+          "Used when water content needs to be minimized."
+        ]
+      },
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Cleaning agent",
+          "Metal chelator",
+          "Cosmetics."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "g3h4i5j6-k7l8-90ab-cdef-0123456789ab",
+    "name": "Ammonium Citrate Tribasic",
+    "cas_no": "3458-72-8",
+    "ec_number": null,
+    "molecular_formula": "C6H17N3O7",
+    "description": "Ammonium Citrate Tribasic, also known as Triammonium Citrate, is the ammonium salt of citric acid. It is a white crystalline powder.",
+    "characteristics": [
+      "White crystal powder."
+    ],
+    "typical_properties": [
+      { "name": "Formula Weight", "value": 243.215, "unit": null }
+    ],
+    "packaging_options": [
+      "25 kg"
+    ],
+    "applications": [
+      {
+        "industry": "Food Industry",
+        "uses": [
+          "Used as a food additive (E380) as an acidity regulator, emulsifier, and sequestrant."
+        ]
+      },
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Buffering agent",
+          "Analytical reagent."
+        ]
+      },
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Buffering agent",
+          "Analytical reagent in determination of phosphate in fertilizers",
+          "Metal cleaning."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "h4i5j6k7-l8m9-0abc-def0-123456789abc",
+    "name": "Potassium Pyrophosphate",
+    "cas_no": "7320-34-5",
+    "ec_number": null,
+    "molecular_formula": "K4O7P2",
+    "description": "Potassium Pyrophosphate (TKPP) is an inorganic compound, the potassium salt of pyrophosphoric acid. It is a white powder or granular material, soluble in water.",
+    "characteristics": [
+      "White powder or block shape."
+    ],
+    "typical_properties": [
+      { "name": "Formula Weight", "value": 330.336, "unit": null }
+    ],
+    "packaging_options": [
+      "25 kg"
+    ],
+    "applications": [
+      {
+        "industry": "Food Industry",
+        "uses": [
+          "Used as an emulsifier, sequestrant, stabilizer, and texturizer in processed foods like meats, poultry, seafood, and dairy products."
+        ]
+      },
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Component in some dental care products (e.g., toothpaste) to prevent calculus formation."
+        ]
+      },
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Builder in liquid detergents and soaps",
+          "Dispersing agent for pigments",
+          "Metal cleaning and electroplating",
+          "Water treatment",
+          "Oil drilling muds."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "i5j6k7l8-m9n0-abcd-ef01-23456789abcd",
+    "name": "Sodium C14-16 Olefin Sulfonate",
+    "other_names": [
+      "Sulfonic acids, C14-16-alkane hydroxy and C14-16-alkene, sodium salts"
+    ],
+    "cas_no": "68439-57-6",
+    "ec_number": null,
+    "molecular_formula": "C14H27NaO3S",
+    "description": "Sodium C14-16 Olefin Sulfonate (AOS) is an anionic surfactant. It is a mixture of long-chain sulfonate salts prepared by the sulfonation of C14-16 alpha olefins.",
+    "characteristics": [
+      "White pink (likely white or pinkish powder/flakes)."
+    ],
+    "typical_properties": [
+      { "name": "Formula Weight", "value": 298.417, "unit": null, "data_notes": "Represents for C14 version. Actual product is a mixture." }
+    ],
+    "packaging_options": [
+      "25 kg"
+    ],
+    "applications": [
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Primary surfactant in a wide range of personal care products (shampoos, body washes, liquid soaps), household detergents, and industrial cleaners due to its excellent foaming, cleaning, and emulsifying properties, and mildness."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "j6k7l8m9-n0o1-2345-6789-abcdef012345",
+    "name": "Benzoic Acid",
+    "cas_no": "65-85-0",
+    "ec_number": null,
+    "molecular_formula": "C7H6O2",
+    "description": "Benzoic Acid is a simple aromatic carboxylic acid. It is a white, crystalline solid.",
+    "characteristics": [
+      "White as a crystal or as a powder."
+    ],
+    "typical_properties": [
+      { "name": "Formula Weight", "value": 122.12, "unit": null }
+    ],
+    "packaging_options": [
+      "25 kg"
+    ],
+    "applications": [
+      {
+        "industry": "Food Industry",
+        "uses": [
+          "Used as a food preservative (E210) and its salts (e.g., sodium benzoate E211, potassium benzoate E212) are more commonly used.",
+          "Effective against yeasts, molds, and some bacteria in acidic foods."
+        ]
+      },
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Used as an antiseptic and preservative in some topical pharmaceutical preparations (e.g., antifungal ointments).",
+          "Intermediate in the synthesis of various drugs."
+        ]
+      },
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Preservative in cosmetics and personal care products",
+          "Intermediate for production of plasticizers (benzoate esters), phenol, caprolactam, and dyes",
+          "Rubber industry (activator, retarder)."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "k7l8m9n0-o1p2-3456-789a-bcdef0123456",
+    "name": "L-(+)-Tartaric Acid",
+    "cas_no": "526-83-0",
+    "ec_number": null,
+    "molecular_formula": "C4H6O6",
+    "description": "L-(+)-Tartaric Acid is a white, crystalline organic acid that occurs naturally in many plants, particularly grapes. It is one of the main acids found in wine.",
+    "characteristics": [
+      "White crystallization."
+    ],
+    "typical_properties": [
+      { "name": "Formula Weight", "value": 150.087, "unit": null }
+    ],
+    "data_notes": "The original CAS 526-83-0 may be for specific forms or less common; typical L-(+)-tartaric acid is CAS 87-69-4.",
+    "packaging_options": [
+      "25 kg"
+    ],
+    "applications": [
+      {
+        "industry": "Food Industry",
+        "uses": [
+          "Used as an acidulant, antioxidant, flavoring agent, and sequestrant in foods and beverages (e.g., wine, soft drinks, jams, candies, baking powder)."
+        ]
+      },
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Used as an excipient (acidulant, buffering agent) in pharmaceutical formulations",
+          "Component of effervescent tablets",
+          "Resolving agent for chiral separations."
+        ]
+      },
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Metal cleaning and polishing",
+          "Mordant in dyeing",
+          "Photographic industry",
+          "Electroplating",
+          "Ceramics."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "l8m9n0o1-p2q3-4567-89ab-cdef01234567",
+    "name": "Potassium Sodium Tartrate",
+    "cas_no": "304-59-6",
+    "ec_number": null,
+    "molecular_formula": "C4H12KNaO10",
+    "description": "Potassium Sodium Tartrate, also known as Rochelle Salt, is a double salt of tartaric acid. It is a colorless crystalline solid.",
+    "characteristics": [
+      "Colorless trapezius crystal or white crystal powder."
+    ],
+    "typical_properties": [
+      { "name": "Formula Weight", "value": 282.22, "unit": null, "data_notes": "For tetrahydrate: KNaC4H4O6·4H2O." }
+    ],
+    "packaging_options": [
+      "25 kg"
+    ],
+    "applications": [
+      {
+        "industry": "Food Industry",
+        "uses": [
+          "Used as an emulsifier, sequestrant, and stabilizer in food products, particularly cheese and processed meats."
+        ]
+      },
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Used as a mild laxative",
+          "Component in Fehling's solution (analytical reagent)",
+          "Buffering agent."
+        ]
+      },
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Piezoelectric material (e.g., in microphones, phonograph pickups historically)",
+          "Electroplating",
+          "Silvering mirrors",
+          "Analytical chemistry."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "m9n0o1p2-q3r4-5678-9abc-def012345678",
+    "name": "Sodium Chloride",
+    "cas_no": "7647-14-5",
+    "ec_number": null,
+    "molecular_formula": "ClNa",
+    "description": "Sodium Chloride, commonly known as salt, is an ionic compound. It is a white crystalline solid essential for life.",
+    "characteristics": [
+      "Colorless crystals or white powder."
+    ],
+    "typical_properties": [
+      { "name": "Formula Weight", "value": 58.443, "unit": null }
+    ],
+    "packaging_options": [
+      "25 kg"
+    ],
+    "applications": [
+      {
+        "industry": "Food Industry",
+        "uses": [
+          "Widely used as a flavoring agent, preservative, and texture enhancer in nearly all types of food products."
+        ]
+      },
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Key component of saline solutions (intravenous, ophthalmic, nasal)",
+          "Used to adjust tonicity of pharmaceutical formulations",
+          "Electrolyte replenisher."
+        ]
+      },
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Raw material for production of chlorine and sodium hydroxide (chlor-alkali process)",
+          "Deicing roads",
+          "Water softening",
+          "Food processing",
+          "Chemical manufacturing",
+          "Leather tanning."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n0o1p2q3-r4s5-6789-abcd-ef0123456789",
+    "name": "Magnesium Sulfate",
+    "cas_no": "7487-88-9",
+    "ec_number": null,
+    "molecular_formula": "MgO4S",
+    "description": "Magnesium Sulfate is an inorganic salt containing magnesium, sulfur, and oxygen. It is often encountered as the heptahydrate sulfate mineral epsomite (Epsom salt).",
+    "characteristics": [
+      "White crystal powder."
+    ],
+    "typical_properties": [
+      { "name": "Formula Weight", "value": 120.368, "unit": null, "data_notes": "For anhydrous form. Heptahydrate (Epsom salt) is CAS 10034-99-8." }
+    ],
+    "packaging_options": [
+      "25 kg"
+    ],
+    "applications": [
+      {
+        "industry": "Food Industry",
+        "uses": [
+          "Used as a firming agent, flavor enhancer, brewing salt (to adjust mineral content of water), and nutrient supplement in food production."
+        ]
+      },
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Used as a laxative (Epsom salt)",
+          "Anticonvulsant (e.g., for eclampsia)",
+          "To treat magnesium deficiency",
+          "In bath salts for muscle relaxation."
+        ]
+      },
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Drying agent in organic synthesis",
+          "Fertilizer (source of magnesium and sulfur)",
+          "Coagulant for tofu",
+          "Dyeing auxiliary in textile industry."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "o1p2q3r4-s5t6-789a-bcde-f0123456789a",
+    "name": "Acrylamide",
+    "cas_no": "9003-5-8",
+    "ec_number": null,
+    "molecular_formula": "C3H5NO",
+    "description": "If referring to Polyacrylamide (based on potential context), it is a polymer formed from acrylamide monomers. The 'Yang, non-ionic' suggests non-ionic polyacrylamide.",
+    "characteristics": [
+      "White to pale yellow particles."
+    ],
+    "typical_properties": [
+      { "name": "Formula Weight", "value": 71.078, "unit": null, "data_notes": "For acrylamide monomer." }
+    ],
+    "data_notes": "Significant discrepancy between listed CAS (9003-5-8, for Styrene-Acrylonitrile Copolymers) and typical Acrylamide (monomer CAS 79-06-1) or Polyacrylamide details.",
+    "packaging_options": [
+      "25 kg"
+    ],
+    "applications": [
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Polyacrylamide is used in electrophoresis gels (PAGE); some derivatives used in drug delivery or as thickeners in topical formulations."
+        ]
+      },
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Flocculant in water and wastewater treatment",
+          "Soil conditioner",
+          "Paper making (retention and drainage aid)",
+          "Mining",
+          "Oil recovery."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "p2q3r4s5-t6u7-89ab-cdef-0123456789ab",
+    "name": "Sodium Acrylate",
+    "cas_no": "9003-4-7",
+    "ec_number": null,
+    "molecular_formula": "C3H3NaO2",
+    "description": "If referring to Sodium Polyacrylate (based on typical usage for 'food grade' polymer), it is the sodium salt of polyacrylic acid. It is a superabsorbent polymer.",
+    "characteristics": [
+      "Light gray crystalline solid."
+    ],
+    "typical_properties": [
+      { "name": "Formula Weight", "value": 94.045, "unit": null, "data_notes": "For sodium acrylate monomer." }
+    ],
+    "data_notes": "Discrepancy: CAS 9003-4-7 is for poly(acrylic acid), sodium salt, not Sodium Acrylate monomer (CAS 7446-81-3). The molecular formula provided matches the monomer.",
+    "packaging_options": [
+      "25 kg"
+    ],
+    "applications": [
+      {
+        "industry": "Food Industry",
+        "uses": [
+          "Used as a thickener, stabilizer, and emulsifier in some food products.",
+          "Superabsorbent used in food packaging."
+        ]
+      },
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Sodium Polyacrylate used in superabsorbent applications like disposable diapers and wound dressings.",
+          "Thickening agent in some formulations."
+        ]
+      },
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Superabsorbent polymer (SAP) for diapers, adult incontinence products, agricultural soil amendment",
+          "Thickener",
+          "Dispersing agent",
+          "Flocculant in water treatment."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "q3r4s5t6-u7v8-9abc-def0-123456789abc",
+    "name": "Sodium 3,4-dimethylbenzenesulfonate",
+    "cas_no": "1300-72-7",
+    "ec_number": null,
+    "molecular_formula": "C8H9NaO3S",
+    "description": "Sodium Xylenesulfonate (Sodium 3,4-dimethylbenzenesulfonate is one isomer) is an anionic surfactant used as a hydrotrope, solubilizer, and coupling agent.",
+    "characteristics": [
+      "White powder or yellow liquid."
+    ],
+    "typical_properties": [
+      { "name": "Formula Weight", "value": 208.21, "unit": null }
+    ],
+    "packaging_options": [
+      "25 kg"
+    ],
+    "applications": [
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Hydrotrope in detergents, cleaners, and personal care products to increase the solubility of other surfactants and components",
+          "Solubilizer",
+          "Coupling agent",
+          "Viscosity reducer."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "r4s5t6u7-v8w9-0abc-def0-123456789abc",
+    "name": "Sodium Acetate Trihydrate",
+    "cas_no": "6131-90-4",
+    "ec_number": null,
+    "molecular_formula": "C2H9NaO5",
+    "description": "Sodium Acetate Trihydrate is the sodium salt of acetic acid, containing three molecules of water of crystallization. It is a colorless crystalline solid.",
+    "characteristics": [
+      "Colorless transparent crystal or a white solid."
+    ],
+    "typical_properties": [
+      { "name": "Formula Weight", "value": 136.08, "unit": null }
+    ],
+    "packaging_options": [
+      "25 kg"
+    ],
+    "applications": [
+      {
+        "industry": "Food Industry",
+        "uses": [
+          "Used as a seasoning (salt and vinegar flavor), buffering agent, and preservative in food products."
+        ]
+      },
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Used as an electrolyte replenisher (in dialysis solutions)",
+          "Buffering agent",
+          "Component of heat packs (utilizing its exothermic crystallization)."
+        ]
+      },
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Buffering agent in textile dyeing and leather tanning",
+          "Photographic industry",
+          "Production of other acetates."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s5t6u7v8-w9x0-abcd-ef01-23456789abcd",
+    "name": "Sodium Acetate",
+    "cas_no": "127-09-3",
+    "ec_number": null,
+    "molecular_formula": "C2H3NaO2",
+    "description": "Sodium Acetate Anhydrous is the sodium salt of acetic acid. It is a white, hygroscopic powder.",
+    "characteristics": [
+      "White powder."
+    ],
+    "typical_properties": [
+      { "name": "Formula Weight", "value": 82.034, "unit": null }
+    ],
+    "packaging_options": [
+      "25 kg"
+    ],
+    "applications": [
+      {
+        "industry": "Food Industry",
+        "uses": [
+          "Seasoning",
+          "Buffering agent",
+          "Preservative."
+        ]
+      },
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Electrolyte replenisher",
+          "Buffering agent",
+          "Used when water content must be low."
+        ]
+      },
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Used where absence of water is critical (e.g., certain organic reactions)."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "t6u7v8w9-x0y1-abcd-ef01-23456789abcd",
+    "name": "Ammonium Bicarbonate",
+    "cas_no": "1066-33-7",
+    "ec_number": null,
+    "molecular_formula": "CH5NO3",
+    "description": "Ammonium Bicarbonate is an inorganic compound, a white crystalline powder with a faint ammoniacal odor. It decomposes to ammonia, carbon dioxide, and water upon heating.",
+    "characteristics": [
+      "Colourless, orthorhombic crystals or monoclinic crystals, or white crystalline powder."
+    ],
+    "typical_properties": [
+      { "name": "Formula Weight", "value": 79.055, "unit": null }
+    ],
+    "packaging_options": [
+      "25 kg"
+    ],
+    "applications": [
+      {
+        "industry": "Food Industry",
+        "uses": [
+          "Used as a leavening agent in baking (e.g., cookies, crackers), producing a crisp texture.",
+          "Also a pH control agent."
+        ]
+      },
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Used in some expectorant formulations",
+          "Buffering agent."
+        ]
+      },
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Leavening agent",
+          "Source of ammonia",
+          "Production of other ammonium salts",
+          "Fire extinguishers",
+          "Textile processing",
+          "Ceramics",
+          "Chrome leather tanning."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "u7v8w9x0-y1z2-abcd-ef01-23456789abcd",
+    "name": "Potassium Chloride",
+    "cas_no": "7447-40-7",
+    "ec_number": null,
+    "molecular_formula": "ClK",
+    "description": "Potassium Chloride (KCl) is a metal halide salt composed of potassium and chlorine. It is an odorless white or colorless vitreous crystal.",
+    "characteristics": [
+      "White crystal."
+    ],
+    "typical_properties": [
+      { "name": "Formula Weight", "value": 74.551, "unit": null }
+    ],
+    "packaging_options": [
+      "25 kg"
+    ],
+    "applications": [
+      {
+        "industry": "Food Industry",
+        "uses": [
+          "Used as a salt substitute, flavor enhancer, gelling agent, and nutrient supplement (source of potassium) in food products."
+        ]
+      },
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Used to treat or prevent potassium deficiency (hypokalemia)",
+          "Electrolyte in intravenous solutions",
+          "Component of oral rehydration salts."
+        ]
+      },
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Major potassium fertilizer",
+          "Raw material for manufacturing other potassium compounds",
+          "Deicing agent",
+          "Component of drilling fluids",
+          "Water softener."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "v8w9x0y1-z2a3-bcde-f012-345678901234",
+    "name": "Sodium Dodecyl Sulfate",
+    "cas_no": "751-21-3",
+    "ec_number": null,
+    "molecular_formula": "C12H25NaO4S",
+    "description": "Sodium Dodecyl Sulfate (SDS), also known as Sodium Lauryl Sulfate (SLS), is an anionic surfactant used in many cleaning and hygiene products.",
+    "characteristics": [
+      "Clear to yellow in liquid."
+    ],
+    "typical_properties": [
+      { "name": "Formula Weight", "value": 288.379, "unit": null }
+    ],
+    "data_notes": "CAS in original table appears to be a typo (751-21-3); correct CAS for SDS is 151-21-3.",
+    "packaging_options": [
+      "25 kg"
+    ],
+    "applications": [
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Used as an emulsifier, wetting agent, and solubilizer in pharmaceutical formulations (e.g., tablets, topical preparations).",
+          "Denaturing agent in protein electrophoresis (SDS-PAGE)."
+        ]
+      },
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Widely used surfactant in detergents, shampoos, toothpastes, and other personal care and cleaning products for its foaming and cleaning properties",
+          "Laboratory reagent."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "w9x0y1z2-a3b4-cdef-0123-456789012345",
+    "name": "Lactic Acid",
+    "cas_no": "50-21-5",
+    "ec_number": null,
+    "molecular_formula": "C3H6O3",
+    "description": "Lactic Acid is an organic acid. It is a chiral molecule, and the DL- form (racemic mixture) is often supplied. It is a colorless to yellowish syrupy liquid.",
+    "characteristics": [
+      "Colorless to yellow liquid."
+    ],
+    "typical_properties": [
+      { "name": "Formula Weight", "value": 90.078, "unit": null }
+    ],
+    "packaging_options": [
+      "25 kg"
+    ],
+    "applications": [
+      {
+        "industry": "Food Industry",
+        "uses": [
+          "Used as an acidulant, flavoring agent, and preservative in foods and beverages (e.g., dairy products, pickled vegetables, soft drinks)."
+        ]
+      },
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Used in topical preparations for its exfoliating and moisturizing properties",
+          "pH adjuster",
+          "Component of some intravenous solutions (e.g., Ringer's lactate)."
+        ]
+      },
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Leather tanning",
+          "Textile dyeing",
+          "Descaling agent",
+          "Biodegradable solvent",
+          "Raw material for polylactic acid (PLA) bioplastics."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "x0y1z2a3-b4c5-def0-1234-567890123456",
+    "name": "Etidronic Acid",
+    "cas_no": "2809-21-4",
+    "ec_number": null,
+    "molecular_formula": "C2H8O7P2",
+    "description": "Etidronic Acid (HEDP - 1-Hydroxyethane 1,1-Diphosphonic Acid) is a bisphosphonate used as a sequestrant, water treatment agent, and in detergents.",
+    "characteristics": [
+      "Colorless, amorphous crystals."
+    ],
+    "typical_properties": [
+      { "name": "Formula Weight", "value": 206.028, "unit": null }
+    ],
+    "packaging_options": [
+      "25 kg"
+    ],
+    "applications": [
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Used in the treatment of osteoporosis and Paget's disease of bone (to inhibit bone resorption).",
+          "Component in some dental care products to prevent tartar formation."
+        ]
+      },
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Sequestrant and chelating agent in water treatment (scale and corrosion inhibitor)",
+          "Component of detergents and cleaning agents",
+          "Stabilizer in peroxide solutions",
+          "Cosmetics."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "y1z2a3b4-c5d6-ef12-3456-789012345678",
+    "name": "Aminotrimethylene Phosphonic Acid",
+    "cas_no": "6419-19-8",
+    "ec_number": null,
+    "molecular_formula": "C3H12NO9P3",
+    "description": "Aminotrimethylene Phosphonic Acid (ATMP) is a phosphonate chelating agent. It has excellent scale inhibition and corrosion inhibition properties.",
+    "characteristics": [
+      "Colorless or pale yellow transparent liquid, or white granular solid."
+    ],
+    "typical_properties": [
+      { "name": "Formula Weight", "value": 299.05, "unit": null }
+    ],
+    "packaging_options": [
+      "25 kg"
+    ],
+    "applications": [
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Widely used as a scale inhibitor and corrosion inhibitor in industrial water treatment systems (cooling water, boiler water)",
+          "Chelating agent in textile industry and detergents",
+          "Oilfield applications."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "z2a3b4c5-d6e7-f123-4567-890123456789",
+    "name": "Polyacrylic Acid",
+    "cas_no": "9003-1-4",
+    "ec_number": null,
+    "molecular_formula": "(C3H4O2)n",
+    "description": "Polyacrylic Acid (PAA, Carbomer) is a polymer of acrylic acid. It is a weak anionic polyelectrolyte.",
+    "characteristics": [
+      "Colorless viscous liquid."
+    ],
+    "typical_properties": [
+      { "name": "Formula Weight", "value": 72.0627, "unit": null, "data_notes": "Represents monomer unit." }
+    ],
+    "data_notes": "CAS in original table (9003-1-4) is for Polypropylene, likely a typo. Correct CAS for Polyacrylic Acid is commonly 9003-01-4.",
+    "packaging_options": [
+      "25 kg"
+    ],
+    "applications": [
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Widely used as a thickening agent, suspending agent, emulsifier, gelling agent, and bioadhesive in pharmaceutical formulations (e.g., topical gels, oral suspensions, tablets)."
+        ]
+      },
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Thickener, dispersant, flocculant.",
+          "Used in detergents, water treatment, cosmetics, paints, adhesives, and superabsorbent polymers (crosslinked form)."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "a3b4c5d6-e7f8-1234-5678-901234567890",
+    "name": "DL-Malic Acid",
+    "cas_no": "6915-15-7",
+    "ec_number": null,
+    "molecular_formula": "C4H6O5",
+    "description": "DL-Malic Acid (racemic mixture) is an organic dicarboxylic acid that contributes to the pleasantly sour taste of fruits. It is a white crystalline powder.",
+    "characteristics": [
+      "Colorless crystalline or white crystalline powder."
+    ],
+    "typical_properties": [
+      { "name": "Formula Weight", "value": 134.087, "unit": null }
+    ],
+    "packaging_options": [
+      "25 kg"
+    ],
+    "applications": [
+      {
+        "industry": "Food Industry",
+        "uses": [
+          "Used as an acidulant, flavoring agent, and pH adjuster in foods and beverages (e.g., soft drinks, candies, fruit products)."
+        ]
+      },
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Used as an acidulant and pH adjuster in pharmaceutical formulations.",
+          "Chelating agent."
+        ]
+      },
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Metal cleaning",
+          "Dyeing",
+          "Chemical intermediate."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "b4c5d6e7-f8a9-1234-5678-901234567890",
+    "name": "Ammonium Molybdate",
+    "cas_no": "13106-76-8",
+    "ec_number": null,
+    "molecular_formula": "H8MoN2O4",
+    "description": "Ammonium Molybdate, often referring to Ammonium Heptamolybdate Tetrahydrate ((NH4)6Mo7O24·4H2O, CAS 12054-85-2), is a source of molybdenum. The simple formula H8MoN2O4 refers to Ammonium Dimolybdate.",
+    "characteristics": [
+      "White powder."
+    ],
+    "typical_properties": [
+      { "name": "Formula Weight", "value": 196.014, "unit": null, "data_notes": "For (NH4)2MoO4. Ammonium Heptamolybdate Tetrahydrate ((NH4)6Mo7O24·4H2O, CAS 12054-85-2) is a more common form." }
+    ],
+    "packaging_options": [
+      "25 kg"
+    ],
+    "applications": [
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Analytical reagent for phosphate, silicate, and lead determination",
+          "Catalyst in chemical reactions",
+          "Corrosion inhibitor",
+          "Component of fertilizers (molybdenum source)",
+          "Production of molybdenum metal and alloys",
+          "Pigments."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "c5d6e7f8-a9b0-1234-5678-901234567890",
+    "name": "Sodium Molybdate",
+    "cas_no": "7631-95-0",
+    "ec_number": null,
+    "molecular_formula": "MoNa2O4",
+    "description": "Sodium Molybdate (typically as dihydrate, Na2MoO4·2H2O) is an inorganic compound, a source of molybdenum.",
+    "characteristics": [
+      "White powder."
+    ],
+    "typical_properties": [
+      { "name": "Formula Weight", "value": 205.917, "unit": null, "data_notes": "For anhydrous form." }
+    ],
+    "packaging_options": [
+      "25 kg"
+    ],
+    "applications": [
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Corrosion inhibitor in water treatment systems",
+          "Micronutrient in fertilizers",
+          "Catalyst in chemical and petrochemical industries",
+          "Pigment production",
+          "Analytical reagent."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "d6e7f8a9-b0c1-2345-6789-012345678901",
+    "name": "Phenyltriazole",
+    "cas_no": null,
+    "ec_number": null,
+    "molecular_formula": null,
+    "description": "Phenyltriazole refers to a class of heterocyclic organic compounds containing a phenyl group attached to a triazole ring. The specific isomer (e.g., 1-phenyl-1H-1,2,3-triazole, 1-phenyl-1H-1,2,4-triazole) is not specified.",
+    "characteristics": [
+      "Not specified clearly beyond being a liquid in some context."
+    ],
+    "typical_properties": [
+      { "name": "Formula Weight", "value": null, "unit": null }
+    ],
+    "packaging_options": [
+      "25 kg"
+    ],
+    "applications": [
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Some phenyltriazole derivatives are investigated or used as APIs (e.g., antifungals)."
+        ]
+      },
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Corrosion inhibitors for copper and its alloys",
+          "Intermediates for agrochemicals, dyes, and photographic chemicals",
+          "Ligands in coordination chemistry."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "e7f8a9b0-c1d2-3456-7890-123456789012",
+    "name": "JFC",
+    "cas_no": null,
+    "ec_number": null,
+    "molecular_formula": null,
+    "description": "JFC (Osmocolant JFC) is likely a trade name for a specific chemical or mixture, probably a surfactant or emulsifier type used as an 'osmocolant' (which is not a standard chemical term, possibly relates to osmotic properties or a misinterpretation).",
+    "characteristics": [
+      "Colorless liquid."
+    ],
+    "typical_properties": [
+      { "name": "Formula Weight", "value": null, "unit": null }
+    ],
+    "packaging_options": [
+      "25 kg"
+    ],
+    "applications": [
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Specific uses depend on its actual chemical nature, but likely functions as a surfactant, emulsifier, dispersing agent, or wetting agent in various industrial formulations."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "f8a9b0c1-d2e3-4567-8901-234567890123",
+    "name": "Casson Preservative",
+    "other_names": [
+      "Cassone (Industrial grade)"
+    ],
+    "cas_no": null,
+    "ec_number": null,
+    "molecular_formula": null,
+    "description": "Casson preservative likely refers to a branded preservative product, often a mixture of isothiazolinones like Methylisothiazolinone (MIT) and Methylchloroisothiazolinone (CMIT), or similar biocides.",
+    "characteristics": [
+      "Colorless liquid."
+    ],
+    "typical_properties": [
+      { "name": "Formula Weight", "value": null, "unit": null }
+    ],
+    "packaging_options": [
+      "25 kg"
+    ],
+    "applications": [
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Broad-spectrum biocide and preservative used in water-based products like paints, coatings, adhesives, detergents, metalworking fluids, and cooling water systems to prevent microbial growth."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "g9b0c1d2-e3f4-5678-9012-345678901234",
+    "name": "Ferrous Sulfate",
+    "cas_no": "7782-63-0",
+    "ec_number": null,
+    "molecular_formula": "FeSO4·7H2O",
+    "description": "Ferrous Sulfate (Iron(II) Sulfate) is an inorganic compound. The heptahydrate is the most common form, appearing as blue-green or teal crystals or granules.",
+    "characteristics": [
+      "Blue al monoclinic series crystals or particles."
+    ],
+    "typical_properties": [
+      { "name": "Formula Weight", "value": 278.015, "unit": null, "data_notes": "For heptahydrate FeSO4·7H2O." }
+    ],
+    "packaging_options": [
+      "25 kg"
+    ],
+    "applications": [
+      {
+        "industry": "Food Industry",
+        "uses": [
+          "Used for iron fortification in some foods and as a color fixative."
+        ]
+      },
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Used to treat and prevent iron deficiency anemia."
+        ]
+      },
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Reducing agent",
+          "Mordant in dyeing",
+          "Coagulant in water and wastewater treatment",
+          "Production of iron pigments",
+          "Catalyst",
+          "Moss killer in horticulture."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "h0c1d2e3-f4g5-6789-0123-456789012345",
+    "name": "Compound Alkali",
+    "cas_no": null,
+    "ec_number": null,
+    "molecular_formula": null,
+    "description": "Compound Alkali refers to a blended alkaline product, typically a mixture of strong bases like sodium hydroxide, potassium hydroxide, or carbonates, designed for specific industrial applications needing high alkalinity.",
+    "characteristics": [
+      "Not specified for mixture beyond its alkaline nature."
+    ],
+    "typical_properties": [
+      { "name": "Formula Weight", "value": null, "unit": null }
+    ],
+    "data_notes": "The CAS (1305-78-8) provided in the original data is for Calcium Oxide, and MF (Ca(OH)2) for Calcium Hydroxide, which do not represent a 'Compound Alkali' mixture.",
+    "packaging_options": [
+      "25 kg"
+    ],
+    "applications": [
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Used for pH adjustment, neutralization, cleaning, and in various chemical processes where a strong alkaline source is required.",
+          "Specific composition depends on the intended use."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "i1d2e3f4-g5h6-7890-1234-567890abcdef",
+    "name": "Water Glass",
+    "cas_no": "1344-09-8",
+    "ec_number": null,
+    "molecular_formula": "(Na2O)x·SiO2",
+    "description": "Water Glass (Sodium Silicate solution) is an aqueous solution of sodium silicates. It is a viscous, clear or opalescent liquid.",
+    "characteristics": [
+      "Viscous liquid (implied)."
+    ],
+    "typical_properties": [
+      { "name": "Formula Weight", "value": null, "unit": null }
+    ],
+    "packaging_options": [
+      "25 kg"
+    ],
+    "applications": [
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Adhesive for paper, cardboard, and glass",
+          "Binder in cements, refractories, and foundry molds",
+          "Detergent builder",
+          "Corrosion inhibitor",
+          "Water treatment (coagulant aid)",
+          "Soil stabilization",
+          "Silica gel production",
+          "Fireproofing textiles."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "j2e3f4g5-h6i7-890a-bcde-f0123456789a",
+    "name": "Cupric Sulfate",
+    "cas_no": "7758-98-7",
+    "ec_number": null,
+    "molecular_formula": "CuO4S",
+    "description": "Cupric Sulfate (Copper(II) Sulfate) is an inorganic compound. The pentahydrate (CuSO4·5H2O) is the most common form, a bright blue crystalline solid.",
+    "characteristics": [
+      "Color or grey-white orthorhombic crystals."
+    ],
+    "typical_properties": [
+      { "name": "Formula Weight", "value": 249.685, "unit": null, "data_notes": "For pentahydrate. Anhydrous is CAS 7758-98-7." }
+    ],
+    "packaging_options": [
+      "25 kg"
+    ],
+    "applications": [
+      {
+        "industry": "Food Industry",
+        "uses": [
+          "Used as a fungicide and to control algae in water (with restrictions).",
+          "Mineral supplement in animal feed."
+        ]
+      },
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Used topically as an astringent and antiseptic in some preparations.",
+          "Emetic (historically)."
+        ]
+      },
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Fungicide and algaecide in agriculture and water treatment",
+          "Mordant in dyeing",
+          "Electroplating",
+          "Catalyst",
+          "Precursor for other copper compounds",
+          "Component of Fehling's solution and Benedict's solution."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "k3f4g5h6-i7j8-90ab-cdef-0123456789ab",
+    "name": "Sulfamic Acid",
+    "cas_no": "6329-14-2",
+    "ec_number": null,
+    "molecular_formula": "H3NO3S",
+    "description": "Sulfamic Acid (Amidosulfonic acid) is a molecular compound. It is a white, crystalline solid that is stable and non-hygroscopic.",
+    "characteristics": [
+      "White crystal solid."
+    ],
+    "typical_properties": [
+      { "name": "Formula Weight", "value": 97.094, "unit": null }
+    ],
+    "data_notes": "Original name 'Sifamic acic' and CAS (6329-14-2) are typos. Correct name is Sulfamic Acid, CAS is 5329-14-6.",
+    "packaging_options": [
+      "25 kg"
+    ],
+    "applications": [
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Descaling agent for cleaning boilers, heat exchangers, and cooling systems",
+          "Metal and ceramic cleaning",
+          "Catalyst in esterification processes",
+          "Dye and pigment manufacturing",
+          "pH adjuster",
+          "Component in fire retardants."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "l4g5h6i7-j8k9-0abc-def0-123456789abc",
+    "name": "Phenol",
+    "cas_no": "108-95-2",
+    "ec_number": null,
+    "molecular_formula": "C6H6O",
+    "description": "Phenol (carbolic acid) is an aromatic organic compound. It is a white crystalline solid that is volatile. It has a distinctive sweet and tarry odor.",
+    "characteristics": [
+      "Transparent crystalline solid."
+    ],
+    "typical_properties": [
+      { "name": "Formula Weight", "value": 94.111, "unit": null }
+    ],
+    "packaging_options": [
+      "25 kg"
+    ],
+    "applications": [
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Used as an antiseptic and disinfectant (e.g., in throat lozenges, mouthwashes, antiseptic solutions).",
+          "Preservative in some vaccines.",
+          "Intermediate in the synthesis of various drugs (e.g., aspirin, paracetamol derivatives)."
+        ]
+      },
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Major commodity chemical used as a precursor to plastics and related materials, notably phenolic resins (e.g., Bakelite), bisphenol A (for polycarbonate and epoxy resins), caprolactam (for nylon), and alkylphenols."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "m5h6i7j8-k9l0-abcd-ef01-234567890123",
+    "name": "3-Nitrobenzenesulfonic Acid",
+    "cas_no": "98-47-5",
+    "ec_number": null,
+    "molecular_formula": "C6H5NO5S",
+    "description": "3-Nitrobenzenesulfonic acid is an organic compound often used as its sodium salt. It is an intermediate in dye synthesis and a mild oxidizing agent.",
+    "characteristics": [
+      "(Not clearly described for the acid itself, often used as sodium salt)."
+    ],
+    "typical_properties": [
+      { "name": "Formula Weight", "value": 203.17, "unit": null }
+    ],
+    "packaging_options": [
+      "25 kg"
+    ],
+    "applications": [
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Oxidizing agent in vat dyeing processes (resist agent or discharge printing agent)",
+          "Intermediate for synthesis of dyes and optical brighteners",
+          "Component in electroplating baths."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n6i7j8k9-l0m1-bcde-f012-345678901234",
+    "name": "Ammonium Persulfate",
+    "cas_no": "7727-54-0",
+    "ec_number": null,
+    "molecular_formula": "H8N2O8S2",
+    "description": "Ammonium Persulfate (APS) is an inorganic compound. It is a strong oxidizing agent and a radical initiator for polymerization.",
+    "characteristics": [
+      "Gray-white crystalline powder."
+    ],
+    "typical_properties": [
+      { "name": "Formula Weight", "value": 228.202, "unit": null }
+    ],
+    "packaging_options": [
+      "25 kg"
+    ],
+    "applications": [
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Polymerization initiator (e.g., for emulsion polymerization of acrylics, vinyl acetate)",
+          "Etchant for printed circuit boards",
+          "Bleaching agent for textiles and paper",
+          "Soil conditioner",
+          "Hair bleaching",
+          "Oxidizing agent in chemical synthesis."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "o7j8k9l0-m1n2-cdef-0123-456789012345",
+    "name": "Sodium Persulfate",
+    "cas_no": "7775-27-1",
+    "ec_number": null,
+    "molecular_formula": "Na2S2O8",
+    "description": "Sodium Persulfate is an inorganic compound, the sodium salt of peroxydisulfuric acid. It is a strong oxidizing agent.",
+    "characteristics": [
+      "White crystal powder."
+    ],
+    "typical_properties": [
+      { "name": "Formula Weight", "value": 238.105, "unit": null, "data_notes": "For Na2S2O8. Original MF was Na2O8S3 (typo)." }
+    ],
+    "packaging_options": [
+      "25 kg"
+    ],
+    "applications": [
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Polymerization initiator (similar to APS)",
+          "Etchant for printed circuit boards",
+          "Oxidizing agent in chemical synthesis",
+          "Bleaching agent",
+          "Cosmetics (hair bleaching)",
+          "Soil remediation."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "p8k9l0m1-n2o3-def0-1234-567890123456",
+    "name": "Potassium Persulfate",
+    "cas_no": "7727-21-1",
+    "ec_number": null,
+    "molecular_formula": "K2O8S2",
+    "description": "Potassium Persulfate is an inorganic compound, a strong oxidizing agent. It is a white, crystalline solid.",
+    "characteristics": [
+      "Colorless and odorless crystals or white powder."
+    ],
+    "typical_properties": [
+      { "name": "Formula Weight", "value": 270.322, "unit": null }
+    ],
+    "packaging_options": [
+      "25 kg"
+    ],
+    "applications": [
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Polymerization initiator for emulsion polymerization",
+          "Oxidizing agent",
+          "Bleaching agent for textiles, paper, and soaps",
+          "Hair bleaching formulations",
+          "Etchant in electronics."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "q9l0m1n2-o3p4-ef12-3456-789012345678",
+    "name": "Sodium Nitrite",
+    "cas_no": "7632-00-0",
+    "ec_number": null,
+    "molecular_formula": "NNaO2",
+    "description": "Sodium Nitrite is an inorganic compound, a white to slightly yellowish crystalline powder. It is an oxidizing agent and also used as a food preservative.",
+    "characteristics": [
+      "White to off-white powder."
+    ],
+    "typical_properties": [
+      { "name": "Formula Weight", "value": 68.995, "unit": null }
+    ],
+    "packaging_options": [
+      "25 kg"
+    ],
+    "applications": [
+      {
+        "industry": "Food Industry",
+        "uses": [
+          "Used as a food preservative and color fixative (E250), particularly in cured meats (e.g., bacon, ham, hot dogs) to prevent botulism and maintain red color."
+        ]
+      },
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Used as an antidote for cyanide poisoning (forms methemoglobin).",
+          "Vasodilator."
+        ]
+      },
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Corrosion inhibitor",
+          "Heat transfer salt",
+          "Reagent in dye manufacturing (diazotization)",
+          "Production of rubber chemicals",
+          "Metal surface treatment."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "r0m1n2o3-p4q5-f123-4567-890123456789",
+    "name": "Potassium Hydroxide",
+    "cas_no": "1310-58-3",
+    "ec_number": null,
+    "molecular_formula": "HKO",
+    "description": "Potassium Hydroxide (caustic potash) is an inorganic compound, a strong alkali. It is a white, deliquescent solid.",
+    "characteristics": [
+      "White sheet."
+    ],
+    "typical_properties": [
+      { "name": "Formula Weight", "value": 56.106, "unit": null }
+    ],
+    "packaging_options": [
+      "25 kg"
+    ],
+    "applications": [
+      {
+        "industry": "Food Industry",
+        "uses": [
+          "Used as a food additive (E525) for pH control, stabilization, and thickening.",
+          "Used in processing cocoa and soft drinks."
+        ]
+      },
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Used as an alkalizing agent, pH adjuster, and in some dermatological preparations for wart removal.",
+          "Reagent in synthesis."
+        ]
+      },
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Manufacturing of soft soaps and liquid detergents",
+          "Electrolyte in alkaline batteries",
+          "Production of potassium salts",
+          "Chemical synthesis",
+          "Biodiesel production (catalyst)",
+          "Drain cleaners."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s1n2o3p4-q5r6-f123-4567-890123456789",
+    "name": "Sodium Hydroxide",
+    "cas_no": "1310-73-2",
+    "ec_number": null,
+    "molecular_formula": "HNaO",
+    "description": "Sodium Hydroxide (caustic soda, lye) is an inorganic compound, a highly caustic metallic base and alkali salt. It is a white solid available in pellets, flakes, granules, and as prepared solutions.",
+    "characteristics": [
+      "No smelly white solid."
+    ],
+    "typical_properties": [
+      { "name": "Formula Weight", "value": 39.997, "unit": null }
+    ],
+    "packaging_options": [
+      "25 kg"
+    ],
+    "applications": [
+      {
+        "industry": "Food Industry",
+        "uses": [
+          "Used for pH adjustment, peeling fruits and vegetables, cocoa processing, and in pretzel making (glazing)."
+        ]
+      },
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Used as an alkalizing agent and pH adjuster in pharmaceutical manufacturing.",
+          "Reagent in chemical synthesis."
+        ]
+      },
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Major industrial chemical used in pulp and paper manufacturing, textile production, soap and detergent making, drain cleaners, petroleum refining, aluminum production, and chemical synthesis."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "t2o3p4q5-r6s7-f123-4567-890123456789",
+    "name": "Sodium Fluoride",
+    "cas_no": "7681-49-4",
+    "ec_number": null,
+    "molecular_formula": "FNa",
+    "description": "Sodium Fluoride is an inorganic chemical compound. It is a colorless or white crystalline solid that is soluble in water.",
+    "characteristics": [
+      "White odorless powder or crystal."
+    ],
+    "typical_properties": [
+      { "name": "Formula Weight", "value": 41.9882, "unit": null }
+    ],
+    "packaging_options": [
+      "25 kg"
+    ],
+    "applications": [
+      {
+        "industry": "Food Industry",
+        "uses": [
+          "Used for water fluoridation to prevent dental caries (where permitted and regulated)."
+        ]
+      },
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Active ingredient in toothpastes, mouth rinses, and dental gels for prevention of tooth decay.",
+          "Used in treatment of osteoporosis (systemically, less common now)."
+        ]
+      },
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Water fluoridation",
+          "Flux in metallurgy",
+          "Component of pesticides and rodenticides",
+          "Wood preservative",
+          "Glass manufacturing (etching, frosting)."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "u3p4q5r6-s7t8-f123-4567-890123456789",
+    "name": "Ammonium Fluoride",
+    "cas_no": "12125-01-8",
+    "ec_number": null,
+    "molecular_formula": "H4FN",
+    "description": "Ammonium Fluoride is an inorganic compound. It is a white, crystalline salt that is soluble in water.",
+    "characteristics": [
+      "White crystal."
+    ],
+    "typical_properties": [
+      { "name": "Formula Weight", "value": 37.037, "unit": null }
+    ],
+    "packaging_options": [
+      "25 kg"
+    ],
+    "applications": [
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Glass etching and frosting",
+          "Cleaning and polishing metals",
+          "Wood preservative",
+          "Textile processing (mordant)",
+          "Analytical reagent."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "v4q5r6s7-t8u9-f123-4567-890123456789",
+    "name": "Ammonium Bifluoride",
+    "cas_no": "1341-49-7",
+    "ec_number": null,
+    "molecular_formula": "F2H5N",
+    "description": "Ammonium Bifluoride (Ammonium Hydrogen Fluoride) is an inorganic compound. It is a colorless, crystalline salt.",
+    "characteristics": [
+      "White crystals, with a slightly pungent smell."
+    ],
+    "typical_properties": [
+      { "name": "Formula Weight", "value": 57.043, "unit": null }
+    ],
+    "packaging_options": [
+      "25 kg"
+    ],
+    "applications": [
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Glass etching and frosting (more effective than ammonium fluoride alone)",
+          "Cleaning agent for brick, stone, and ceramics",
+          "Laundry sour (neutralizes alkali)",
+          "Oil well acidizing",
+          "Aluminum anodizing."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "w5r6s7t8-u9v0-f123-4567-890123456789",
+    "name": "Sodium Percarbonate",
+    "cas_no": "15630-89-4",
+    "ec_number": null,
+    "molecular_formula": "2Na2CO3·3H2O2",
+    "description": "Sodium Percarbonate is an adduct of sodium carbonate and hydrogen peroxide. It is a white, crystalline, water-soluble solid. It acts as an oxidizing agent.",
+    "characteristics": [
+      "White crystal powder."
+    ],
+    "typical_properties": [
+      { "name": "Formula Weight", "value": 314.021, "unit": null, "data_notes": "Original MF C2H6Na4O12 was incorrect; actual formula is 2Na2CO3·3H2O2." }
+    ],
+    "packaging_options": [
+      "25 kg"
+    ],
+    "applications": [
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Bleaching agent in laundry detergents and cleaning products (oxygen bleach)",
+          "General purpose cleaner and disinfectant",
+          "Pulp and paper bleaching",
+          "Textile bleaching",
+          "Aquaculture (oxygen source)."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "x6s7t8u9-v0w1-f123-4567-890123456789",
+    "name": "Sodium Perborate",
+    "cas_no": "10486-00-7",
+    "ec_number": null,
+    "molecular_formula": "BH8NaO7",
+    "description": "Sodium Perborate is a white, odorless, water-soluble chemical compound. It crystallizes commonly as the monohydrate or tetrahydrate.",
+    "characteristics": [
+      "White monoclinic crystals with crystalline particles or powder."
+    ],
+    "typical_properties": [
+      { "name": "Formula Weight", "value": 153.86, "unit": null, "data_notes": "For tetrahydrate (NaBO3·4H2O). Monohydrate is CAS 7632-04-4." }
+    ],
+    "packaging_options": [
+      "25 kg"
+    ],
+    "applications": [
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Used in some antiseptic formulations and denture cleaners for its mild oxidizing and bleaching properties."
+        ]
+      },
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Bleaching agent in laundry detergents, textile industry, and cosmetics (e.g., hair colorants)",
+          "Disinfectant",
+          "Component of denture cleaners and tooth-whitening products."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "y7t8u9v0-w1x2-f123-4567-890123456789",
+    "name": "Boric Acid",
+    "cas_no": "10043-35-3",
+    "ec_number": null,
+    "molecular_formula": "H3BO3",
+    "description": "Boric Acid (Orthoboric acid, Hydrogen borate) is a weak, monobasic Lewis acid of boron. It exists as colorless crystals or a white powder that dissolves in water.",
+    "characteristics": [
+      "Colorless or white odorless crystalline solid."
+    ],
+    "typical_properties": [
+      { "name": "Formula Weight", "value": 61.833, "unit": null }
+    ],
+    "packaging_options": [
+      "25 kg"
+    ],
+    "applications": [
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Used as a mild antiseptic, eyewash (buffered solutions), and insecticide (e.g., for cockroaches, ants).",
+          "Buffering agent."
+        ]
+      },
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Insecticide",
+          "Flame retardant",
+          "Neutron absorber in nuclear power plants",
+          "Precursor to other boron compounds",
+          "Manufacture of fiberglass, LCD flat panel glass, and ceramics",
+          "Antiseptic."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "z8u9v0w1-x2y3-f123-4567-890123456789",
+    "name": "Sodium Hydroxymethanesulfinate",
+    "cas_no": "149-44-0",
+    "ec_number": null,
+    "molecular_formula": "CH3NaO3S",
+    "description": "Sodium Hydroxymethanesulfinate, commonly known as Rongalite, is a reducing agent. It is a white crystalline solid.",
+    "characteristics": [
+      "Translucent white orthorhombic crystals or small pieces."
+    ],
+    "typical_properties": [
+      { "name": "Formula Weight", "value": 118.087, "unit": null }
+    ],
+    "packaging_options": [
+      "25 kg"
+    ],
+    "applications": [
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Reducing agent in textile dyeing (vat dyeing, discharge printing)",
+          "Bleaching agent for pulp and paper",
+          "Polymerization initiator for synthetic rubber",
+          "Photographic applications."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "a9v0w1x2-y3z4-f123-4567-890123456789",
+    "name": "Sodium Bisulfite",
+    "cas_no": "7631-90-5",
+    "ec_number": null,
+    "molecular_formula": "HNaO3S",
+    "description": "Sodium Bisulfite (Sodium Hydrogen Sulfite) is a chemical compound. It is a white powder or granular material with a slight sulfur dioxide odor.",
+    "characteristics": [
+      "White powder."
+    ],
+    "typical_properties": [
+      { "name": "Formula Weight", "value": 104.061, "unit": null }
+    ],
+    "packaging_options": [
+      "25 kg"
+    ],
+    "applications": [
+      {
+        "industry": "Food Industry",
+        "uses": [
+          "Used as a preservative, antioxidant, and bleaching agent in foods and beverages (e.g., wine, beer, dried fruits)."
+        ]
+      },
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Used as an antioxidant and reducing agent in pharmaceutical formulations, particularly to stabilize epinephrine and other drugs prone to oxidation."
+        ]
+      },
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Reducing agent in chemical synthesis",
+          "Dechlorinating agent in water treatment",
+          "Oxygen scavenger",
+          "Bleaching agent for pulp, paper, and textiles",
+          "Food preservative",
+          "Photographic industry."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "b0w1x2y3-z4a5-f123-4567-890123456789",
+    "name": "Acrylamide Crystals",
+    "cas_no": "1979-6-1",
+    "ec_number": null,
+    "molecular_formula": "C3H5NO",
+    "description": "Acrylamide is an organic compound, a white, odorless crystalline solid. It is a monomer used to produce polyacrylamides.",
+    "characteristics": [
+      "White crystal."
+    ],
+    "typical_properties": [
+      { "name": "Formula Weight", "value": 71.078, "unit": null }
+    ],
+    "data_notes": "CAS in original table (1979-6-1) is likely a typo. Correct CAS for Acrylamide monomer is 79-06-1.",
+    "packaging_options": [
+      "25 kg"
+    ],
+    "applications": [
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Used in laboratories for preparing polyacrylamide gels for electrophoresis (e.g., PAGE) to separate proteins and nucleic acids."
+        ]
+      },
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Monomer for polyacrylamides (PAM) used in water treatment (flocculant), paper manufacturing, soil conditioning, oil recovery, and dye manufacturing."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "c1x2y3z4-a5b6-f123-4567-890123456789",
+    "name": "Formic Acid",
+    "cas_no": "64-8-6",
+    "ec_number": null,
+    "molecular_formula": "CH2O2",
+    "description": "Formic Acid (methanoic acid) is the simplest carboxylic acid. It is a colorless liquid with a pungent, penetrating odor.",
+    "characteristics": [
+      "Colorless liquid."
+    ],
+    "typical_properties": [
+      { "name": "Formula Weight", "value": 46.025, "unit": null }
+    ],
+    "data_notes": "CAS in original table (64-8-6) is a typo. Correct CAS for Formic acid is 64-18-6.",
+    "packaging_options": [
+      "25 kg"
+    ],
+    "applications": [
+      {
+        "industry": "Food Industry",
+        "uses": [
+          "Used as a preservative and antibacterial agent in livestock feed."
+        ]
+      },
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Used as a reagent in chemical synthesis",
+          "Some topical wart removers contain it."
+        ]
+      },
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Preservative and antibacterial agent in livestock feed",
+          "Leather tanning and textile dyeing",
+          "Coagulant for rubber production",
+          "Cleaning agent (descaler)",
+          "Chemical intermediate."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "d2y3z4a5-b6c7-f123-4567-890123456789",
+    "name": "Phosphoric Acid",
+    "cas_no": "7664-38-2",
+    "ec_number": null,
+    "molecular_formula": "H3O4P",
+    "description": "Phosphoric Acid (Orthophosphoric acid) is a mineral acid. Pure phosphoric acid is a white solid, but it is commonly available as an aqueous solution (typically 75% or 85%), which is a colorless, odorless, viscous liquid.",
+    "characteristics": [
+      "Transparency liquid."
+    ],
+    "typical_properties": [
+      { "name": "Formula Weight", "value": 97.995, "unit": null }
+    ],
+    "packaging_options": [
+      "25 kg"
+    ],
+    "applications": [
+      {
+        "industry": "Food Industry",
+        "uses": [
+          "Widely used as an acidulant, flavoring agent, and pH adjuster in soft drinks (especially colas), processed foods, and dairy products."
+        ]
+      },
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Used as an acidulant and pH adjuster in pharmaceutical formulations",
+          "Dental etchant",
+          "Component of some anti-nausea medications."
+        ]
+      },
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Production of phosphate fertilizers",
+          "Rust remover",
+          "Metal surface treatment (phosphating)",
+          "Electrolyte in phosphoric acid fuel cells",
+          "Catalyst",
+          "Food additive."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "e3z4a5b6-c7d8-f123-4567-890123456789",
+    "name": "Sodium Bisulfate",
+    "cas_no": "7681-38-1",
+    "ec_number": null,
+    "molecular_formula": "HNaO4S",
+    "description": "Sodium Bisulfate (Sodium Hydrogen Sulfate, niter cake) is the sodium salt of the bisulfate anion. It is an acid salt formed by partial neutralization of sulfuric acid by sodium hydroxide.",
+    "characteristics": [
+      "Gray-white particles, crystal or powder."
+    ],
+    "typical_properties": [
+      { "name": "Formula Weight", "value": 120.06, "unit": null }
+    ],
+    "packaging_options": [
+      "25 kg"
+    ],
+    "applications": [
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Acidulant for lowering pH in swimming pools and industrial water treatment",
+          "Metal cleaning and pickling",
+          "Component of some cleaning products",
+          "Food processing aid (pH control)."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "f4a5b6c7-d8e9-f123-4567-890123456789",
+    "name": "Hydroxylamine Sulfate",
+    "cas_no": "10039-54-0",
+    "ec_number": null,
+    "molecular_formula": "H8N2O6S",
+    "description": "Hydroxylamine Sulfate (Bis(hydroxyammonium)sulfate) is the sulfuric acid salt of hydroxylamine. It is a white crystalline solid.",
+    "characteristics": [
+      "White as a crystal or as a powder."
+    ],
+    "typical_properties": [
+      { "name": "Formula Weight", "value": 164.138, "unit": null }
+    ],
+    "packaging_options": [
+      "25 kg"
+    ],
+    "applications": [
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Reagent in the synthesis of various pharmaceutical compounds."
+        ]
+      },
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Reducing agent in chemical synthesis",
+          "Photographic developer",
+          "Polymerization inhibitor",
+          "Reagent for converting aldehydes and ketones to oximes",
+          "Textile industry."
+        ]
+      }
+    ]
+  }
+]

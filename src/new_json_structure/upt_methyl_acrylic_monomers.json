@@ -1,0 +1,734 @@
+[
+  {
+    "id": "a1b2c3d4-e5f6-7890-1234-567890abcdef",
+    "name": "Glycidyl Methacrylate (GMA)",
+    "cas_no": "106-91-2",
+    "ec_number": null,
+    "molecular_formula": "C7H10O3",
+    "description": "Glycidyl Methacrylate (GMA) is a bifunctional monomer containing both methacrylate and epoxide (glycidyl) groups. This allows it to undergo polymerization via the methacrylate group and further reactions via the epoxy group.",
+    "characteristics": [
+      "Colorless liquid."
+    ],
+    "typical_properties": [
+      { "name": "Formula Weight", "value": 142.1525, "unit": null },
+      { "name": "Flash Point", "value": 76, "unit": "°C" },
+      { "name": "Boiling Point", "value": 189, "unit": "°C" },
+      { "name": "Density", "value": 1.075, "unit": "g/cm³", "temperature": 20 },
+      { "name": "Vapour Pressure", "value": 0.6, "unit": "unit uncertain", "temperature": 25 },
+      { "name": "Surface Tension", "value": 36.1, "unit": "dynes/cm", "temperature": 25 }
+    ],
+    "packaging_options": [
+      "215.46 kg"
+    ],
+    "applications": [
+      {
+        "industry": "Pharmaceutical & Biomedical",
+        "uses": [
+          "Used in dental composites, bone cements, and for preparing functionalized polymers for drug delivery or bioseparation media due to its reactive epoxy group."
+        ]
+      },
+      {
+        "industry": "Coatings & Resins",
+        "uses": [
+          "Used in the production of powder coatings, automotive finishes, industrial coatings, radiation-curable resins (UV/EB)."
+        ]
+      },
+      {
+        "industry": "Adhesives",
+        "uses": []
+      },
+      {
+        "industry": "Polymer Modification",
+        "uses": [
+          "As a comonomer for modifying polymer properties (e.g., introducing crosslinking sites or reactive handles)."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "b2c3d4e5-f6a7-8901-2345-67890abcdef0",
+    "name": "Methyl Methacrylate (MMA)",
+    "cas_no": "80-62-6",
+    "ec_number": null,
+    "molecular_formula": "C5H8O2",
+    "description": "Methyl Methacrylate is an organic compound, the methyl ester of methacrylic acid. It is a colorless, volatile liquid primarily used as a monomer for the production of poly(methyl methacrylate) (PMMA), also known as acrylic glass or Plexiglas.",
+    "characteristics": [
+      "Colorless liquid."
+    ],
+    "typical_properties": [
+      { "name": "Formula Weight", "value": 100.12, "unit": null },
+      { "name": "Flash Point", "value": 10, "unit": "°C" },
+      { "name": "Boiling Point", "value": 100, "unit": "°C" },
+      { "name": "Density", "value": 0.944, "unit": "g/cm³", "temperature": 20 },
+      { "name": "Vapour Pressure", "value": 29, "unit": "unit uncertain", "temperature": 25 },
+      { "name": "Surface Tension", "value": 23.5, "unit": "dynes/cm", "temperature": 25 }
+    ],
+    "packaging_options": [
+      "190 kg"
+    ],
+    "applications": [
+      {
+        "industry": "Pharmaceutical & Biomedical",
+        "uses": [
+          "Monomer for PMMA used in bone cements, dental prosthetics, intraocular lenses, and some controlled-release drug formulations.",
+          "Also used to synthesize copolymers for pharmaceutical applications."
+        ]
+      },
+      {
+        "industry": "Polymer Production",
+        "uses": [
+          "Primary monomer for PMMA (acrylic sheets, resins, molding powders).",
+          "Production of acrylic paints, coatings, adhesives, and impact modifiers for other plastics (e.g., PVC)."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "c3d4e5f6-a7b8-9012-3456-7890abcdef01",
+    "name": "Methacrylic Acid (MAA)",
+    "cas_no": "79-41-4",
+    "ec_number": null,
+    "molecular_formula": "C4H6O2",
+    "description": "Methacrylic Acid is an organic carboxylic acid. It is a colorless, viscous liquid with an acrid, unpleasant odor. It is used as a monomer for various polymers.",
+    "characteristics": [
+      "Colorless crystals or clear liquid."
+    ],
+    "typical_properties": [
+      { "name": "Formula Weight", "value": 86.089, "unit": null },
+      { "name": "Flash Point", "value": 77, "unit": "°C" },
+      { "name": "Boiling Point", "value": 160, "unit": "°C" },
+      { "name": "Density", "value": null, "unit": "g/cm³", "temperature": 20, "data_notes": "Value not specified in table; 1.414 is a typo and appears to be MMA's value." },
+      { "name": "Vapour Pressure", "value": 1.2, "unit": "unit uncertain", "temperature": 25 },
+      { "name": "Surface Tension", "value": 30.9, "unit": "dynes/cm", "temperature": 25 }
+    ],
+    "packaging_options": [
+      "200 kg"
+    ],
+    "applications": [
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Used as a comonomer in the synthesis of pH-sensitive polymers for enteric coatings on tablets and capsules (e.g., Eudragit polymers), ensuring targeted drug release.",
+          "Used in dental adhesives and restoratives."
+        ]
+      },
+      {
+        "industry": "Polymer Production",
+        "uses": [
+          "Monomer for producing poly(methacrylic acid) and copolymers used in paints, coatings, adhesives, ion-exchange resins, flocculants, soil conditioners, and textile sizing."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "d4e5f6a7-b8c9-0123-4567-890abcdef012",
+    "name": "Dodecyl Methacrylate (LMA)",
+    "cas_no": "142-90-5",
+    "ec_number": null,
+    "molecular_formula": "C16H30O2",
+    "description": "Dodecyl Methacrylate (Lauryl Methacrylate) is a long-chain alkyl methacrylate monomer. It is used to impart hydrophobicity, flexibility, and adhesion to polymers.",
+    "characteristics": [
+      "Transparency liquid."
+    ],
+    "typical_properties": [
+      { "name": "Formula Weight", "value": 254.408, "unit": null },
+      { "name": "Flash Point", "value": 80, "unit": "°C" },
+      { "name": "Boiling Point", "value": 142, "unit": "°C" },
+      { "name": "Density", "value": 0.868, "unit": "g/cm³", "temperature": 20 },
+      { "name": "Vapour Pressure", "value": 0.7, "unit": "unit uncertain", "temperature": 25 },
+      { "name": "Surface Tension", "value": 29.5, "unit": "dynes/cm", "temperature": 25 }
+    ],
+    "packaging_options": [
+      "180 kg"
+    ],
+    "applications": [
+      {
+        "industry": "Polymer Production",
+        "uses": [
+          "Comonomer in the production of acrylic polymers for coatings, adhesives, sealants, oil additives (viscosity index improvers, pour point depressants), and plastics.",
+          "Imparts hydrophobicity and flexibility."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "e5f6a7b8-c9d0-1234-5678-90abcdef0123",
+    "name": "Butyl Methacrylate (N-BMA)",
+    "cas_no": "97-88-1",
+    "ec_number": null,
+    "molecular_formula": "C8H14O2",
+    "description": "n-Butyl Methacrylate is an ester of methacrylic acid. It is a clear, colorless liquid used as a monomer in the production of acrylic polymers.",
+    "characteristics": [
+      "Transparent colorless liquid."
+    ],
+    "typical_properties": [
+      { "name": "Formula Weight", "value": 142.2, "unit": null },
+      { "name": "Flash Point", "value": 23, "unit": "°C" },
+      { "name": "Boiling Point", "value": 165, "unit": "°C" },
+      { "name": "Density", "value": 0.895, "unit": "g/cm³", "temperature": 20 },
+      { "name": "Vapour Pressure", "value": 2, "unit": "unit uncertain", "temperature": 25 },
+      { "name": "Surface Tension", "value": 26.4, "unit": "dynes/cm", "temperature": 25 }
+    ],
+    "packaging_options": [
+      "180 kg"
+    ],
+    "applications": [
+      {
+        "industry": "Polymer Production",
+        "uses": [
+          "Monomer for manufacturing acrylic polymers and copolymers used in paints, coatings, adhesives, sealants, textiles, and specialty plastics.",
+          "Provides good weather resistance and flexibility."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "f6a7b8c9-d0e1-2345-6789-0abcdef01234",
+    "name": "Isobutyl Methacrylate",
+    "cas_no": "97-86-9",
+    "ec_number": null,
+    "molecular_formula": "C8H14O2",
+    "description": "Isobutyl Methacrylate is an ester of methacrylic acid, used as a monomer in polymer synthesis to impart specific properties like hardness and gloss.",
+    "characteristics": [
+      "Bravery colorless liquid."
+    ],
+    "typical_properties": [
+      { "name": "Formula Weight", "value": 142.2, "unit": null, "data_notes": "Abbr. in table: divination -BAA" },
+      { "name": "Flash Point", "value": 107, "unit": "°C" },
+      { "name": "Boiling Point", "value": 155, "unit": "°C" },
+      { "name": "Density", "value": 0.9, "unit": "g/cm³", "temperature": 20 },
+      { "name": "Vapour Pressure", "value": 3.5, "unit": "unit uncertain", "temperature": 25 },
+      { "name": "Surface Tension", "value": 25.4, "unit": "dynes/cm", "temperature": 25 }
+    ],
+    "packaging_options": [
+      "180 kg"
+    ],
+    "applications": [
+      {
+        "industry": "Polymer Production",
+        "uses": [
+          "Monomer for acrylic polymers used in coatings, resins, adhesives, and dental materials.",
+          "Contributes to hardness, gloss, and chemical resistance."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "g7b8c9d0-e1f2-3456-7890-abcdef012345",
+    "name": "2-Hydroxyethyl Methacrylate (HEMA)",
+    "cas_no": "868-77-9",
+    "ec_number": null,
+    "molecular_formula": "C6H10O3",
+    "description": "2-Hydroxyethyl methacrylate is a hydrophilic monomer containing both methacrylate and hydroxyl groups. It readily polymerizes and is a key component in hydrogel production.",
+    "characteristics": [
+      "Colorless liquid."
+    ],
+    "typical_properties": [
+      { "name": "Formula Weight", "value": 130.142, "unit": null },
+      { "name": "Flash Point", "value": 108, "unit": "°C" },
+      { "name": "Boiling Point", "value": 95, "unit": "°C" },
+      { "name": "Density", "value": 1.1, "unit": "g/cm³", "temperature": 20 },
+      { "name": "Vapour Pressure", "value": 0.9, "unit": "unit uncertain", "qualifier": "<", "temperature": 25 },
+      { "name": "Surface Tension", "value": 33.7, "unit": "dynes/cm", "temperature": 25 }
+    ],
+    "packaging_options": [
+      "200 kg"
+    ],
+    "applications": [
+      {
+        "industry": "Pharmaceutical & Biomedical",
+        "uses": [
+          "Extensively used in biomedical applications, including the production of soft contact lenses, hydrogels for drug delivery, dental materials, and coatings for medical devices due to its biocompatibility and hydrophilicity."
+        ]
+      },
+      {
+        "industry": "Polymer Production",
+        "uses": [
+          "Monomer for acrylic resins, coatings (UV-curable), adhesives, and photopolymer printing plates.",
+          "Reactive diluent."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "h8c9d0e1-f2g3-4567-8901-234567890abc",
+    "name": "2-Hydroxypropyl Methacrylate (HPMA)",
+    "cas_no": "27813-02-1",
+    "ec_number": null,
+    "molecular_formula": "C7H12O3",
+    "description": "2-Hydroxypropyl methacrylate (mixture of isomers) is a hydrophilic monomer similar to HEMA, used in polymer synthesis to incorporate hydroxyl functionality.",
+    "characteristics": [
+      "Colorless liquid."
+    ],
+    "typical_properties": [
+      { "name": "Formula Weight", "value": 144.168, "unit": null },
+      { "name": "Flash Point", "value": 96, "unit": "°C" },
+      { "name": "Boiling Point", "value": 96, "unit": "°C" },
+      { "name": "Density", "value": 1.066, "unit": "g/cm³", "temperature": 20 },
+      { "name": "Vapour Pressure", "value": 0.9, "unit": "unit uncertain", "temperature": 25 },
+      { "name": "Surface Tension", "value": 32.3, "unit": "dynes/cm", "temperature": 25 }
+    ],
+    "packaging_options": [
+      "200 kg"
+    ],
+    "applications": [
+      {
+        "industry": "Pharmaceutical & Biomedical",
+        "uses": [
+          "Used in the synthesis of polymers for biomedical applications, including hydrogels, dental materials, and drug delivery systems.",
+          "Provides hydroxyl groups for further modification or crosslinking."
+        ]
+      },
+      {
+        "industry": "Polymer Production",
+        "uses": [
+          "Monomer for acrylic resins, coatings, adhesives, and reactive systems.",
+          "Used to improve adhesion, flexibility, and hydrophilicity of polymers."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "i9d0e1f2-g3h4-5678-9012-34567890abcd",
+    "name": "Isobornyl Methacrylate (I-BOMA)",
+    "cas_no": "7534-94-3",
+    "ec_number": null,
+    "molecular_formula": "C14H22O2",
+    "description": "Isobornyl Methacrylate is a cyclic aliphatic methacrylate monomer known for imparting hardness, abrasion resistance, and good weatherability to polymers.",
+    "characteristics": [
+      "Yellow liquid."
+    ],
+    "typical_properties": [
+      { "name": "Formula Weight", "value": 222.323, "unit": null },
+      { "name": "Flash Point", "value": 104, "unit": "°C" },
+      { "name": "Boiling Point", "min_value": 127, "max_value": 129, "unit": "°C" },
+      { "name": "Density", "value": null, "unit": "g/cm³", "temperature": 20, "data_notes": "Not specified directly; likely close to 1 g/cm³." },
+      { "name": "Vapour Pressure", "value": 0.01, "unit": "unit uncertain", "temperature": 25 },
+      { "name": "Surface Tension", "value": 32.4, "unit": "dynes/cm", "temperature": 25 }
+    ],
+    "packaging_options": [
+      "180 kg"
+    ],
+    "applications": [
+      {
+        "industry": "Polymer Production",
+        "uses": [
+          "Monomer for producing polymers used in high-performance coatings (automotive, industrial), inks, adhesives, and composites.",
+          "Offers excellent hardness, chemical resistance, and optical clarity."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "j0e1f2g3-h4i5-6789-0123-4567890abcde",
+    "name": "Benzyl Methacrylate (BZMA/BNMA)",
+    "cas_no": "2495-37-6",
+    "ec_number": null,
+    "molecular_formula": "C11H12O2",
+    "description": "Benzyl Methacrylate is an aromatic methacrylate monomer. It is used to increase the refractive index, hardness, and chemical resistance of polymers.",
+    "characteristics": [
+      "Colorless liquid."
+    ],
+    "typical_properties": [
+      { "name": "Formula Weight", "value": 176.212, "unit": null },
+      { "name": "Flash Point", "value": 107.2, "unit": "°C" },
+      { "name": "Boiling Point", "min_value": 231, "max_value": 233, "unit": "°C" },
+      { "name": "Density", "value": 1.04, "unit": "g/cm³", "temperature": 20 },
+      { "name": "Vapour Pressure", "value": 0.5, "unit": "unit uncertain", "temperature": 25 },
+      { "name": "Surface Tension", "value": 34.7, "unit": "dynes/cm", "temperature": 25 }
+    ],
+    "packaging_options": [
+      "180 kg"
+    ],
+    "applications": [
+      {
+        "industry": "Polymer Production",
+        "uses": [
+          "Monomer for acrylic polymers used in optical applications (lenses, prisms), specialty coatings, adhesives, and dental resins due to its ability to modify refractive index and enhance hardness."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "k1f2g3h4-i5j6-7890-1234-567890abcdef",
+    "name": "Iso-Octyl Methacrylate (EHMA)",
+    "cas_no": "28675-80-1",
+    "ec_number": null,
+    "molecular_formula": "C12H22O2",
+    "description": "Iso-Octyl Methacrylate (often refers to 2-Ethylhexyl Methacrylate if EHMA is used, though true iso-octyl is branched differently) is a long-chain alkyl methacrylate monomer. It imparts flexibility, water resistance, and adhesion to polymers.",
+    "characteristics": [
+      "Colorless liquid."
+    ],
+    "typical_properties": [
+      { "name": "Formula Weight", "value": 198.302, "unit": null },
+      { "name": "Flash Point", "value": 91.4, "unit": "°C" },
+      { "name": "Boiling Point", "value": 247, "unit": "°C" },
+      { "name": "Density", "value": 0.879, "unit": "g/cm³", "temperature": 20 },
+      { "name": "Vapour Pressure", "value": 0.0263, "unit": "unit uncertain", "temperature": 25 },
+      { "name": "Surface Tension", "value": null, "unit": null, "temperature": 25, "data_notes": "Not specified in column." }
+    ],
+    "packaging_options": [
+      "180 kg"
+    ],
+    "applications": [
+      {
+        "industry": "Polymer Production",
+        "uses": [
+          "Comonomer in the production of acrylic polymers for pressure-sensitive adhesives, coatings, sealants, and oil additives.",
+          "Provides tack, flexibility, and low-temperature performance."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "l2g3h4i5-j6k7-890a-bcde-f0123456789a",
+    "name": "Cyclohexyl Methacrylate (CHMA)",
+    "cas_no": "101-43-9",
+    "ec_number": null,
+    "molecular_formula": "C10H16O2",
+    "description": "Cyclohexyl Methacrylate is a cycloaliphatic methacrylate monomer that provides hardness, abrasion resistance, and good weatherability to acrylic polymers.",
+    "characteristics": [
+      "White transparent liquid."
+    ],
+    "typical_properties": [
+      { "name": "Formula Weight", "value": 168.233, "unit": null },
+      { "name": "Flash Point", "value": 90, "unit": "°C" },
+      { "name": "Boiling Point", "value": 210, "unit": "°C" },
+      { "name": "Density", "value": 0.9626, "unit": "g/cm³", "temperature": 20 },
+      { "name": "Vapour Pressure", "value": null, "unit": null, "temperature": 25, "data_notes": "Not specified in column." },
+      { "name": "Surface Tension", "value": 30.5, "unit": "dynes/cm", "temperature": 25 }
+    ],
+    "packaging_options": [
+      "190 kg"
+    ],
+    "applications": [
+      {
+        "industry": "Polymer Production",
+        "uses": [
+          "Monomer for acrylic polymers used in coatings (automotive, industrial), adhesives, optical plastics, and dental resins.",
+          "Contributes to high gloss, hardness, and chemical resistance."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "m3h4i5j6-k7l8-90ab-cdef-0123456789ab",
+    "name": "Tertiary-Butyl Methacrylate (TBMA)",
+    "cas_no": "585-07-9",
+    "ec_number": null,
+    "molecular_formula": "C8H14O2",
+    "description": "Tertiary-Butyl Methacrylate is a bulky methacrylate monomer that imparts rigidity, chemical resistance, and hydrophobicity to polymers.",
+    "characteristics": [
+      "Colorless liquid."
+    ],
+    "typical_properties": [
+      { "name": "Formula Weight", "value": 142.196, "unit": null },
+      { "name": "Flash Point", "min_value": 41.1, "max_value": 48.1, "unit": "°C", "data_notes": "Interpreted 41.1±7°C as 41.1 +/- 7" },
+      { "name": "Boiling Point", "value": 132, "unit": "°C" },
+      { "name": "Density", "value": 0.875, "unit": "g/cm³", "temperature": 20 },
+      { "name": "Vapour Pressure", "value": 2.8, "unit": "unit uncertain", "temperature": 25 },
+      { "name": "Surface Tension", "value": 24.9, "unit": "dynes/cm", "temperature": 25 }
+    ],
+    "packaging_options": [
+      "180 kg"
+    ],
+    "applications": [
+      {
+        "industry": "Polymer Production",
+        "uses": [
+          "Monomer for specialty acrylic polymers used in coatings, adhesives, and plastics where high hardness, solvent resistance, and hydrolytic stability are required."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n4i5j6k7-l8m9-0abc-def0-123456789abc",
+    "name": "2-Ethylhexyl Acrylate (2-EHA)",
+    "cas_no": "103-11-7",
+    "ec_number": null,
+    "molecular_formula": "C11H20O2",
+    "description": "2-Ethylhexyl Acrylate is a common acrylic monomer used to produce soft, tacky polymers. It is a colorless liquid with a characteristic acrid odor.",
+    "characteristics": [
+      "Colorless liquid."
+    ],
+    "typical_properties": [
+      { "name": "Formula Weight", "value": 184.275, "unit": null },
+      { "name": "Flash Point", "value": 86, "unit": "°C" },
+      { "name": "Boiling Point", "value": 238, "unit": "°C" },
+      { "name": "Density", "value": 8.845, "unit": null, "temperature": 20, "data_notes": "This value (8.845) is unusually high for density in g/cm³; typical 2-EHA density is ~0.885 g/cm³." },
+      { "name": "Vapour Pressure", "value": 0.15, "unit": "unit uncertain", "temperature": 25 },
+      { "name": "Surface Tension", "value": 27.9, "unit": "dynes/cm", "temperature": 25 }
+    ],
+    "packaging_options": [
+      "180 kg"
+    ],
+    "applications": [
+      {
+        "industry": "Polymer Production",
+        "uses": [
+          "Major monomer for acrylic emulsion polymers used in pressure-sensitive adhesives, coatings (architectural, industrial), textiles, sealants, and construction materials.",
+          "Provides flexibility and tack."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "o5j6k7l8-m9n0-abcd-ef01-23456789abcd",
+    "name": "2-Hydroxyethyl Acrylate (HEA)",
+    "cas_no": "818-61-1",
+    "ec_number": null,
+    "molecular_formula": "C5H8O3",
+    "description": "2-Hydroxyethyl Acrylate is a hydrophilic functional monomer containing both an acrylate and a hydroxyl group. It is used to introduce hydroxyl functionality into acrylic polymers.",
+    "characteristics": [
+      "Colorless liquid."
+    ],
+    "typical_properties": [
+      { "name": "Formula Weight", "value": 116.115, "unit": null },
+      { "name": "Flash Point", "value": 98.3, "unit": "°C" },
+      { "name": "Boiling Point", "value": 92, "unit": "°C" },
+      { "name": "Density", "value": 1.1, "unit": "g/cm³", "temperature": 20 },
+      { "name": "Vapour Pressure", "value": 0.1, "unit": "unit uncertain", "qualifier": "<", "temperature": 25 },
+      { "name": "Surface Tension", "value": 35.4, "unit": "dynes/cm", "temperature": 25 }
+    ],
+    "packaging_options": [
+      "200 kg"
+    ],
+    "applications": [
+      {
+        "industry": "Pharmaceutical & Biomedical",
+        "uses": [
+          "Used in the synthesis of hydrophilic polymers for biomedical applications such as hydrogels, contact lenses, and drug delivery systems.",
+          "The hydroxyl group allows for crosslinking and further modification."
+        ]
+      },
+      {
+        "industry": "Polymer Production",
+        "uses": [
+          "Monomer for acrylic resins used in automotive coatings (crosslinkable site), industrial coatings, adhesives, and photocurable resins (UV/EB).",
+          "Improves adhesion, flexibility, and impact resistance."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "p6k7l8m9-n0o1-2345-6789-abcdef012345",
+    "name": "Hydroxypropyl Acrylate (HPA)",
+    "cas_no": "25584-83-2",
+    "ec_number": null,
+    "molecular_formula": "C6H10O3",
+    "description": "Hydroxypropyl Acrylate (mixture of isomers) is a functional acrylic monomer similar to HEA, providing hydroxyl groups for crosslinking and property modification in polymers.",
+    "characteristics": [
+      "Colorless liquid."
+    ],
+    "typical_properties": [
+      { "name": "Formula Weight", "value": 130.142, "unit": null },
+      { "name": "Flash Point", "value": 79.9, "unit": "°C" },
+      { "name": "Boiling Point", "value": 77, "unit": "°C" },
+      { "name": "Density", "value": 1.1, "unit": "g/cm³", "temperature": 20 },
+      { "name": "Vapour Pressure", "value": null, "unit": null, "temperature": 25, "data_notes": "Not specified directly in column." },
+      { "name": "Surface Tension", "value": 35.2, "unit": "dynes/cm", "temperature": 25 }
+    ],
+    "packaging_options": [
+      "200 kg"
+    ],
+    "applications": [
+      {
+        "industry": "Pharmaceutical & Biomedical",
+        "uses": [
+          "Used in creating polymers for biomedical devices and drug delivery systems where hydroxyl functionality is desired for biocompatibility or further reactions."
+        ]
+      },
+      {
+        "industry": "Polymer Production",
+        "uses": [
+          "Monomer for acrylic resins in coatings, adhesives, and thermosetting compositions.",
+          "Reactive diluent.",
+          "Improves adhesion and flexibility."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "q7l8m9n0-o1p2-3456-789a-bcdef0123456",
+    "name": "Methacrylamide (MMAmide)",
+    "cas_no": "79-39-0",
+    "ec_number": null,
+    "molecular_formula": "C4H7NO",
+    "description": "Methacrylamide is an amide derivative of methacrylic acid. It is a crystalline solid used as a monomer to produce poly(methacrylamide) and various copolymers.",
+    "characteristics": [
+      "Colorless liquid."
+    ],
+    "typical_properties": [
+      { "name": "Formula Weight", "value": 85.104, "unit": null },
+      { "name": "Flash Point", "value": 1, "unit": "°C" },
+      { "name": "Boiling Point", "value": 7, "unit": "°C", "data_notes": "Boiling point value (7±19.8°C) is very unusual. Typical BP for Methacrylamide is much higher (~215°C) or sublimes; this is likely a typo for a property like melting point range or a very low pressure BP." },
+      { "name": "Density", "value": 215, "unit": null, "temperature": 20, "data_notes": "This value (215) cannot be density in g/cm³ (typical density is ~1.02 g/cm³); perhaps kg/m³ or just an error." },
+      { "name": "Vapour Pressure", "value": 1.115, "unit": "unit uncertain", "temperature": 25 },
+      { "name": "Surface Tension", "value": 29.6, "unit": "dynes/cm", "temperature": 25 }
+    ],
+    "data_notes": "Several properties are highly inconsistent with known data for Methacrylamide, suggesting typos or incorrect measurements in the source table. Methacrylamide is typically a crystalline solid, not a liquid as stated in 'Physical Properties'.",
+    "packaging_options": [
+      "25 kg / Package"
+    ],
+    "applications": [
+      {
+        "industry": "Pharmaceutical & Biomedical",
+        "uses": [
+          "Monomer for polymers used in hydrogels for drug delivery and biomedical applications.",
+          "Copolymers can exhibit temperature or pH sensitivity."
+        ]
+      },
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Monomer for producing poly(methacrylamide) and copolymers used as flocculants in water treatment, soil conditioners, thickening agents, and in the paper and textile industries.",
+          "Crosslinking agent."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "r8m9n0o1-p2q3-4567-89ab-cdef01234567",
+    "name": "Methyl Acrylate (MA)",
+    "cas_no": "96-33-3",
+    "ec_number": null,
+    "molecular_formula": "C4H6O2",
+    "description": "Methyl Acrylate is an organic compound, the methyl ester of acrylic acid. It is a colorless, volatile liquid with a characteristic acrid odor. It is used as a monomer for acrylic polymers.",
+    "characteristics": [
+      "Colorless liquid."
+    ],
+    "typical_properties": [
+      { "name": "Formula Weight", "value": 86.089, "unit": null },
+      { "name": "Flash Point", "value": 6.7, "unit": "°C" },
+      { "name": "Boiling Point", "value": 80.5, "unit": "°C" },
+      { "name": "Density", "value": 0.95, "unit": "g/cm³", "temperature": 20 },
+      { "name": "Vapour Pressure", "value": 9.1, "unit": "unit uncertain", "temperature": 25 },
+      { "name": "Surface Tension", "value": 23.4, "unit": "dynes/cm", "temperature": 25 }
+    ],
+    "packaging_options": [
+      "180 kg"
+    ],
+    "applications": [
+      {
+        "industry": "Polymer Production",
+        "uses": [
+          "Monomer for producing poly(methyl acrylate) and copolymers used in paints, coatings, adhesives, textiles, leather finishing, and plastics.",
+          "Imparts softness and tackiness."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s9n0o1p2-q3r4-5678-9abc-def012345678",
+    "name": "Ethyl Acrylate (EA)",
+    "cas_no": "140-88-5",
+    "ec_number": null,
+    "molecular_formula": "C5H8O2",
+    "description": "Ethyl Acrylate is an organic compound, the ethyl ester of acrylic acid. It is a colorless liquid with a characteristic acrid odor, used primarily as a monomer for various polymers.",
+    "characteristics": [
+      "Colorless liquid."
+    ],
+    "typical_properties": [
+      { "name": "Formula Weight", "value": 100.116, "unit": null },
+      { "name": "Flash Point", "value": 9, "unit": "°C" },
+      { "name": "Boiling Point", "value": 99.4, "unit": "°C" },
+      { "name": "Density", "value": 0.92, "unit": "g/cm³", "temperature": 20 },
+      { "name": "Vapour Pressure", "value": 3.9, "unit": "unit uncertain", "temperature": 25 },
+      { "name": "Surface Tension", "value": 24.8, "unit": "dynes/cm", "temperature": 25 }
+    ],
+    "packaging_options": [
+      "180 kg"
+    ],
+    "applications": [
+      {
+        "industry": "Polymer Production",
+        "uses": [
+          "Monomer for producing acrylic polymers and copolymers used in latex paints, coatings, adhesives, textiles, paper coatings, and synthetic rubber.",
+          "Provides flexibility and elasticity."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "t0o1p2q3-r4s5-6789-abcd-ef0123456789",
+    "name": "Butyl Acrylate (BA)",
+    "cas_no": "141-32-2",
+    "ec_number": null,
+    "molecular_formula": "C7H12O2",
+    "description": "n-Butyl Acrylate is an organic compound, the n-butyl ester of acrylic acid. It is a clear, colorless liquid with a characteristic fruity odor, primarily used as a monomer for acrylic polymers.",
+    "characteristics": [
+      "Colorless liquid."
+    ],
+    "typical_properties": [
+      { "name": "Formula Weight", "value": 28.169, "unit": null, "data_notes": "This Formula Weight is incorrect for C7H12O2; correct FW should be 128.17 g/mol." },
+      { "name": "Flash Point", "value": 36, "unit": "°C" },
+      { "name": "Boiling Point", "min_value": 145, "max_value": 149, "unit": "°C" },
+      { "name": "Density", "value": null, "unit": "g/cm³", "temperature": 20, "data_notes": "Not specified directly." },
+      { "name": "Vapour Pressure", "value": 0.44, "unit": "unit uncertain", "temperature": 25 },
+      { "name": "Surface Tension", "value": 26.7, "unit": "dynes/cm", "temperature": 25 }
+    ],
+    "data_notes": "Significant typo in Formula Weight; correct FW for C7H12O2 is 128.17 g/mol.",
+    "packaging_options": [
+      "200 kg"
+    ],
+    "applications": [
+      {
+        "industry": "Polymer Production",
+        "uses": [
+          "Monomer for producing acrylic polymers and copolymers used in paints, coatings, adhesives (pressure-sensitive), sealants, textiles, and elastomers.",
+          "Imparts softness, flexibility, and tack."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "u1p2q3r4-s5t6-789a-bcde-f0123456789a",
+    "name": "Acrylic Acid (AA)",
+    "other_names": [
+      "Essential acid"
+    ],
+    "cas_no": "79-10-7",
+    "ec_number": null,
+    "molecular_formula": "C3H4O2",
+    "description": "Acrylic Acid is an organic compound, the simplest unsaturated carboxylic acid. It is a colorless liquid with a characteristic acrid or tart smell. It is miscible with water, alcohols, ethers, and chloroform.",
+    "characteristics": [
+      "Colorless liquid."
+    ],
+    "typical_properties": [
+      { "name": "Formula Weight", "value": 72.063, "unit": null },
+      { "name": "Flash Point", "value": 54, "unit": "°C" },
+      { "name": "Boiling Point", "value": 141, "unit": "°C" },
+      { "name": "Density", "value": 1.1, "unit": "g/cm³", "temperature": 20, "data_notes": "Likely for glacial form; solution densities vary." },
+      { "name": "Vapour Pressure", "value": 3.4, "unit": "unit uncertain", "temperature": 25 },
+      { "name": "Surface Tension", "value": 32.8, "unit": "dynes/cm", "temperature": 25 }
+    ],
+    "packaging_options": [
+      "200 kg"
+    ],
+    "applications": [
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Monomer for poly(acrylic acid) (PAA) and copolymers (carbomers) which are widely used as thickening agents, suspending agents, emulsifiers, bioadhesives, and in controlled-release drug delivery systems (e.g., oral tablets, topical gels)."
+        ]
+      },
+      {
+        "industry": "Polymer Production",
+        "uses": [
+          "Key monomer for producing superabsorbent polymers (SAPs) for diapers and hygiene products."
+        ]
+      },
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Used in detergents",
+          "flocculants for water treatment",
+          "dispersants",
+          "coatings",
+          "adhesives",
+          "textiles."
+        ]
+      }
+    ]
+  }
+]

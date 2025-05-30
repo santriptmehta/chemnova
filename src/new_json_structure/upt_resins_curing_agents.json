@@ -1,0 +1,3501 @@
+[
+    {
+        "id": "c1d2e3f4-a5b6-7c8d-9e0f-1a2b3c4d5e6f",
+        "name": "Water-Based Acrylic Emulsion - 520",
+        "cas_no": null,
+        "ec_number": null,
+        "molecular_formula": null,
+        "description": "520 is an organosilicone-modified acrylic emulsion featuring high gloss film, excellent substrate adhesion, and good water resistance, anti-yellowing.",
+        "characteristics": [],
+        "typical_properties": [
+            {
+                "name": "Solid Content",
+                "min_value": 43,
+                "max_value": 45,
+                "unit": "%"
+            },
+            {
+                "name": "Viscosity",
+                "value": 4500,
+                "unit": "cps",
+                "qualifier": "<",
+                "temperature": 25
+            },
+            {
+                "name": "pH",
+                "min_value": 7.0,
+                "max_value": 9.0,
+                "unit": null
+            },
+            {
+                "name": "Glass Transition Temperature",
+                "value": 7,
+                "unit": "°C"
+            }
+        ],
+        "packaging_options": null,
+        "applications": [
+            {
+                "industry": "Coatings",
+                "uses": [
+                    "Coating for outdoor and semi-outdoor wood finishes."
+                ]
+            }
+        ]
+    },
+    {
+        "id": "d2e3f4a5-b6c7-8d9e-0f1a-2b3c4d5e6f7a",
+        "name": "Water-Based Acrylic Emulsion - 522",
+        "cas_no": null,
+        "ec_number": null,
+        "molecular_formula": null,
+        "description": "522 is a cationic acrylic emulsion offering excellent wood sealing performance. It effectively blocks tannic acid without the need for anti-tannin additives.",
+        "characteristics": [],
+        "typical_properties": [
+            {
+                "name": "Solid Content",
+                "min_value": 40,
+                "max_value": 42,
+                "unit": "%"
+            },
+            {
+                "name": "Viscosity",
+                "value": 5000,
+                "unit": "cps",
+                "qualifier": "<",
+                "temperature": 25
+            },
+            {
+                "name": "pH",
+                "min_value": 3.5,
+                "max_value": 7.0,
+                "unit": null
+            },
+            {
+                "name": "Glass Transition Temperature",
+                "value": 30,
+                "unit": "°C"
+            }
+        ],
+        "packaging_options": null,
+        "applications": [
+            {
+                "industry": "Coatings",
+                "uses": [
+                    "Sealer or complete coating system for water-based wood finishes."
+                ]
+            }
+        ]
+    },
+    {
+        "id": "e3f4a5b6-c7d8-9e0f-1a2b-3c4d5e6f7a8b",
+        "name": "Water-Based Acrylic Emulsion - 523",
+        "cas_no": null,
+        "ec_number": null,
+        "molecular_formula": null,
+        "description": "523 is a self-crosslinking acrylic dispersion with both good film formation and high hardness. It is a self-crosslinking pure acrylic emulsion suitable for matt finishes with excellent durability. Ideal for premium one-component systems.",
+        "characteristics": [],
+        "typical_properties": [
+            {
+                "name": "Solid Content",
+                "min_value": 41,
+                "max_value": 43,
+                "unit": "%"
+            },
+            {
+                "name": "Viscosity",
+                "value": 4500,
+                "unit": "cps",
+                "qualifier": "<",
+                "temperature": 25
+            },
+            {
+                "name": "pH",
+                "min_value": 7.0,
+                "max_value": 9.0,
+                "unit": null
+            },
+            {
+                "name": "Glass Transition Temperature",
+                "value": 27,
+                "unit": "°C"
+            }
+        ],
+        "packaging_options": null,
+        "applications": [
+            {
+                "industry": "Coatings",
+                "uses": [
+                    "Base and top coatings for water-based wood finishes (clear or pigmented)."
+                ]
+            }
+        ]
+    },
+    {
+        "id": "f4a5b6c7-d8e9-0f1a-2b3c-4d5e6f7a8b9c",
+        "name": "Water-Based Acrylic Emulsion - 535",
+        "cas_no": null,
+        "ec_number": null,
+        "molecular_formula": null,
+        "description": "535 is a cost-effective acrylic emulsion utilizing core-shell and multi-crosslinking technologies. It offers excellent film permeability (wet and dry), low coalescent demand, fast drying, easy sanding, and anti-blocking properties. At room temperature (25 °C), the film resists 1 kg weight without imprint after 12 hours.",
+        "characteristics": [],
+        "typical_properties": [
+            {
+                "name": "Solid Content",
+                "min_value": 39,
+                "max_value": 41,
+                "unit": "%"
+            },
+            {
+                "name": "Viscosity",
+                "value": 3000,
+                "unit": "cps",
+                "qualifier": "<",
+                "temperature": 25
+            },
+            {
+                "name": "pH",
+                "min_value": 7.0,
+                "max_value": 9.0,
+                "unit": null
+            },
+            {
+                "name": "Glass Transition Temperature",
+                "value": 28,
+                "unit": "°C"
+            }
+        ],
+        "packaging_options": null,
+        "applications": [
+            {
+                "industry": "Coatings",
+                "uses": [
+                    "Base and top coatings for stack-resistant water-based wood coatings."
+                ]
+            }
+        ]
+    },
+    {
+        "id": "g5a6b7c8-d9e0-f1a2-b3c4-d5e6f7a8b9c0",
+        "name": "Water-Based Acrylic Emulsion - 561",
+        "cas_no": null,
+        "ec_number": null,
+        "molecular_formula": null,
+        "description": "561 is a core-shell acrylic emulsion featuring excellent anti-blocking, water and dry-heat resistance, chemical resistance, and superior hardness. Recommended for mid-to-high-grade wood base and top coatings.",
+        "characteristics": [],
+        "typical_properties": [
+            {
+                "name": "Solid Content",
+                "min_value": 39,
+                "max_value": 41,
+                "unit": "%"
+            },
+            {
+                "name": "Viscosity",
+                "value": 3500,
+                "unit": "cps",
+                "qualifier": "<",
+                "temperature": 25
+            },
+            {
+                "name": "pH",
+                "min_value": 7.5,
+                "max_value": 8.5,
+                "unit": null
+            },
+            {
+                "name": "Glass Transition Temperature",
+                "value": 55,
+                "unit": "°C"
+            }
+        ],
+        "packaging_options": null,
+        "applications": [
+            {
+                "industry": "Coatings",
+                "uses": [
+                    "Wood coatings requiring good permeability."
+                ]
+            }
+        ]
+    },
+    {
+        "id": "h6a7b8c9-d0e1-f2a3-b4c5-d6e7f8a9b0c1",
+        "name": "Water-Based Acrylic Emulsion - 561D",
+        "cas_no": null,
+        "ec_number": null,
+        "molecular_formula": null,
+        "description": "561D is a core-shell acrylic emulsion with outstanding anti-blocking, water resistance, dry-heat resistance, and chemical resistance. It also provides excellent adhesion to substrates and coating surfaces, and high hardness. Recommended for mid-to-high-grade wood base and top coatings.",
+        "characteristics": [],
+        "typical_properties": [
+            {
+                "name": "Solid Content",
+                "min_value": 39,
+                "max_value": 41,
+                "unit": "%"
+            },
+            {
+                "name": "Viscosity",
+                "value": 3500,
+                "unit": "cps",
+                "qualifier": "<",
+                "temperature": 25
+            },
+            {
+                "name": "pH",
+                "min_value": 7.0,
+                "max_value": 9.0,
+                "unit": null
+            },
+            {
+                "name": "Glass Transition Temperature",
+                "value": 55,
+                "unit": "°C"
+            }
+        ],
+        "packaging_options": null,
+        "applications": [
+            {
+                "industry": "Coatings",
+                "uses": [
+                    "Wood coatings requiring both permeability and adhesion",
+                    "Suitable for \"oil-based primer, water-based topcoat\" systems."
+                ]
+            }
+        ]
+    },
+    {
+        "id": "i7a8b9c0-d1e2-f3a4-b5c6-d7e8f9a0b1c2",
+        "name": "Waterborne Acrylic Emulsion - 381",
+        "cas_no": null,
+        "ec_number": null,
+        "molecular_formula": null,
+        "description": "381 is an anionic hydroxyl-functional acrylic emulsion with a hydroxyl value of 1.1. When used with an isocyanate curing agent, it features fast drying and excellent film performance. Suitable for both primer and topcoat.",
+        "characteristics": [],
+        "typical_properties": [
+            {
+                "name": "Solid Content",
+                "min_value": 39,
+                "max_value": 41,
+                "unit": "%"
+            },
+            {
+                "name": "pH",
+                "min_value": 6.5,
+                "max_value": 7.5,
+                "unit": null
+            },
+            {
+                "name": "Viscosity",
+                "value": 3000,
+                "unit": "cps",
+                "qualifier": "<",
+                "temperature": 25
+            },
+            {
+                "name": "Glass Transition Temperature",
+                "value": 55,
+                "unit": "°C"
+            },
+            {
+                "name": "Hydroxyl Value",
+                "value": 1.1,
+                "unit": "%"
+            }
+        ],
+        "packaging_options": null,
+        "applications": [
+            {
+                "industry": "Coatings",
+                "uses": [
+                    "Waterborne wood coatings requiring durability and hardness."
+                ]
+            }
+        ]
+    },
+    {
+        "id": "j8a9b0c1-d2e3-f4a5-b6c7-d8e9f0a1b2c3",
+        "name": "Waterborne Acrylic Emulsion - 383",
+        "cas_no": null,
+        "ec_number": null,
+        "molecular_formula": null,
+        "description": "383 is an anionic hydroxyl-functional acrylic emulsion with a hydroxyl value of 1.1. It develops early hardness rapidly, offers excellent wet and dry film transparency, and balances hardness with water resistance. It provides a warm wood tone and outstanding adhesion between substrates and coating.",
+        "characteristics": [],
+        "typical_properties": [
+            {
+                "name": "Solid Content",
+                "min_value": 39,
+                "max_value": 41,
+                "unit": "%"
+            },
+            {
+                "name": "pH",
+                "min_value": 6.5,
+                "max_value": 7.5,
+                "unit": null
+            },
+            {
+                "name": "Viscosity",
+                "value": 3000,
+                "unit": "cps",
+                "qualifier": "<",
+                "temperature": 25
+            },
+            {
+                "name": "Glass Transition Temperature",
+                "value": 45,
+                "unit": "°C"
+            },
+            {
+                "name": "Hydroxyl Value",
+                "value": 1.1,
+                "unit": "%"
+            }
+        ],
+        "packaging_options": null,
+        "applications": [
+            {
+                "industry": "Coatings",
+                "uses": [
+                    "Recommended for waterborne wood coatings."
+                ]
+            }
+        ]
+    },
+    {
+        "id": "k9a0b1c2-d3e4-f5a6-b7c8-d9e0f1a2b3c4",
+        "name": "Waterborne Acrylic Emulsion - 333",
+        "cas_no": null,
+        "ec_number": null,
+        "molecular_formula": null,
+        "description": "333 is an anionic hydroxyl-functional acrylic emulsion with a hydroxyl value of 1.6. It offers moderate hardness, good transparency, fast surface drying, easy sanding, and excellent water resistance. It exhibits strong versatility and excellent intercoat adhesion to oil-based primer, water-based systems.",
+        "characteristics": [],
+        "typical_properties": [
+            {
+                "name": "Solid Content",
+                "min_value": 39,
+                "max_value": 41,
+                "unit": "%"
+            },
+            {
+                "name": "pH",
+                "min_value": 6.5,
+                "max_value": 7.5,
+                "unit": null
+            },
+            {
+                "name": "Viscosity",
+                "value": 4500,
+                "unit": "cps",
+                "qualifier": "<",
+                "temperature": 25
+            },
+            {
+                "name": "Glass Transition Temperature",
+                "value": 43,
+                "unit": "°C"
+            },
+            {
+                "name": "Hydroxyl Value",
+                "value": 1.6,
+                "unit": "%"
+            }
+        ],
+        "packaging_options": null,
+        "applications": [
+            {
+                "industry": "Coatings",
+                "uses": [
+                    "Waterborne wood coatings requiring good pot life and adhesion."
+                ]
+            }
+        ]
+    },
+    {
+        "id": "l0a1b2c3-d4e5-f6a7-b8c9-d0e1f2a3b4c5",
+        "name": "Waterborne Acrylic Emulsion - 382T",
+        "cas_no": null,
+        "ec_number": null,
+        "molecular_formula": null,
+        "description": "382T is an anionic hydroxyl-functional acrylic emulsion with a hydroxyl value of 3.2. It offers high hardness, excellent chemical resistance, and superior adhesion. It maintains excellent durability and surface appearance even with gloss levels below 5.",
+        "characteristics": [],
+        "typical_properties": [
+            {
+                "name": "Solid Content",
+                "min_value": 39,
+                "max_value": 41,
+                "unit": "%"
+            },
+            {
+                "name": "Viscosity",
+                "value": 4000,
+                "unit": "cps",
+                "qualifier": "<",
+                "temperature": 25
+            },
+            {
+                "name": "Glass Transition Temperature",
+                "value": 45,
+                "unit": "°C"
+            },
+            {
+                "name": "Hydroxyl Value",
+                "value": 3.2,
+                "unit": "%"
+            }
+        ],
+        "packaging_options": null,
+        "applications": [
+            {
+                "industry": "Coatings",
+                "uses": [
+                    "Waterborne wood coatings requiring low gloss, high transparency, and outstanding hardness and durability."
+                ]
+            }
+        ]
+    },
+    {
+        "id": "m1a2b3c4-d5e6-f7a8-b9c0-d1e2f3a4b5c6",
+        "name": "Waterborne Acrylic Emulsion - 345",
+        "cas_no": null,
+        "ec_number": null,
+        "molecular_formula": null,
+        "description": "345 is an anionic hydroxyl-functional acrylic emulsion with a hydroxyl value of 3.3. It is fast drying, high hardness, with excellent transparency, fast surface drying, and outstanding durability. Designed for use in two-component waterborne topcoats, it offers a significant hardness advantage over other commercial two-component emulsions, making it a highly versatile product.",
+        "characteristics": [],
+        "typical_properties": [
+            {
+                "name": "Solid Content",
+                "min_value": 39,
+                "max_value": 41,
+                "unit": "%"
+            },
+            {
+                "name": "pH",
+                "min_value": 7.5,
+                "max_value": 8.5,
+                "unit": null
+            },
+            {
+                "name": "Viscosity",
+                "value": 3000,
+                "unit": "cps",
+                "qualifier": "<",
+                "temperature": 25
+            },
+            {
+                "name": "Glass Transition Temperature",
+                "value": 40,
+                "unit": "°C"
+            },
+            {
+                "name": "Hydroxyl Value",
+                "value": 3.3,
+                "unit": "%"
+            }
+        ],
+        "packaging_options": null,
+        "applications": [
+            {
+                "industry": "Coatings",
+                "uses": [
+                    "Recommended for waterborne wood coatings requiring high durability and hardness."
+                ]
+            }
+        ]
+    },
+    {
+        "id": "n2a3b4c5-d6e7-f8a9-b0c1-d2e3f4a5b6c7",
+        "name": "Water-Based Hydroxy Acrylic Dispersion - 6183",
+        "cas_no": null,
+        "ec_number": null,
+        "molecular_formula": null,
+        "description": "1. For metal-plastic composites. Excellent adhesion to: Plastics (ABS, PC, Nylon, PPS) and Metals (Fe, Al, tinplate, stainless steel, Mg-Al alloys). 2. High hardness, water-resistance.",
+        "characteristics": [],
+        "typical_properties": [
+            {
+                "name": "Non-Volatile Content",
+                "min_value": 39,
+                "max_value": 41,
+                "unit": "%"
+            },
+            {
+                "name": "Viscosity",
+                "value": 500,
+                "unit": "cps",
+                "qualifier": "<",
+                "temperature": 25
+            },
+            {
+                "name": "Hydroxyl Value",
+                "min_value": 27,
+                "max_value": 37,
+                "unit": "%"
+            },
+            {
+                "name": "Solvent System",
+                "value": "DI water",
+                "unit": null
+            }
+        ],
+        "packaging_options": null,
+        "applications": [
+            {
+                "industry": "Coatings",
+                "uses": [
+                    "Metal/plastic composite coatings."
+                ]
+            }
+        ]
+    },
+    {
+        "id": "o3a4b5c6-d7e8-f9a0-b1c2-d3e4f5a6b7c8",
+        "name": "Waterborne Acrylic Emulsion - 520",
+        "cas_no": null,
+        "ec_number": null,
+        "molecular_formula": null,
+        "description": "520 is an organosilicone-modified acrylic emulsion featuring high gloss film, excellent substrate adhesion, and good water resistance, anti-yellowing.",
+        "characteristics": [],
+        "typical_properties": [
+            {
+                "name": "Solid Content",
+                "min_value": 43,
+                "max_value": 45,
+                "unit": "%"
+            },
+            {
+                "name": "Viscosity",
+                "value": 4500,
+                "unit": "cps",
+                "qualifier": "<",
+                "temperature": 25
+            },
+            {
+                "name": "pH",
+                "min_value": 7.0,
+                "max_value": 9.0,
+                "unit": null
+            },
+            {
+                "name": "Glass Transition Temperature",
+                "value": 7,
+                "unit": "°C"
+            }
+        ],
+        "packaging_options": null,
+        "applications": [
+            {
+                "industry": "Coatings",
+                "uses": [
+                    "Coating for outdoor and semi-outdoor wood finishes."
+                ]
+            }
+        ]
+    },
+    {
+        "id": "p4a5b6c7-d8e9-f0a1-b2c3-d4e5f6a7b8c9",
+        "name": "Waterborne Acrylic Emulsion - 522",
+        "cas_no": null,
+        "ec_number": null,
+        "molecular_formula": null,
+        "description": "522 is a cationic acrylic emulsion offering excellent wood sealing performance. It effectively blocks tannic acid without the need for anti-tannin additives, solving film yellowing issues.",
+        "characteristics": [],
+        "typical_properties": [
+            {
+                "name": "Solid Content",
+                "min_value": 40,
+                "max_value": 42,
+                "unit": "%"
+            },
+            {
+                "name": "Viscosity",
+                "value": 5000,
+                "unit": "cps",
+                "qualifier": "<",
+                "temperature": 25
+            },
+            {
+                "name": "pH",
+                "min_value": 3.5,
+                "max_value": 7.0,
+                "unit": null
+            },
+            {
+                "name": "Glass Transition Temperature",
+                "value": 30,
+                "unit": "°C"
+            }
+        ],
+        "packaging_options": null,
+        "applications": [
+            {
+                "industry": "Coatings",
+                "uses": [
+                    "Sealer or complete coating system for water-based wood finishes."
+                ]
+            }
+        ]
+    },
+    {
+        "id": "q5a6b7c8-d9e0-f1a2-b3c4-d5e6f7a8b9c0",
+        "name": "Water-Based Acrylic Emulsion - 523",
+        "cas_no": null,
+        "ec_number": null,
+        "molecular_formula": null,
+        "description": "523 is a self-crosslinking acrylic dispersion with both good film formation and high hardness. It is a self-crosslinking pure acrylic emulsion suitable for matt finishes with excellent durability. Ideal for premium one-component systems.",
+        "characteristics": [],
+        "typical_properties": [
+            {
+                "name": "Solid Content",
+                "min_value": 41,
+                "max_value": 43,
+                "unit": "%"
+            },
+            {
+                "name": "Viscosity",
+                "value": 4500,
+                "unit": "cps",
+                "qualifier": "<",
+                "temperature": 25
+            },
+            {
+                "name": "pH",
+                "min_value": 7.0,
+                "max_value": 9.0,
+                "unit": null
+            },
+            {
+                "name": "Glass Transition Temperature",
+                "value": 27,
+                "unit": "°C"
+            }
+        ],
+        "packaging_options": null,
+        "applications": [
+            {
+                "industry": "Coatings",
+                "uses": [
+                    "Base and top coatings for water-based wood finishes (clear or pigmented)."
+                ]
+            }
+        ]
+    },
+    {
+        "id": "r6a7b8c9-d0e1-f2a3-b4c5-d6e7f8a9b0c1",
+        "name": "Water-Based Acrylic Emulsion - 535",
+        "cas_no": null,
+        "ec_number": null,
+        "molecular_formula": null,
+        "description": "535 is a cost-effective acrylic emulsion utilizing core-shell and multi-crosslinking technologies. It offers excellent film permeability (wet and dry), low coalescent demand, fast drying, easy sanding, and anti-blocking properties. At room temperature (25 °C), the film resists 1 kg weight without imprint after 12 hours.",
+        "characteristics": [],
+        "typical_properties": [
+            {
+                "name": "Solid Content",
+                "min_value": 39,
+                "max_value": 41,
+                "unit": "%"
+            },
+            {
+                "name": "Viscosity",
+                "value": 3000,
+                "unit": "cps",
+                "qualifier": "<",
+                "temperature": 25
+            },
+            {
+                "name": "pH",
+                "min_value": 7.0,
+                "max_value": 9.0,
+                "unit": null
+            },
+            {
+                "name": "Glass Transition Temperature",
+                "value": 28,
+                "unit": "°C"
+            }
+        ],
+        "packaging_options": null,
+        "applications": [
+            {
+                "industry": "Coatings",
+                "uses": [
+                    "Base and top coatings for stack-resistant water-based wood coatings."
+                ]
+            }
+        ]
+    },
+    {
+        "id": "s7a8b9c0-d1e2-f3a4-b5c6-d7e8f9a0b1c2",
+        "name": "Water-Based Acrylic Emulsion - 561",
+        "cas_no": null,
+        "ec_number": null,
+        "molecular_formula": null,
+        "description": "561 is a core-shell acrylic emulsion featuring excellent anti-blocking, water and dry-heat resistance, chemical resistance, and superior hardness. Recommended for mid-to-high-grade wood base and top coatings.",
+        "characteristics": [],
+        "typical_properties": [
+            {
+                "name": "Solid Content",
+                "min_value": 39,
+                "max_value": 41,
+                "unit": "%"
+            },
+            {
+                "name": "Viscosity",
+                "value": 3500,
+                "unit": "cps",
+                "qualifier": "<",
+                "temperature": 25
+            },
+            {
+                "name": "pH",
+                "min_value": 7.5,
+                "max_value": 8.5,
+                "unit": null
+            },
+            {
+                "name": "Glass Transition Temperature",
+                "value": 55,
+                "unit": "°C"
+            }
+        ],
+        "packaging_options": null,
+        "applications": [
+            {
+                "industry": "Coatings",
+                "uses": [
+                    "Wood coatings requiring good permeability."
+                ]
+            }
+        ]
+    },
+    {
+        "id": "t8a9b0c1-d2e3-f4a5-b6c7-d8e9f0a1b2c3",
+        "name": "Water-Based Acrylic Emulsion - 561D",
+        "cas_no": null,
+        "ec_number": null,
+        "molecular_formula": null,
+        "description": "561D is a core-shell acrylic emulsion with outstanding anti-blocking, water resistance, dry-heat resistance, and chemical resistance. It also provides excellent adhesion to substrates and coating surfaces, and high hardness. Recommended for mid-to-high-grade wood base and top coatings.",
+        "characteristics": [],
+        "typical_properties": [
+            {
+                "name": "Solid Content",
+                "min_value": 39,
+                "max_value": 41,
+                "unit": "%"
+            },
+            {
+                "name": "Viscosity",
+                "value": 3500,
+                "unit": "cps",
+                "qualifier": "<",
+                "temperature": 25
+            },
+            {
+                "name": "pH",
+                "min_value": 7.0,
+                "max_value": 9.0,
+                "unit": null
+            },
+            {
+                "name": "Glass Transition Temperature",
+                "value": 55,
+                "unit": "°C"
+            }
+        ],
+        "packaging_options": null,
+        "applications": [
+            {
+                "industry": "Coatings",
+                "uses": [
+                    "Wood coatings requiring both permeability and adhesion",
+                    "Suitable for \"oil-based primer, water-based topcoat\" systems."
+                ]
+            }
+        ]
+    },
+    {
+        "id": "u9a0b1c2-d3e4-f5a6-b7c8-d9e0f1a2b3c4",
+        "name": "Waterborne Acrylic Emulsion - 5860",
+        "cas_no": null,
+        "ec_number": null,
+        "molecular_formula": null,
+        "description": "5860 is a modified acrylic emulsion prepared via a special process. It exhibits excellent adhesion to plastic substrates and superior pigment encapsulation. It is highly cost-effective and provides good initial boiling water resistance. Additionally, it supports subsequent waterborne UV topcoats, showing no abnormalities in multi-layer boiling water resistance.",
+        "characteristics": [],
+        "typical_properties": [
+            {
+                "name": "Solid Content",
+                "min_value": 39,
+                "max_value": 41,
+                "unit": "%"
+            },
+            {
+                "name": "Viscosity",
+                "value": 5000,
+                "unit": "cps",
+                "qualifier": "<",
+                "temperature": 25
+            },
+            {
+                "name": "pH",
+                "min_value": 7.5,
+                "max_value": 8.5,
+                "unit": null
+            },
+            {
+                "name": "Glass Transition Temperature",
+                "value": 50,
+                "unit": "°C"
+            }
+        ],
+        "packaging_options": null,
+        "applications": [
+            {
+                "industry": "Coatings",
+                "uses": [
+                    "Recommended for: Silver or solid color primer coatings on plastic substrates."
+                ]
+            }
+        ]
+    },
+    {
+        "id": "v0a1b2c3-d4e5-f6a7-b8c9-d0e1f2a3b4c5",
+        "name": "Waterborne Acrylic Emulsion - 5880",
+        "cas_no": null,
+        "ec_number": null,
+        "molecular_formula": null,
+        "description": "5880 is an organosilicon-modified acrylic emulsion synthesized by incorporating an organosilicon monomer into a core-shell structure. It is solvent-free and demonstrates excellent adhesion to plastic substrates, with outstanding metallic pigment orientation.",
+        "characteristics": [],
+        "typical_properties": [
+            {
+                "name": "Solid Content",
+                "min_value": 44,
+                "max_value": 46,
+                "unit": "%"
+            },
+            {
+                "name": "Viscosity",
+                "value": 3500,
+                "unit": "cps",
+                "qualifier": "<",
+                "temperature": 25
+            },
+            {
+                "name": "pH",
+                "min_value": 8.0,
+                "max_value": 9.0,
+                "unit": null
+            },
+            {
+                "name": "Glass Transition Temperature",
+                "value": 80,
+                "unit": "°C"
+            }
+        ],
+        "packaging_options": null,
+        "applications": [
+            {
+                "industry": "Coatings",
+                "uses": [
+                    "Recommended for: Waterborne silver or solid color plastic coatings on plastic substrates."
+                ]
+            }
+        ]
+    },
+    {
+        "id": "w1a2b3c4-d5e6-f7a8-b9c0-d1e2f3a4b5c6",
+        "name": "Waterborne Acrylic Emulsion - 1852",
+        "cas_no": null,
+        "ec_number": null,
+        "molecular_formula": null,
+        "description": "1852 is an aliphatic waterborne polyurethane dispersion that provides excellent adhesion to plastic substrates. It delivers a soft and elastic touch to the coating film, has good yellowing resistance, and offers strong pigment encapsulation.",
+        "characteristics": [],
+        "typical_properties": [
+            {
+                "name": "Solid Content",
+                "min_value": 38,
+                "max_value": 42,
+                "unit": "%"
+            },
+            {
+                "name": "Viscosity",
+                "value": 1500,
+                "unit": "cps",
+                "qualifier": "<",
+                "temperature": 25
+            },
+            {
+                "name": "pH",
+                "min_value": 6.5,
+                "max_value": 8.5,
+                "unit": null
+            },
+            {
+                "name": "Elongation at Break",
+                "value": 550,
+                "unit": "%"
+            }
+        ],
+        "packaging_options": null,
+        "applications": [
+            {
+                "industry": "Coatings",
+                "uses": [
+                    "Recommended for: Coatings on plastic substrates requiring a soft-touch finish."
+                ]
+            }
+        ]
+    },
+    {
+        "id": "x2a3b4c5-d6e7-f8a9-b0c1-d2e3f4a5b6c7",
+        "name": "Water-Based Acrylic Emulsion - 511",
+        "cas_no": null,
+        "ec_number": null,
+        "molecular_formula": null,
+        "description": "511 is a specially modified acrylic emulsion with excellent adhesion to PET/OPP/BOPP films. High solid content, suitable for fast drying.",
+        "characteristics": [],
+        "typical_properties": [
+            {
+                "name": "Non-Volatile Content",
+                "min_value": 42,
+                "max_value": 44,
+                "unit": "%"
+            },
+            {
+                "name": "Viscosity",
+                "value": 5000,
+                "unit": "cps",
+                "qualifier": "<",
+                "temperature": 25
+            },
+            {
+                "name": "Film Formation Temperature",
+                "value": 7,
+                "unit": "°C"
+            },
+            {
+                "name": "pH",
+                "min_value": 7.0,
+                "max_value": 9.0,
+                "unit": null
+            }
+        ],
+        "packaging_options": null,
+        "applications": [
+            {
+                "industry": "Ink Applications",
+                "uses": [
+                    "Can be used alone or with 514."
+                ]
+            }
+        ]
+    },
+    {
+        "id": "y3a4b5c6-d7e8-f9a0-b1c2-d3e4f5a6b7c8",
+        "name": "Water-Based Acrylic Emulsion - 512",
+        "cas_no": null,
+        "ec_number": null,
+        "molecular_formula": null,
+        "description": "512 is a pure acrylic emulsion with excellent adhesion to PET/OPP/BOPP. Moderate gloss, good heat resistance, pigment absorption and broad ink formulation suitability.",
+        "characteristics": [],
+        "typical_properties": [
+            {
+                "name": "Non-Volatile Content",
+                "min_value": 42,
+                "max_value": 44,
+                "unit": "%"
+            },
+            {
+                "name": "Viscosity",
+                "value": 5000,
+                "unit": "cps",
+                "qualifier": "<",
+                "temperature": 25
+            },
+            {
+                "name": "Film Formation Temperature",
+                "value": 7,
+                "unit": "°C"
+            },
+            {
+                "name": "pH",
+                "min_value": 7.0,
+                "max_value": 9.0,
+                "unit": null
+            }
+        ],
+        "packaging_options": null,
+        "applications": [
+            {
+                "industry": "Ink Applications",
+                "uses": [
+                    "Can be used alone or with 514."
+                ]
+            }
+        ]
+    },
+    {
+        "id": "z4a5b6c7-d8e9-f0a1-b2c3-d4e5f6a7b8c9",
+        "name": "Water-Based Acrylic Emulsion - 514",
+        "cas_no": null,
+        "ec_number": null,
+        "molecular_formula": null,
+        "description": "514 is a high-Tg styrene-acrylic emulsion with high hardness, gloss, transparency, printability, and anti-blocking. Suitable for plastics and wood coating.",
+        "characteristics": [],
+        "typical_properties": [
+            {
+                "name": "Non-Volatile Content",
+                "min_value": 39,
+                "max_value": 41,
+                "unit": "%"
+            },
+            {
+                "name": "Viscosity",
+                "value": 5000,
+                "unit": "cps",
+                "qualifier": "<",
+                "temperature": 25
+            },
+            {
+                "name": "Film Formation Temperature",
+                "value": 105,
+                "unit": "°C"
+            },
+            {
+                "name": "pH",
+                "min_value": 7.0,
+                "max_value": 9.0,
+                "unit": null
+            }
+        ],
+        "packaging_options": null,
+        "applications": [
+            {
+                "industry": "Coatings",
+                "uses": [
+                    "Plastics, wood, metal, and ink coating applications."
+                ]
+            }
+        ]
+    },
+    {
+        "id": "a5b6c7d8-e9f0-1a2b-3c4d-5e6f7a8b9c0d",
+        "name": "Water-Based Acrylic Dispersion - 6718",
+        "cas_no": null,
+        "ec_number": null,
+        "molecular_formula": null,
+        "description": "1. Compatible with most water-based acrylics/PUDs. 2. Fast drying, overprintability. 3. Good pigment dispersion, water resistance. 4. Eco-friendly (no tin/solvents). Mixable with water.",
+        "characteristics": [],
+        "typical_properties": [
+            {
+                "name": "Non-Volatile Content",
+                "min_value": 35,
+                "max_value": 39,
+                "unit": "%"
+            },
+            {
+                "name": "Viscosity",
+                "value": 300,
+                "unit": "cps",
+                "qualifier": "<",
+                "temperature": 25
+            },
+            {
+                "name": "Film Formation Temperature",
+                "value": 30,
+                "unit": "°C"
+            },
+            {
+                "name": "pH",
+                "min_value": 8.0,
+                "max_value": 10.0,
+                "unit": null
+            }
+        ],
+        "packaging_options": null,
+        "applications": [
+            {
+                "industry": "Inks",
+                "uses": [
+                    "Tobacco/ decorative paper inks."
+                ]
+            }
+        ]
+    },
+    {
+        "id": "b6c7d8e9-f0a1-2b3c-4d5e-6f7a8b9c0d1e",
+        "name": "Water-Based Acrylic Dispersion - 6079",
+        "cas_no": null,
+        "ec_number": null,
+        "molecular_formula": null,
+        "description": "High solid content. Pigment dispersion, color development. Drying properties, water resistance, transparency. Film-forming ability. This product is a water-based dispersion that does not contain organic tin or organic solvents and meets environmental protection standards. It can be mixed with water-based anionic or non-ionic water-based resins in any proportion and is suitable for decorative paper, printing inks, printing, packaging, and other industries.",
+        "characteristics": [],
+        "typical_properties": [
+            {
+                "name": "Non-Volatile Content",
+                "min_value": 39.5,
+                "max_value": 43.5,
+                "unit": "%"
+            },
+            {
+                "name": "Viscosity",
+                "value": 300,
+                "unit": "cps",
+                "qualifier": "<",
+                "temperature": 25
+            },
+            {
+                "name": "Film Formation Temperature",
+                "value": 30,
+                "unit": "°C"
+            },
+            {
+                "name": "pH",
+                "min_value": 8.0,
+                "max_value": 9.0,
+                "unit": null
+            }
+        ],
+        "packaging_options": null,
+        "applications": [
+            {
+                "industry": "Inks",
+                "uses": [
+                    "Cigarette packaging inks",
+                    "Decorative paper inks",
+                    "Inks for other industries."
+                ]
+            },
+            {
+                "industry": "Paper",
+                "uses": [
+                    "Decorative paper."
+                ]
+            },
+            {
+                "industry": "Printing & Packaging",
+                "uses": []
+            }
+        ]
+    },
+    {
+        "id": "c7d8e9f0-a1b2-3c4d-5e6f-7a8b9c0d1e2f",
+        "name": "Water-Based PUD (Polyurethane Dispersion) - 5118",
+        "cas_no": null,
+        "ec_number": null,
+        "molecular_formula": null,
+        "description": "Ultra-fast drying speed, line speed > 300 meters/min. Pigment dispersion, alcohol tolerance. Good adhesion to most substrates e.g. OPP, PET, PVC. PVC shrink film: good water soak. Film appearance clear. Suitable for white ink, with strong bonding strength.",
+        "characteristics": [],
+        "typical_properties": [
+            {
+                "name": "Non-Volatile Content",
+                "min_value": 39,
+                "max_value": 41,
+                "unit": "%"
+            },
+            {
+                "name": "Viscosity",
+                "value": 500,
+                "unit": "cps",
+                "qualifier": "<",
+                "temperature": 25
+            },
+            {
+                "name": "Film Formation Temperature",
+                "value": 45,
+                "unit": "°C"
+            },
+            {
+                "name": "pH",
+                "min_value": 7.5,
+                "max_value": 8.5,
+                "unit": null
+            }
+        ],
+        "packaging_options": null,
+        "applications": [
+            {
+                "industry": "Inks",
+                "uses": [
+                    "Food packaging inks."
+                ]
+            }
+        ]
+    },
+    {
+        "id": "d8e9f0a1-b2c3-4d5e-6f7a-8b9c0d1e2f3a",
+        "name": "Water-Based Polycarbonate PUD - 5833",
+        "cas_no": null,
+        "ec_number": null,
+        "molecular_formula": null,
+        "description": "This is an environmentally friendly material made from polycarbonate diol (PCDL) as the primary raw material through a special process. It has a high solid content system and a pure polycarbonate structure.",
+        "characteristics": [],
+        "typical_properties": [
+            {
+                "name": "Non-Volatile Content",
+                "min_value": 34.0,
+                "max_value": 38.0,
+                "unit": "%"
+            },
+            {
+                "name": "Viscosity",
+                "value": 500,
+                "unit": "cps",
+                "qualifier": "<",
+                "temperature": 25
+            },
+            {
+                "name": "pH",
+                "min_value": 7.5,
+                "max_value": 9.5,
+                "unit": null
+            }
+        ],
+        "packaging_options": null,
+        "applications": [
+            {
+                "industry": "Inks & Additives",
+                "uses": [
+                    "Water-based inks",
+                    "Functional additives."
+                ]
+            }
+        ]
+    },
+    {
+        "id": "e9f0a1b2-c3d4-5e6f-7a8b-9c0d1e2f3a4b",
+        "name": "Water-Based Polycarbonate PUD - 5983",
+        "cas_no": null,
+        "ec_number": null,
+        "molecular_formula": null,
+        "description": "Made from polycarbonate diol (PCDL) as the primary raw material, through specific processes. The final material has a polycarbonate structure combined with a patented polymer to achieve pigment dispersion and hardness.",
+        "characteristics": [],
+        "typical_properties": [
+            {
+                "name": "Non-Volatile Content",
+                "min_value": 30.0,
+                "max_value": 34.0,
+                "unit": "%"
+            },
+            {
+                "name": "Viscosity",
+                "value": 500,
+                "unit": "cps",
+                "qualifier": "<",
+                "temperature": 25
+            },
+            {
+                "name": "pH",
+                "min_value": 7.0,
+                "max_value": 9.0,
+                "unit": null
+            }
+        ],
+        "packaging_options": null,
+        "applications": [
+            {
+                "industry": "Inks & Additives",
+                "uses": [
+                    "Water-based inks",
+                    "Functional additives."
+                ]
+            }
+        ]
+    },
+    {
+        "id": "f0a1b2c3-d4e5-6f7a-8b9c-0d1e2f3a4b5c",
+        "name": "Water-Based Polycarbonate PUD - 5203",
+        "cas_no": null,
+        "ec_number": null,
+        "molecular_formula": null,
+        "description": "This environmentally friendly material is made from high-end polycarbonate diol (PCDL) as the main raw material, with a special process. It has hydroxyl value (OHV) and can be crosslinked with isocyanate (NCO)-based hardeners and amino resins to achieve enhanced physical properties of the film.",
+        "characteristics": [],
+        "typical_properties": [
+            {
+                "name": "Non-Volatile Content",
+                "min_value": 30.0,
+                "max_value": 34.0,
+                "unit": "%"
+            },
+            {
+                "name": "Viscosity",
+                "value": 500,
+                "unit": "cps",
+                "qualifier": "<",
+                "temperature": 25
+            },
+            {
+                "name": "Hydroxyl Value (OHV, Solid Basis)",
+                "min_value": 10.0,
+                "max_value": 15.0,
+                "unit": null
+            },
+            {
+                "name": "pH",
+                "min_value": 7.0,
+                "max_value": 9.0,
+                "unit": null
+            }
+        ],
+        "packaging_options": null,
+        "applications": [
+            {
+                "industry": "Inks & Additives",
+                "uses": [
+                    "Water-based inks",
+                    "Functional additives."
+                ]
+            }
+        ]
+    },
+    {
+        "id": "g1a2b3c4-d5e6-f7a8-b9c0-d1e2f3a4b5c6",
+        "name": "Waterborne Acrylic Emulsion - 381",
+        "cas_no": null,
+        "ec_number": null,
+        "molecular_formula": null,
+        "description": "381 is an anionic hydroxyl-functional acrylic emulsion with a hydroxyl value of 1.1. When used with an isocyanate curing agent, it features fast drying and excellent film performance. Suitable for both primer and topcoat.",
+        "characteristics": [],
+        "typical_properties": [
+            {
+                "name": "Solid Content",
+                "min_value": 39,
+                "max_value": 41,
+                "unit": "%"
+            },
+            {
+                "name": "pH",
+                "min_value": 6.5,
+                "max_value": 7.5,
+                "unit": null
+            },
+            {
+                "name": "Viscosity",
+                "value": 3000,
+                "unit": "cps",
+                "qualifier": "<",
+                "temperature": 25
+            },
+            {
+                "name": "Glass Transition Temperature",
+                "value": 55,
+                "unit": "°C"
+            },
+            {
+                "name": "Hydroxyl Value",
+                "value": 1.1,
+                "unit": "%"
+            }
+        ],
+        "packaging_options": null,
+        "applications": [
+            {
+                "industry": "Coatings",
+                "uses": [
+                    "Waterborne wood coatings requiring durability and hardness."
+                ]
+            }
+        ]
+    },
+    {
+        "id": "h2a3b4c5-d6e7-f8a9-b0c1-d2e3f4a5b6c7",
+        "name": "Waterborne Acrylic Emulsion - 383",
+        "cas_no": null,
+        "ec_number": null,
+        "molecular_formula": null,
+        "description": "383 is an anionic hydroxyl-functional acrylic emulsion with a hydroxyl value of 1.1. It develops early hardness rapidly, offers excellent wet and dry film transparency, and balances hardness with water resistance. It provides a warm wood tone and outstanding adhesion between substrates and coating.",
+        "characteristics": [],
+        "typical_properties": [
+            {
+                "name": "Solid Content",
+                "min_value": 39,
+                "max_value": 41,
+                "unit": "%"
+            },
+            {
+                "name": "pH",
+                "min_value": 6.5,
+                "max_value": 7.5,
+                "unit": null
+            },
+            {
+                "name": "Viscosity",
+                "value": 3000,
+                "unit": "cps",
+                "qualifier": "<",
+                "temperature": 25
+            },
+            {
+                "name": "Glass Transition Temperature",
+                "value": 45,
+                "unit": "°C"
+            },
+            {
+                "name": "Hydroxyl Value",
+                "value": 1.1,
+                "unit": "%"
+            }
+        ],
+        "packaging_options": null,
+        "applications": [
+            {
+                "industry": "Coatings",
+                "uses": [
+                    "Recommended for waterborne wood coatings."
+                ]
+            }
+        ]
+    },
+    {
+        "id": "i3a4b5c6-d7e8-f9a0-b1c2-d3e4f5a6b7c8",
+        "name": "Waterborne Acrylic Emulsion - 333",
+        "cas_no": null,
+        "ec_number": null,
+        "molecular_formula": null,
+        "description": "333 is an anionic hydroxyl-functional acrylic emulsion with a hydroxyl value of 1.6. It offers moderate hardness, good transparency, fast surface drying, easy sanding, and excellent water resistance. It exhibits strong versatility and excellent intercoat adhesion to oil-based primer, water-based systems.",
+        "characteristics": [],
+        "typical_properties": [
+            {
+                "name": "Solid Content",
+                "min_value": 39,
+                "max_value": 41,
+                "unit": "%"
+            },
+            {
+                "name": "pH",
+                "min_value": 6.5,
+                "max_value": 7.5,
+                "unit": null
+            },
+            {
+                "name": "Viscosity",
+                "value": 4500,
+                "unit": "cps",
+                "qualifier": "<",
+                "temperature": 25
+            },
+            {
+                "name": "Glass Transition Temperature",
+                "value": 43,
+                "unit": "°C"
+            },
+            {
+                "name": "Hydroxyl Value",
+                "value": 1.6,
+                "unit": "%"
+            }
+        ],
+        "packaging_options": null,
+        "applications": [
+            {
+                "industry": "Coatings",
+                "uses": [
+                    "Waterborne wood coatings requiring good pot life and adhesion."
+                ]
+            }
+        ]
+    },
+    {
+        "id": "j4a5b6c7-d8e9-f0a1-b2c3-d4e5f6a7b8c9",
+        "name": "Waterborne Acrylic Emulsion - 382T",
+        "cas_no": null,
+        "ec_number": null,
+        "molecular_formula": null,
+        "description": "382T is an anionic hydroxyl-functional acrylic emulsion with a hydroxyl value of 3.2. It offers high hardness, excellent chemical resistance, and superior adhesion. It maintains excellent durability and surface appearance even with gloss levels below 5.",
+        "characteristics": [],
+        "typical_properties": [
+            {
+                "name": "Solid Content",
+                "min_value": 39,
+                "max_value": 41,
+                "unit": "%"
+            },
+            {
+                "name": "Viscosity",
+                "value": 4000,
+                "unit": "cps",
+                "qualifier": "<",
+                "temperature": 25
+            },
+            {
+                "name": "Glass Transition Temperature",
+                "value": 45,
+                "unit": "°C"
+            },
+            {
+                "name": "Hydroxyl Value",
+                "value": 3.2,
+                "unit": "%"
+            }
+        ],
+        "packaging_options": null,
+        "applications": [
+            {
+                "industry": "Coatings",
+                "uses": [
+                    "Waterborne wood coatings requiring low gloss, high transparency, and outstanding hardness and durability."
+                ]
+            }
+        ]
+    },
+    {
+        "id": "k5a6b7c8-d9e0-f1a2-b3c4-d5e6f7a8b9c0",
+        "name": "Waterborne Acrylic Emulsion - 345",
+        "cas_no": null,
+        "ec_number": null,
+        "molecular_formula": null,
+        "description": "345 is an anionic hydroxyl-functional acrylic emulsion with a hydroxyl value of 3.3. It is fast drying, high hardness, with excellent transparency, fast surface drying, and outstanding durability. Designed for use in two-component waterborne topcoats, it offers a significant hardness advantage over other commercial two-component emulsions, making it a highly versatile product.",
+        "characteristics": [],
+        "typical_properties": [
+            {
+                "name": "Solid Content",
+                "min_value": 39,
+                "max_value": 41,
+                "unit": "%"
+            },
+            {
+                "name": "pH",
+                "min_value": 7.5,
+                "max_value": 8.5,
+                "unit": null
+            },
+            {
+                "name": "Viscosity",
+                "value": 3000,
+                "unit": "cps",
+                "qualifier": "<",
+                "temperature": 25
+            },
+            {
+                "name": "Glass Transition Temperature",
+                "value": 40,
+                "unit": "°C"
+            },
+            {
+                "name": "Hydroxyl Value",
+                "value": 3.3,
+                "unit": "%"
+            }
+        ],
+        "packaging_options": null,
+        "applications": [
+            {
+                "industry": "Coatings",
+                "uses": [
+                    "Recommended for waterborne wood coatings requiring high durability and hardness."
+                ]
+            }
+        ]
+    },
+    {
+        "id": "l6a7b8c9-d0e1-f2a3-b4c5-d6e7f8a9b0c1",
+        "name": "Water-Based Hydroxy Acrylic Dispersion - 6183",
+        "cas_no": null,
+        "ec_number": null,
+        "molecular_formula": null,
+        "description": "1. For metal-plastic composites. Excellent adhesion to: Plastics (ABS, PC, Nylon, PPS) and Metals (Fe, Al, tinplate, stainless steel, Mg-Al alloys). 2. High hardness, water-resistance.",
+        "characteristics": [],
+        "typical_properties": [
+            {
+                "name": "Non-Volatile Content",
+                "min_value": 39,
+                "max_value": 41,
+                "unit": "%"
+            },
+            {
+                "name": "Viscosity",
+                "value": 500,
+                "unit": "cps",
+                "qualifier": "<",
+                "temperature": 25
+            },
+            {
+                "name": "Hydroxyl Value",
+                "min_value": 27,
+                "max_value": 37,
+                "unit": "%"
+            },
+            {
+                "name": "Solvent System",
+                "value": "DI water",
+                "unit": null
+            }
+        ],
+        "packaging_options": null,
+        "applications": [
+            {
+                "industry": "Coatings",
+                "uses": [
+                    "Metal/plastic composite coatings."
+                ]
+            }
+        ]
+    },
+    {
+        "id": "m7a8b9c0-d1e2-f3a4-b5c6-d7e8f9a0b1c2",
+        "name": "Water-based (Modified) Polyester Resin - 8326",
+        "cas_no": null,
+        "ec_number": null,
+        "molecular_formula": null,
+        "description": "Environmentally friendly solvent system, free from benzene and ketones. Hydrolysis resistance, storage stability. Pigment dispersion, gloss, hardness.",
+        "characteristics": [],
+        "typical_properties": [
+            {
+                "name": "Non-Volatile Content",
+                "min_value": 69,
+                "max_value": 71,
+                "unit": "%"
+            },
+            {
+                "name": "Viscosity (Gardner)",
+                "min_value": "Z3",
+                "max_value": "Z5",
+                "unit": null
+            },
+            {
+                "name": "Acid Value",
+                "min_value": 18.0,
+                "max_value": 23.0,
+                "unit": "mg KOH/g"
+            },
+            {
+                "name": "Solvent System",
+                "value": "BCS",
+                "unit": null
+            }
+        ],
+        "packaging_options": null,
+        "applications": [
+            {
+                "industry": "Coatings",
+                "uses": [
+                    "Industrial baking paints",
+                    "Packaging barrels",
+                    "Cans."
+                ]
+            }
+        ]
+    },
+    {
+        "id": "n8a9b0c1-d2e3-f4a5-b6c7-d8e9f0a1b2c3",
+        "name": "Water-based (Modified) Polyester Resin - 8159",
+        "cas_no": null,
+        "ec_number": null,
+        "molecular_formula": null,
+        "description": "High solid content, low VOC content. Rich feel, excellent flexibility. Pigment dispersion, hydrolysis resistance. Can be sprayed and baked multiple times (SGSB). Pigment dispersion, color development, hydrolysis resistance.",
+        "characteristics": [],
+        "typical_properties": [
+            {
+                "name": "Non-Volatile Content",
+                "min_value": 78,
+                "max_value": 82,
+                "unit": "%"
+            },
+            {
+                "name": "Viscosity (Gardner)",
+                "min_value": "Z6",
+                "max_value": "Z7",
+                "unit": null
+            },
+            {
+                "name": "Acid Value",
+                "min_value": 25.0,
+                "max_value": 35.0,
+                "unit": "mg KOH/g"
+            },
+            {
+                "name": "Solvent System",
+                "value": "PGM",
+                "unit": null
+            }
+        ],
+        "packaging_options": null,
+        "applications": [
+            {
+                "industry": "Coatings",
+                "uses": [
+                    "Bicycle coatings",
+                    "Industrial baking paints."
+                ]
+            }
+        ]
+    },
+    {
+        "id": "o9a0b1c2-d3e4-f5a6-b7c8-d9e0f1a2b3c4",
+        "name": "Water-based (Modified) Polyester Resin - 6942",
+        "cas_no": null,
+        "ec_number": null,
+        "molecular_formula": null,
+        "description": "Suitable for both base and topcoats, excellent amino crosslinking properties. Aluminum powder alignment.",
+        "characteristics": [],
+        "typical_properties": [
+            {
+                "name": "Non-Volatile Content",
+                "min_value": 69,
+                "max_value": 71,
+                "unit": "%"
+            },
+            {
+                "name": "Viscosity (Gardner)",
+                "min_value": "Z4",
+                "max_value": "Z7",
+                "unit": null
+            },
+            {
+                "name": "Acid Value",
+                "min_value": 28.0,
+                "max_value": 38.0,
+                "unit": "mg KOH/g"
+            },
+            {
+                "name": "Solvent System",
+                "value": "BCS, PGM",
+                "unit": null
+            }
+        ],
+        "packaging_options": null,
+        "applications": [
+            {
+                "industry": "Coatings",
+                "uses": [
+                    "Industrial baking paints",
+                    "Packaging barrels and cans",
+                    "Bicycle coatings."
+                ]
+            }
+        ]
+    },
+    {
+        "id": "p0a1b2c3-d4e5-f6a7-b8c9-d0e1f2a3b4c5",
+        "name": "Water-based Epoxy Phosphate Ester - 9114",
+        "cas_no": null,
+        "ec_number": null,
+        "molecular_formula": null,
+        "description": "Suitable baking temperature: ≥130°C.",
+        "characteristics": [],
+        "typical_properties": [
+            {
+                "name": "Non-Volatile Content",
+                "min_value": 53,
+                "max_value": 57,
+                "unit": "%"
+            },
+            {
+                "name": "Viscosity",
+                "min_value": 100,
+                "max_value": 500,
+                "unit": "cps"
+            },
+            {
+                "name": "OHV, AN",
+                "min_value": 45,
+                "max_value": 55,
+                "unit": "mg KOH/g"
+            },
+            {
+                "name": "Solvent System & Other Components",
+                "value": "BCS, MBK MEK",
+                "unit": null
+            }
+        ],
+        "packaging_options": null,
+        "applications": [
+            {
+                "industry": "Coatings",
+                "uses": [
+                    "Industrial baking paints",
+                    "Electroplating gloss coatings."
+                ]
+            }
+        ]
+    },
+    {
+        "id": "q1a2b3c4-d5e6-f7a8-b9c0-d1e2f3a4b5c6",
+        "name": "Water-based Epoxy Phosphate Ester - 9114 T",
+        "cas_no": null,
+        "ec_number": null,
+        "molecular_formula": null,
+        "description": "Suitable baking temperature: ≥130°C.",
+        "characteristics": [],
+        "typical_properties": [
+            {
+                "name": "Non-Volatile Content",
+                "min_value": 53,
+                "max_value": 57,
+                "unit": "%"
+            },
+            {
+                "name": "Viscosity",
+                "min_value": 100,
+                "max_value": 500,
+                "unit": "cps"
+            },
+            {
+                "name": "OHV, AN",
+                "min_value": 45,
+                "max_value": 55,
+                "unit": "mg KOH/g"
+            },
+            {
+                "name": "Solvent System & Other Components",
+                "value": "BCS, MBK MEK",
+                "unit": null
+            }
+        ],
+        "packaging_options": null,
+        "applications": [
+            {
+                "industry": "Coatings",
+                "uses": [
+                    "Industrial baking paints",
+                    "Electroplating gloss coatings."
+                ]
+            }
+        ]
+    },
+    {
+        "id": "r2a3b4c5-d6e7-f8a9-b0c1-d2e3f4a5b6c7",
+        "name": "Water-based Epoxy Phosphate Ester - 442",
+        "cas_no": null,
+        "ec_number": null,
+        "molecular_formula": null,
+        "description": "Can be infinitely water-soluble (neutralizing amines such as DMAE or TEA can be added based on customer requirements). Salt spray resistance, toughness, adhesion, paint compatibility.",
+        "characteristics": [],
+        "typical_properties": [
+            {
+                "name": "Non-Volatile Content",
+                "min_value": 53,
+                "max_value": 57,
+                "unit": "%"
+            },
+            {
+                "name": "Viscosity (Gardner)",
+                "min_value": "V",
+                "max_value": "Z",
+                "unit": null
+            },
+            {
+                "name": "OHV, AN",
+                "min_value": 65.0,
+                "max_value": 70.0,
+                "unit": "mg KOH/g"
+            },
+            {
+                "name": "Solvent System & Other Components",
+                "value": "BCS, PMA",
+                "unit": null
+            }
+        ],
+        "packaging_options": null,
+        "applications": [
+            {
+                "industry": "Coatings",
+                "uses": [
+                    "Industrial baking paints",
+                    "Electroplating gloss coatings."
+                ]
+            }
+        ]
+    },
+    {
+        "id": "s3a4b5c6-d7e8-f9a0-b1c2-d3e4f5a6b7c8",
+        "name": "Epoxy Modified Waterborne Polyurethane Resin - 1666",
+        "cas_no": null,
+        "ec_number": null,
+        "molecular_formula": null,
+        "description": "1. For both water-based and solvent-based systems; 2. Excellent flexibility and mechanical properties; 3. Outstanding chemical resistance and corrosion protection; 4. High hardness and good gloss.",
+        "characteristics": [],
+        "typical_properties": [
+            {
+                "name": "Non-Volatile Content",
+                "min_value": 59,
+                "max_value": 61,
+                "unit": "%"
+            },
+            {
+                "name": "Viscosity (Gardner-Holdt Method)",
+                "min_value": "Z",
+                "max_value": "Z3",
+                "unit": null
+            },
+            {
+                "name": "Hydroxyl Value",
+                "min_value": 55.0,
+                "max_value": 65.0,
+                "unit": null
+            },
+            {
+                "name": "Solvent System & Other Components",
+                "value": null,
+                "unit": null
+            }
+        ],
+        "packaging_options": null,
+        "applications": [
+            {
+                "industry": "Coatings",
+                "uses": [
+                    "Hardware electroplating paint",
+                    "Metallic baking paint."
+                ]
+            }
+        ]
+    },
+    {
+        "id": "t4a5b6c7-d8e9-f0a1-b2c3-d4e5f6a7b8c9",
+        "name": "Waterborne Epoxy Resin - 6828",
+        "cas_no": null,
+        "ec_number": null,
+        "molecular_formula": null,
+        "description": "High solid content, high hardness, general purpose.",
+        "characteristics": [],
+        "typical_properties": [
+            {
+                "name": "Non-Volatile Content",
+                "min_value": 79,
+                "max_value": 81,
+                "unit": "%"
+            },
+            {
+                "name": "Viscosity",
+                "min_value": 4000,
+                "max_value": 6600,
+                "unit": "cps"
+            },
+            {
+                "name": "Solvent System & Other Components",
+                "value": "Butyl glycol",
+                "unit": null
+            }
+        ],
+        "packaging_options": null,
+        "applications": [
+            {
+                "industry": "Coatings",
+                "uses": [
+                    "Industrial coatings",
+                    "Coil coating",
+                    "Water-based baking paint."
+                ]
+            }
+        ]
+    },
+    {
+        "id": "u5a6b7c8-d9e0-f1a2-b3c4-d5e6f7a8b9c0",
+        "name": "Waterborne Epoxy Resin - 6828 A",
+        "cas_no": null,
+        "ec_number": null,
+        "molecular_formula": null,
+        "description": "High solid content, high reactivity, water-based baking paint.",
+        "characteristics": [],
+        "typical_properties": [
+            {
+                "name": "Non-Volatile Content",
+                "min_value": 79,
+                "max_value": 81,
+                "unit": "%"
+            },
+            {
+                "name": "Viscosity",
+                "min_value": 4000,
+                "max_value": 6600,
+                "unit": "cps"
+            }
+        ],
+        "packaging_options": null,
+        "applications": [
+            {
+                "industry": "Coatings",
+                "uses": [
+                    "Industrial coatings",
+                    "Coil coating",
+                    "Water-based baking paint."
+                ]
+            }
+        ]
+    },
+    {
+        "id": "v6a7b8c9-d0e1-f2a3-b4c5-d6e7f8a9b0c1",
+        "name": "Waterborne Epoxy Resin - 6928",
+        "cas_no": null,
+        "ec_number": null,
+        "molecular_formula": null,
+        "description": "High solid content, good compatibility, excellent film hardness.",
+        "characteristics": [],
+        "typical_properties": [
+            {
+                "name": "Non-Volatile Content",
+                "min_value": 78,
+                "max_value": 82,
+                "unit": "%"
+            },
+            {
+                "name": "Viscosity",
+                "min_value": 5500,
+                "max_value": 8000,
+                "unit": "cps"
+            }
+        ],
+        "packaging_options": null,
+        "applications": [
+            {
+                "industry": "Coatings",
+                "uses": [
+                    "Industrial coatings",
+                    "Coil coating",
+                    "Water-based baking paint."
+                ]
+            }
+        ]
+    },
+    {
+        "id": "w7a8b9c0-d1e2-f3a4-b5c6-d7e8f9a0b1c2",
+        "name": "Waterborne Epoxy Resin - 6858",
+        "cas_no": null,
+        "ec_number": null,
+        "molecular_formula": null,
+        "description": "High gloss, high density, high gloss, soft touch, water-based.",
+        "characteristics": [],
+        "typical_properties": [
+            {
+                "name": "Non-Volatile Content",
+                "value": 97,
+                "unit": "%",
+                "qualifier": "≥"
+            },
+            {
+                "name": "Viscosity",
+                "min_value": 3000,
+                "max_value": 6000,
+                "unit": "cps"
+            },
+            {
+                "name": "Solvent System & Other Components",
+                "value": null,
+                "unit": null
+            }
+        ],
+        "packaging_options": null,
+        "applications": [
+            {
+                "industry": "Coatings",
+                "uses": [
+                    "Industrial coatings",
+                    "Water-based baking paint."
+                ]
+            }
+        ]
+    },
+    {
+        "id": "x8a9b0c1-d2e3-f4a5-b6c7-d8e9f0a1b2c3",
+        "name": "Waterborne Epoxy Resin - 6958",
+        "cas_no": null,
+        "ec_number": null,
+        "molecular_formula": null,
+        "description": "High crosslink density, high gloss, soft touch, water-based baking paint.",
+        "characteristics": [],
+        "typical_properties": [
+            {
+                "name": "Non-Volatile Content",
+                "value": 98,
+                "unit": "%",
+                "qualifier": "≥"
+            },
+            {
+                "name": "Viscosity",
+                "min_value": 3000,
+                "max_value": 6000,
+                "unit": "cps"
+            },
+            {
+                "name": "Solvent System & Other Components",
+                "value": null,
+                "unit": null
+            }
+        ],
+        "packaging_options": null,
+        "applications": [
+            {
+                "industry": "Coatings",
+                "uses": [
+                    "Industrial coatings",
+                    "Water-based baking paint."
+                ]
+            }
+        ]
+    },
+    {
+        "id": "y9a0b1c2-d3e4-f5a6-b7c8-d9e0f1a2b3c4",
+        "name": "Waterborne Polyurethane Resin - 1474",
+        "cas_no": null,
+        "ec_number": null,
+        "molecular_formula": null,
+        "description": "Reactive, glossy, good adhesion.",
+        "characteristics": [],
+        "typical_properties": [
+            {
+                "name": "Non-Volatile Content",
+                "min_value": 76,
+                "max_value": 78,
+                "unit": "%"
+            },
+            {
+                "name": "Viscosity (Gardner-Holdt, 25°C)",
+                "min_value": "70s",
+                "max_value": "110s",
+                "unit": null
+            },
+            {
+                "name": "Solvent System & Other Components",
+                "value": "2-Butoxyethanol",
+                "unit": null
+            }
+        ],
+        "packaging_options": null,
+        "applications": [
+            {
+                "industry": "Coatings",
+                "uses": [
+                    "Water-based industrial baking paint."
+                ]
+            }
+        ]
+    },
+    {
+        "id": "z0a1b2c3-d4e5-f6a7-b8c9-d0e1f2a3b4c5",
+        "name": "Waterborne Polyurethane Resin - 1473",
+        "cas_no": null,
+        "ec_number": null,
+        "molecular_formula": null,
+        "description": "High hardness, good flexibility, excellent chemical resistance.",
+        "characteristics": [],
+        "typical_properties": [
+            {
+                "name": "Non-Volatile Content",
+                "min_value": 69,
+                "max_value": 71,
+                "unit": "%"
+            },
+            {
+                "name": "Viscosity (Gardner-Holdt, 25°C)",
+                "min_value": "30s",
+                "max_value": "50s",
+                "unit": null
+            },
+            {
+                "name": "Acid Value",
+                "min_value": 45,
+                "max_value": 55,
+                "unit": "mg KOH/g"
+            },
+            {
+                "name": "Solvent System & Other Components",
+                "value": "1-Methoxy-2-propyl acetate",
+                "unit": null
+            }
+        ],
+        "packaging_options": null,
+        "applications": [
+            {
+                "industry": "Coatings",
+                "uses": [
+                    "Water-based industrial baking paint."
+                ]
+            }
+        ]
+    },
+    {
+        "id": "a1b2c3d4-d5e6-f7a8-b9c0-d1e2f3a4b5c6",
+        "name": "Waterborne Polyurethane Resin - 1479 B",
+        "cas_no": null,
+        "ec_number": null,
+        "molecular_formula": null,
+        "description": "High hardness, good gloss, good leveling.",
+        "characteristics": [],
+        "typical_properties": [
+            {
+                "name": "Non-Volatile Content",
+                "min_value": 69,
+                "max_value": 71,
+                "unit": "%"
+            },
+            {
+                "name": "Viscosity (Gardner-Holdt, 25°C)",
+                "min_value": "30s",
+                "max_value": "40s",
+                "unit": null
+            },
+            {
+                "name": "Acid Value",
+                "min_value": 35,
+                "max_value": 45,
+                "unit": "mg KOH/g"
+            },
+            {
+                "name": "Solvent System & Other Components",
+                "value": "1-Methoxy-2-propanol, 1-Butanol",
+                "unit": null
+            }
+        ],
+        "packaging_options": null,
+        "applications": [
+            {
+                "industry": "Coatings",
+                "uses": [
+                    "Water-based industrial baking paint."
+                ]
+            }
+        ]
+    },
+    {
+        "id": "b2c3d4e5-e6f7-g8h9-i0j1-k2l3m4n5o6p7",
+        "name": "Waterborne Polyurethane Resin - 1479 A",
+        "cas_no": null,
+        "ec_number": null,
+        "molecular_formula": null,
+        "description": "High hardness, good gloss, full fullness.",
+        "characteristics": [],
+        "typical_properties": [
+            {
+                "name": "Non-Volatile Content",
+                "min_value": 69,
+                "max_value": 71,
+                "unit": "%"
+            },
+            {
+                "name": "Viscosity (Gardner-Holdt, 25°C)",
+                "min_value": "40s",
+                "max_value": "60s",
+                "unit": null
+            },
+            {
+                "name": "Acid Value",
+                "min_value": 40,
+                "max_value": 45,
+                "unit": "mg KOH/g"
+            },
+            {
+                "name": "Solvent System & Other Components",
+                "value": "2-Butoxyethanol",
+                "unit": null
+            }
+        ],
+        "packaging_options": null,
+        "applications": [
+            {
+                "industry": "Coatings",
+                "uses": [
+                    "Water-based industrial baking paint."
+                ]
+            }
+        ]
+    },
+    {
+        "id": "c3d4e5f6-f7g8-h9i0-j1k2-l3m4n5o6p7q8",
+        "name": "Epoxy Emulsion - 7291",
+        "cas_no": null,
+        "ec_number": null,
+        "molecular_formula": null,
+        "description": "Epoxy emulsion designed for flooring and glass flake anti-corrosion applications.",
+        "characteristics": [],
+        "typical_properties": [
+            {
+                "name": "Appearance",
+                "value": "Milky white liquid",
+                "unit": null
+            },
+            {
+                "name": "Viscosity",
+                "min_value": 400,
+                "max_value": 800,
+                "unit": "mPa·s",
+                "temperature": 25
+            },
+            {
+                "name": "Solid Content",
+                "min_value": 48,
+                "max_value": 52,
+                "unit": "%"
+            },
+            {
+                "name": "Epoxy Equivalent Weight",
+                "min_value": 420,
+                "max_value": 450,
+                "unit": null
+            },
+            {
+                "name": "Epoxy Value",
+                "min_value": 0.22,
+                "max_value": 0.24,
+                "unit": null
+            }
+        ],
+        "packaging_options": null,
+        "applications": [
+            {
+                "industry": "Coatings",
+                "uses": [
+                    "Used for flooring",
+                    "Glass flake anti-corrosion coatings."
+                ]
+            }
+        ]
+    },
+    {
+        "id": "d4e5f6g7-g8h9-i0j1-k2l3-m4n5o6p7q8r9",
+        "name": "Epoxy Emulsion - 1711",
+        "cas_no": null,
+        "ec_number": null,
+        "molecular_formula": null,
+        "description": "Epoxy emulsion suitable for making two-component waterborne epoxy zinc-rich primers.",
+        "characteristics": [],
+        "typical_properties": [
+            {
+                "name": "Appearance",
+                "value": "Milky white liquid",
+                "unit": null
+            },
+            {
+                "name": "Viscosity",
+                "min_value": 7000,
+                "max_value": 12000,
+                "unit": "mPa·s",
+                "temperature": 25
+            },
+            {
+                "name": "Solid Content",
+                "min_value": 73,
+                "max_value": 77,
+                "unit": "%"
+            },
+            {
+                "name": "Epoxy Equivalent Weight",
+                "min_value": 600,
+                "max_value": 730,
+                "unit": null
+            },
+            {
+                "name": "Epoxy Value",
+                "min_value": 0.14,
+                "max_value": 0.17,
+                "unit": null
+            }
+        ],
+        "packaging_options": null,
+        "applications": [
+            {
+                "industry": "Coatings",
+                "uses": [
+                    "For making two-component waterborne epoxy zinc-rich primers."
+                ]
+            }
+        ]
+    },
+    {
+        "id": "e5f6g7h8-h9i0-j1k2-l3m4-n5o6p7q8r9s0",
+        "name": "Epoxy Emulsion - 1713",
+        "cas_no": null,
+        "ec_number": null,
+        "molecular_formula": null,
+        "description": "Epoxy emulsion used with waterborne curing agents for corrosion-resistant metal coatings.",
+        "characteristics": [],
+        "typical_properties": [
+            {
+                "name": "Appearance",
+                "value": "Milky white liquid",
+                "unit": null
+            },
+            {
+                "name": "Viscosity",
+                "min_value": 500,
+                "max_value": 2000,
+                "unit": "mPa·s",
+                "temperature": 25
+            },
+            {
+                "name": "Solid Content",
+                "min_value": 50,
+                "max_value": 54,
+                "unit": "%"
+            },
+            {
+                "name": "Epoxy Equivalent Weight",
+                "min_value": 860,
+                "max_value": 1050,
+                "unit": null
+            },
+            {
+                "name": "Epoxy Value",
+                "min_value": 0.10,
+                "max_value": 0.12,
+                "unit": null
+            }
+        ],
+        "packaging_options": null,
+        "applications": [
+            {
+                "industry": "Coatings",
+                "uses": [
+                    "Used with waterborne curing agents for corrosion-resistant metal coatings."
+                ]
+            }
+        ]
+    },
+    {
+        "id": "f6g7h8i9-i0j1-k2l3-m4n5-o6p7q8r9s0t1",
+        "name": "Epoxy Emulsion - 1717",
+        "cas_no": null,
+        "ec_number": null,
+        "molecular_formula": null,
+        "description": "Epoxy emulsion used with curing agents for corrosion-resistant coatings on metal.",
+        "characteristics": [],
+        "typical_properties": [
+            {
+                "name": "Appearance",
+                "value": "Milky white liquid",
+                "unit": null
+            },
+            {
+                "name": "Viscosity",
+                "min_value": 3000,
+                "max_value": 9000,
+                "unit": "mPa·s",
+                "temperature": 25
+            },
+            {
+                "name": "Solid Content",
+                "min_value": 55,
+                "max_value": 59,
+                "unit": "%"
+            },
+            {
+                "name": "Epoxy Equivalent Weight",
+                "min_value": 790,
+                "max_value": 960,
+                "unit": null
+            },
+            {
+                "name": "Epoxy Value",
+                "min_value": 0.10,
+                "max_value": 0.13,
+                "unit": null
+            }
+        ],
+        "packaging_options": null,
+        "applications": [
+            {
+                "industry": "Coatings",
+                "uses": [
+                    "Used with curing agents for corrosion-resistant coatings on metal."
+                ]
+            }
+        ]
+    },
+    {
+        "id": "g7h8i9j0-j1k2-l3m4-n5o6-p7q8r9s0t1u2",
+        "name": "Waterborne Epoxy Curing Agent - 7191",
+        "cas_no": null,
+        "ec_number": null,
+        "molecular_formula": null,
+        "description": "Waterborne epoxy curing agent featuring low odor during application, good film toughness and water resistance, and strong adherence.",
+        "characteristics": [],
+        "typical_properties": [
+            {
+                "name": "Appearance",
+                "value": "Yellow transparent liquid",
+                "unit": null
+            },
+            {
+                "name": "Non-Volatile Content",
+                "min_value": 24,
+                "max_value": 26,
+                "unit": "%"
+            },
+            {
+                "name": "Viscosity",
+                "min_value": 100,
+                "max_value": 300,
+                "unit": "cps",
+                "temperature": 25
+            },
+            {
+                "name": "Amine Value",
+                "min_value": 50,
+                "max_value": 80,
+                "unit": "mgKOH/g"
+            },
+            {
+                "name": "Color",
+                "value": 5,
+                "unit": "Fe-Co",
+                "qualifier": "≤"
+            }
+        ],
+        "packaging_options": null,
+        "applications": [
+            {
+                "industry": "Coatings",
+                "uses": [
+                    "Used with epoxy emulsions for flooring, glass flake coatings, and steel structure primers."
+                ]
+            }
+        ]
+    },
+    {
+        "id": "h8i9j0k1-k2l3-m4n5-o6p7-q8r9s0t1u2v3",
+        "name": "Waterborne Epoxy Curing Agent - 7191 A",
+        "cas_no": null,
+        "ec_number": null,
+        "molecular_formula": null,
+        "description": "Waterborne epoxy curing agent characterized by low odor during application, good film toughness and water resistance, and strong adherence.",
+        "characteristics": [],
+        "typical_properties": [
+            {
+                "name": "Appearance",
+                "value": "Yellow transparent liquid",
+                "unit": null
+            },
+            {
+                "name": "Non-Volatile Content",
+                "min_value": 48,
+                "max_value": 52,
+                "unit": "%"
+            },
+            {
+                "name": "Viscosity",
+                "min_value": 3000,
+                "max_value": 6000,
+                "unit": "cps",
+                "temperature": 25
+            },
+            {
+                "name": "Amine Value",
+                "min_value": 90,
+                "max_value": 130,
+                "unit": "mgKOH/g"
+            },
+            {
+                "name": "Color",
+                "value": 7,
+                "unit": "Fe-Co",
+                "qualifier": "≤"
+            }
+        ],
+        "packaging_options": null,
+        "applications": [
+            {
+                "industry": "Coatings",
+                "uses": [
+                    "Used with epoxy emulsions for flooring, glass flake coatings, and steel structure primers."
+                ]
+            }
+        ]
+    },
+    {
+        "id": "i9j0k1l2-l3m4-n5o6-p7q8-r9s0t1u2v3w4",
+        "name": "Waterborne Epoxy Curing Agent - 1814",
+        "cas_no": null,
+        "ec_number": null,
+        "molecular_formula": null,
+        "description": "Waterborne epoxy curing agent featuring fast drying at room temperature, and excellent water and salt spray resistance.",
+        "characteristics": [],
+        "typical_properties": [
+            {
+                "name": "Appearance",
+                "value": "Yellow transparent liquid",
+                "unit": null
+            },
+            {
+                "name": "Non-Volatile Content",
+                "min_value": 78,
+                "max_value": 82,
+                "unit": "%"
+            },
+            {
+                "name": "Viscosity",
+                "min_value": 20000,
+                "max_value": 35000,
+                "unit": "cps",
+                "temperature": 25
+            },
+            {
+                "name": "Amine Value",
+                "min_value": 220,
+                "max_value": 220,
+                "unit": "mgKOH/g"
+            },
+            {
+                "name": "Color",
+                "value": 8,
+                "unit": "Fe-Co",
+                "qualifier": "≤"
+            }
+        ],
+        "packaging_options": null,
+        "applications": [
+            {
+                "industry": "Coatings",
+                "uses": [
+                    "Used with epoxy emulsions in various metal substrate corrosion protection."
+                ]
+            }
+        ]
+    },
+    {
+        "id": "j0k1l2m3-m4n5-o6p7-q8r9-s0t1u2v3w4x5",
+        "name": "Waterborne Blocked Isocyanate - 5133-80",
+        "cas_no": null,
+        "ec_number": null,
+        "molecular_formula": null,
+        "description": "Waterborne blocked isocyanate that is easy to use; can be directly dispersed in deionized water and added to waterborne coatings. Significantly improves adhesion, gloss retention, and high-temperature boiling resistance of acrylic, polyester, and alkyd resins.",
+        "characteristics": [],
+        "typical_properties": [
+            {
+                "name": "Non-Volatile Content",
+                "min_value": 78,
+                "max_value": 82,
+                "unit": "%"
+            },
+            {
+                "name": "Viscosity",
+                "min_value": 15000,
+                "max_value": 35000,
+                "unit": "cps",
+                "temperature": 25,
+                "data_notes": "Range includes '0', assuming 15000-35000."
+            },
+            {
+                "name": "NCO Content",
+                "value": 10,
+                "unit": "%"
+            },
+            {
+                "name": "Solvent System and Other Content",
+                "value": "1-Methoxy-2-propyl acetate",
+                "unit": null
+            }
+        ],
+        "packaging_options": null,
+        "applications": [
+            {
+                "industry": "Coatings",
+                "uses": [
+                    "Used in waterborne industrial coatings and wood coatings."
+                ]
+            }
+        ]
+    },
+    {
+        "id": "k1l2m3n4-n5o6-p7q8-r9s0-t1u2v3w4x5y6",
+        "name": "Waterborne CPP-Modified Acrylic Dispersion - 6847",
+        "cas_no": null,
+        "ec_number": null,
+        "molecular_formula": null,
+        "description": "Waterborne CPP-Modified Acrylic Dispersion featuring excellent adhesion to PP and CPP-modified plastic substrates (e.g., PP+TD with talc or calcium carbonate). High solid content, allowing flexible formulation adjustments. Compatible with both 1K and 2K systems. Good pigment dispersibility and water resistance. Suitable for applications in automotive interior and exterior components, consumer electronics, toys, and packaging industries.",
+        "characteristics": [],
+        "typical_properties": [
+            {
+                "name": "Non-Volatile Content",
+                "min_value": 34,
+                "max_value": 36,
+                "unit": "%"
+            },
+            {
+                "name": "Viscosity",
+                "value": 1000,
+                "unit": "cps",
+                "qualifier": "<",
+                "temperature": 25
+            },
+            {
+                "name": "Hydroxyl Value",
+                "min_value": 12,
+                "max_value": 20,
+                "unit": "%"
+            },
+            {
+                "name": "pH",
+                "min_value": 7.0,
+                "max_value": 9.0,
+                "unit": null
+            },
+            {
+                "name": "Film Formation Temperature",
+                "value": 35,
+                "unit": "°C"
+            },
+            {
+                "name": "Solvent System & Other Components",
+                "value": "DI water: 51-55, Eco-solvent: <12",
+                "unit": "%"
+            }
+        ],
+        "packaging_options": null,
+        "applications": [
+            {
+                "industry": "Coatings",
+                "uses": [
+                    "Used in automotive PP bumpers, PP interior components, and various PP substrate industry applications."
+                ]
+            }
+        ]
+    },
+    {
+        "id": "e4f8d2c0-a7b1-4c3d-8e9f-0a1b2c3d4e5f",
+        "name": "Waterborne Epoxy Resin - 6828 A",
+        "cas_no": null,
+        "ec_number": null,
+        "molecular_formula": null,
+        "description": "High solid content, high reactivity, water-based baking paint.",
+        "characteristics": [],
+        "typical_properties": [
+            {
+                "name": "Non-Volatile Content",
+                "min_value": 79,
+                "max_value": 81,
+                "unit": "%"
+            },
+            {
+                "name": "Viscosity",
+                "min_value": 4000,
+                "max_value": 6600,
+                "unit": "cps"
+            }
+        ],
+        "packaging_options": null,
+        "applications": [
+            {
+                "industry": "Coatings",
+                "uses": [
+                    "Industrial coatings",
+                    "Coil coating",
+                    "Water-based baking paint."
+                ]
+            }
+        ]
+    },
+    {
+        "id": "f8d2c0e4-a7b1-4c3d-8e9f-0a1b2c3d4e5f",
+        "name": "Waterborne Epoxy Resin - 6928",
+        "cas_no": null,
+        "ec_number": null,
+        "molecular_formula": null,
+        "description": "High solid content, good compatibility, excellent film hardness.",
+        "characteristics": [],
+        "typical_properties": [
+            {
+                "name": "Non-Volatile Content",
+                "min_value": 78,
+                "max_value": 82,
+                "unit": "%"
+            },
+            {
+                "name": "Viscosity",
+                "min_value": 5500,
+                "max_value": 8000,
+                "unit": "cps"
+            }
+        ],
+        "packaging_options": null,
+        "applications": [
+            {
+                "industry": "Coatings",
+                "uses": [
+                    "Industrial coatings",
+                    "Coil coating",
+                    "Water-based baking paint."
+                ]
+            }
+        ]
+    },
+    {
+        "id": "a7b1c3d4-e5f6-7890-1234-567890abcdef",
+        "name": "Waterborne Epoxy Resin - 6858",
+        "cas_no": null,
+        "ec_number": null,
+        "molecular_formula": null,
+        "description": "High gloss, high density, high gloss, soft touch, water-based.",
+        "characteristics": [],
+        "typical_properties": [
+            {
+                "name": "Non-Volatile Content",
+                "value": 97,
+                "unit": "%",
+                "qualifier": "≥"
+            },
+            {
+                "name": "Viscosity",
+                "min_value": 3000,
+                "max_value": 6000,
+                "unit": "cps"
+            },
+            {
+                "name": "Solvent System & Other Components",
+                "value": null,
+                "unit": null
+            }
+        ],
+        "packaging_options": null,
+        "applications": [
+            {
+                "industry": "Coatings",
+                "uses": [
+                    "Industrial coatings",
+                    "Water-based baking paint."
+                ]
+            }
+        ]
+    },
+    {
+        "id": "e5f6g7h8-i9j0-1234-5678-90abcdef1234",
+        "name": "Waterborne Epoxy Resin - 6958",
+        "cas_no": null,
+        "ec_number": null,
+        "molecular_formula": null,
+        "description": "High crosslink density, high gloss, soft touch, water-based baking paint.",
+        "characteristics": [],
+        "typical_properties": [
+            {
+                "name": "Non-Volatile Content",
+                "value": 98,
+                "unit": "%",
+                "qualifier": "≥"
+            },
+            {
+                "name": "Viscosity",
+                "min_value": 3000,
+                "max_value": 6000,
+                "unit": "cps"
+            },
+            {
+                "name": "Solvent System & Other Components",
+                "value": null,
+                "unit": null
+            }
+        ],
+        "packaging_options": null,
+        "applications": [
+            {
+                "industry": "Coatings",
+                "uses": [
+                    "Industrial coatings",
+                    "Water-based baking paint."
+                ]
+            }
+        ]
+    },
+    {
+        "id": "g7h8i9j0-k1l2-3456-7890-abcdef123456",
+        "name": "Waterborne Polyurethane Resin - 1474",
+        "cas_no": null,
+        "ec_number": null,
+        "molecular_formula": null,
+        "description": "Reactive, glossy, good adhesion.",
+        "characteristics": [],
+        "typical_properties": [
+            {
+                "name": "Non-Volatile Content",
+                "min_value": 76,
+                "max_value": 78,
+                "unit": "%"
+            },
+            {
+                "name": "Viscosity (Gardner-Holdt, 25°C)",
+                "min_value": "70s",
+                "max_value": "110s",
+                "unit": null
+            },
+            {
+                "name": "Solvent System & Other Components",
+                "value": "2-Butoxyethanol",
+                "unit": null
+            }
+        ],
+        "packaging_options": null,
+        "applications": [
+            {
+                "industry": "Coatings",
+                "uses": [
+                    "Water-based industrial baking paint."
+                ]
+            }
+        ]
+    },
+    {
+        "id": "h8i9j0k1-l2m3-4567-890a-bcdef1234567",
+        "name": "Waterborne Polyurethane Resin - 1473",
+        "cas_no": null,
+        "ec_number": null,
+        "molecular_formula": null,
+        "description": "High hardness, good flexibility, excellent chemical resistance.",
+        "characteristics": [],
+        "typical_properties": [
+            {
+                "name": "Non-Volatile Content",
+                "min_value": 69,
+                "max_value": 71,
+                "unit": "%"
+            },
+            {
+                "name": "Viscosity (Gardner-Holdt, 25°C)",
+                "min_value": "30s",
+                "max_value": "50s",
+                "unit": null
+            },
+            {
+                "name": "Acid Value",
+                "min_value": 45,
+                "max_value": 55,
+                "unit": "mg KOH/g"
+            },
+            {
+                "name": "Solvent System & Other Components",
+                "value": "1-Methoxy-2-propyl acetate",
+                "unit": null
+            }
+        ],
+        "packaging_options": null,
+        "applications": [
+            {
+                "industry": "Coatings",
+                "uses": [
+                    "Water-based industrial baking paint."
+                ]
+            }
+        ]
+    },
+    {
+        "id": "i9j0k1l2-m3n4-5678-90ab-cdef12345678",
+        "name": "Waterborne Polyurethane Resin - 1479 B",
+        "cas_no": null,
+        "ec_number": null,
+        "molecular_formula": null,
+        "description": "High hardness, good gloss, good leveling.",
+        "characteristics": [],
+        "typical_properties": [
+            {
+                "name": "Non-Volatile Content",
+                "min_value": 69,
+                "max_value": 71,
+                "unit": "%"
+            },
+            {
+                "name": "Viscosity (Gardner-Holdt, 25°C)",
+                "min_value": "30s",
+                "max_value": "40s",
+                "unit": null
+            },
+            {
+                "name": "Acid Value",
+                "min_value": 35,
+                "max_value": 45,
+                "unit": "mg KOH/g"
+            },
+            {
+                "name": "Solvent System & Other Components",
+                "value": "1-Methoxy-2-propanol, 1-Butanol",
+                "unit": null
+            }
+        ],
+        "packaging_options": null,
+        "applications": [
+            {
+                "industry": "Coatings",
+                "uses": [
+                    "Water-based industrial baking paint."
+                ]
+            }
+        ]
+    },
+    {
+        "id": "j0k1l2m3-n4o5-6789-0abc-def123456789",
+        "name": "Waterborne Polyurethane Resin - 1479 A",
+        "cas_no": null,
+        "ec_number": null,
+        "molecular_formula": null,
+        "description": "High hardness, good gloss, full fullness.",
+        "characteristics": [],
+        "typical_properties": [
+            {
+                "name": "Non-Volatile Content",
+                "min_value": 69,
+                "max_value": 71,
+                "unit": "%"
+            },
+            {
+                "name": "Viscosity (Gardner-Holdt, 25°C)",
+                "min_value": "40s",
+                "max_value": "60s",
+                "unit": null
+            },
+            {
+                "name": "Acid Value",
+                "min_value": 40,
+                "max_value": 45,
+                "unit": "mg KOH/g"
+            },
+            {
+                "name": "Solvent System & Other Components",
+                "value": "2-Butoxyethanol",
+                "unit": null
+            }
+        ],
+        "packaging_options": null,
+        "applications": [
+            {
+                "industry": "Coatings",
+                "uses": [
+                    "Water-based industrial baking paint."
+                ]
+            }
+        ]
+    },
+    {
+        "id": "k1l2m3n4-o5p6-7890-abcd-ef1234567890",
+        "name": "Epoxy Emulsion - 7291",
+        "cas_no": null,
+        "ec_number": null,
+        "molecular_formula": null,
+        "description": "Epoxy emulsion designed for flooring and glass flake anti-corrosion applications.",
+        "characteristics": [],
+        "typical_properties": [
+            {
+                "name": "Appearance",
+                "value": "Milky white liquid",
+                "unit": null
+            },
+            {
+                "name": "Viscosity",
+                "min_value": 400,
+                "max_value": 800,
+                "unit": "mPa·s",
+                "temperature": 25
+            },
+            {
+                "name": "Solid Content",
+                "min_value": 48,
+                "max_value": 52,
+                "unit": "%"
+            },
+            {
+                "name": "Epoxy Equivalent Weight",
+                "min_value": 420,
+                "max_value": 450,
+                "unit": null
+            },
+            {
+                "name": "Epoxy Value",
+                "min_value": 0.22,
+                "max_value": 0.24,
+                "unit": null
+            }
+        ],
+        "packaging_options": null,
+        "applications": [
+            {
+                "industry": "Coatings",
+                "uses": [
+                    "Used for flooring",
+                    "Glass flake anti-corrosion coatings."
+                ]
+            }
+        ]
+    },
+    {
+        "id": "l2m3n4o5-p6q7-890a-bcde-f12345678901",
+        "name": "Epoxy Emulsion - 1711",
+        "cas_no": null,
+        "ec_number": null,
+        "molecular_formula": null,
+        "description": "Epoxy emulsion suitable for making two-component waterborne epoxy zinc-rich primers.",
+        "characteristics": [],
+        "typical_properties": [
+            {
+                "name": "Appearance",
+                "value": "Milky white liquid",
+                "unit": null
+            },
+            {
+                "name": "Viscosity",
+                "min_value": 7000,
+                "max_value": 12000,
+                "unit": "mPa·s",
+                "temperature": 25
+            },
+            {
+                "name": "Solid Content",
+                "min_value": 73,
+                "max_value": 77,
+                "unit": "%"
+            },
+            {
+                "name": "Epoxy Equivalent Weight",
+                "min_value": 600,
+                "max_value": 730,
+                "unit": null
+            },
+            {
+                "name": "Epoxy Value",
+                "min_value": 0.14,
+                "max_value": 0.17,
+                "unit": null
+            }
+        ],
+        "packaging_options": null,
+        "applications": [
+            {
+                "industry": "Coatings",
+                "uses": [
+                    "For making two-component waterborne epoxy zinc-rich primers."
+                ]
+            }
+        ]
+    },
+    {
+        "id": "m3n4o5p6-q7r8-90ab-cdef-123456789012",
+        "name": "Epoxy Emulsion - 1713",
+        "cas_no": null,
+        "ec_number": null,
+        "molecular_formula": null,
+        "description": "Epoxy emulsion used with waterborne curing agents for corrosion-resistant metal coatings.",
+        "characteristics": [],
+        "typical_properties": [
+            {
+                "name": "Appearance",
+                "value": "Milky white liquid",
+                "unit": null
+            },
+            {
+                "name": "Viscosity",
+                "min_value": 500,
+                "max_value": 2000,
+                "unit": "mPa·s",
+                "temperature": 25
+            },
+            {
+                "name": "Solid Content",
+                "min_value": 50,
+                "max_value": 54,
+                "unit": "%"
+            },
+            {
+                "name": "Epoxy Equivalent Weight",
+                "min_value": 860,
+                "max_value": 1050,
+                "unit": null
+            },
+            {
+                "name": "Epoxy Value",
+                "min_value": 0.10,
+                "max_value": 0.12,
+                "unit": null
+            }
+        ],
+        "packaging_options": null,
+        "applications": [
+            {
+                "industry": "Coatings",
+                "uses": [
+                    "Used with waterborne curing agents for corrosion-resistant metal coatings."
+                ]
+            }
+        ]
+    },
+    {
+        "id": "n4o5p6q7-r8s9-0abc-def0-123456789012",
+        "name": "Epoxy Emulsion - 1717",
+        "cas_no": null,
+        "ec_number": null,
+        "molecular_formula": null,
+        "description": "Epoxy emulsion used with curing agents for corrosion-resistant coatings on metal.",
+        "characteristics": [],
+        "typical_properties": [
+            {
+                "name": "Appearance",
+                "value": "Milky white liquid",
+                "unit": null
+            },
+            {
+                "name": "Viscosity",
+                "min_value": 3000,
+                "max_value": 9000,
+                "unit": "mPa·s",
+                "temperature": 25
+            },
+            {
+                "name": "Solid Content",
+                "min_value": 55,
+                "max_value": 59,
+                "unit": "%"
+            },
+            {
+                "name": "Epoxy Equivalent Weight",
+                "min_value": 790,
+                "max_value": 960,
+                "unit": null
+            },
+            {
+                "name": "Epoxy Value",
+                "min_value": 0.10,
+                "max_value": 0.13,
+                "unit": null
+            }
+        ],
+        "packaging_options": null,
+        "applications": [
+            {
+                "industry": "Coatings",
+                "uses": [
+                    "Used with curing agents for corrosion-resistant coatings on metal."
+                ]
+            }
+        ]
+    },
+    {
+        "id": "o5p6q7r8-s9t0-abcd-ef01-234567890123",
+        "name": "Waterborne Epoxy Curing Agent - 7191",
+        "cas_no": null,
+        "ec_number": null,
+        "molecular_formula": null,
+        "description": "Waterborne epoxy curing agent featuring low odor during application, good film toughness and water resistance, and strong adherence.",
+        "characteristics": [],
+        "typical_properties": [
+            {
+                "name": "Appearance",
+                "value": "Yellow transparent liquid",
+                "unit": null
+            },
+            {
+                "name": "Non-Volatile Content",
+                "min_value": 24,
+                "max_value": 26,
+                "unit": "%"
+            },
+            {
+                "name": "Viscosity",
+                "min_value": 100,
+                "max_value": 300,
+                "unit": "cps",
+                "temperature": 25
+            },
+            {
+                "name": "Amine Value",
+                "min_value": 50,
+                "max_value": 80,
+                "unit": "mgKOH/g"
+            },
+            {
+                "name": "Color",
+                "value": 5,
+                "unit": "Fe-Co",
+                "qualifier": "≤"
+            }
+        ],
+        "packaging_options": null,
+        "applications": [
+            {
+                "industry": "Coatings",
+                "uses": [
+                    "Used with epoxy emulsions for flooring, glass flake coatings, and steel structure primers."
+                ]
+            }
+        ]
+    },
+    {
+        "id": "p6q7r8s9-t0u1-abcd-ef01-234567890123",
+        "name": "Waterborne Epoxy Curing Agent - 7191 A",
+        "cas_no": null,
+        "ec_number": null,
+        "molecular_formula": null,
+        "description": "Waterborne epoxy curing agent characterized by low odor during application, good film toughness and water resistance, and strong adherence.",
+        "characteristics": [],
+        "typical_properties": [
+            {
+                "name": "Appearance",
+                "value": "Yellow transparent liquid",
+                "unit": null
+            },
+            {
+                "name": "Non-Volatile Content",
+                "min_value": 48,
+                "max_value": 52,
+                "unit": "%"
+            },
+            {
+                "name": "Viscosity",
+                "min_value": 3000,
+                "max_value": 6000,
+                "unit": "cps",
+                "temperature": 25
+            },
+            {
+                "name": "Amine Value",
+                "min_value": 90,
+                "max_value": 130,
+                "unit": "mgKOH/g"
+            },
+            {
+                "name": "Color",
+                "value": 7,
+                "unit": "Fe-Co",
+                "qualifier": "≤"
+            }
+        ],
+        "packaging_options": null,
+        "applications": [
+            {
+                "industry": "Coatings",
+                "uses": [
+                    "Used with epoxy emulsions for flooring, glass flake coatings, and steel structure primers."
+                ]
+            }
+        ]
+    },
+    {
+        "id": "q7r8s9t0-u1v2-abcd-ef01-234567890123",
+        "name": "Waterborne Epoxy Curing Agent - 1814",
+        "cas_no": null,
+        "ec_number": null,
+        "molecular_formula": null,
+        "description": "Waterborne epoxy curing agent featuring fast drying at room temperature, and excellent water and salt spray resistance.",
+        "characteristics": [],
+        "typical_properties": [
+            {
+                "name": "Appearance",
+                "value": "Yellow transparent liquid",
+                "unit": null
+            },
+            {
+                "name": "Non-Volatile Content",
+                "min_value": 78,
+                "max_value": 82,
+                "unit": "%"
+            },
+            {
+                "name": "Viscosity",
+                "min_value": 20000,
+                "max_value": 35000,
+                "unit": "cps",
+                "temperature": 25
+            },
+            {
+                "name": "Amine Value",
+                "min_value": 220,
+                "max_value": 220,
+                "unit": "mgKOH/g"
+            },
+            {
+                "name": "Color",
+                "value": 8,
+                "unit": "Fe-Co",
+                "qualifier": "≤"
+            }
+        ],
+        "packaging_options": null,
+        "applications": [
+            {
+                "industry": "Coatings",
+                "uses": [
+                    "Used with epoxy emulsions in various metal substrate corrosion protection."
+                ]
+            }
+        ]
+    },
+    {
+        "id": "r8s9t0u1-v2w3-abcd-ef01-234567890123",
+        "name": "Waterborne Blocked Isocyanate - 5133-80",
+        "cas_no": null,
+        "ec_number": null,
+        "molecular_formula": null,
+        "description": "Waterborne blocked isocyanate that is easy to use; can be directly dispersed in deionized water and added to waterborne coatings. Significantly improves adhesion, gloss retention, and high-temperature boiling resistance of acrylic, polyester, and alkyd resins.",
+        "characteristics": [],
+        "typical_properties": [
+            {
+                "name": "Non-Volatile Content",
+                "min_value": 78,
+                "max_value": 82,
+                "unit": "%"
+            },
+            {
+                "name": "Viscosity",
+                "min_value": 15000,
+                "max_value": 35000,
+                "unit": "cps",
+                "temperature": 25,
+                "data_notes": "Range includes '0', assuming 15000-35000."
+            },
+            {
+                "name": "NCO Content",
+                "value": 10,
+                "unit": "%"
+            },
+            {
+                "name": "Solvent System and Other Content",
+                "value": "1-Methoxy-2-propyl acetate",
+                "unit": null
+            }
+        ],
+        "packaging_options": null,
+        "applications": [
+            {
+                "industry": "Coatings",
+                "uses": [
+                    "Used in waterborne industrial coatings and wood coatings."
+                ]
+            }
+        ]
+    },
+    {
+        "id": "s9t0u1v2-w3x4-abcd-ef01-234567890123",
+        "name": "Waterborne CPP-Modified Acrylic Dispersion - 6847",
+        "cas_no": null,
+        "ec_number": null,
+        "molecular_formula": null,
+        "description": "Waterborne CPP-Modified Acrylic Dispersion featuring excellent adhesion to PP and CPP-modified plastic substrates (e.g., PP+TD with talc or calcium carbonate). High solid content, allowing flexible formulation adjustments. Compatible with both 1K and 2K systems. Good pigment dispersibility and water resistance. Suitable for applications in automotive interior and exterior components, consumer electronics, toys, and packaging industries.",
+        "characteristics": [],
+        "typical_properties": [
+            {
+                "name": "Non-Volatile Content",
+                "min_value": 34,
+                "max_value": 36,
+                "unit": "%"
+            },
+            {
+                "name": "Viscosity",
+                "value": 1000,
+                "unit": "cps",
+                "qualifier": "<",
+                "temperature": 25
+            },
+            {
+                "name": "Hydroxyl Value",
+                "min_value": 12,
+                "max_value": 20,
+                "unit": "%"
+            },
+            {
+                "name": "pH",
+                "min_value": 7.0,
+                "max_value": 9.0,
+                "unit": null
+            },
+            {
+                "name": "Film Formation Temperature",
+                "value": 35,
+                "unit": "°C"
+            },
+            {
+                "name": "Solvent System & Other Components",
+                "value": "DI water: 51-55, Eco-solvent: <12",
+                "unit": "%"
+            }
+        ],
+        "packaging_options": null,
+        "applications": [
+            {
+                "industry": "Coatings",
+                "uses": [
+                    "Used in automotive PP bumpers, PP interior components, and various PP substrate industry applications."
+                ]
+            }
+        ]
+    }
+]

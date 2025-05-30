@@ -1,0 +1,838 @@
+[
+  {
+    "id": "c1d2e3f4-0a1b-4c5d-6e7f-890abcdef123",
+    "name": "Propanediol (PG)",
+    "cas_no": "57-55-6",
+    "ec_number": null,
+    "molecular_formula": "C3H8O2",
+    "description": "Propylene Glycol (1,2-Propanediol) is a synthetic organic compound, a viscous, colorless liquid which is nearly odorless but possesses a faintly sweet taste. It is miscible with a broad range of solvents, including water, acetone, and chloroform.",
+    "characteristics": [
+      "Colorless sticky and steady absorbent liquid."
+    ],
+    "typical_properties": [
+      { "name": "Formula Weight", "value": 76.09, "unit": null },
+      { "name": "Flash Point", "value": 104, "unit": "°C" },
+      { "name": "Boiling point", "value": 187.3, "unit": "°C" },
+      { "name": "Density", "value": 1.0381, "unit": "g/cm³", "temperature": 20 },
+      { "name": "Vapour Pressure", "value": 0.01, "unit": "mmHg", "temperature": 20 },
+      { "name": "Viscosity", "value": 56, "unit": "mPa·s", "temperature": 25 },
+      { "name": "Refractive Index", "value": 1.432, "unit": null, "temperature": 25 },
+      { "name": "Surface Tension", "value": 38, "unit": "dynes/cm", "temperature": 25 }
+    ],
+    "packaging_options": [
+      "215 kg",
+      "210 kg"
+    ],
+    "applications": [
+      {
+        "industry": "Food Industry",
+        "uses": [
+          "Used as a food additive (E1520) - humectant, solvent for flavorings and colorings, stabilizer, and thickener.",
+          "Used in pet food and animal feed."
+        ]
+      },
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Widely used as an excipient (solvent, plasticizer, humectant, preservative) in pharmaceutical formulations including oral, topical, and injectable medications.",
+          "Solvent for active ingredients."
+        ]
+      },
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Solvent in paints, coatings, and inks",
+          "Humectant in cosmetics and personal care products",
+          "Component of antifreeze and de-icing fluids",
+          "Hydraulic fluids",
+          "Plasticizers",
+          "Raw material for polyester resins and polyurethanes",
+          "Smoke machine fluid."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "e4f5a6b7-8c9d-0123-4e5f-67890abcdef1",
+    "name": "Dipropylene Glycol (DPG)",
+    "cas_no": "25265-71-8",
+    "ec_number": null,
+    "molecular_formula": "C6H14O3",
+    "description": "Dipropylene Glycol is a mixture of three isomeric organic compounds. It is a colorless, nearly odorless liquid with a high boiling point and low toxicity, used as a solvent, plasticizer, and chemical intermediate.",
+    "characteristics": [
+      "Colorless viscous liquid."
+    ],
+    "typical_properties": [
+      { "name": "Formula Weight", "value": 134.2, "unit": null },
+      { "name": "Flash Point", "value": 138, "unit": "°C" },
+      { "name": "Boiling point", "value": 229, "unit": "°C" },
+      { "name": "Density", "value": 1.0252, "unit": "g/cm³", "temperature": 20 },
+      { "name": "Vapour Pressure", "value": 0.01, "unit": "mmHg", "temperature": 20 },
+      { "name": "Viscosity", "value": 75, "unit": "mPa·s", "temperature": 25 },
+      { "name": "Refractive Index", "value": 1.439, "unit": null, "temperature": 25 },
+      { "name": "Surface Tension", "value": 35, "unit": "dynes/cm", "temperature": 25 }
+    ],
+    "packaging_options": [
+      "215 kg"
+    ],
+    "applications": [
+      {
+        "industry": "Food Industry",
+        "uses": [
+          "Used as a solvent for flavors and fragrances, and in non-food contact applications."
+        ]
+      },
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Used as a solvent and coupling agent in pharmaceutical formulations, particularly topical creams and lotions."
+        ]
+      },
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Solvent for fragrances in perfumes and cosmetics",
+          "Hydraulic brake fluids",
+          "Cutting oils",
+          "Textile lubricants",
+          "Coatings",
+          "Plasticizer for resins",
+          "Industrial solvent for inks and agricultural chemicals."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "g7h8i9j0-k1l2-3m4n-5o6p-7q8r9stuvwxy",
+    "name": "Tripropylene Glycol (TPG)",
+    "cas_no": "24800-44-0",
+    "ec_number": null,
+    "molecular_formula": "C9H20O4",
+    "description": "Tripropylene Glycol is a colorless, odorless, viscous liquid. It is completely miscible with water and many organic solvents, used as a solvent, intermediate, and in various industrial applications.",
+    "characteristics": [
+      "Colorless liquid."
+    ],
+    "typical_properties": [
+      { "name": "Formula Weight", "value": 192.253, "unit": null },
+      { "name": "Flash Point", "value": 146, "unit": "°C" },
+      { "name": "Boiling point", "value": 273, "unit": "°C" },
+      { "name": "Density", "value": 1.021, "unit": "g/cm³", "temperature": 20 },
+      { "name": "Viscosity", "value": null, "unit": null, "temperature": 25, "data_notes": "Not specified clearly in table; value appears under DPG." },
+      { "name": "Refractive Index", "value": 1.452, "unit": null, "temperature": 25 },
+      { "name": "Surface Tension", "value": 35.8, "unit": "dynes/cm", "temperature": 25 }
+    ],
+    "packaging_options": [
+      "215 kg"
+    ],
+    "applications": [
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Can be used as a solvent or plasticizer in specific pharmaceutical applications."
+        ]
+      },
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Solvent in coatings, inks, and cleaners",
+          "Intermediate in the production of urethanes, esters, and resins",
+          "Textile processing",
+          "Gas dehydration and purification."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "j3k4l5m6-n7o8-p9q0-r1s2-t3u4v5w6x7y8",
+    "name": "Propylene Glycol Monomethyl Ether (PM)",
+    "cas_no": "107-98-2",
+    "ec_number": null,
+    "molecular_formula": "C4H10O2",
+    "description": "Propylene Glycol Monomethyl Ether (PGME or 1-methoxy-2-propanol) is a colorless liquid with an ether-like odor. It is a versatile solvent with good solvency for a wide range of resins and dyes.",
+    "characteristics": [
+      "Colorless liquid."
+    ],
+    "typical_properties": [
+      { "name": "Formula Weight", "value": 90.1, "unit": null },
+      { "name": "Flash Point", "value": 31, "unit": "°C" },
+      { "name": "Boiling point", "value": 120, "unit": "°C" },
+      { "name": "Density", "value": 0.919, "unit": "g/cm³", "temperature": 20 },
+      { "name": "Vapour Pressure", "value": 8.7, "unit": "mmHg", "temperature": 20 },
+      { "name": "Viscosity", "value": 1.7, "unit": "mPa·s", "temperature": 25 },
+      { "name": "Refractive Index", "value": 1.404, "unit": null, "temperature": 25 },
+      { "name": "Surface Tension", "value": 27.7, "unit": "dynes/cm", "temperature": 25 }
+    ],
+    "packaging_options": [
+      "190 kg"
+    ],
+    "applications": [
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Used as a solvent in some pharmaceutical preparations and in the synthesis of active pharmaceutical ingredients."
+        ]
+      },
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Solvent for paints, coatings, inks, lacquers, resins, dyes, and cleaners",
+          "Electronics industry (photoresist solvent)",
+          "Chemical intermediate",
+          "Coupling agent in water-based coatings."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "v6x7y8z9-a0b1-c2d3-e4f5-g6h7i8j9k0l1",
+    "name": "Dipropylene Glycol Methyl Ether (DPM)",
+    "cas_no": "34590-94-C7H16O3",
+    "ec_number": null,
+    "molecular_formula": "C7H16O3",
+    "description": "Dipropylene Glycol Methyl Ether is a mid-to-slow evaporating solvent with excellent solvency characteristics. It's a colorless liquid with a mild, pleasant odor.",
+    "characteristics": [
+      "Colorless liquid."
+    ],
+    "typical_properties": [
+      { "name": "Formula Weight", "value": 148.2, "unit": null },
+      { "name": "Flash Point", "value": 75, "unit": "°C" },
+      { "name": "Boiling point", "value": 184, "unit": "°C" },
+      { "name": "Density", "min_value": 0.945, "max_value": 0.957, "unit": "g/cm³", "temperature": 20 },
+      { "name": "Vapour Pressure", "value": 0.2, "unit": "mmHg", "temperature": 20 },
+      { "name": "Viscosity", "value": 3.7, "unit": "mPa·s", "temperature": 25 },
+      { "name": "Refractive Index", "value": 1.422, "unit": null, "temperature": 25 },
+      { "name": "Surface Tension", "value": 28, "unit": "dynes/cm", "temperature": 25 }
+    ],
+    "data_notes": "CAS number `34590-94-C7H16O3` is incorrect and incomplete; the correct CAS for Dipropylene Glycol Methyl Ether is `34590-94-8`.",
+    "packaging_options": [
+      "195 kg"
+    ],
+    "applications": [
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Can be used as a solvent or coalescing agent in some pharmaceutical formulations and processes."
+        ]
+      },
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Solvent for coatings (water-based and solvent-based), inks, cleaners (household and industrial), textile dyeing",
+          "Coupling agent",
+          "Coalescing agent in latex paints",
+          "Agricultural formulations."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "l1m2n3o4-p5q6-r7s8-t9u0-v1w2x3y4z5a6",
+    "name": "Tripropylene Glycol Methyl Ether (TPM)",
+    "cas_no": "20324-33-8",
+    "ec_number": null,
+    "molecular_formula": "C10H22O4",
+    "description": "Tripropylene Glycol Methyl Ether is a slow-evaporating solvent with good solvency for various resins and excellent coupling properties. It is a colorless liquid.",
+    "characteristics": [
+      "Colorless liquid."
+    ],
+    "typical_properties": [
+      { "name": "Formula Weight", "value": 206.3, "unit": null },
+      { "name": "Flash Point", "value": 124, "unit": "°C" },
+      { "name": "Boiling point", "value": 236, "unit": "°C" },
+      { "name": "Density", "value": 0.965, "unit": "g/cm³", "temperature": 20 },
+      { "name": "Vapour Pressure", "value": 1.7, "unit": "mmHg", "temperature": 20 },
+      { "name": "Viscosity", "value": 5.5, "unit": "mPa·s", "temperature": 25 },
+      { "name": "Refractive Index", "value": 1.43, "unit": null, "temperature": 25 },
+      { "name": "Surface Tension", "value": 29, "unit": "dynes/cm", "temperature": 25 }
+    ],
+    "packaging_options": [
+      "200 kg"
+    ],
+    "applications": [
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "May find use as a specialty solvent or carrier in certain pharmaceutical applications requiring slow evaporation."
+        ]
+      },
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Solvent for coatings, inks, and cleaners",
+          "Coalescing agent in latex paints",
+          "Component in brake fluids",
+          "Chemical intermediate."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "b7c8d9e0-f1g2-h3i4-j5k6-l7m8n9o0p1q2",
+    "name": "1-Butoxy-2-Propanol (PNB)",
+    "cas_no": "15821-83-7",
+    "ec_number": null,
+    "molecular_formula": "C7H16O2",
+    "description": "1-Butoxy-2-Propanol (Propylene Glycol n-Butyl Ether) is a colorless liquid solvent with a mild odor, belonging to the P-series glycol ethers. It offers good solvency and coupling ability.",
+    "characteristics": [
+      "Colorless liquid."
+    ],
+    "typical_properties": [
+      { "name": "Formula Weight", "value": 132.2, "unit": null },
+      { "name": "Flash Point", "value": 62.5, "unit": "°C" },
+      { "name": "Boiling point", "value": 165, "unit": "°C" },
+      { "name": "Density", "value": 0.878, "unit": "g/cm³", "temperature": 20 },
+      { "name": "Vapour Pressure", "value": 1.05, "unit": "mmHg", "temperature": 20 },
+      { "name": "Viscosity", "value": 26.5, "unit": "mPa·s", "temperature": 25 },
+      { "name": "Refractive Index", "value": 1.416, "unit": null, "temperature": 25 },
+      { "name": "Surface Tension", "value": 29, "unit": "dynes/cm", "temperature": 25 }
+    ],
+    "packaging_options": [
+      "180 kg"
+    ],
+    "applications": [
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Used as a solvent in specific pharmaceutical formulations or manufacturing processes."
+        ]
+      },
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Solvent for paints, coatings, resins, dyes, inks, and cleaners",
+          "Coupling agent in water-based systems",
+          "Degreasing agent",
+          "Chemical intermediate."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "r3s4t5u6-v7w8-x9y0-z1a2-b3c4d5e6f7g8",
+    "name": "Dipropylene Glycol Mono Butyl Ether (DPNB)",
+    "cas_no": "35884-42-5",
+    "ec_number": null,
+    "molecular_formula": "C10H22O3",
+    "description": "Dipropylene Glycol Mono Butyl Ether is a slow-evaporating, highly versatile solvent. It is a colorless liquid with good solvency for a variety of resins and effective coupling properties.",
+    "characteristics": [
+      "Colorless liquid."
+    ],
+    "typical_properties": [
+      { "name": "Formula Weight", "value": 190.28, "unit": null },
+      { "name": "Flash Point", "value": 87.5, "unit": "°C" },
+      { "name": "Boiling point", "value": 222, "unit": "°C" },
+      { "name": "Density", "value": 0.91, "unit": "g/cm³", "temperature": 20 },
+      { "name": "Vapour Pressure", "value": 0.04, "unit": "mmHg", "temperature": 20 },
+      { "name": "Viscosity", "value": 4.9, "unit": "mPa·s", "temperature": 25 },
+      { "name": "Refractive Index", "value": 1.426, "unit": null, "temperature": 25 },
+      { "name": "Surface Tension", "value": 29, "unit": "dynes/cm", "temperature": 25 }
+    ],
+    "packaging_options": [
+      "190 kg",
+      "180 kg"
+    ],
+    "applications": [
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "May be used as a solvent or coalescing agent in pharmaceutical formulations."
+        ]
+      },
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Solvent in coatings (waterborne and solvent-borne), inks, cleaners (household and industrial), textile processing, agricultural formulations",
+          "Coalescing aid for latex paints",
+          "Chemical intermediate."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "h9i0j1k2-l3m4-n5o6-p7q8-r9s0t1u2v3w4",
+    "name": "Tri(propylene glycol) Butyl Ether (TPNB)",
+    "cas_no": "55934-93-5",
+    "ec_number": null,
+    "molecular_formula": "C13H28O4",
+    "description": "Tri(propylene glycol) Butyl Ether is a very slow-evaporating glycol ether solvent with excellent solvency and coupling characteristics. It is a colorless liquid.",
+    "characteristics": [
+      "Colorless liquid."
+    ],
+    "typical_properties": [
+      { "name": "Formula Weight", "value": 248.4, "unit": null },
+      { "name": "Flash Point", "value": 126, "unit": "°C" },
+      { "name": "Boiling point", "value": 268, "unit": "°C" },
+      { "name": "Density", "value": 0.93, "unit": "g/cm³", "temperature": 20 },
+      { "name": "Vapour Pressure", "value": 0.01, "unit": "mmHg", "temperature": 20 },
+      { "name": "Viscosity", "value": 7.0, "unit": "mPa·s", "temperature": 25 },
+      { "name": "Refractive Index", "value": 1.433, "unit": null, "temperature": 25 },
+      { "name": "Surface Tension", "value": 30, "unit": "dynes/cm", "temperature": 25 }
+    ],
+    "packaging_options": [
+      "190 kg"
+    ],
+    "applications": [
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Could be used as a specialty solvent in certain pharmaceutical applications where very slow evaporation and high solvency are needed."
+        ]
+      },
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Coalescing agent in latex coatings",
+          "Solvent for high-bake coatings, inks, and cleaners",
+          "Plasticizer",
+          "Chemical intermediate."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "o5p6q7r8-s9t0-u1v2-w3x4-y5z6a7b8c9d0",
+    "name": "1-propoxypropan-2-ol (PNP)",
+    "cas_no": "1569-01-3",
+    "ec_number": null,
+    "molecular_formula": "C6H14O2",
+    "description": "1-propoxypropan-2-ol (Propylene Glycol n-Propyl Ether) is a colorless liquid solvent used in coatings, inks, and cleaning formulations. It offers a balance of solvency and evaporation rate.",
+    "characteristics": [
+      "Colorless liquid."
+    ],
+    "typical_properties": [
+      { "name": "Formula Weight", "value": 118.2, "unit": null },
+      { "name": "Flash Point", "value": 48, "unit": "°C" },
+      { "name": "Boiling point", "value": 149, "unit": "°C" },
+      { "name": "Density", "value": 0.883, "unit": "g/cm³", "temperature": 20 },
+      { "name": "Vapour Pressure", "value": 2.85, "unit": "mmHg", "temperature": 20 },
+      { "name": "Viscosity", "value": 2.4, "unit": "mPa·s", "temperature": 25 },
+      { "name": "Refractive Index", "value": 1.411, "unit": null, "temperature": 25 },
+      { "name": "Surface Tension", "value": 25, "unit": "dynes/cm", "temperature": 25 }
+    ],
+    "packaging_options": [
+      "180 kg"
+    ],
+    "applications": [
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Used as a solvent in some pharmaceutical processes and formulations."
+        ]
+      },
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Solvent for paints, coatings, resins, dyes, inks, and cleaners",
+          "Coupling agent",
+          "Chemical intermediate."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "c1d2e3f4-0a1b-4c5d-6e7f-890abcdef123",
+    "name": "Di(propylene glycol) Propyl Ether (DPNP)",
+    "cas_no": "29911-27-1",
+    "ec_number": null,
+    "molecular_formula": "C9H20O3",
+    "description": "Di(propylene glycol) Propyl Ether is a slow-evaporating solvent with good solvency for various resins and effective coupling properties. It's a colorless liquid.",
+    "characteristics": [
+      "Colorless liquid."
+    ],
+    "typical_properties": [
+      { "name": "Formula Weight", "value": 176.2, "unit": null },
+      { "name": "Flash Point", "value": 88, "unit": "°C" },
+      { "name": "Boiling point", "value": 213, "unit": "°C" },
+      { "name": "Density", "value": 0.919, "unit": "g/cm³", "temperature": 20 },
+      { "name": "Vapour Pressure", "value": 0.08, "unit": "mmHg", "temperature": 20 },
+      { "name": "Viscosity", "value": 3.9, "unit": "mPa·s", "temperature": 25 },
+      { "name": "Refractive Index", "value": 1.424, "unit": null, "temperature": 25 },
+      { "name": "Surface Tension", "value": 28, "unit": "dynes/cm", "temperature": 25 }
+    ],
+    "packaging_options": [
+      "185 kg"
+    ],
+    "applications": [
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Can be used as a solvent or coalescent in pharmaceutical applications."
+        ]
+      },
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Solvent for coatings, inks, and cleaners",
+          "Coalescing aid in latex paints",
+          "Component in brake fluids",
+          "Chemical intermediate."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "e4f5a6b7-8c9d-0123-4e5f-67890abcdef1",
+    "name": "1-phenoxypropan-2-ol (PPH)",
+    "cas_no": "770-35-4",
+    "ec_number": null,
+    "molecular_formula": "C9H12O2",
+    "description": "1-phenoxypropan-2-ol (Propylene Glycol Phenyl Ether) is a slow-evaporating glycol ether with excellent solvency for resins. It's a colorless to light greenish liquid.",
+    "characteristics": [
+      "Colorless or green liquid."
+    ],
+    "typical_properties": [
+      { "name": "Formula Weight", "value": 152.2, "unit": null },
+      { "name": "Flash Point", "value": 115, "unit": "°C" },
+      { "name": "Boiling point", "value": 243, "unit": "°C" },
+      { "name": "Density", "value": 1.062, "unit": "g/cm³", "temperature": 20 },
+      { "name": "Vapour Pressure", "value": 0.01, "unit": "mmHg", "temperature": 20 },
+      { "name": "Viscosity", "value": 25.2, "unit": "mPa·s", "temperature": 25 },
+      { "name": "Refractive Index", "value": 1.53, "unit": null, "temperature": 25 },
+      { "name": "Surface Tension", "value": 38, "unit": "dynes/cm", "temperature": 25 }
+    ],
+    "packaging_options": [
+      "210 kg"
+    ],
+    "applications": [
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Used as a preservative and solvent in some cosmetic and pharmaceutical topical preparations.",
+          "Can act as a fixative."
+        ]
+      },
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Coalescing agent in architectural and industrial coatings",
+          "Solvent for resins, dyes, and inks",
+          "Dye carrier for textiles",
+          "Preservative in cosmetics",
+          "Biocide."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "g7h8i9j0-k1l2-3m4n-5o6p-7q8r9stuvwxy",
+    "name": "1-Ethoxy-2-propanol (PE)",
+    "cas_no": "1569-02-4",
+    "ec_number": null,
+    "molecular_formula": "C5H12O2",
+    "description": "1-Ethoxy-2-propanol (Propylene Glycol Ethyl Ether) is a colorless liquid solvent with a mild ether-like odor. It's used in various applications including coatings and cleaners.",
+    "characteristics": [
+      "Colorless liquid."
+    ],
+    "typical_properties": [
+      { "name": "Formula Weight", "value": 104.15, "unit": null },
+      { "name": "Flash Point", "value": 43, "unit": "°C" },
+      { "name": "Boiling point", "value": 132, "unit": "°C" },
+      { "name": "Density", "value": 0.9, "unit": "g/cm³", "temperature": 20 },
+      { "name": "Vapour Pressure", "value": 0.96, "unit": "mmHg", "temperature": 20 },
+      { "name": "Viscosity", "value": 1.8, "unit": "mPa·s", "temperature": 25 },
+      { "name": "Refractive Index", "value": 1.405, "unit": null, "temperature": 25 },
+      { "name": "Surface Tension", "value": 30, "unit": "dynes/cm", "temperature": 25 }
+    ],
+    "packaging_options": [
+      "190 kg"
+    ],
+    "applications": [
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Used as a solvent in pharmaceutical processing."
+        ]
+      },
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Solvent for paints, coatings, inks, resins, dyes, and cleaners",
+          "Coupling agent",
+          "Chemical intermediate."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "j3k4l5m6-n7o8-p9q0-r1s2-t3u4v5w6x7y8",
+    "name": "Propyonic Glycol Methyl Ether Propionate (PMP)",
+    "cas_no": "148462-57-1",
+    "ec_number": null,
+    "molecular_formula": "C7H14O3",
+    "description": "Propylene Glycol Methyl Ether Propionate is a glycol ether ester solvent with good solvency for a variety of resins and a moderate evaporation rate.",
+    "characteristics": [
+      "Colorless liquid."
+    ],
+    "typical_properties": [
+      { "name": "Formula Weight", "value": 146, "unit": null },
+      { "name": "Flash Point", "value": 56, "unit": "°C" },
+      { "name": "Boiling point", "value": 157, "unit": "°C" },
+      { "name": "Density", "value": 0.948, "unit": "g/cm³", "temperature": 20 },
+      { "name": "Vapour Pressure", "value": 0.9, "unit": "mmHg", "temperature": 20 },
+      { "name": "Viscosity", "value": 1.1, "unit": "mPa·s", "temperature": 25 },
+      { "name": "Refractive Index", "value": 1.405, "unit": null, "temperature": 25 },
+      { "name": "Surface Tension", "value": 34, "unit": "dynes/cm", "temperature": 25 }
+    ],
+    "packaging_options": [
+      "200 kg"
+    ],
+    "applications": [
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "May be used as a specialty solvent in pharmaceutical formulations or synthesis."
+        ]
+      },
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Solvent in coatings, inks, and cleaners",
+          "Active solvent for cellulose acetate butyrate, nitrocellulose, epoxies, acrylics, and urethanes."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "v6x7y8z9-a0b1-c2d3-e4f5-g6h7i8j9k0l1",
+    "name": "Propylene Glycol Methyl Ether Acetate (PMA)",
+    "cas_no": "108-65-6",
+    "ec_number": null,
+    "molecular_formula": "C6H12O3",
+    "description": "Propylene Glycol Methyl Ether Acetate (PGMEA) is a medium evaporating solvent with excellent solvency for a wide range of resins, widely used in coatings and electronics.",
+    "characteristics": [
+      "Colorless liquid."
+    ],
+    "typical_properties": [
+      { "name": "Formula Weight", "value": 132.2, "unit": null },
+      { "name": "Flash Point", "value": 47, "unit": "°C" },
+      { "name": "Boiling point", "value": 146, "unit": "°C" },
+      { "name": "Density", "value": 0.966, "unit": "g/cm³", "temperature": 20 },
+      { "name": "Vapour Pressure", "value": 3.8, "unit": "mmHg", "temperature": 20 },
+      { "name": "Viscosity", "value": 1.1, "unit": "mPa·s", "temperature": 25 },
+      { "name": "Refractive Index", "value": 1.4, "unit": null, "temperature": 25 },
+      { "name": "Surface Tension", "value": 27, "unit": "dynes/cm", "temperature": 25 }
+    ],
+    "packaging_options": [
+      "200 kg"
+    ],
+    "applications": [
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Can be used as a solvent in pharmaceutical manufacturing processes, particularly where good resin solvency is required."
+        ]
+      },
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Key solvent in coatings (automotive, industrial, architectural), inks (screen printing, gravure), electronics industry (photoresist processing, LCD production, cleaning agents)",
+          "Solvent for polyurethane resins, acrylics, epoxies."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "l1m2n3o4-p5q6-r7s8-t9u0-v1w2x3y4z5a6",
+    "name": "Di(propylene glycol) Methyl Ether Acetate (DPMA)",
+    "cas_no": "88917-22-0",
+    "ec_number": null,
+    "molecular_formula": "C9H18O4",
+    "description": "Di(propylene glycol) Methyl Ether Acetate is a slow-evaporating glycol ether ester solvent with excellent solvency, flow, and leveling properties, used in high-performance coatings.",
+    "characteristics": [
+      "Colorless liquid."
+    ],
+    "typical_properties": [
+      { "name": "Formula Weight", "value": 190.2, "unit": null },
+      { "name": "Flash Point", "value": 86, "unit": "°C" },
+      { "name": "Boiling point", "value": 200, "unit": "°C" },
+      { "name": "Density", "value": 0.975, "unit": "g/cm³", "temperature": 20 },
+      { "name": "Vapour Pressure", "value": 0.0836, "unit": "mmHg", "temperature": 20 },
+      { "name": "Viscosity", "value": 2.2, "unit": "mPa·s", "temperature": 25 },
+      { "name": "Refractive Index", "value": 1.414, "unit": null, "temperature": 25 },
+      { "name": "Surface Tension", "value": 28, "unit": "dynes/cm", "temperature": 25 }
+    ],
+    "packaging_options": [
+      "200 kg"
+    ],
+    "applications": [
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "May find use as a specialty solvent in pharmaceutical applications requiring slow evaporation and good solvency."
+        ]
+      },
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Solvent for coatings (automotive OEM and refinish, industrial maintenance), inks, cleaners",
+          "Coalescing agent",
+          "Reduces surface tension in waterborne coatings."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "b7c8d9e0-f1g2-h3i4-j5k6-l7m8n9o0p1q2",
+    "name": "PGDA",
+    "cas_no": "623-84-7",
+    "ec_number": null,
+    "molecular_formula": "C7H12O4",
+    "description": "Propylene Glycol Diacetate (PGDA) is a colorless liquid with a mild, ester-like odor. It is used as a solvent, coalescing agent, and plasticizer.",
+    "characteristics": [
+      "Colorless liquid."
+    ],
+    "typical_properties": [
+      { "name": "Formula Weight", "value": 160, "unit": null },
+      { "name": "Flash Point", "value": 86, "unit": "°C" },
+      { "name": "Boiling point", "value": 191, "unit": "°C" },
+      { "name": "Density", "value": 1.056, "unit": "g/cm³", "temperature": 20 },
+      { "name": "Vapour Pressure", "value": 0.23, "unit": "mmHg", "temperature": 20 },
+      { "name": "Viscosity", "value": 2.6, "unit": "mPa·s", "temperature": 25 },
+      { "name": "Refractive Index", "value": 1.413, "unit": null, "temperature": 25 },
+      { "name": "Surface Tension", "value": 32.5, "unit": "dynes/cm", "temperature": 25 }
+    ],
+    "packaging_options": [
+      "200 kg"
+    ],
+    "applications": [
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Used as a solvent or plasticizer in certain pharmaceutical formulations."
+        ]
+      },
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Solvent in coatings, inks, and adhesives",
+          "Coalescing agent in latex paints",
+          "Plasticizer for resins",
+          "Foundry core binder solvent",
+          "Component in cleaning formulations."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "r3s4t5u6-v7w8-x9y0-z1a2-b3c4d5e6f7g8",
+    "name": "Dipropylene Glycol Dimethyl Ether (DMM)",
+    "cas_no": "111109-77-4",
+    "ec_number": null,
+    "molecular_formula": "C8H18O3",
+    "description": "Dipropylene Glycol Dimethyl Ether (also known as Proglyde DMM) is an aprotic solvent with excellent solvency, good chemical stability, and a low odor.",
+    "characteristics": [
+      "Colorless liquid."
+    ],
+    "typical_properties": [
+      { "name": "Formula Weight", "value": 162.2, "unit": null },
+      { "name": "Flash Point", "value": 65, "unit": "°C" },
+      { "name": "Boiling point", "value": 175, "unit": "°C" },
+      { "name": "Density", "value": 0.902, "unit": "g/cm³", "temperature": 20 },
+      { "name": "Vapour Pressure", "value": 0.55, "unit": "mmHg", "temperature": 20 },
+      { "name": "Viscosity", "value": 26.5, "unit": "mPa·s", "temperature": 25, "data_notes": "This viscosity value seems unusually high for DMM (typical is ~1 mPa·s) and might be for a different substance or an error." },
+      { "name": "Refractive Index", "value": 1.416, "unit": null, "temperature": 25 },
+      { "name": "Surface Tension", "value": 26.3, "unit": "dynes/cm", "temperature": 25 }
+    ],
+    "packaging_options": [
+      "180 kg",
+      "190 kg"
+    ],
+    "applications": [
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Can serve as a reaction solvent in pharmaceutical synthesis due to its aprotic nature and good solvency.",
+          "Solvent for polyurethane formulations."
+        ]
+      },
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Solvent for polyurethane systems (coatings, adhesives, elastomers)",
+          "Cleaning formulations (electronics, precision parts)",
+          "Reaction solvent in chemical synthesis",
+          "Paint strippers."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "h9i0j1k2-l3m4-n5o6-p7q8-r9s0t1u2v3w4",
+    "name": "DALPAD.C",
+    "cas_no": "55934-93-5",
+    "ec_number": null,
+    "molecular_formula": "C13H24O3",
+    "description": "DALPAD.C appears to be a trade name for Tri(propylene glycol) Butyl Ether (TPNB), a very slow-evaporating glycol ether solvent with excellent solvency.",
+    "characteristics": [
+      "Colorless liquid."
+    ],
+    "typical_properties": [
+      { "name": "Formula Weight", "value": 248.36, "unit": null, "data_notes": "MF in image: C13H24O3; FW in image C13H28O4 for TPNB earlier: 248.4. The MF listed C13H24O3 seems inconsistent with TPNB and FW of 248.36, more like a C13 tri-oxygenated ether. Assuming based on CAS, it's TPNB and the MF has a typo here." },
+      { "name": "Flash Point", "value": 125.6, "unit": "°C" },
+      { "name": "Boiling point", "value": 276, "unit": "°C" },
+      { "name": "Density", "value": 0.93, "unit": "g/cm³", "temperature": 20 },
+      { "name": "Vapour Pressure", "value": 0.01, "unit": "mmHg", "temperature": 20 },
+      { "name": "Viscosity", "value": 7.0, "unit": "mPa·s", "temperature": 25 },
+      { "name": "Refractive Index", "value": 1.433, "unit": null, "temperature": 25 },
+      { "name": "Surface Tension", "value": 30, "unit": "dynes/cm", "temperature": 25 }
+    ],
+    "packaging_options": [
+      "190 kg"
+    ],
+    "applications": [
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Specialty solvent in applications requiring very slow evaporation and high solvency, if consistent with TPNB."
+        ]
+      },
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Coalescing agent, solvent for coatings, inks, cleaners, if consistent with TPNB."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "o5p6q7r8-s9t0-u1v2-w3x4-y5z6a7b8c9d0",
+    "name": "DALPAD.D",
+    "cas_no": "29911-28-2",
+    "ec_number": null,
+    "molecular_formula": "C10H22O3",
+    "description": "DALPAD.D appears to be a trade name, possibly for Di(propylene glycol) n-Butyl Ether (DPNB) given the similar properties and applications, though CAS 29911-28-2 is for Di(propylene glycol) Butyl Ether, while DPNP had CAS 29911-27-1. There's ambiguity. It is a slow-evaporating solvent with good solvency.",
+    "characteristics": [
+      "Colorless liquid."
+    ],
+    "typical_properties": [
+      { "name": "Formula Weight", "value": 190.3, "unit": null, "data_notes": "MF in image: C10H22O3. This is consistent with DPNB FW of 190.28." },
+      { "name": "Flash Point", "value": 94, "unit": "°C" },
+      { "name": "Boiling point", "min_value": 222, "max_value": 232, "unit": "°C" },
+      { "name": "Density", "value": 0.91, "unit": "g/cm³", "temperature": 20 },
+      { "name": "Vapour Pressure", "value": 0.04, "unit": "mmHg", "temperature": 20 },
+      { "name": "Viscosity", "value": 4.9, "unit": "mPa·s", "temperature": 25 },
+      { "name": "Refractive Index", "value": 1.426, "unit": null, "temperature": 25 },
+      { "name": "Surface Tension", "value": 29, "unit": "dynes/cm", "temperature": 25 }
+    ],
+    "data_notes": "DALPAD.D is likely a trade name for a DPNB-like product. The CAS `29911-28-2` is commonly associated with Di(propylene glycol) Butyl Ether, while a similar isomer, DPNP, uses CAS `29911-27-1`. This entry is consistent with DPNB properties.",
+    "packaging_options": [
+      "190 kg"
+    ],
+    "applications": [
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Solvent or coalescing agent in pharmaceutical formulations, if similar to DPNB."
+        ]
+      },
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Solvent in coatings, inks, cleaners",
+          "Coalescing aid",
+          "Chemical intermediate, if similar to DPNB."
+        ]
+      }
+    ]
+  }
+]

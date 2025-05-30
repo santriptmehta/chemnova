@@ -1,0 +1,393 @@
+[
+  {
+    "id": "e4f8d2c0-a7b1-4c3d-8e9f-0a1b2c3d4e5f",
+    "name": "1,2-Dimethoxyethane (EDM)",
+    "cas_no": "110-71-4",
+    "ec_number": null,
+    "molecular_formula": "C4H10O2",
+    "description": "1,2-Dimethoxyethane, also known as Ethylene Glycol Dimethyl Ether, Monoglyme, or DME, is a polar aprotic solvent. It is a colorless liquid with a slight ether odor, often used in organometallic chemistry and as a solvent for electrolytes.",
+    "characteristics": [
+      "Colorless liquid, with a slight ether odor."
+    ],
+    "typical_properties": [
+      { "name": "Formula Weight", "value": 90.121, "unit": null },
+      { "name": "Flash Point", "value": -2, "unit": "°C" },
+      { "name": "Boiling Point", "value": 85, "unit": "°C" },
+      { "name": "Density", "value": 0.867, "unit": "g/cm³", "temperature": 20 },
+      { "name": "Refractive Index", "value": 1.379, "unit": null, "temperature": 25 }
+    ],
+    "packaging_options": [
+      "180 kg"
+    ],
+    "applications": [
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Used as a reaction solvent in pharmaceutical synthesis, particularly for reactions involving organometallic reagents (e.g., Grignard reactions, lithium aluminum hydride reductions) and as a solvent for electrolytes in lithium batteries used in some medical devices."
+        ]
+      },
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Solvent for organometallic reactions",
+          "electrolytes in batteries",
+          "polymer synthesis",
+          "industrial solvent for resins and adhesives."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "f8d2c0e4-a7b1-4c3d-8e9f-0a1b2c3d4e5f",
+    "name": "Bis(2-methoxy ethyl)ether (DEDM)",
+    "cas_no": "111-96-6",
+    "ec_number": null,
+    "molecular_formula": "C6H14O3",
+    "description": "Bis(2-methoxyethyl) ether, also known as Diethylene Glycol Dimethyl Ether or Diglyme, is a high-boiling, polar aprotic solvent with excellent solvating power for a variety of organic and inorganic compounds.",
+    "characteristics": [
+      "Colorless transparent liquid, slightly with an ether odor."
+    ],
+    "typical_properties": [
+      { "name": "Formula Weight", "value": 134.174, "unit": null },
+      { "name": "Flash Point", "value": 57, "unit": "°C" },
+      { "name": "Boiling Point", "value": 162, "unit": "°C" },
+      { "name": "Density", "value": 0.943, "unit": "g/cm³", "temperature": 20 },
+      { "name": "Refractive Index", "value": 1.408, "unit": null, "temperature": 25 }
+    ],
+    "packaging_options": [
+      "200 kg"
+    ],
+    "applications": [
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Used as a reaction solvent in pharmaceutical synthesis, particularly for reactions requiring higher temperatures or specific solvation properties (e.g., Suzuki couplings, reductions).",
+          "Component in electrolyte solutions."
+        ]
+      },
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Solvent for organometallic reactions",
+          "Grignard reactions",
+          "reductions",
+          "polymerizations",
+          "natural gas processing (acid gas removal)",
+          "industrial solvent",
+          "component in lithium batteries."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "a7b1c3d4-e5f6-7890-1234-567890abcdef",
+    "name": "1,1-Di(2-methoxy ethoxy)ethane (TEDM)",
+    "cas_no": "112-49-2",
+    "ec_number": null,
+    "molecular_formula": "C8H18O4",
+    "description": "1,1-Di(2-methoxyethoxy)ethane is likely an acetal derivative of diethylene glycol monomethyl ether and acetaldehyde. More commonly, the abbreviation TEDM might refer to Triethylene Glycol Dimethyl Ether (CAS 112-49-2). This compound is a high-boiling aprotic solvent.",
+    "characteristics": [
+      "Colorless liquid."
+    ],
+    "typical_properties": [
+      { "name": "Formula Weight", "value": 178.226, "unit": null },
+      { "name": "Flash Point", "value": 113, "unit": "°C" },
+      { "name": "Boiling Point", "value": 216, "unit": "°C" },
+      { "name": "Density", "value": 0.986, "unit": "g/cm³", "temperature": 20 },
+      { "name": "Refractive Index", "value": 1.423, "unit": null, "temperature": 25 }
+    ],
+    "packaging_options": [
+      "200 kg"
+    ],
+    "applications": [
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "If Triethylene Glycol Dimethyl Ether: Used as a high-boiling reaction solvent in pharmaceutical synthesis where specific solvency and thermal stability are required.",
+          "Can be part of specialized extraction or separation processes."
+        ]
+      },
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "If Triethylene Glycol Dimethyl Ether: High-boiling solvent for chemical reactions",
+          "gas absorption",
+          "industrial cleaning",
+          "in lithium batteries."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "e5f6g7h8-i9j0-1234-5678-90abcdef1234",
+    "name": "Tetraethylene Glycol Dimethyl Ether (TETREDM)",
+    "cas_no": "143-24-8",
+    "ec_number": null,
+    "molecular_formula": "C10H22O5",
+    "description": "Tetraethylene Glycol Dimethyl Ether, also known as Tetraglyme, is a high molecular weight glyme ether. It is a polar aprotic solvent with a very high boiling point and excellent solvating capabilities, particularly for metal cations.",
+    "characteristics": [
+      "Colorless transparent liquid."
+    ],
+    "typical_properties": [
+      { "name": "Formula Weight", "value": 222.279, "unit": null },
+      { "name": "Flash Point", "value": 141, "unit": "°C" },
+      { "name": "Boiling Point", "value": 276, "unit": "°C" },
+      { "name": "Density", "value": 1.009, "unit": "g/cm³", "temperature": 20 },
+      { "name": "Refractive Index", "value": 1.432, "unit": null, "temperature": 25 }
+    ],
+    "packaging_options": [
+      "200 kg"
+    ],
+    "applications": [
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Used as a high-boiling reaction solvent in pharmaceutical synthesis, especially for organometallic reactions and processes requiring high temperatures.",
+          "Also used as a phase-transfer catalyst or solvent in complex syntheses."
+        ]
+      },
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "High-boiling solvent for chemical reactions",
+          "gas absorption (e.g., Selexol process for CO2 and H2S removal)",
+          "electrolytes for batteries",
+          "heat transfer fluids",
+          "industrial solvent."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "g7h8i9j0-k1l2-3456-7890-abcdef123456",
+    "name": "Ethylene Glycol Diethyl Ether (DED)",
+    "cas_no": "629-14-1",
+    "ec_number": null,
+    "molecular_formula": "C6H14O2",
+    "description": "Ethylene Glycol Diethyl Ether is a dialkyl ether of ethylene glycol. It is a colorless liquid used as a solvent in various chemical processes.",
+    "characteristics": [
+      "Colorless liquid, slightly with ether flavor."
+    ],
+    "typical_properties": [
+      { "name": "Formula Weight", "value": 118.174, "unit": null },
+      { "name": "Flash Point", "value": 22, "unit": "°C" },
+      { "name": "Boiling Point", "value": 121, "unit": "°C" },
+      { "name": "Density", "value": 0.842, "unit": "g/cm³", "temperature": 20 },
+      { "name": "Refractive Index", "value": 1.3923, "unit": null, "temperature": 25 }
+    ],
+    "packaging_options": [
+      "180 kg"
+    ],
+    "applications": [
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Used as a reaction solvent in pharmaceutical synthesis, especially where a moderately polar aprotic solvent with a relatively low boiling point is suitable."
+        ]
+      },
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Solvent for organic reactions",
+          "extractions",
+          "resins",
+          "lacquers."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "h8i9j0k1-l2m3-4567-890a-bcdef1234567",
+    "name": "Diethylene Glycol Diethyl Ether (DEDE)",
+    "cas_no": "112-36-7",
+    "ec_number": null,
+    "molecular_formula": "C8H18O3",
+    "description": "Diethylene Glycol Diethyl Ether is a dialkyl ether of diethylene glycol. It is a colorless liquid with a higher boiling point than its ethylene glycol counterpart, used as a solvent.",
+    "characteristics": [
+      "Colorless transparent liquid."
+    ],
+    "typical_properties": [
+      { "name": "Formula Weight", "value": 162.227, "unit": null },
+      { "name": "Flash Point", "value": 67, "unit": "°C" },
+      { "name": "Boiling Point", "value": 190, "unit": "°C" },
+      { "name": "Density", "value": 0.909, "unit": "g/cm³", "temperature": 20 },
+      { "name": "Refractive Index", "value": 1.412, "unit": null, "temperature": 25 }
+    ],
+    "packaging_options": [
+      "180 kg"
+    ],
+    "applications": [
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Used as a reaction solvent in pharmaceutical manufacturing processes that may require a higher boiling point or specific solvation characteristics."
+        ]
+      },
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "High-boiling solvent for resins",
+          "lacquers",
+          "organic synthesis",
+          "industrial cleaner component."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "i9j0k1l2-m3n4-5678-90ab-cdef12345678",
+    "name": "Diethylene Glycol Methyl Ethyl Ether (DEME)",
+    "cas_no": "1002-67-1",
+    "ec_number": null,
+    "molecular_formula": "C7H16O3",
+    "description": "Diethylene Glycol Methyl Ethyl Ether is an asymmetrical dialkyl ether of diethylene glycol, offering a balance of properties between dimethyl and diethyl ethers of diethylene glycol. It serves as a solvent.",
+    "characteristics": [
+      "Colorless liquid."
+    ],
+    "typical_properties": [
+      { "name": "Formula Weight", "value": 148.21, "unit": null },
+      { "name": "Flash Point", "value": 82, "unit": "°C" },
+      { "name": "Boiling Point", "value": 179, "unit": "°C" },
+      { "name": "Density", "value": 0.922, "unit": "g/cm³", "temperature": 20 },
+      { "name": "Refractive Index", "value": 1.408, "unit": null, "temperature": 25 }
+    ],
+    "packaging_options": [
+      "200 kg"
+    ],
+    "applications": [
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "May be used as a specialty solvent in pharmaceutical synthesis or formulations where its specific solvency and physical properties are advantageous."
+        ]
+      },
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Solvent for coatings",
+          "inks",
+          "resins",
+          "in chemical synthesis."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "j0k1l2m3-n4o5-6789-0abc-def123456789",
+    "name": "1,2-dibutoxyethane (EDB)",
+    "cas_no": "112-48-1",
+    "ec_number": null,
+    "molecular_formula": "C10H22O2",
+    "description": "1,2-Dibutoxyethane, also known as Ethylene Glycol Dibutyl Ether, is a dialkyl ether of ethylene glycol. It is a colorless liquid with a characteristic ether odor, used as a high-boiling solvent.",
+    "characteristics": [
+      "Colorless liquid, with an ether odor."
+    ],
+    "typical_properties": [
+      { "name": "Formula Weight", "value": 174.28, "unit": null },
+      { "name": "Flash Point", "value": 85, "unit": "°C" },
+      { "name": "Boiling Point", "value": 203.6, "unit": "°C" },
+      { "name": "Density", "value": 0.84, "unit": "g/cm³", "temperature": 20 },
+      { "name": "Refractive Index", "value": 1.415, "unit": null, "temperature": 25 }
+    ],
+    "packaging_options": [
+      "180 kg"
+    ],
+    "applications": [
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Used as a high-boiling reaction solvent in pharmaceutical synthesis, particularly for reactions involving organometallic reagents or requiring high temperatures."
+        ]
+      },
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "High-boiling solvent for organic reactions",
+          "extraction processes",
+          "component in industrial cleaners or specialty fluids."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "k1l2m3n4-o5p6-7890-abcd-ef1234567890",
+    "name": "Diethylene Glycol Di-n-butyl (DEDB)",
+    "cas_no": "112-73-2",
+    "ec_number": null,
+    "molecular_formula": "C12H26O3",
+    "description": "Diethylene Glycol Di-n-butyl Ether is a high-boiling, stable, aprotic solvent with low water solubility and good solvency for various organic compounds.",
+    "characteristics": [
+      "Clear and colorless to pale yellow liquid."
+    ],
+    "typical_properties": [
+      { "name": "Formula Weight", "value": 218.333, "unit": null },
+      { "name": "Flash Point", "value": 118, "unit": "°C" },
+      { "name": "Boiling Point", "value": 256, "unit": "°C" },
+      { "name": "Density", "value": 0.885, "unit": "g/cm³", "temperature": 20 },
+      { "name": "Refractive Index", "value": 1.423, "unit": null, "temperature": 25 }
+    ],
+    "packaging_options": [
+      "180 kg"
+    ],
+    "applications": [
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Can be used as a high-boiling reaction medium or extraction solvent in specific pharmaceutical synthesis processes, especially where low water miscibility is beneficial."
+        ]
+      },
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "High-boiling solvent for chemical reactions",
+          "extraction",
+          "separation processes",
+          "industrial cleaning applications",
+          "component in specialized fluids."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "l2m3n4o5-p6q7-890a-bcde-f12345678901",
+    "name": "Polyethylene Glycol Dimethyl Ether (NHD250/500)",
+    "cas_no": "24991-55-7",
+    "ec_number": null,
+    "molecular_formula": "C4H10O2",
+    "description": "Polyethylene Glycol Dimethyl Ether (CAS 24991-55-7) refers to a polymer of ethylene glycol where both terminal hydroxyl groups are methylated. The NHD250/500 likely refers to average molecular weight ranges (e.g., 250 or 500 g/mol). These are generally aprotic solvents.",
+    "characteristics": [
+      "Light brown and clear liquid."
+    ],
+    "typical_properties": [
+      { "name": "Formula Weight", "value": 94.109, "unit": null },
+      { "name": "Flash Point", "value": 156, "unit": "°C" },
+      { "name": "Boiling Point", "value": 250, "unit": "°C", "qualifier": ">" },
+      { "name": "Density", "value": 1.03, "unit": "g/cm³", "temperature": 20 },
+      { "name": "Refractive Index", "value": 1.441, "unit": null, "temperature": 25 }
+    ],
+    "data_notes": "The provided molecular formula (C4H10O2) and Formula Weight (94.109) are inconsistent with typical PEG dimethyl ethers of MW 250/500, rather fitting monoglyme (EDM), but the CAS number (24991-55-7) is for the polymer.",
+    "packaging_options": [
+      "200 kg"
+    ],
+    "applications": [
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Polyethylene glycol dimethyl ethers of various molecular weights are used as solvents in pharmaceutical synthesis, as absorption solvents, and in certain drug delivery systems.",
+          "Their properties (viscosity, boiling point, solvency) vary with molecular weight."
+        ]
+      },
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Aprotic solvents for organic reactions",
+          "gas absorption (e.g., acid gas removal in Selexol process)",
+          "electrolytes in lithium batteries",
+          "heat transfer fluids",
+          "surfactants",
+          "in polyurethane foam production."
+        ]
+      }
+    ]
+  }
+]

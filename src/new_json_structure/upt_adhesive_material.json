@@ -1,0 +1,844 @@
+[
+  {
+    "id": "1b0a2c3d-4e5f-6789-abcd-ef0123456789",
+    "name": "C5 Hydrocarbon Resin",
+    "cas_no": "64742-16-1",
+    "ec_number": "265-116-8",
+    "molecular_formula": null,
+    "description": "C5 hydrocarbon resin, also known as petroleum resin, is a non-toxic substance in granular form, with a color close to light yellow. It isn't a high polymer but a low polymer with the molecular weight between 300-3000. Featured by acid value, easy mutual solubility, resistant to water, resistant to ethanol and chemicals. It has the chemical stabilizing property to acid and alkaline, viscosity adjusting and thermal stabilizing. C5 resins are mainly used as tackifiers in adhesives (e.g. hot melt, pressure-sensitive adhesives, etc.), and also in road marking paints and rubber products, coating(especially traffic paint), printing ink, paper, etc.",
+    "characteristics": [
+      "Insoluble in water, ketone solvents, and glycol solutions, but it has very good solubility in aromatic hydrocarbons, esters, and chlorinated solvents such as chloroform.",
+      "It benefits from excellent flexibility and adhesion properties.",
+      "C5 petroleum resin belongs to the category of aliphatic resins with low molecular weight, capable of providing good chemical stability in acidic and alkaline environments, and can be blended with C9 petroleum resin."
+    ],
+    "typical_properties": [
+      { "name": "Appearance", "value": "Light yellow granular", "unit": null },
+      { "name": "Softening Point", "min_value": 98, "max_value": 102, "unit": "℃" },
+      { "name": "Color Number", "min_value": 4, "max_value": 6, "unit": "Ga" },
+      { "name": "Acid Value", "value": 0.5, "unit": "%", "qualifier": "max" },
+      { "name": "Iodine Value", "min_value": 20, "max_value": 45, "unit": "mg BR/100g" },
+      { "name": "Insolubles", "value": 0.1, "unit": "%", "qualifier": "max" },
+      { "name": "Ash", "value": 0.1, "unit": "%", "qualifier": "max" },
+      { "name": "Bromine Value", "value": 70, "unit": "g Br/100g", "qualifier": "max" },
+      { "name": "Viscosity (190 ℃)", "min_value": 1500, "max_value": 3000, "unit": "MPa.S" },
+      { "name": "Fire Point", "value": 260, "unit": "℃" }
+    ],
+    "packaging_options": [
+      "25 kgs kraft paper bags",
+      "500 kgs jumbo bag",
+      "1,000 kgs jumbo bag"
+    ],
+    "applications": [
+      {
+        "industry": "Adhesives",
+        "uses": [
+          "Used as a tackifier in hot melt adhesives",
+          "pressure-sensitive adhesives",
+          "solvent-based adhesives"
+        ]
+      },
+      {
+        "industry": "Road Marking Paints",
+        "uses": []
+      },
+      {
+        "industry": "Rubber Products",
+        "uses": []
+      },
+      {
+        "industry": "Coatings",
+        "uses": [
+          "Especially traffic paint",
+          "production of coatings for automotive, construction, and industrial applications",
+          "due to its excellent adhesion and compatibility with other materials"
+        ]
+      },
+      {
+        "industry": "Printing Ink",
+        "uses": [
+          "Used as a resin",
+          "excellent compatibility with pigments and other additives"
+        ]
+      },
+      {
+        "industry": "Paper",
+        "uses": []
+      }
+    ]
+  },
+  {
+    "id": "2c3d4e5f-6789-abcd-ef01-23456789abcd",
+    "name": "Chloroprene Rubber CR 232",
+    "cas_no": "9010-98-4",
+    "ec_number": null,
+    "molecular_formula": null,
+    "description": "A xanthogen or dodecyl mercaptan modified polychloroprene rubber with medium crystallization rate. The density is 1.23. It has good heat resistance and high temperature stability. It is similar to Denka’s M-40 and Du Pont’s neoprene W.",
+    "characteristics": [
+      "White or grey chips, with talcum as a release agent, no mechanical impurities."
+    ],
+    "typical_properties": [
+      { "name": "Mooney viscosity (ML)", "value": "30~45", "unit": null, "grade": "CR 2321" },
+      { "name": "Mooney viscosity (ML)", "value": "46~55", "unit": null, "grade": "CR 2322" },
+      { "name": "Mooney viscosity (ML)", "value": "70-130", "unit": null, "qualifier": "customized", "grade": "CR2323" },
+      { "name": "Mooney burning", "value": 11, "unit": "Min", "qualifier": "≥", "sub_property": "Mst5" },
+      { "name": "Tensile Strength", "value": 12, "unit": "Mpa", "qualifier": "≥" },
+      { "name": "500% Stress at Definite Elongation", "min_value": 1, "max_value": 5, "unit": "Mpa" },
+      { "name": "Elongation at Failure", "value": 750, "unit": "%", "qualifier": "≥" },
+      { "name": "Volatile matter", "value": 1.5, "unit": "%", "qualifier": "≤" },
+      { "name": "Ash", "value": 1.0, "unit": "%", "qualifier": "≤" }
+    ],
+    "packaging_options": [
+      "25kg kraft paper bag"
+    ],
+    "applications": [
+      {
+        "industry": "Rubber Products",
+        "uses": [
+          "Used for manufacture of light-colored rubber products such as seals",
+          "dust cover",
+          "rubber covered roller",
+          "lining",
+          "rubber dams",
+          "hose outer sheath"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "3d4e5f67-89ab-cdef-0123-456789abcdef",
+    "name": "Chloroprene Rubber CR 244",
+    "cas_no": "9010-98-4",
+    "ec_number": null,
+    "molecular_formula": null,
+    "description": "A xanthogen-modified polychloroprene rubber with fast crystallization rate, high cohesion force and adhesion strength at normal temperature. Fast crystallization rate, density 1.23, milky or light brown block, non-polluting. Its molecular structure is regular, its cohesion is high, and its adhesive strength is high at room temperature. Used mainly for production of adhesives. It is similar to Du Pont's neoprene type AD-20 and Denka A-90.",
+    "characteristics": [],
+    "typical_properties": [
+      { "name": "CR Series", "value": null, "unit": null },
+      { "name": "Crystallization", "value": "High", "unit": null, "grade": "CR-2441" },
+      { "name": "Ash Content", "value": 1.0, "unit": "%", "qualifier": "≤", "grade": "CR-2441" },
+      { "name": "Volatiles Content", "value": 1.5, "unit": "%", "qualifier": "≤", "grade": "CR-2441" },
+      { "name": "Peeling Strengthen", "value": 90, "unit": "Cm", "qualifier": "≥", "grade": "CR-2441" }
+    ],
+    "grade_specific_properties": [
+      {
+        "grade": "CR-2441",
+        "properties": [
+          { "name": "Brookfield Viscosity In 5% toluene solution (at 23℃)", "min_value": 25, "max_value": 34, "unit": "mPa.s" },
+          { "name": "Brookfield Viscosity In 15% toluene solution (at 23℃)", "min_value": 1000, "max_value": 2000, "unit": "mPa.s" }
+        ]
+      },
+      {
+        "grade": "CR-2442",
+        "properties": [
+          { "name": "Brookfield Viscosity In 5% toluene solution (at 23℃)", "min_value": 35, "max_value": 53, "unit": "mPa.s" },
+          { "name": "Brookfield Viscosity In 15% toluene solution (at 23℃)", "min_value": 2000, "max_value": 3000, "unit": "mPa.s" }
+        ]
+      },
+      {
+        "grade": "CR-2443",
+        "properties": [
+          { "name": "Brookfield Viscosity In 5% toluene solution (at 23℃)", "min_value": 54, "max_value": 75, "unit": "mPa.s" },
+          { "name": "Brookfield Viscosity In 15% toluene solution (at 23℃)", "min_value": 3000, "max_value": 5000, "unit": "mPa.s" }
+        ]
+      },
+      {
+        "grade": "CR-2444",
+        "properties": [
+          { "name": "Brookfield Viscosity In 5% toluene solution (at 23℃)", "min_value": 76, "max_value": 115, "unit": "mPa.s" },
+          { "name": "Brookfield Viscosity In 15% toluene solution (at 23℃)", "min_value": 5000, "max_value": 7000, "unit": "mPa.s" }
+        ]
+      },
+      {
+        "grade": "CR-244A",
+        "properties": [
+          { "name": "Brookfield Viscosity In 5% toluene solution (at 23℃)", "min_value": 116, "max_value": 140, "unit": "mPa.s" },
+          { "name": "Brookfield Viscosity In 15% toluene solution (at 23℃)", "min_value": 7000, "max_value": 9000, "unit": "mPa.s" }
+        ]
+      },
+      {
+        "grade": "CR-244B",
+        "properties": [
+          { "name": "Brookfield Viscosity In 5% toluene solution (at 23℃)", "value": 140, "unit": "mPa.s", "qualifier": "≥" },
+          { "name": "Brookfield Viscosity In 15% toluene solution (at 23℃)", "value": 9000, "unit": "mPa.s", "qualifier": "≥" }
+        ]
+      }
+    ],
+    "packaging_options": [
+      "25kg kraft paper bag"
+    ],
+    "applications": [
+      {
+        "industry": "Adhesives",
+        "uses": [
+          "Main substrate for neoprene adhesives",
+          "Widely used for self-adhesion or mutual adhesion of rubber",
+          "leather",
+          "fiber",
+          "metal",
+          "wood",
+          "cement products"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "4e5f6789-abcd-ef01-2345-6789abcdef01",
+    "name": "Dark color C9 Hydrocarbon Resin",
+    "cas_no": "64742-16-1",
+    "ec_number": "265-116-8",
+    "molecular_formula": null,
+    "description": "Dark Color C9 petroleum resin, also known as Dark Color C9 Hydrocarbon Resin, is a petroleum by-product of ethylene made of C9 fraction which is produced by pre-treatment, polymerization and distillation processes. It is not a high polymer but a low polymer molecular weight between 300-3000. It has the characteristics of low acid value, good miscibility, water, ethanol and chemical resistance, the chemical stability against acid, the good adjustment of viscosity and thermal stability. Generally, C9 petroleum resin is not used alone, but as promoters, regulators, modifiers used with other resin. It is mainly used in coatings, rubber additives, paper additives, inks, adhesives and other fields, and has a large market demand.",
+    "characteristics": [
+      "Soluble in acetone, methyl ethyl ketone, cyclohexane, ethylene dichloride, ethyl acetate, toluene, gasoline, etc.",
+      "Insoluble in ethanol and water."
+    ],
+    "typical_properties": [
+      { "name": "Softening Point (R & B)", "value": 100, "unit": "℃" },
+      { "name": "Softening Point (R & B)", "value": 110, "unit": "℃" },
+      { "name": "Softening Point (R & B)", "value": 120, "unit": "℃" },
+      { "name": "Gardner Color No. series (Resin: toluene=1:1)", "min_value": 15, "max_value": 18, "unit": "#" },
+      { "name": "Acid Value", "value": 0.5, "unit": "mgKOH/g", "qualifier": "max" },
+      { "name": "Ash Content", "value": 0.1, "unit": "%", "qualifier": "max" }
+    ],
+    "packaging_options": [
+      "25 kgs kraft paper bags",
+      "500 kgs jumbo bag",
+      "1,000 kgs jumbo bag"
+    ],
+    "applications": [
+      {
+        "industry": "Paints Industry",
+        "uses": [
+          "Mainly use the high softening point of C9 petroleum resin which can increase the gloss of paint",
+          "improve the adhesion, the hardness and the resistance ability of acid and alkali."
+        ]
+      },
+      {
+        "industry": "Tire and Rubber Industry",
+        "uses": [
+          "Low softening point of C9 petroleum resin is mainly used which has a good miscibility with natural rubber particles, and little affect on rubber vulcanization.",
+          "Adding in rubber and tires, petroleum resin can increase the adhesion and the reinforcement and can also play as softener."
+        ]
+      },
+      {
+        "industry": "Adhesives Industry",
+        "uses": [
+          "C9 petroleum resin having good adhesion, added in the process of producing adhesives and pressure-sensitive adhesives can improve the adhesive bond strength, acid resistance, alkali resistance and water resistance, and also can reduce production costs effectively."
+        ]
+      },
+      {
+        "industry": "Ink Industry",
+        "uses": [
+          "Mainly use the high softening point of C9 petroleum resin which can reach the effect of show color, quick-drying and brightening and improve printing performance."
+        ]
+      },
+      {
+        "industry": "Others",
+        "uses": [
+          "Can be used as paper glue",
+          "plastic modifier"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5f6789ab-cdef-0123-4567-89abcdef0123",
+    "name": "Chloroprene Rubber DCR 114",
+    "cas_no": "9010-98-4",
+    "ec_number": null,
+    "molecular_formula": null,
+    "description": "A sulfur-modified copolymer made by copolymerization of chloroprene and dichloro-butadiene, a product that has excellent crystallization resistance and good molding adhesion. Used mainly for manufacture of dynamic products with high strength such as conveyer, synchronous belt, etc. It is similar to Du Pont’s neoprene type GRT and Denka’s PS-40.",
+    "characteristics": [],
+    "typical_properties": [
+      { "name": "Mooney viscosity (ML)", "min_value": 30, "max_value": 45, "unit": null, "grade": "DCR 1141" },
+      { "name": "Mooney viscosity (ML)", "min_value": 46, "max_value": 60, "unit": null, "grade": "DCR 1142" },
+      { "name": "Mooney burning", "value": 25, "unit": "Min", "qualifier": "≥", "sub_property": "Mst5" },
+      { "name": "Tensile Strength", "value": 20, "unit": "Mpa", "qualifier": "≥" },
+      { "name": "500% Stress at Definite Elongation", "min_value": 1, "max_value": 5, "unit": "Mpa" },
+      { "name": "Elongation at Failure", "value": 800, "unit": "%", "qualifier": "≥" },
+      { "name": "Volatile matter", "value": 1.5, "unit": "%", "qualifier": "≤" },
+      { "name": "Ash", "value": 1.5, "unit": "%", "qualifier": "≤" }
+    ],
+    "packaging_options": [
+      "25kg kraft paper bag"
+    ],
+    "applications": [
+      {
+        "industry": "Rubber Products",
+        "uses": [
+          "Used to manufacture belts",
+          "timing belts",
+          "multi-coupling belts"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "6789abcd-ef01-2345-6789-abcdef012345",
+    "name": "Chloroprene Rubber DCR 213",
+    "cas_no": "9010-98-4",
+    "ec_number": null,
+    "molecular_formula": null,
+    "description": "A xanthogen-modified copolymer with excellent stability, crystallizing and cold resistance. Has excellent anti-crystallization properties. Mainly used for dust cover, bridge damping pads, sealing strips and soon. It’s similar to Du Pont’s Neoprene type WRT and Denka’s S-40.",
+    "characteristics": [],
+    "typical_properties": [
+      { "name": "Mooney viscosity (ML)", "min_value": 30, "max_value": 45, "unit": null, "grade": "DCR 2131" },
+      { "name": "Mooney viscosity (ML)", "min_value": 46, "max_value": 55, "unit": null, "grade": "DCR 2132" },
+      { "name": "Mooney burning", "value": 14, "unit": "Min", "qualifier": "≥", "sub_property": "Mst5" },
+      { "name": "Tensile Strength", "value": 12, "unit": "Mpa", "qualifier": "≥" },
+      { "name": "500% Stress at Definite Elongation", "min_value": 1, "max_value": 5, "unit": "Mpa" },
+      { "name": "Elongation at Failure", "value": 700, "unit": "%", "qualifier": "≥" },
+      { "name": "Volatile matter", "value": 1.5, "unit": "%", "qualifier": "≤" },
+      { "name": "Ash", "value": 1.5, "unit": "%", "qualifier": "≤" }
+    ],
+    "packaging_options": [
+      "25kg kraft paper bag"
+    ],
+    "applications": [
+      {
+        "industry": "Rubber Products",
+        "uses": [
+          "Used in low-temperature products",
+          "anti-corrosive liners, such as vehicle sealing parts",
+          "rotating protective covers",
+          "hold-in belts",
+          "rubber fittings in recorders",
+          "vibration absorber for bridges"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "789abcdef0-1234-5678-9abcdef01234",
+    "name": "Ethylene Thiourea",
+    "cas_no": "96-45-7",
+    "ec_number": "202-506-9",
+    "molecular_formula": "C3H6N2S",
+    "description": "Rubber accelerator ETU is an ultra-accelerator for polychloroprene rubber. It is also used in latex as a primary accelerator. It is active even at low temperatures. ETU can be used without zinc oxide for transportation articles. It is an antioxidant in adhesive systems.",
+    "characteristics": [
+      "White powder. Little bitter.",
+      "Density is 1.42-1.43.",
+      "Soluble in water, alcohol, ethylene glycol and pyridine, do not dissolve ether, benzene, chloroform and petroleum ether.",
+      "No pollution to final products.",
+      "Stabilization storage."
+    ],
+    "typical_properties": [],
+    "product_forms": [
+      {
+        "form": "Powder",
+        "properties": [
+          { "name": "Appearance", "value": "White", "unit": null },
+          { "name": "Initial M.P.", "value": 193.0, "unit": "℃", "qualifier": "≥" },
+          { "name": "Loss on Drying", "value": 0.40, "unit": "%", "qualifier": "≤" },
+          { "name": "Ash", "value": 0.30, "unit": "%", "qualifier": "≤" },
+          { "name": "Residues (150μm)", "value": 0.10, "unit": "%", "qualifier": "≤" },
+          { "name": "Residues (63μm)", "value": 0.50, "unit": "%", "qualifier": "≤" }
+        ]
+      },
+      {
+        "form": "Oil-filled Powder",
+        "properties": [
+          { "name": "Appearance", "value": "White", "unit": null },
+          { "name": "Initial M.P.", "value": 193.0, "unit": "℃", "qualifier": "≥" },
+          { "name": "Loss on Drying", "value": 0.40, "unit": "%", "qualifier": "≤" },
+          { "name": "Ash", "value": 0.30, "unit": "%", "qualifier": "≤" },
+          { "name": "Residues (150μm)", "value": 0.10, "unit": "%", "qualifier": "≤" },
+          { "name": "Residues (63μm)", "value": 0.50, "unit": "%", "qualifier": "≤" },
+          { "name": "Oil Content", "min_value": 1.0, "max_value": 2.0, "unit": "%" }
+        ]
+      },
+      {
+        "form": "Granule",
+        "properties": [
+          { "name": "Appearance", "value": "White", "unit": null },
+          { "name": "Initial M.P.", "value": 193.0, "unit": "℃", "qualifier": "≥" },
+          { "name": "Loss on Drying", "value": 0.40, "unit": "%", "qualifier": "≤" },
+          { "name": "Ash", "value": 0.30, "unit": "%", "qualifier": "≤" },
+          { "name": "Hardness", "min_value": 1, "max_value": 4, "unit": "N" }
+        ]
+      }
+    ],
+    "packaging_options": [
+      "25 kgs plastic woven bag with plastic film bag",
+      "Kraft paper bag with PE bag inside"
+    ],
+    "applications": [
+      {
+        "industry": "Rubber",
+        "uses": [
+          "Can be used for chloroprene rubber, Epichlorohydrin rubber, chlorinated polyethylene, etc.",
+          "Particularly suited to non-curing system of the chlorine-butylamine Hopewell accelerator.",
+          "Can often be used at 100-500 ℃, with the right selection system can be the best rapid curing, and the whole parade security.",
+          "Its products vulcanized high tensile strength, permanent deformation small for W (54-1 type polychloroprene), a non-curing system into effect significantly.",
+          "Usually with zinc oxide and magnesium oxide together with the use, mainly for industrial products, and coating lines, shoes and other clothing chloroprene rubber products."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "89abcdef01-2345-6789-abcdef012345",
+    "name": "Fumed silica",
+    "cas_no": "112945-52-5",
+    "ec_number": "231-545-4",
+    "molecular_formula": "O2Si",
+    "description": "Fumed silica is composed of submicron-sized spheres, which are 40-60% fused into short chains, very highly branched, 0.1-0.2 microns long. The spheres are quite uniform in size for a given product, but the chain lengths are quite variable, 10 to 30 units in length. The surface area, which varies with the particle size, gives a good approximation of the sphere diameter. The smaller the particles, the larger the estimated surface area.",
+    "characteristics": [
+      "White, non-toxic, tasteless, odorless, non-polluting non-metallic oxide.",
+      "Small particle size, large specific surface area, high surface activity."
+    ],
+    "typical_properties": [
+      { "name": "Appearance", "value": "White powder", "unit": null },
+      { "name": "Whiteness", "value": 98, "unit": null, "qualifier": "min" },
+      { "name": "SiO2 content", "value": 99.99, "unit": "%", "qualifier": "min" },
+      { "name": "pH value", "min_value": 3.5, "max_value": 4.5, "unit": null },
+      { "name": "Average particle value", "value": 14, "unit": "nm" },
+      { "name": "Bulk density", "min_value": 40, "max_value": 50, "unit": "g/L" },
+      { "name": "Heating loss (105 for 2h)", "min_value": 0.5, "max_value": 1.0, "unit": "%" },
+      { "name": "Ignition loss (1,000 for 2h)", "min_value": 1.0, "max_value": 1.5, "unit": "%" },
+      { "name": "BET specific surface area", "value": 200, "unit": "m2/g", "tolerance": "±25" }
+    ],
+    "packaging_options": [
+      "10 kgs net plastic bag",
+      "20 kgs net plastic bag"
+    ],
+    "applications": [
+      { "industry": "Paint and Coating", "uses": [] },
+      { "industry": "Unsaturated Polyester Resins", "uses": [] },
+      { "industry": "Laminating Resins and Gel Coat", "uses": [] },
+      { "industry": "HTV and RTV-2K Silicon Rubber", "uses": [] },
+      { "industry": "Adhesive and Fluid Sealant", "uses": [] },
+      { "industry": "Printing Ink", "uses": [] },
+      { "industry": "Cable Rubber", "uses": [] },
+      { "industry": "Plant Protection", "uses": [] },
+      { "industry": "Food and Cosmetics", "uses": [] },
+      { "industry": "Silicon Rubber Reinforcement", "uses": [] },
+      { "industry": "Powder Quality Improvement", "uses": [] },
+      { "industry": "Improve Liquidity and Anti-blocking Characteristic", "uses": [] }
+    ]
+  },
+  {
+    "id": "9abcdef012-3456-789a-bcdef0123456",
+    "name": "Gum Rosin",
+    "cas_no": "8050-09-07",
+    "ec_number": "232-475-7",
+    "molecular_formula": "C19H29COOH",
+    "description": "Gum rosin is the transparent light yellow or transparent yellow solid, it's derived from pine trees and some other plants, primarily conifers. It is produced by heating fresh liquid resin, which causes the volatile terpene components to evaporate. Rosin is brittle at room temperature but melts at relatively low temperatures, such as those achieved on a stove. Its primary chemical components are resin acids, especially abietic acid. It is a kind of natural resin, mainly composed of various kinds of resin acids; it can be dissolved easily in many organic solvents, and has special chemical activity.",
+    "characteristics": [
+      "Transparent light yellow or transparent yellow solid",
+      "Soluble in alcohol, benzene, ether.",
+      "Insoluble in water."
+    ],
+    "typical_properties": [],
+    "packaging_options": [
+      "225kgs galvanized iron drum"
+    ],
+    "applications": [
+      {
+        "industry": "Raw Material Production",
+        "uses": [
+          "Paper",
+          "Coatings",
+          "Inks",
+          "Rubber",
+          "Soaps",
+          "Electronic industrial products",
+          "Food grade ester gum",
+          "Rosin ester resins"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "abcdef0123-4567-89ab-cdef-0123456789ab",
+    "name": "C9 Hydrocarbon Resin",
+    "cas_no": "64742-16-1",
+    "ec_number": "265-116-8",
+    "molecular_formula": null,
+    "description": "Light color C9 petroleum resin, also known as light color C9 Hydrocarbon Resin, is a petroleum by-product of ethylene made by C9 fraction which is produced by pre-treatment, polymerization and distillation processes. It is not a high polymer but a low polymer molecular weight between 300-3000. It has the characteristics of low acid value, good miscibility, water, ethanol and chemical resistance, the chemical stability against acid, the good adjustment of viscosity and thermal stability. Generally, C9 petroleum resin is not used alone, but as promoters, regulators, modifiers used with other resin. It is mainly used in coatings, rubber additives, paper additives, inks, adhesives and other fields, and has a large market demand.",
+    "characteristics": [
+      "Light yellow to light brown granules",
+      "Transparent and shiny",
+      "Soluble in acetone, methyl ethyl ketone, cyclohexane, ethylene dichloride, ethyl acetate, toluene, gasoline, etc.",
+      "Insoluble in ethanol and water."
+    ],
+    "typical_properties": [
+      { "name": "Softening Point (R & B)", "value": 100, "unit": "℃" },
+      { "name": "Softening Point (R & B)", "value": 110, "unit": "℃" },
+      { "name": "Softening Point (R & B)", "value": 120, "unit": "℃" },
+      { "name": "Softening Point (R & B)", "value": 130, "unit": "℃" },
+      { "name": "Softening Point (R & B)", "value": 140, "unit": "℃" },
+      { "name": "Gardner Color No. series (Resin: toluene =1:1)", "min_value": 4, "max_value": 7, "unit": "#" },
+      { "name": "Acid Value", "value": 0.5, "unit": "mgKOH/g", "qualifier": "max" }
+    ],
+    "packaging_options": [
+      "25 kgs kraft paper bags",
+      "500 kgs jumbo bag",
+      "1,000 kgs jumbo bag"
+    ],
+    "applications": [
+      {
+        "industry": "Paints Industry",
+        "uses": [
+          "Mainly use the high softening point of C9 petroleum resin which can increase the gloss of paint",
+          "improve the adhesion, the hardness and the resistance ability of acid and alkali."
+        ]
+      },
+      {
+        "industry": "Tire and Rubber Industry",
+        "uses": [
+          "Low softening point of C9 petroleum resin is mainly used which has a good miscibility with natural rubber particles, and little affect on rubber vulcanization.",
+          "Adding in rubber and tires, petroleum resin can increase the adhesion and the reinforcement and can also play as softener."
+        ]
+      },
+      {
+        "industry": "Adhesives Industry",
+        "uses": [
+          "C9 petroleum resin having good adhesion, added in the process of producing adhesives and pressure-sensitive adhesives can improve the adhesive bond strength, acid resistance, alkali resistance and water resistance, and also can reduce production costs effectively."
+        ]
+      },
+      {
+        "industry": "Ink Industry",
+        "uses": [
+          "Mainly use the high softening point of C9 petroleum resin which can reach the effect of show color, quick-drying and brightening and improve printing performance."
+        ]
+      },
+      {
+        "industry": "Others",
+        "uses": [
+          "Can be used as paper glue",
+          "plastic modifier"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "b1c2d3e4-f5a6-789b-cdef-0123456789ab",
+    "name": "Phenolic Resin 2402",
+    "cas_no": "115-77-5",
+    "ec_number": null,
+    "molecular_formula": null,
+    "description": "Phenolic resin 2402 is a 100% fat-soluble phenolic resin. It is used as a rubber vulcanizer for butyl rubber, natural rubber, styrene-butadiene rubber (SBR), silicone, and is particularly suitable for vulcanizing butyl rubber. Tertiary butyl phenol and methanal polycondensation under the action of alkaline medium, to get oily pure phenolic resin. Soluble in butyl, acetate, xylene, vegetable oil. Phenolic Resin 2402 is mainly used in adhesive for bonding leather, rubber-to-rubber, or rubber-to-metal surfaces. It is ideally suited for this because it has very good binding qualities and has a particular tackiness for the surface of leather and rubber.",
+    "characteristics": [],
+    "typical_properties": [
+      { "name": "Appearance", "value": "Light yellow to amber white transparent lumpish solid", "unit": null },
+      { "name": "Softening Point (R&B)", "min_value": 85, "max_value": 120, "unit": "℃" },
+      { "name": "Methylol Content", "min_value": 9, "max_value": 15, "unit": "%" },
+      { "name": "Lipid Solubility (1:2 Tung oil, 240℃)", "value": "Total Soluble", "unit": null },
+      { "name": "Free Phenol", "value": 1, "unit": "%", "qualifier": "max" },
+      { "name": "Water Content", "value": 1, "unit": "%" },
+      { "name": "Ash Content", "value": 0.3, "unit": "wt.%", "qualifier": "max" }
+    ],
+    "packaging_options": [
+      "25kgs kraft paper bag"
+    ],
+    "applications": [
+      {
+        "industry": "Rubber Vulcanizer",
+        "uses": [
+          "For butyl rubber, natural rubber, styrene-butadiene rubber, silicone rubber, etc.",
+          "Especially used for the vulcanization of butyl rubber to improve its heat resistance.",
+          "Has excellent properties such as small deformation, good heat resistance, high tensile strength, and low elongation.",
+          "Used to manufacture heat-resistant butyl rubber products. The reference dosage is 5-10 parts."
+        ]
+      },
+      {
+        "industry": "Chloroprene Rubber Adhesives",
+        "uses": [
+          "Compatible with chloroprene rubber.",
+          "Formulated chloroprene rubber adhesive can increase the heat resistance temperature of the adhesive and increase adhesion."
+        ]
+      },
+      {
+        "industry": "Coating Industry",
+        "uses": [
+          "Can be used to produce external magnetic paint, floor paint, ship paint, anti-rust paint, water-based ink and thin-layer anti-rust oil products.",
+          "The nitro paint made by heating with drying oil has good gloss in the paint film, and has the characteristics of water resistance, weather resistance, UV resistance, chemical corrosion resistance and electrical insulation."
+        ]
+      },
+      {
+        "industry": "Other Industrial Products",
+        "uses": [
+          "Can be used as a vulcanizer, reinforcing agent, and tackifier in the production of polyester insulating tape, oil pipe anticorrosive tape, etc. to improve product performance and life.",
+          "Has broad development prospects in other industrial products.",
+          "2402 resin is especially effective when mixed with terpene resin."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "c1d2e3f4-g5h6-7890-abcd-ef0123456789",
+    "name": "Polyvinyl Alcohol (PVA)",
+    "cas_no": "9002-89-5",
+    "ec_number": "209-183-3",
+    "molecular_formula": "C2H4O",
+    "description": "Polyvinyl alcohol (PVOH, PVA, or PVAl) is a water-soluble synthetic polymer. It has the idealized formula [CH2CH(OH)]n, with properties between those of plastics and rubber. It is used in papermaking, textile warp sizing, as a thickener and emulsion stabilizer in polyvinyl acetate (PVAc) adhesive formulations, in a variety of coatings, and 3D printing. It is colourless (white) and odorless. It is commonly supplied as beads or as solutions in water. Without an externally added crosslinking agent, PVA solution can be gelled through repeated freezing-thawing, yielding highly strong, ultrapure, biocompatible hydrogels which have been used for a variety of applications such as vascular stents, cartilages, contact lenses, etc.",
+    "characteristics": [
+      "White flake, flocculent or powdery solid, odorless.",
+      "Soluble in water (above 95°C), slightly soluble in dimethyl sulfoxide, insoluble in gasoline, kerosene, vegetable oil, benzene, toluene, ethylene dichloride, carbon tetrachloride, acetone, ethyl acetate, methanol, ethylene glycol, etc."
+    ],
+    "typical_properties": [
+      { "name": "Appearance", "value": "White granular", "unit": null },
+      { "name": "Purity", "value": 93.5, "unit": "%", "qualifier": "min" },
+      { "name": "Viscosity", "min_value": 44.0, "max_value": 56.0, "unit": "mpa.s" },
+      { "name": "Alcoholysis Degree", "min_value": 86.0, "max_value": 89.0, "unit": "%(mol/mol)" },
+      { "name": "Moisture", "value": 5.0, "unit": "%", "qualifier": "max" },
+      { "name": "Ash", "value": 0.5, "unit": "%", "qualifier": "max" },
+      { "name": "PH Value", "min_value": 5.0, "max_value": 7.0, "unit": null }
+    ],
+    "packaging_options": [
+      "25 kgs kraft paper bag"
+    ],
+    "applications": [
+      {
+        "industry": "Textile Industry",
+        "uses": [
+          "Raw materials of warp pulp",
+          "Fabric finishing agent",
+          "Vinylon Fiber"
+        ]
+      },
+      {
+        "industry": "Building",
+        "uses": [
+          "Interior and exterior wall paint",
+          "Adhesives"
+        ]
+      },
+      {
+        "industry": "Chemical Industry",
+        "uses": [
+          "Polymerization emulsifier",
+          "Dispersant",
+          "Polyvinyl formal",
+          "Acetal",
+          "Butyrate Aldehyde Resin"
+        ]
+      },
+      {
+        "industry": "Paper Industry",
+        "uses": [
+          "Paper binder"
+        ]
+      },
+      {
+        "industry": "Agriculture",
+        "uses": [
+          "Soil improvers",
+          "Pesticide adhesion synergist",
+          "Polyvinyl alcohol film"
+        ]
+      },
+      {
+        "industry": "Daily Cosmetics",
+        "uses": []
+      },
+      {
+        "industry": "High-frequency Quenching Agent",
+        "uses": []
+      }
+    ]
+  },
+  {
+    "id": "d2e3f4g5-h6i7-890a-bcde-f0123456789a",
+    "name": "Chloroprene Rubber SN232",
+    "cas_no": "9010-98-4",
+    "ec_number": null,
+    "molecular_formula": null,
+    "description": "Chloroprene rubber SN232 is a general purpose, it is obtained by mercaptan modified and choroprene monomer by emulsion polymerization with medium rate of crystallization, for using a Nairit recipe and process technology. It can be seen as an equivalent to Dupont W of the Unite States. SN232, which has good properties of physical mechanics and plastication, compared with CR232, is superior in processability, can be mixed without mastication, the surface of sheet is flat and smooth and non-stick to the mill rolls, is used in the form of a blend with many type of chloroprene rubber, has very lower compression set and excellent elasticity, has the same processability as Dupont W of the Unite State. It exhibits resistant to oil, chemical, sunlight, abrasion, as well as extension of the fine is not flammable and better storage stability, is widely used in general rubber products.",
+    "characteristics": [],
+    "typical_properties": [
+      { "name": "Mooney viscosity ML 100℃", "min_value": 42, "max_value": 54, "unit": null, "sub_property": "1 4" },
+      { "name": "Mooney scorch MSt5", "value": 12, "unit": "min", "qualifier": "≥" },
+      { "name": "Tensile strength elongation", "value": 13, "unit": "Mpa", "qualifier": "≥" },
+      { "name": "Modulus at 500%", "min_value": 2, "max_value": 5, "unit": "Mpa" },
+      { "name": "Ultimate elongation", "value": 700, "unit": "%", "qualifier": "≥" },
+      { "name": "Mass fraction of volatiles", "value": 0.8, "unit": "wt.%", "qualifier": "≤" },
+      { "name": "Mass fraction of ash", "value": 1.0, "unit": "wt.%", "qualifier": "≤" }
+    ],
+    "packaging_options": [
+      "25kg kraft paper bag"
+    ],
+    "applications": [
+      {
+        "industry": "Rubber Products",
+        "uses": [
+          "Mainly used for producing the conveyor belts",
+          "extruded bars",
+          "a variety of hose tapes",
+          "adhesive",
+          "rubber seal",
+          "wire and cable jackets"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "e3f4g5h6-i7j8-90ab-cdef-0123456789ab",
+    "name": "Chloroprene Rubber SN238",
+    "cas_no": "9010-98-4",
+    "ec_number": null,
+    "molecular_formula": null,
+    "description": "Chloroprene rubber SN238 is a general purpose, it is obtained by mercaptan modified and Chloroprene monomer by emulsion polymerization with medium rate of crystallization, for using a Narit recipe and process technology. It can be seen as an equivalent to Dupont WHV-100 of the United States. Chloroprene rubber SN 238 is, which has the same properties as SN231 and SN 232 except for its higher Mooney viscosity. An outstanding characteristic of this grade has excellent cohesion, in the production, vulcanizate maintains its good physical properties when a large amount of fillers and oil are added. It has a medium rate of crystallization and good solubility, can regulate the adhesion tack to keep a time and improve heat resistance. It has the same processability as Dupont WHV-100 of the United States.",
+    "characteristics": [],
+    "typical_properties": [
+      { "name": "Mooney viscosity ML", "min_value": 90, "max_value": 110, "unit": null },
+      { "name": "Mooney scorch MSt5", "value": 12, "unit": "min", "qualifier": "≥" },
+      { "name": "Tensile strength elongation", "value": 13, "unit": "Mpa", "qualifier": "≥" },
+      { "name": "Modulus at 500%", "min_value": 4, "max_value": 8, "unit": "Mpa" },
+      { "name": "Ultimate elongation", "value": 650, "unit": "%", "qualifier": "≥" },
+      { "name": "Brookfield solution viscosity (5% toluene solution at 25℃)", "min_value": 30, "max_value": 65, "unit": "mpa.s" },
+      { "name": "Mass fraction of volatiles", "value": 0.8, "unit": "wt.%", "qualifier": "≤" },
+      { "name": "Mass fraction of ash", "value": 1.0, "unit": "wt.%", "qualifier": "≤" }
+    ],
+    "packaging_options": [
+      "25kg kraft paper bag"
+    ],
+    "applications": [
+      {
+        "industry": "Highly Loading Products",
+        "uses": [
+          "Mainly suitable for production goods of highly loading",
+          "Used in the form of a blend with the grades of adhesive to preparing cement.",
+          "Production things of extruded bars",
+          "a variety of hoses",
+          "tapes",
+          "rubber seals",
+          "hard goods",
+          "wire and cable jackets."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "f4g5h6i7-j8k9-0abc-def0-123456789abc",
+    "name": "Chloroprene Rubber SN242",
+    "cas_no": "9010-98-4",
+    "ec_number": null,
+    "molecular_formula": null,
+    "description": "SN-242 is a mercaptan modified chloroprene rubber with excellent adhesive strength and produced using a Nairit recipe and process technology. SN-242 has a high crystallization rate and can be seen as an equivalent to the AD-20 grade from DuPont. SN-242 grade polychloroprene has a fast rate of crystallization, stronger cohesion, and good storage stability. Of the SN-24 series, this grade has a medium viscosity and has a much better solubility and uniformity than CR-244. SN-242 can be dissolved in toluene or mixed solvents. Preparing adhesive cements by SN-242 is light in color and high bonding strength, quick good grips, easy handling, the adhesion layer to keep a long time. It exhibits the good resistant to ozone, weather, oil, chemical corrosion and fire. SN-242 can be divided into SN-242A and SN-242B; SN-242A is closer to A-90 and can be used as applicable grade of preparing grafted adhesive; SN242B is closer to AD-20, mainly preparing decoration adhesive and so on.",
+    "characteristics": [],
+    "typical_properties": [],
+    "grade_specific_properties": [
+      {
+        "grade": "SN242A",
+        "properties": [
+          { "name": "Brookfield solution viscosity (5% toluene solution at 25℃)", "min_value": 34, "max_value": 40, "unit": "MPa.s" },
+          { "name": "Mass fraction of volatiles", "value": 1.3, "unit": "wt.%", "qualifier": "≤" },
+          { "name": "Mass fraction of ash", "value": 1.0, "unit": "wt.%", "qualifier": "≤" }
+        ]
+      },
+      {
+        "grade": "SN242B",
+        "properties": [
+          { "name": "Brookfield solution viscosity (5% toluene solution at 25℃)", "min_value": 41, "max_value": 52, "unit": "MPa.s" },
+          { "name": "Mass fraction of volatiles", "value": 1.3, "unit": "wt.%", "qualifier": "≤" },
+          { "name": "Mass fraction of ash", "value": 1.0, "unit": "wt.%", "qualifier": "≤" }
+        ]
+      }
+    ],
+    "packaging_options": [
+      "25kg kraft paper bag"
+    ],
+    "applications": [
+      {
+        "industry": "Adhesive Cements",
+        "uses": [
+          "Basic raw material for preparing adhesive cements",
+          "Can be used alone or in combination with other types",
+          "Most typical grade for preparing adhesive."
+        ]
+      },
+      {
+        "industry": "Bonding",
+        "uses": [
+          "Suitable for bonding in the shoe industry",
+          "rubber leather",
+          "wood",
+          "metal",
+          "construction materials"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "01234567-89ab-cdef-0123-456789abcdef",
+    "name": "Terpene phenolic resin 803L",
+    "cas_no": "9003-74-1",
+    "ec_number": null,
+    "molecular_formula": null,
+    "description": "Terpene phenolic resin 803L is derived from rosin, resin from pine trees. Used as tackifier. It is applicable to various kinds of graft-modified neoprene, Neoprene, SBR rubber and other solvent adhesives. It is especially suitable for the bonding of PVC artificial leather and various shoe sole adhesives. It can be applied to coatings, inks, printed circuits, plastic modification, rubber products, etc.",
+    "characteristics": [
+      "Good compatibility with chloroprene.",
+      "High softening point & high thermal stability.",
+      "Can be reacted with metal oxide.",
+      "Good Initial tacky & long Opening time.",
+      "Light color & good transparency."
+    ],
+    "typical_properties": [
+      { "name": "Appearance", "value": "Pale yellow flake", "unit": null },
+      { "name": "Color Gardner", "value": 7, "unit": null, "qualifier": "max" },
+      { "name": "Acid Value", "min_value": 45, "max_value": 60, "unit": "MgKOH/g" },
+      { "name": "Softening Point", "min_value": 145, "max_value": 160, "unit": "℃" }
+    ],
+    "packaging_options": [
+      "25Kgs kraft paper bag"
+    ],
+    "applications": [
+      {
+        "industry": "Adhesives",
+        "types": [
+          { "type": "Hot Melt Adhesive", "uses": ["EVA hot melt adhesive", "hot melt adhesive", "wood adhesive", "hot melt adhesive bookbinding bags"] },
+          { "type": "Pressure Sensitive Adhesives", "uses": ["medical pressure sensitive adhesive", "hot melt pressure sensitive adhesive", "sanitary products, pressure sensitive adhesive", "medical adhesive tape", "pressure sensitive adhesive"] },
+          { "type": "Acrylate Adhesive Materials", "uses": ["acrylic resin adhesive", "resin type adhesive", "thermoplastic resin adhesive"] },
+          { "type": "Adhesive Adhesive", "uses": ["coated glue", "glue paste box", "stickers", "slow dry glue"] },
+          { "type": "Glue Adhesive", "uses": ["repair adhesive", "sealant", "sealant", "shoe glue"] },
+          { "type": "Other Adhesives", "uses": ["high temperature adhesive tape", "warning tape", "electronic tape", "special adhesive"] }
+        ]
+      },
+      {
+        "industry": "Rubber",
+        "uses": [
+          "Rubber adhesives",
+          "rubber resin adhesive",
+          "rubber tire repair agent",
+          "neoprene adhesive"
+        ]
+      },
+      {
+        "industry": "Plastic Materials",
+        "uses": [
+          "Plastic products",
+          "plastic pipe",
+          "special plastic",
+          "PET plastic"
+        ]
+      },
+      {
+        "industry": "Industrial Coatings",
+        "uses": [
+          "Resin coatings",
+          "architectural coatings",
+          "decorative paint",
+          "wall paint"
+        ]
+      },
+      {
+        "industry": "Oily Ink",
+        "uses": [
+          "Carton ink",
+          "paper with ink",
+          "resin type ink"
+        ]
+      },
+      {
+        "industry": "Other Fine Chemicals",
+        "uses": [
+          "Cutting fluid",
+          "punching oil",
+          "wire cutting fluid",
+          "photosensitive resin materials"
+        ]
+      }
+    ]
+  }
+]

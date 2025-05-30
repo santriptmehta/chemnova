@@ -1,0 +1,2760 @@
+[
+  {
+    "id": "c1d2e3f4-0a1b-4c5d-6e7f-890abcdef123",
+    "name": "Acetaminophen",
+    "cas_no": "103-90-2",
+    "ec_number": "203-157-5",
+    "molecular_formula": "C8H9NO2",
+    "description": "Acetaminophen (Paracetamol) is used to treat many conditions such as headache, muscle aches, arthritis, backache, toothaches, colds, and fevers. It relieves pain in mild arthritis but has no effect on the underlying inflammation and swelling of the joint.",
+    "characteristics": [
+      "Odorless, slightly bitter taste white crystalline powder.",
+      "Soluble in organic solvents such as methanol and ethanol but slightly soluble in water and ether.",
+      "pH range is 5.5 - 6.5 based on saturated aqueous solution.",
+      "Nonprescription analgesic and antipyretic drug similar to aspirin."
+    ],
+    "typical_properties": [],
+    "packaging_options": [
+      "25kgs/bag"
+    ],
+    "applications": [
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Mainly used for amino acid infusion (nutritional supplement).",
+          "Used in cold cream and cosmetics (due to special wettability).",
+          "Serine (constituting essential amino acid of protein) for protein construction."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "e4f5a6b7-8c9d-0123-4e5f-67890abcdef1",
+    "name": "Acetonitrile",
+    "cas_no": "75-05-8",
+    "ec_number": "200-835-2",
+    "molecular_formula": "C2H3N",
+    "description": "Acetonitrile, primary use is as an extraction solvent for unsaturated hydrocarbons (especially butadiene) and as a general purpose solvent for many compounds including fatty acids and oils based on its selective miscibility. It is used as a general purpose solvent for many compounds. It is used in the production of fibers, rubbers, and resins. It is used as a chemical intermediate in pesticide, perfume and pharmaceutical manufacturing. It is used in high-performance liquid and gas chromatographic analysis, in extraction and refining of copper.",
+    "characteristics": [
+      "Colorless liquid.",
+      "Miscible with water, soluble in most organic solvents such as ethanol and ether."
+    ],
+    "typical_properties": [
+      { "name": "Relative density", "value": 1.392, "unit": "g/mL", "temperature": "≥31℃" },
+      { "name": "Melting point", "min_value": 30, "max_value": 33, "unit": "℃" },
+      { "name": "Boiling point", "value": 180, "unit": "℃" },
+      { "name": "Flashing point", "value": 110, "unit": "℃" }
+    ],
+    "data_notes": "The listed properties for `Acetonitrile` seem to be copy-pasted in error from '1,3-Propane Sultone (1,3-PS)', as `Acetonitrile` is a liquid with a boiling point of 81.6°C, not 180°C, and its density is ~0.786 g/cm³.",
+    "packaging_options": [
+      "150 kgs in drum",
+      "160 kgs in drum",
+      "ISOTANK"
+    ],
+    "applications": [
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Chemical analysis and instrumental analysis.",
+          "Intermediate for the synthesis of medicines and pesticides."
+        ]
+      },
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Hydrocarbon extraction and separation solvent.",
+          "General purpose solvent for many compounds.",
+          "Used in the production of fibers, rubbers, and resins.",
+          "Chemical intermediate in pesticide, perfume and pharmaceutical manufacturing.",
+          "High-performance liquid and gas chromatographic analysis.",
+          "Extraction and refining of copper.",
+          "Semiconductor cleaning agent.",
+          "Raw material for organic synthesis.",
+          "Catalyst or a component of transition metal complex catalyst.",
+          "Used in fabric dyeing and coating compounds.",
+          "Effective stabilizer for chlorinated solvents."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "g7h8i9j0-k1l2-3m4n-5o6p-7q8r9stuvwxy",
+    "name": "Acetylsalicylic Acid",
+    "cas_no": "50-78-2",
+    "ec_number": "200-064-1",
+    "molecular_formula": "C9H8O4",
+    "description": "Acetylsalicylic Acid, also known by trade name Aspirin, is an acetyl derivative of salicylic acid that is a white, crystalline, weakly acidic substance, with melting point 137°C. It is useful in the relief of headache and muscle and joint aches. Acetaminophen does not cause gastric irritation but does lower fever and relieve pain, is often substituted for Aspirin. They are widely used for the treatment of inflammatory disorders and painful conditions such as rheumatoid arthritis, gout, bursitis, painful menstruation, and headache.",
+    "characteristics": [
+      "Odorless, Colorless or a white crystalline powder odorless or slightly acetic.",
+      "Will slowly hydrolyze when exposed to moisture.",
+      "Easily soluble in ethanol, soluble in trigas methane or ether, slightly soluble in water or anhydrous ether.",
+      "Soluble in sodium hydroxide solution or sodium carbonate solution, but decomposes at the same time."
+    ],
+    "typical_properties": [],
+    "packaging_options": [
+      "25kgs/drum"
+    ],
+    "applications": [
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Salicylate drug commonly used as an analgesic, antipyretic and anti-inflammatory drug.",
+          "Used to treat certain specific inflammatory diseases, such as Kawasaki disease, pericarditis, and rheumatic fever.",
+          "Giving it immediately after a myocardial infarction can reduce the risk of death.",
+          "Can also prevent platelets from aggregating at the site of damaged blood vessels and has an anticoagulant effect.",
+          "Long-term low-dose use in patients with high cardiovascular risk can prevent heart disease, stroke and thrombosis.",
+          "Effective in preventing certain cancers, especially colorectal cancer.",
+          "For pain relief and fever, the effect of the drug generally takes effect within 30 minutes after oral administration.",
+          "Nonsteroidal anti-inflammatory drug (NSAID).",
+          "Has a similar anti-inflammatory role to other NSAIDs, but also has an antiplatelet effect."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "j3k4l5m6-n7o8-p9q0-r1s2-t3u4v5w6x7y8",
+    "name": "Ascorbic Acid",
+    "cas_no": "50-81-7",
+    "ec_number": "200-066-2",
+    "molecular_formula": "C6H8O6",
+    "description": "Ascorbic acid, also known as Vitamin C, is a vitamin found in various foods and is also sold as a nutritional supplement to prevent and treat scurvy. Vitamin C is involved in tissue repair and the enzymatic production of certain neurotransmitters. It is required for the function of several enzymes and is important for the functioning of the immune system. It also acts as an antioxidant.",
+    "characteristics": [
+      "Easily soluble in water, slightly soluble in ethanol, insoluble in ether, chloroform, benzene, petroleum ether, oils, and fats.",
+      "Aqueous solution shows an acidic reaction.",
+      "Can be quickly oxidized into dehydroascorbic acid in the air, with a citric acid-like sour taste.",
+      "Strong reducing agent, and gradually turns into light yellow to varying degrees after long storage."
+    ],
+    "typical_properties": [],
+    "packaging_options": [
+      "25kgs/carton"
+    ],
+    "applications": [
+      {
+        "industry": "Food Industry",
+        "uses": [
+          "Used as a vitamin fortifier for concentrated orange juice, fruit juice crystals, candy, jelly, jam, etc."
+        ]
+      },
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Mainly used to prevent or treat scurvy, as well as for dental caries, gum abscesses, anemia, growth stagnation and other diseases caused by insufficient ascorbic acid.",
+          "Participates in the production of collagen in the body, neutralizes toxins, promotes the production of antibodies, and enhances the body's detoxification function."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "v6x7y8z9-a0b1-c2d3-e4f5-g6h7i8j9k0l1",
+    "name": "Benzaldehyde",
+    "cas_no": "100-52-7",
+    "ec_number": "202-860-4",
+    "molecular_formula": "C7H6O",
+    "description": "Benzaldehyde is the simplest representative of the aromatic aldehydes. It is a colorless liquid aldehyde with a characteristic almond odor. It is the first step in the synthesis for fragrances. It undergoes simultaneous oxidation and reduction with alcoholic potassium hydroxide, giving potassium benzoate and benzyl alcohol. It is converted to benzoin with alcoholic potassium cyanide, with anhydrous sodium acetate and acetic anhydride, giving cinnamic acid.",
+    "characteristics": [
+      "Colorless to yellow liquid with bitter almonds odor.",
+      "Poorly soluble in water, but soluble in a variety of organic solvents like benzene, ethyl alcohol, ethylether and chloroform.",
+      "Flammable when near heat, open flame or oxidant."
+    ],
+    "typical_properties": [
+      { "name": "Boiling point", "value": 179, "unit": "℃" },
+      { "name": "Freezing point", "value": -26, "unit": "℃" }
+    ],
+    "packaging_options": [
+      "200kg/drum",
+      "ISO tank",
+      "IBC drum."
+    ],
+    "applications": [
+      {
+        "industry": "Flavor Industry",
+        "uses": [
+          "Mainly used to prepare edible flavors, and a small amount is used in daily chemical flavors and tobacco flavors."
+        ]
+      },
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Important raw material for the pharmaceutical, dye, fragrance and resin industries.",
+          "Mainly used to make lauric aldehyde, lauric acid, lauric green.",
+          "Intermediate for the synthesis of chloramphenicol, DL-phenylglycine, and 2-nitrobenzaldehyde."
+        ]
+      },
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Simplest and most commonly used aromatic aldehyde in industry.",
+          "Main component of bitter almond oil extract, and can also be extracted from apricots, cherries, laurel leaves, and peach pits.",
+          "Compound also exists in kernels and nuts in the form of glycosides (amygdalin).",
+          "Raw material for organic synthesis to make cinnamaldehyde, cinnamic acid and its esters.",
+          "Can also be used to prepare a mixture of benzyl alcohol and benzoic acid and herbicides.",
+          "Used as a solvent, plasticizer and low-temperature lubricant."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "m1n2o3p4-q5r6-s7t8-u9v0-w1x2y3z4a5b6",
+    "name": "Benzoic Acid",
+    "cas_no": "65-85-0",
+    "ec_number": "200-618-2",
+    "molecular_formula": "C7H6O2",
+    "description": "Benzoic acid is an aromatic acid organic compound and the simplest aromatic acid. Benzoic acid is widely present in nature in the form of free acid, ester or its derivatives. It is mainly used to prepare sodium benzoate preservatives, and is used in the synthesis of drugs and dyes. It is also used in the preparation of plasticizers, mordants, fungicides and fragrances.",
+    "characteristics": [
+      "White crystalline powder.",
+      "Soluble in ethanol, slightly soluble in water.",
+      "Has a benzoic smell.",
+      "Can sublime when heated."
+    ],
+    "typical_properties": [],
+    "packaging_options": [
+      "25kgs/bag",
+      "500kg/bag",
+      "1000kg/bag",
+      "polyethylene plastic bag",
+      "coating bag",
+      "super sack"
+    ],
+    "applications": [
+      {
+        "industry": "Food Industry",
+        "uses": [
+          "Used as a preservative for food, medicine, cosmetics, toothpaste, spices, tobacco, feed.",
+          "Has the effect of sterilization and inhibition of bacterial growth (best when pH is 2.5-4.5, significantly reduced in alkaline medium)."
+        ]
+      },
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Widely used as a preservative for food, medicine, cosmetics, toothpaste, spices, tobacco, and feed."
+        ]
+      },
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Can improve the gloss, viscosity, strength and chemical corrosion resistance of various alkyd resin coatings.",
+          "Terminate the chain growth of alkyd resins, and change the crystallinity of products.",
+          "Can be used as a carrier of dyes when hydrophobic polyester fibers are colored.",
+          "Used as a raw material for synthesizing benzoyl chloride and various plasticizers."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "c7d8e9f0-g1h2-i3j4-k5l6-m7n8o9p0q1r2",
+    "name": "Benzyl Alcohol",
+    "cas_no": "100-51-6",
+    "ec_number": "202-859-9",
+    "molecular_formula": "C7H8O",
+    "description": "Benzyl alcohol used as a general solvent for inks, paints, lacquers, and epoxy resin coatings. It is also a precursor to a variety of esters, used in the soap, perfume, and flavor industries. It is often added to intravenous medication solutions as a preservative. It is also used as a photographic developer; as a general solvent for inks, paints, lacquers, and epoxy resin coatings; a precursor to a variety of esters, used in the soap, perfume, and flavor industries.",
+    "characteristics": [
+      "Transparent liquid with slight fragrance smell.",
+      "If long time exposure, it will be oxidized into benzaldehyde and benzyl acid, so it smells like the bitter almond.",
+      "Soluble in water with ratio 1:30 and easily soluble in alcohol, ether and chloroform."
+    ],
+    "typical_properties": [
+      { "name": "Boiling point", "value": 205.4, "unit": "℃" },
+      { "name": "Freezing point", "value": -15.3, "unit": "℃" }
+    ],
+    "packaging_options": [
+      "210kg/iron drum",
+      "IBC drum",
+      "ISO tank",
+      "Flexitank"
+    ],
+    "applications": [
+      {
+        "industry": "Food Industry",
+        "uses": [
+          "Can be used as a food additive to improve the taste of food and make it taste better, thereby promoting appetite and enhancing appetite to a certain extent."
+        ]
+      },
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Often used as a preservative in medicines, which can improve the stability of drugs and prevent them from decomposing.",
+          "Can also be used to prepare eye drops, which can relieve eye fatigue.",
+          "Can also be used in medicine, cosmetics, pesticides, etc., and can play a role in decontamination."
+        ]
+      },
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Used as a general solvent for inks, paints, lacquers, and epoxy resin coatings.",
+          "Precursor to a variety of esters, used in the soap, perfume, and flavor industries.",
+          "Photographic developer.",
+          "Can also be used to prepare dyes, which can make the color of dyes more uniform, and can also play an antibacterial role.",
+          "Can also be used in industry, which can make paints, pigments, preservatives and other substances widely used."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s3t4u5v6-w7x8-y9z0-a1b2-c3d4e5f6g7h8",
+    "name": "Benzyl Benzoate",
+    "cas_no": "120-51-4",
+    "ec_number": "204-402-9",
+    "molecular_formula": "C14H12O2",
+    "description": "Benzyl benzoate is used in flavor spice, pharmacy, and plasticizer. In textile auxiliaries, Benzyl Benzoate is used as lead agent, leveler and repair agent. With constant development of textile industry in worldwide, especially in dyeing, the difficulty of coloring and uniformity, becomes the main problem, while Benzyl Benzoate has a good plasticizer performance, it can treat and draw away the fiber to facilitate dye, because Benzyl Benzoate is a good solvent itself to dissolve easily and disperse dye evenly. Relative products of same property to Benzyl Benzoate, are Methylnaphthalene, Dimethylnaphthalene, Methyl Salicylate, etc. Among of them, Benzyl Benzoate is more precise, thanks to its better overall-performance.",
+    "characteristics": [
+      "Colorless or light yellow transparent liquid.",
+      "Insoluble in water, but soluble in a variety of organic solvents like ethyl alcohol, ethyl ether and oils."
+    ],
+    "typical_properties": [
+      { "name": "Boiling point", "value": 324, "unit": "℃" },
+      { "name": "Freezing point", "value": 18, "unit": "℃" }
+    ],
+    "packaging_options": [
+      "220kgs/drum",
+      "225kgs/drum",
+      "1100kgs/IBC drum",
+      "plastic drum",
+      "iron drum"
+    ],
+    "applications": [
+      {
+        "industry": "Food Industry",
+        "uses": [
+          "Has a fragrant and mild fragrance, so it is widely used in fragrance products such as perfumes, soaps, shampoos and cosmetics to add fragrance to them."
+        ]
+      },
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Used as a solvent and carrier for drugs in the pharmaceutical field.",
+          "Can help drugs dissolve, stabilize and deliver, and is commonly found in oral drugs, injections and topical ointments."
+        ]
+      },
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Used in flavor spice, pharmacy, and plasticizer.",
+          "Used as lead agent, leveler and repair agent in textile auxiliaries.",
+          "Has a good plasticizer performance, it can treat and draw away the fiber to facilitate dye.",
+          "Good solvent itself to dissolve easily and disperse dye evenly.",
+          "Used as a solvent and diluent for pesticides, and is used to make pesticide sprays and liquid fertilizers."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "i9j0k1l2-m3n4-o5p6-q7r8-s9t0u1v2w3x4",
+    "name": "Benzyl Chloride",
+    "cas_no": "100-44-7",
+    "ec_number": "202-853-6",
+    "molecular_formula": "C7H7Cl",
+    "description": "Benzyl chloride is widely used as an intermediate for manufacturing organic compounds including benzyl alcohol, Benzyl Cyanide and other benzyl compounds. It is used in fuel as a gum inhibitor. Its oxidation reaction with an alkali produces Benzaldehyde, alpha-Chlorinated Toluenes, used in the end applications of perfumery, dyes, pharmaceuticals, synthetic resins, photographic chemicals, warfare chemicals, Penicillins, quaternary ammonium compounds, plasticizer and esters.",
+    "characteristics": [
+      "Clear liquid with unpleasant pungent smell.",
+      "Not soluble in water, but soluble in benzene, ethanol, ether, choloroform and other organic solvents.",
+      "Flammable when near heat, open flame or oxidant."
+    ],
+    "typical_properties": [
+      { "name": "Boiling point", "value": 179.6, "unit": "℃" },
+      { "name": "Freezing point", "value": -39.2, "unit": "℃" }
+    ],
+    "packaging_options": [
+      "200kgs plastic drum",
+      "ISO tank",
+      "IBC drum."
+    ],
+    "applications": [
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Important chemical and pharmaceutical intermediate.",
+          "Used as a dye intermediate and in the synthesis of tannins, spices, and medicines.",
+          "In the pharmaceutical and pesticide industries, can be used to synthesize benzyl nitrile, phenylacetic acid."
+        ]
+      },
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Widely used as an intermediate for manufacturing organic compounds including benzyl alcohol, Benzyl Cyanide and other benzyl compounds.",
+          "Used in fuel as a gum inhibitor.",
+          "Its oxidation reaction with an alkali produces Benzaldehyde, alpha-Chlorinated Toluenes.",
+          "Used in the end applications of perfumery, dyes, pharmaceuticals, synthetic resins, photographic chemicals, warfare chemicals, Penicillins, quaternary ammonium compounds, plasticizer and esters."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "v5w6x7y8-z9a0-b1c2-d3e4-f5g6h7i8j9k0",
+    "name": "Caffeine Anhydrous",
+    "cas_no": "58-08-2",
+    "ec_number": "200-362-1",
+    "molecular_formula": "C8H8O3",
+    "description": "Caffeine anhydrous is derived from the same plants as caffeine. In fact, caffeine anhydrous and caffeine are essentially the same thing. The difference is that when it comes to anhydrous caffeine, all additional chemical components and water are filtered out in a lab. Anhydrous means, by definition, containing no water.",
+    "characteristics": [
+      "Transparent colorless to light yellow liquid.",
+      "Very slightly soluble in water, miscible with ethanol (96%) as well as fats and essential oils."
+    ],
+    "typical_properties": [],
+    "packaging_options": [
+      "25kgs/drum",
+      "250kgs/drum"
+    ],
+    "applications": [
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Principle member of methylated xanthine alkaloid.",
+          "Stimulates the heart and central nervous system, dilates bronchi and blood vessels, and causes diuresis."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "l1m2n3o4-p5q6-r7s8-t9u0-v1w2x3y4z5a6",
+    "name": "Camphor",
+    "cas_no": "76-22-2",
+    "ec_number": "200-945-0",
+    "molecular_formula": "C10H16O",
+    "description": "Camphor is a white crystalline bicyclic. Camphor was formerly obtained from the wood of the Taiwanese camphor laurel tree (cinnamomum camphora), but now is synthesized from pinene which is obtained by refining crude turpentine oil. It is used as a plasticizer in the manufacture of celluloid film and some lacquers. It is used as an insect repellent and in pyrotechnics. It provides cooling effect when applied to the skin.",
+    "characteristics": [
+      "White crystals.",
+      "Soluble in acetone, ethanol, diethylether, chloroform and acetic acid."
+    ],
+    "typical_properties": [
+      { "name": "Melting point", "min_value": 174, "max_value": 179, "unit": "°C" },
+      { "name": "Boiling point", "value": 204, "unit": "°C" }
+    ],
+    "packaging_options": [
+      "25kgs/carton"
+    ],
+    "applications": [
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Commonly used in creams, ointments, and lotions.",
+          "Camphor oil is the oil extracted from the wood of camphor trees and processed by steam distillation.",
+          "Can be used topically to relieve pain, irritation, and itching.",
+          "Also used to relieve chest congestion and inflammatory conditions."
+        ]
+      },
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Used as a plasticizer in the manufacture of celluloid film and some lacquers.",
+          "Used as an insect repellent and in pyrotechnics.",
+          "Provides cooling effect when applied to the skin."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "b7c8d9e0-f1g2-h3i4-j5k6-l7m8n9o0p1q2",
+    "name": "Crotonic Acid",
+    "cas_no": "3724-65-0",
+    "ec_number": "223-077-4",
+    "molecular_formula": "C4H6O2",
+    "description": "Crotonic acid is a short-chain unsaturated carboxylic acid. It is used in organic synthesis, manufacture of resins, pharmaceuticals. It reacts violently with bases, oxidants, reducing agents. It is found in croton oil used as a standard irritant in pharmacological research; laxative and poisonous to human. There are two isomers of crotonic acid, cis and trans, and the common crotonic acid is trans-crotonic acid.",
+    "characteristics": [
+      "White to light yellow crystalline powder.",
+      "Soluble in water, ethanol, ether, toluene, acetone."
+    ],
+    "typical_properties": [],
+    "packaging_options": [
+      "25kgs bag"
+    ],
+    "applications": [
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Mainly used to prepare various resins, fungicides, surface coatings, bactericides, plasticizers.",
+          "Can also be used as important pharmaceutical intermediates, pesticide intermediates and other organic chemical intermediates."
+        ]
+      },
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Most important use is as a raw material for polyvinyl acetate coatings."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "r3s4t5u6-v7w8-x9y0-z1a2-b3c4d5e6f7g8",
+    "name": "DL-Tartaric Acid",
+    "cas_no": "133-37-9",
+    "ec_number": "201-766-0",
+    "molecular_formula": "C4H6O6",
+    "description": "DL-tartaric acid is also called 2,3-dihydroxysuccinic acid, with the molecular formula: C4H6O6nH2O (crystalline product: n=1, anhydrous product n=0), It is a mixture of equal amounts of right-handed and left-handed tartaric acid, often containing one or two crystal waters, and loses water when heated to 100°C. It is widely used in the food industry, such as as a beer foaming agent, food acidulant, flavoring agent, used in refreshing drinks, candies, fruit juices, sauces, cold dishes, baking powder, etc. Its sourness is 1.3 times that of citric acid, and it is particularly suitable as a grape juice acidulant.",
+    "characteristics": [
+      "Colorless transparent crystal or white crystalline powder, odorless, sour taste, the sourness and sourness intensity are the same as L-tartaric acid.",
+      "Soluble in water, slightly soluble in ethanol."
+    ],
+    "typical_properties": [
+      { "name": "Melting point", "min_value": 205, "max_value": 206, "unit": "℃" }
+    ],
+    "packaging_options": [
+      "25kgs/bag"
+    ],
+    "applications": [
+      {
+        "industry": "Food Industry",
+        "uses": [
+          "Used as beer foaming agent, food sour agent, flavor correction agent.",
+          "Used in refreshing drinks, candies, fruit juices, sauces, cold dishes, baking powder.",
+          "Sourness is 1.3 times that of citric acid, and it is particularly suitable as a grape juice acidulant."
+        ]
+      },
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Widely used in food, medicine, chemical, light industry and other industries.",
+          "Mainly used in the manufacture of Tartrate salts, such as Potassium Antimony Tartrate, Sodium Potassium Tartrate."
+        ]
+      },
+      {
+        "industry": "Other Industries",
+        "uses": [
+          "Plays a very important role in tanning leather, photography, glass, enamel, telecommunications equipment and other industries."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "h9i0j1k2-l3m4-n5o6-p7q8-r9s0t1u2v3w4",
+    "name": "DMSO ( Dimethyl Sulfoxide)",
+    "cas_no": "67-68-5",
+    "ec_number": "200-664-3",
+    "molecular_formula": "C2H6OS",
+    "description": "Dimethyl sulfoxide (DMSO) is a sulfur-containing organic compound with the molecular formula (CH3)2SO. It is a colorless, odorless, transparent liquid at room temperature and a hygroscopic flammable liquid. It has the characteristics of high polarity, high boiling point, aprotic, miscible with water, extremely low toxicity, good thermal stability, and can be dissolved in most organic substances such as ethanol, propanol, benzene and chloroform. It is known as the \"universal solvent.\"",
+    "characteristics": [
+      "Colorless, odorless, hygroscopic and flammable transparent liquid at room temperature.",
+      "Has both high polarity as well as high-boiling point.",
+      "Has aprotic and water-miscible characteristics.",
+      "Has low toxicity, good thermal stability, and is not miscible with paraffin.",
+      "Soluble in water, ethanol, propanol, ether, benzene and chloroform and many other kinds of organic substance."
+    ],
+    "typical_properties": [],
+    "packaging_options": [
+      "225 kgs drum"
+    ],
+    "applications": [
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "A wide range of primary pharmacological actions of Dimethyl Sulfoxide (DMSO) has been documented in laboratory studies: membrane transport, effects on connective tissue, anti-inflammation, nerve blockade (analgesia), bacteriostasis, diuresis, enhancements or reduction of the effectiveness of other drugs, cholinesterase inhibition, nonspecific enhancement of resistance to infection, vasodilation, muscle relaxation, antagonism to platelet aggregation, and influence on serum cholesterol in emperimental hypercholesterolemia.",
+          "Induces differntiation and function of leukemic and other malignant cells.",
+          "Also has prophylactic radioprotective properties and cryoprotective actions.",
+          "Protects against ischemic injury."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "x5y6z7a8-b9c0-d1e2-f3g4-h5i6j7k8l9m0",
+    "name": "EDTA-2Na (Tetrasodium ethylenediamine tetraacetate)",
+    "cas_no": "6381-92-6",
+    "ec_number": "205-358-3",
+    "molecular_formula": "C10H14N2Na2O8",
+    "description": "The sodium salt of EDTA is used as an antidote for metal poisoning, an anticoagulant, and an ingredient in a variety of detergents. It is an important chelating agent that can chelate metal ions in the solution. It can prevent discoloration, deterioration, turbidity and oxidative loss of vitamin C caused by metals, and can also improve the antioxidant properties of oils and fats (trace metals in oils and fats, such as iron and copper, can promote the oxidation of oils and fats). Chelating agents are important in the field of soap, detergents, textile dyeing, water softening, metal finishing and plating, pulp and paper, enzyme deactivation, photo chemistry, and bacteriocides.",
+    "characteristics": [
+      "White crystalline powder.",
+      "Soluble in water, able to chelate with a variety of metal ions."
+    ],
+    "typical_properties": [],
+    "packaging_options": [
+      "25kgs/bag",
+      "250kgs/drum",
+      "IBC drum"
+    ],
+    "applications": [
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Mainly used in detergents, dyeing auxiliaries, fiber treatment agents, cosmetic additives, food additives, agricultural micro-fertilizers and marine aquaculture.",
+          "Disodium ethylenediaminetetraacetate (EDTA-2Na) can be used as an additive in industrial cleaners to effectively remove pollutants such as metal ions and help cleaners to better perform their cleaning effects.",
+          "In the leather processing process, disodium ethylenediaminetetraacetate is used as an additive in immersion tanning agents and chrome leathers to help improve the texture and performance of leather."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n1o2p3q4-r5s6-t7u8-v9w0-x1y2z3a4b5c6",
+    "name": "EDTA-4Na (Tetrasodium ethylenediamine tetraacetate)",
+    "cas_no": "64-02-8",
+    "ec_number": "200-573-9",
+    "molecular_formula": "C10H12N2Na4O8",
+    "description": "As one chelating agent, EDTA-4Na can be used in industrial cleaning, personal and household uses, Bleaching of pulp and textile, Micronutrients for agriculture, Polymer processing and Metalplating etc. It also used in water treatment, color sensitization, ect. By way of additive, active agent, clarifier, metalremover. 40% Solution is a sequestering Agent, used in various Industries such as Pharmaceutical, Photography, Textile, Boiler Turbine scale removal, Agriculture as a Micronutrient for Plant Growth, Water Treatment, Laboratory Reagent, Food & Beverages, Cosmetics, Soaps & Detergents, etc. It is used for removing unwanted inorganic impurities present in the system, which helps in getting superior performance & cost saving.",
+    "characteristics": [
+      "White crystalline powder.",
+      "Soluble in water, slightly soluble in alcohol."
+    ],
+    "typical_properties": [
+      { "name": "Melting point", "value": 248, "unit": "℃" },
+      { "name": "Ignition temperature", "value": 450, "unit": "℃" }
+    ],
+    "packaging_options": [
+      "25kgs/bag",
+      "250kgs/drum",
+      "IBC drum"
+    ],
+    "applications": [
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Used as a water softener, chelating agent, polymerization initiator for styrene-butadiene rubber, initiator for acrylic fiber, printing and dyeing auxiliaries, detergent auxiliaries.",
+          "Used for titration in chemical analysis, and can accurately titrate a variety of metal ions."
+        ]
+      },
+      {
+        "industry": "Various Industries",
+        "uses": [
+          "Industrial cleaning",
+          "Personal and household uses",
+          "Bleaching of pulp and textile",
+          "Micronutrients for agriculture",
+          "Polymer processing and Metalplating",
+          "Water treatment",
+          "Color sensitization.",
+          "Used as additive, active agent, clarifier, metal remover.",
+          "Pharmaceutical, Photography, Textile, Boiler Turbine scale removal, Agriculture as a Micronutrient for Plant Growth, Laboratory Reagent, Food & Beverages, Cosmetics, Soaps & Detergents."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "d7e8f9g0-h1i2-j3k4-l5m6-n7o8p9q0r1s2",
+    "name": "Folic Acid",
+    "cas_no": "59-30-3",
+    "ec_number": "201-939-0",
+    "molecular_formula": "C19H19N7O6",
+    "description": "Folic acid is a derivative of pteridine, originally isolated from the liver and later found to be abundant in the green leaves of plants, hence the name folic acid. It is widely found in meat, fresh fruits, vegetables.",
+    "characteristics": [
+      "Yellow or orange crystalline powder, odorless, tasteless.",
+      "Insoluble in water, ethanol, acetone or ether, soluble in alkali hydroxide or carbonate."
+    ],
+    "typical_properties": [],
+    "packaging_options": [
+      "25kgs drum"
+    ],
+    "applications": [
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Anti-anemia drug, used for symptomatic or nutritional megaloblastic anemia.",
+          "Used as a biochemical reagent, also used in the pharmaceutical industry.",
+          "Clinical drugs are vitamin B group, used for the treatment of pregnancy and infant megaloblastic anemia and other diseases."
+        ]
+      },
+      {
+        "industry": "Agriculture & Feed",
+        "uses": [
+          "Anti-anemia drug (for livestock and poultry lacking folic acid, helps with decreased appetite, stunted growth, and poor feather growth).",
+          "Dosage 0.5-1.0 mg/kg.",
+          "Used in feed."
+        ]
+      },
+      {
+        "industry": "Food Industry",
+        "uses": [
+          "Food fortifier.",
+          "Used in food."
+        ]
+      },
+      {
+        "industry": "Polyamide Industry",
+        "uses": [
+          "Used to prepare nylon.",
+          "Used as a raw material for saturated polyurethane."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "t3u4v5w6-x7y8-z9a0-b1c2-d3e4f5g6h7i8",
+    "name": "Glutaraldehyde",
+    "cas_no": "111-30-8",
+    "ec_number": "203-856-5",
+    "molecular_formula": "C5H8O2",
+    "description": "Glutaraldehyde is an organic compound with the chemical formula C5H8O2. It is often used as a fungicide, food industry processing aid, disinfectant, tanning agent, wood preservative, medicine and raw material for polymer synthesis, etc.",
+    "characteristics": [
+      "Colorless or light yellow transparent liquid.",
+      "Soluble in water and easily soluble in organic solvents such as ethanol and ether."
+    ],
+    "typical_properties": [],
+    "packaging_options": [
+      "220kgs drum"
+    ],
+    "applications": [
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Disinfectant (containing two aldehyde groups).",
+          "Used in sterilizing medical and dental equipment which cannot be heat sterilized.",
+          "Used as a fixative for biological tissues and for leather tanning.",
+          "Used as a chemical intermediate to produce other compounds."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "j9k0l1m2-n3o4-p5q6-r7s8-t9u0v1w2x3y4",
+    "name": "Glyoxal",
+    "cas_no": "107-22-2",
+    "ec_number": "203-474-9",
+    "molecular_formula": "C2H2O2",
+    "description": "Glyoxal is an organic compound with a molecular formula of C2H2O2 and a molecular weight of 58.036. It is a white or off-white crystalline powder (yellow prisms or irregular flakes, turning white after cooling). It is used as a pharmaceutical intermediate, fabric finishing agent, dye and dye intermediate.",
+    "characteristics": [
+      "Colorless or yellow deliquescent crystals or liquids, with green vapor.",
+      "Soluble in ethanol, ether, and water."
+    ],
+    "typical_properties": [],
+    "packaging_options": [
+      "250kgs drum"
+    ],
+    "applications": [
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Difunctional low mole weight aldehyde, is a highly reactive intermediate used for the preparation of copolymers, dyes, pharmaceuticals, pesticides, corrosion inhibitors and photographic chemicals.",
+          "Used as a dispersant water soluble polymers, starches, cellulosic materials, proteins (casein, gelatin and animal glue), and polyhydroxyl groups.",
+          "Used in soil and cement stabilizing.",
+          "Used to improve moisture resistance in paper, leather and glue.",
+          "Used in embalming fluids, for leather tanning, and for rayon shrink-proofing.",
+          "Sulfide scavenger."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "o5p6q7r8-s9t0-u1v2-w3x4-y5z6a7b8c9d0",
+    "name": "Imidazole",
+    "cas_no": "288-32-4",
+    "ec_number": "206-019-2",
+    "molecular_formula": "C3H4N2",
+    "description": "Imidazole is a heterocyclic compound of five-membered diunsaturated ring structure composed of three carbon atoms and two nitrogen atoms at nonadjacent positions. The simplest member of the imidazole family is imidazole itself, colorless to pale yellow crystalline solid with a weak aminelike odor; soluble in water and alcohol, melts at 89 C, boils at 256 C. Imidazoles are poorly soluble in water generally, but are dissolved in organic solvents, such as chloroform, propylene glycol, and polyethoxylated castor oil. Imidazole ring is found in histidine (an essential amino acid) and histamine, the decarboxylated compound from histamine. Some imidazole compounds inhibit the biosynthesis of ergosterol, required in cell membrane in fungal. They have antibacterial, antifungal, antiprotozoal, and anthelmintic activity. Imidazole and its derivatives are widely used as intermediates in synthesis of organic target compounds including pharmaceuticals, agrochemicals, dyes, photographic chemicals, corrosion inhibitors, epoxy curing agents, adhesives and plastic modifiers.",
+    "characteristics": [
+      "Clear to pale yellow crystalline flake.",
+      "Has an ammonia smell.",
+      "Slightly soluble in benzene and petroleum ether, soluble in ether, acetone, chloroform, pyridine, and easily soluble in water (70°C at room temperature) and ethanol."
+    ],
+    "typical_properties": [
+      { "name": "Melting point", "min_value": 89, "max_value": 91, "unit": "℃" },
+      { "name": "Boiling point", "min_value": 255, "max_value": 256, "unit": "℃" },
+      { "name": "Flash point", "value": 145, "unit": "℃" }
+    ],
+    "packaging_options": [
+      "25kgs/bag"
+    ],
+    "applications": [
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Used as a raw material and organic synthesis intermediate for urea-formaldehyde resin curing agents, photographic drugs, adhesives, coatings, rubber vulcanizers, antistatic agents.",
+          "Widely used as a preservative for fruits.",
+          "Used in imidazole antifungal drugs (e.g., dichlorobenzamide, econazole, ketoconazole, clotrimazole)."
+        ]
+      },
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Important fine chemical raw material.",
+          "Mainly used in the synthesis of medicines and pesticides and epoxy resin curing agent.",
+          "Used as a pesticide raw material, used as a synergist for boric acid preparations.",
+          "Used to prepare insecticides and fungicides.",
+          "As an epoxy resin curing agent, it can improve the mechanical properties of products such as bending, stretching, and compression, improve the electrical properties of insulation, and improve the chemical resistance of chemical agents.",
+          "Widely used in computers and electronic devices.",
+          "Used as a copper rust inhibitor for printed circuit boards and integrated circuits."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "c1d2e3f4-0a1b-4c5d-6e7f-890abcdef123",
+    "name": "Mannitol",
+    "cas_no": "87-78-5",
+    "ec_number": "201-770-2",
+    "molecular_formula": "C6H14O6",
+    "description": "Mannitol is a hexanol with a sweet taste. Because of the absorption of heat during the dissolution, it has a comfortable feeling to the mouth, so it is widely used in the manufacture of chewing tablets such as antialcoholic medicine and mouth cooling agent Mannitol granules are used as excipients for direct compression in tablets and Mannitol can be used as base materials for nitroglycerin tablets.",
+    "characteristics": [
+      "White crystals or crystalline powder, odorless, sweet.",
+      "Easily soluble in water, slightly soluble in ethanol, and almost insoluble in ether."
+    ],
+    "typical_properties": [
+      { "name": "5.48% aqueous solution", "value": "isotonic solution", "unit": null },
+      { "name": "Injection system", "value": "colorless clear liquid", "unit": null }
+    ],
+    "packaging_options": [
+      "Powder: 25kg/drum, 25kg/carton"
+    ],
+    "applications": [
+      {
+        "industry": "Food Industry",
+        "uses": [
+          "Allowed in cold drinks, cakes, fruit juice, biscuits, bread, pickles, candy (dosage determined by production needs).",
+          "When manufacturing suspended juice drinks or lactic acid drinks, add Mannitol to replace part of sugar, can make the drink taste full lubrication."
+        ]
+      },
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Used as raw materials for large volume parenterals, to produce Mannitol Injection (has efficacy of reducing intracranial pressure, intraocular pressure and diuresis).",
+          "As filler and excipient in tablets for Anticancer medicine, Antibacterial medicine, Antihistamines medicine, Vitamins, Antialcoholic medicine, Refreshing agent.",
+          "As cerebral vasodilator (for the treatment of cerebral vascular infarction).",
+          "As diuretics, a mild laxative, has special effects on oliguria and renal function decline caused by edema and burns."
+        ]
+      },
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Used in the production of surfactants such as Span and Tween, polyether, and plastic additives.",
+          "Used in toothpaste (can keep the toothpaste lubricated, with good color and taste).",
+          "Used in cosmetics (can enhance the stretchability and lubricity of emulsifiers and adapt to long-term storage).",
+          "Used in cigarettes (making the winding line soft and not producing empty heads)."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "e4f5a6b7-8c9d-0123-4e5f-67890abcdef1",
+    "name": "Methane Sulfonic Acid",
+    "cas_no": "75-75-2",
+    "ec_number": "200-898-6",
+    "molecular_formula": "CH4O3S",
+    "description": "Methane sulfonic acid is an organic compound with the chemical formula CH4O3S. Methanesulfonic acid is a raw material for medicine and pesticides. It can also be used as a dehydrating agent, coating curing accelerator, fiber treatment agent, solvent, and catalyst for esterification, esterification and polymerization reactions.",
+    "characteristics": [
+      "Clear, colorless liquid.",
+      "Soluble in water, alcohol and ether, but insoluble in alkanes, benzene, toluene.",
+      "Does not decompose in boiling water or hot alkali solution.",
+      "Has a strong corrosive effect on metals such as iron, copper and lead."
+    ],
+    "typical_properties": [],
+    "packaging_options": [
+      "250kgs drum"
+    ],
+    "applications": [
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Electroplating and electrochemical processes",
+          "Alkylation, esterification and condensation reactions",
+          "Lead recovery",
+          "Chemical intermediate for manufacture of drugs and pesticides",
+          "Petroleum refining and lube oil additives",
+          "Extraction and process solvent",
+          "Plastic stabilizers."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "g7h8i9j0-k1l2-3m4n-5o6p-7q8r9stuvwxy",
+    "name": "Methyl Salicylate",
+    "cas_no": "119-36-8",
+    "ec_number": "204-317-7",
+    "molecular_formula": "C8H8O3",
+    "description": "Methyl salicylate is the main component of wintergreen oil, which is found in trees, legumes, and exotic plants. It is produced from salicylic acid. Methyl salicylate acts as a flavoring agent in chewing gum, syrups, and ice cream. It has anti-irritant and anti-inflammatory properties.",
+    "characteristics": [
+      "Transparent colorless to light yellow liquid.",
+      "Very slightly soluble in water, miscible with ethanol (96%) as well as fats and essential oils."
+    ],
+    "typical_properties": [],
+    "packaging_options": [
+      "25kgs/drum",
+      "250kgs/drum"
+    ],
+    "applications": [
+      {
+        "industry": "Food Industry",
+        "uses": [
+          "Used as a flavoring agent in chewing gum, syrups, and ice cream."
+        ]
+      },
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Has anti-irritant and anti-inflammatory properties.",
+          "Pharmaceutical raw materials in the pharmaceutical industry: suitable for habitual and stubborn constipation, with tablets, suppositories and other dosage forms."
+        ]
+      },
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Used in organic synthesis: mainly used for synthetic plastics, especially for the synthesis of diazonium ketone polyaryletherketone polyaryletherketone polymers.",
+          "Due to their excellent heat resistance, water resistance, chemical corrosion resistance, heat aging resistance and good processing and forming properties, the fibers, coatings and composite materials made from them are quickly widely used in electronic appliances, mechanical equipment, transportation, aerospace, atomic energy engineering and military fields.",
+          "Used as acid-base indicators, indicators for non-aqueous solution titration, and reagents for chromatographic analysis."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "j3k4l5m6-n7o8-p9q0-r1s2-t3u4v5w6x7y8",
+    "name": "Phenolphthalein",
+    "cas_no": "77-09-8",
+    "ec_number": "201-004-7",
+    "molecular_formula": "C20H14O4",
+    "description": "Phenolphthalein is a compound with the molecular formula C20H14O4, commonly represented by \"PP\", \"HIn\", \"HPh\", \"phph\" or \"Ph\" as shorthand symbols. Phenolphthalein is commonly used as an acid-base indicator and has also been used as a stimulant laxative. Phenolphthalein becomes colorless in acidic solutions and pink in alkaline solutions. It belongs to the phthalein dyes.",
+    "characteristics": [
+      "White powder.",
+      "Soluble in 10 parts of alcohol, dark red in dilute alkali solution, slightly soluble in ether, insoluble in water, odorless and tasteless."
+    ],
+    "typical_properties": [
+      { "name": "Melting point", "min_value": 258, "max_value": 262, "unit": "℃" },
+      { "name": "Relative density", "value": 1.27, "unit": null }
+    ],
+    "packaging_options": [
+      "25kgs/drum"
+    ],
+    "applications": [
+      {
+        "industry": "Food Industry",
+        "uses": [
+          "Used in organic synthesis: mainly used for synthetic plastics, especially for the synthesis of diazonium ketone polyaryletherketone polyaryletherketone polymers.",
+          "Due to their excellent heat resistance, water resistance, chemical corrosion resistance, heat aging resistance and good processing and forming properties, the fibers, coatings and composite materials made from them are quickly widely used in electronic appliances, mechanical equipment, transportation, aerospace, atomic energy engineering and military fields."
+        ]
+      },
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Pharmaceutical raw materials in the pharmaceutical industry: suitable for habitual and stubborn constipation, with tablets, suppositories and other dosage forms."
+        ]
+      },
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Used as acid-base indicators, indicators for non-aqueous solution titration, and reagents for chromatographic analysis."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "v6x7y8z9-a0b1-c2d3-e4f5-g6h7i8j9k0l1",
+    "name": "Potassium Acetate",
+    "cas_no": "127-08-2",
+    "ec_number": "204-822-2",
+    "molecular_formula": "C2H3KO2",
+    "description": "Potassium acetate is a colorless crystalline solid with a pungent taste. It is a salt compound of acetic acid and potassium ions. Potassium acetate solution is a catalyst that has catalytic effect on the reaction of isocyanate trimerization to form polyisocyanurate. It can be used together with other catalysts such as tertiary amines and potassium isooctanoate to meet various rigid foam casting and spraying processes, and has the characteristics of fast foaming and gelling. The cost of this catalyst is relatively low. Potassium acetate powder is mainly used in the production of potassium salt of penicillin and as a chemical reagent.",
+    "characteristics": [
+      "White crystalline powder, easily deliquescent, with alkaline taste.",
+      "Soluble in water and ethanol, insoluble in ether."
+    ],
+    "typical_properties": [],
+    "packaging_options": [
+      "25kgs/bag"
+    ],
+    "applications": [
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Used in the synthesis of medicines (antibiotics, potassium penicillins).",
+          "Mainly used in the production of potassium salt of penicillin."
+        ]
+      },
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Used as a textile conditioner",
+          "Catalyst in the production of polyurethanes, polymers and carbon black",
+          "Used in manufacturing of crystal glass.",
+          "Used as a chemical reagent."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "m1n2o3p4-q5r6-s7t8-u9v0-w1x2y3z4a5b6",
+    "name": "Propyl P-Hydroxybenzoate",
+    "cas_no": "127-08-2",
+    "ec_number": "202-307-7",
+    "molecular_formula": "C10H12O3",
+    "description": "Propyl p-hydroxybenzoate is an organic compound with the molecular formula C10H12O3. It is a small colorless crystal or white powder. It is almost insoluble in cold water. It is odorless and slightly astringent. It is esterified by p-hydroxybenzoic acid and n-propanol in the presence of sulfuric acid, and then neutralized, washed, dried and refined into a finished product. It is mainly used as a preservative for food, cosmetics, feed, etc. It can improve the preservative ability and solubility when used in combination with ethyl p-hydroxybenzoate.",
+    "characteristics": [
+      "White crystalline and easily dissolved in alcohol and ether, but not dissolved in water.",
+      "Odorless and slightly astringent."
+    ],
+    "typical_properties": [
+      { "name": "Relative density (d102 4)", "value": 1.0630, "unit": null },
+      { "name": "Index of refraction (nD102)", "value": 1.5050, "unit": null }
+    ],
+    "data_notes": "CAS `0127-08-02` cleaned to `127-08-2`. This CAS is identical to Potassium Acetate in this dataset, which is incorrect. The correct CAS for Propyl p-Hydroxybenzoate (Propylparaben) is `94-13-3`.",
+    "packaging_options": [
+      "10kgs or 25kgs cardboard drum",
+      "Carton containing 20 plastic bags, 1 kg per bag."
+    ],
+    "applications": [
+      {
+        "industry": "Foodstuff",
+        "uses": [
+          "Mainly used as antiseptics."
+        ]
+      },
+      {
+        "industry": "Medicine",
+        "uses": [
+          "Mainly used as antiseptics."
+        ]
+      },
+      {
+        "industry": "Cosmetics",
+        "uses": [
+          "Mainly used as antiseptics."
+        ]
+      },
+      {
+        "industry": "Feed",
+        "uses": [
+          "Can also be used as antiseptics."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "c7d8e9f0-g1h2-i3j4-k5l6-m7n8o9p0q1r2",
+    "name": "Pyrogallol",
+    "cas_no": "87-66-1",
+    "ec_number": "201-762-9",
+    "molecular_formula": "C6H6O3",
+    "description": "It is used in as a reagent for pentoses, pentosans, glycuronates, hydrochloric acid in gastric juice. It is an excellent bone decalcifying agent and a floral preservative. It is used in the manufacture of pharmaceuticals. The 1,2,4- isomer is hydroxyquinol (or called hydroxyhydroquinone). Trihydroxybenzenes have three hydroxyl groups in one benzene ring. They can derive numerous esters and salts. They are used as chemical intermediate to synthesis target molecules of pharmaceuticals, pesticides, stabilizer, antioxidant, colorants, perfumes, photoinitiators, and other organic compounds.",
+    "characteristics": [
+      "Very Fine Crystalline Powder, soluble in water.",
+      "Stable, but decolourises in light.",
+      "Combustible.",
+      "Incompatible with strong oxidising agents, alkalies, metal oxides, ammonia, antipyrine, phenol, iodine, lime water, menthol, potassium permanganate, strong bases."
+    ],
+    "typical_properties": [],
+    "packaging_options": [
+      "25kgs drum"
+    ],
+    "applications": [
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Used for preparing colloidal metal solutions, coloring leather, dyeing fur and hair, etching.",
+          "Can also be used as a developer for film, infrared photography thermosensitive agent, styrene and polystyrene polymerization inhibitor, intermediate for medicine and dyes, and analytical reagent.",
+          "In cosmetics, it is used in face powder, hair conditioner, hair dye.",
+          "As a metal complexing agent, it is used for gravimetric determination of bismuth and antimony.",
+          "Reducing agent for gold, silver, mercury salts, phosphomolybdic acid and phosphotungstic acid.",
+          "Used to absorb oxygen in gas analysis.",
+          "Used to separate titanium, iron and aluminum when determining tantalum and niobium.",
+          "Used in the color development reaction of nitrite, molybdenum, niobium, titanium, cerium, bismuth, copper, vanadium, iron, iodate."
+        ]
+      },
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Used in the manufacture of pharmaceuticals."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s3t4u5v6-w7x8-y9z0-a1b2-c3d4e5f6g7h8",
+    "name": "Sodium Acetate",
+    "cas_no": "127-09-3",
+    "ec_number": "204-823-8",
+    "molecular_formula": "C2H3NaO2",
+    "description": "Sodium acetate is an organic substance that can be used as a buffer, mordant, for the determination of lead, copper, nickel, and iron, culture medium preparation, organic synthesis, and film printing.",
+    "characteristics": [
+      "Colorless and odorless, transparent crystals or white granules.",
+      "Easily soluble in water, slightly soluble in ethanol and ether."
+    ],
+    "typical_properties": [],
+    "packaging_options": [
+      "25kg bag"
+    ],
+    "applications": [
+      {
+        "industry": "Food Industry",
+        "uses": [
+          "Used as buffers in petroleum production and drilling muds, in food preservations, and in electroplating."
+        ]
+      },
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Used as a retardant in elastomer industry.",
+          "Used in tanning to effect a more even and rapid penetration of the tan in the leather industry.",
+          "Used as a mordant in dyeing processes.",
+          "Intermediate to manufacture organic compounds like dyes, pigments, pharmaceuticals, cinnamic acid.",
+          "Used in soap industry and purification of glucose."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "i9j0k1l2-m3n4-o5p6-q7r8-s9t0u1v2w3x4",
+    "name": "D-Sorbitol",
+    "cas_no": "50-70-4",
+    "ec_number": "200-061-5",
+    "molecular_formula": "C6H14O6",
+    "description": "Sorbitol is a type of carbohydrate that falls into a category of sugar alcohols called polyols. It is colorless, odorless, clear and sweet. It is a thick liquid or white crystalline powder with excellent freshness, fragrance, color and moisture retention properties. It is widely used in food, medicine, chemical and other industries.",
+    "characteristics": [
+      "As a white crystalline powder, odorless, taste slightly sweet, slightly hygroscopic.",
+      "Soluble in water, soluble in ethanol.",
+      "5.48% aqueous solution of isotonic solution.",
+      "Injection system: colorless clear liquid."
+    ],
+    "typical_properties": [],
+    "packaging_options": [
+      "Powder: 25kg/bag",
+      "Liquid: 250 or 270kg/steel drum"
+    ],
+    "applications": [
+      {
+        "industry": "Food Industry",
+        "uses": [
+          "All kinds of candies: good taste, anti-cracking, anti-oxidation, quality preservation, fragrance preservation, sugar-free.",
+          "All kinds of cakes and biscuits: good flavor, anti-cracking, extended storage period, appearance preservation, sugar-free.",
+          "Fish products: good freezing protection, good moisturizing effect, low sweetness, anti-browning.",
+          "Beverages, ice cream, jelly: moisturizing, low sweetness, anti-caries, sugar-free."
+        ]
+      },
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Raw material for vitamin C production.",
+          "Raw material for syrup, injection infusion, and pharmaceutical tableting.",
+          "Drug dispersant, filler, cryoprotectant, anti-crystallization agent, wetting agent, sweetener."
+        ]
+      },
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Used in the production of surfactants such as Span and Tween, polyether, and plastic additives.",
+          "Used in toothpaste (can keep the toothpaste lubricated, with good color and taste).",
+          "Used in cosmetics (can enhance the stretchability and lubricity of emulsifiers and adapt to long-term storage).",
+          "Used in cigarettes (making the winding line soft and not producing empty heads)."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "v5w6x7y8-z9a0-b1c2-d3e4-f5g6h7i8j9k0",
+    "name": "Succinic Acid",
+    "cas_no": "1210-15-6",
+    "ec_number": "203-740-4",
+    "molecular_formula": "C4H6O4",
+    "description": "Succinic acid, also known as butyric acid, is a dicarboxylic acid. An important use of succinic acid is to prepare five-membered heterocyclic compounds. For example, succinic acid loses water rapidly when heated to form succinic anhydride, which is a furan ring compound. Succinic anhydride is an important raw material for manufacturing drugs, dyes and alkyd resins. Succinic anhydride and ammonia are heated together to form succinimide. The hydrogen on the imino group of succinimide can be replaced by bromine to form N-bromosuccinimide, which is a brominating agent and mild oxidant for organic synthesis. Succinic acid has antispasmodic, expectorant and diuretic effects in medicine. Diethyl succinate is an important intermediate in organic synthesis. Dibutyl succinate and dioctyl succinate are plasticizers for plastics. Diallyl succinate is copolymerized with 1,3-butadiene to make artificial rubber.",
+    "characteristics": [
+      "Colorless crystals, flammable.",
+      "Soluble in water, ethanol, ether, insoluble in carbon tetrachloride."
+    ],
+    "typical_properties": [],
+    "data_notes": "The provided CAS number `1210-15-6` is incorrect for Succinic Acid. The correct CAS is `110-15-6`.",
+    "packaging_options": [
+      "25 kgs bag",
+      "1,000 kgs jumbo bag"
+    ],
+    "applications": [
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Commonly used in various industries.",
+          "Used as an intermediate in the production of various chemicals.",
+          "Used in the food industry as a flavoring agent and acidity regulator."
+        ]
+      },
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Used as an excipient in the formulation of drugs.",
+          "Can be used as a pH regulator, buffering agent, and solubilizing agent.",
+          "Mechanism of action in pharmaceutical applications involves succinic acid's ability to maintain the stability and efficacy of drugs.",
+          "Has antispasmodic, expectorant and diuretic effects."
+        ]
+      },
+      {
+        "industry": "Chemical Synthesis",
+        "uses": [
+          "Diethyl succinate is an important intermediate in organic synthesis.",
+          "Dibutyl succinate and dioctyl succinate are plasticizers for plastics.",
+          "Diallyl succinate is copolymerized with 1,3-butadiene to make artificial rubber."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "l1m2n3o4-p5q6-r7s8-t9u0-v1w2x3y4z5a6",
+    "name": "Taurine",
+    "cas_no": "107-35-7",
+    "ec_number": "203-483-8",
+    "molecular_formula": "C2H7NO3S",
+    "description": "Taurine exists in almost all organisms among the mammals of the major organs, such as: heart, brain, liver and higher levels; Taurine is the most abundant fish, shellfish class, such as cuttlefish, octopus, shrimp, shellfish, oysters, conch, clams, etc. Fish in the mackerel, horse mackerel, sardines and other Taurine content is very rich. In fish, the fish back blackened parts Taurine levels are more. It can prevent cardiovascular disease and improve the endocrine status, and enhance the body immunity, anti-fatigue, suppress the development of cataracts, has a strong role in health care.",
+    "characteristics": [
+      "White crystals or crystalline powder, odorless, chemically stable.",
+      "Soluble in organic solvents such as ether."
+    ],
+    "typical_properties": [],
+    "packaging_options": [
+      "25kgs/drum"
+    ],
+    "applications": [
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Product of methionine and cysteine metabolism, functions in a wide array of animals' (including human) metabolic physical phenomena.",
+          "Reduces blood sugar level.",
+          "Contained in some drugs for common cold, fever, neuralgia, tonsillitis, bronchitis, rheumatic arthritis, eye disease and medicine poisoning."
+        ]
+      },
+      {
+        "industry": "Food Industry",
+        "uses": [
+          "Functional food in many energy drinks and energy products."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "b7c8d9e0-f1g2-h3i4-j5k6-l7m8n9o0p1q2",
+    "name": "Triclosan",
+    "cas_no": "3380-34-5",
+    "ec_number": "222-182-2",
+    "molecular_formula": "C12H7Cl3O2",
+    "description": "Triclosan (TCS) is a broad-spectrum antibacterial agent that can kill microorganisms indiscriminately and rapidly. It is widely used in daily necessities such as soap and toothpaste.",
+    "characteristics": [
+      "Derivative of diphenyl ether, a very popular antibacterial agent.",
+      "Insoluble in water; but fat-soluble.",
+      "Disables the activity of the enzyme called ENR (enoyl-acyl carrier-protein reductase) which humans don't have.",
+      "This enzyme is vital in building cell membranes of many bacteria and funguses.",
+      "Solution is stable to acids and alkalis."
+    ],
+    "typical_properties": [
+      { "name": "Excellent chemical book storage stability", "value": "Will not decompose rapidly below 280-290℃; only 2% of active substances decompose when heated at 200℃ for 14 hours, and even only slightly decompose under long-term ultraviolet light.", "unit": null }
+    ],
+    "packaging_options": [
+      "25kgs/drum"
+    ],
+    "applications": [
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Widely used in daily necessities such as soap and toothpaste.",
+          "Used in hospitals for cleansing and disinfecting the skin of patients and surgeons.",
+          "Used in cosmetics, household goods and personal care products.",
+          "Used in plastics (children's toys) and textiles (kitchen and table goods) for antibacterial activity purpose."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "r3s4t5u6-v7w8-x9y0-z1a2-b3c4d5e6f7g8",
+    "name": "ACETYL ACETONE",
+    "cas_no": "123-54-6",
+    "ec_number": null,
+    "molecular_formula": "C5H8O2",
+    "description": "Acetylacetone (2,4-pentanedione) is a versatile diketone commonly used as a chelating agent and a building block in organic synthesis, particularly for heterocyclic compounds relevant to pharmaceuticals.",
+    "characteristics": [
+      "Colorless to pale yellow liquid with a pleasant, ketone-like odor.",
+      "Exists in keto-enol tautomeric forms.",
+      "Soluble in water and organic solvents."
+    ],
+    "typical_properties": [
+      { "name": "Boiling point", "value": 140, "unit": "°C", "qualifier": "~" }
+    ],
+    "packaging_options": null,
+    "applications": [
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Used as a precursor in the synthesis of various pharmaceutical active ingredients (APIs) and intermediates, especially for heterocyclic compounds (e.g., pyrimidines, pyrazoles).",
+          "Used in the formation of metal acetylacetonates which can act as catalysts or be part of drug delivery systems."
+        ]
+      },
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Synthesis of metal acetylacetonate catalysts",
+          "Extraction solvent",
+          "Corrosion inhibitors",
+          "Intermediate for pesticides and dyes."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "h9i0j1k2-l3m4-n5o6-p7q8-r9s0t1u2v3w4",
+    "name": "ISOPROPENYL ACETATE",
+    "cas_no": "108-22-5",
+    "ec_number": null,
+    "molecular_formula": "C5H8O2",
+    "description": "Isopropenyl acetate is an enol ester that serves as an efficient acetylating agent, particularly for forming enol acetates from ketones, a reaction useful in pharmaceutical synthesis.",
+    "characteristics": [
+      "Colorless liquid with an ester-like odor.",
+      "Immiscible with water, soluble in organic solvents."
+    ],
+    "typical_properties": [
+      { "name": "Boiling point", "value": 97, "unit": "°C", "qualifier": "~" }
+    ],
+    "packaging_options": null,
+    "applications": [
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Used as an acetylating agent and for the preparation of enol acetates which are versatile intermediates in the synthesis of steroids, prostaglandins, and other complex pharmaceutical molecules.",
+          "It can be used to introduce an acetyl group under mild conditions."
+        ]
+      },
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Monomer for polymers",
+          "Intermediate in organic synthesis",
+          "Production of acetic anhydride and acetone."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "o5p6q7r8-s9t0-u1v2-w3x4-y5z6a7b8c9d0",
+    "name": "OXALYL CHLORIDE",
+    "cas_no": "79-37-8",
+    "ec_number": null,
+    "molecular_formula": "C2Cl2O2",
+    "description": "Oxalyl chloride is a highly reactive diacid chloride, primarily used as a reagent for the synthesis of other acid chlorides from carboxylic acids and for Swern oxidation, both critical reactions in pharmaceutical manufacturing.",
+    "characteristics": [
+      "Colorless fuming liquid with a pungent odor.",
+      "Reacts violently with water and alcohols.",
+      "Soluble in chlorinated solvents, ethers."
+    ],
+    "typical_properties": [
+      { "name": "Boiling point", "min_value": 63, "max_value": 64, "unit": "°C", "qualifier": "~" }
+    ],
+    "packaging_options": null,
+    "applications": [
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Key reagent in pharmaceutical synthesis for converting carboxylic acids to acyl chlorides (intermediates for amides, esters).",
+          "Widely used in Swern oxidation to convert primary and secondary alcohols to aldehydes and ketones, respectively, essential for synthesizing many APIs."
+        ]
+      },
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Reagent in organic synthesis",
+          "Preparation of dyes and other chemical intermediates."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "c1d2e3f4-0a1b-4c5d-6e7f-890abcdef123",
+    "name": "METHYL OXALYL CHLORIDE",
+    "cas_no": "5781-53-3",
+    "ec_number": null,
+    "molecular_formula": "C3H3ClO3",
+    "description": "Methyl oxalyl chloride is an acylating reagent used to introduce the methoxyoxalyl group (CH3OC(O)C(O)-) into organic molecules, a step often utilized in the construction of pharmaceutical intermediates.",
+    "characteristics": [
+      "Colorless to pale yellow liquid.",
+      "Reactive towards water and nucleophiles."
+    ],
+    "typical_properties": [
+      { "name": "Boiling point", "value": 120, "unit": "°C", "qualifier": "~", "data_notes": "Decomposes." }
+    ],
+    "packaging_options": null,
+    "applications": [
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Used as a specialized acylating agent in the synthesis of various pharmaceutical compounds, including esters, amides, and ketoesters that are precursors to more complex APIs.",
+          "It allows for the introduction of a C2 unit with differential reactivity."
+        ]
+      },
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Fine chemical synthesis",
+          "Research chemical."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "e4f5a6b7-8c9d-0123-4e5f-67890abcdef1",
+    "name": "ETHYL OXALYL CHLORIDE",
+    "cas_no": "4755-77-5",
+    "ec_number": null,
+    "molecular_formula": "C4H5ClO3",
+    "description": "Ethyl oxalyl chloride is an acylating reagent used for the introduction of the ethoxyoxalyl group (CH3CH2OC(O)C(O)-) into organic compounds, facilitating the synthesis of various pharmaceutical building blocks.",
+    "characteristics": [
+      "Colorless to light yellow liquid.",
+      "Reactive, particularly with water and nucleophiles."
+    ],
+    "typical_properties": [
+      { "name": "Boiling point", "min_value": 135, "max_value": 137, "unit": "°C", "qualifier": "~" }
+    ],
+    "packaging_options": null,
+    "applications": [
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Serves as an acylating agent to introduce the ethoxyoxalyl moiety, which is a valuable building block for synthesizing α-keto esters, amides, and heterocyclic compounds used as intermediates in drug development (e.g., in the synthesis of quinolones)."
+        ]
+      },
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Fine chemical synthesis",
+          "Intermediate for agrochemicals."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "g7h8i9j0-k1l2-3m4n-5o6p-7q8r9stuvwxy",
+    "name": "4-CHLORONITROBENZENE",
+    "cas_no": "100-00-5",
+    "ec_number": null,
+    "molecular_formula": "C6H4ClNO2",
+    "description": "4-Chloronitrobenzene (p-Chloronitrobenzene) is a key aromatic intermediate, with its nitro and chloro groups providing versatile reaction sites for further elaboration into pharmaceutical compounds.",
+    "characteristics": [
+      "Pale yellow crystalline solid with a characteristic odor.",
+      "Insoluble in water, soluble in organic solvents."
+    ],
+    "typical_properties": [
+      { "name": "Melting point", "min_value": 83, "max_value": 86, "unit": "°C", "qualifier": "~" }
+    ],
+    "packaging_options": null,
+    "applications": [
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Crucial intermediate in the manufacture of numerous pharmaceuticals.",
+          "The nitro group can be reduced to an amino group (e.g., to form p-chloroaniline, an intermediate for dapsone or chlorzoxazone), and the chlorine can be displaced by nucleophiles.",
+          "Used in the synthesis of paracetamol, phenacetin, and other APIs."
+        ]
+      },
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Intermediate for dyes (azo dyes), pigments, rubber chemicals, pesticides, and corrosion inhibitors."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "j3k4l5m6-n7o8-p9q0-r1s2-t3u4v5w6x7y8",
+    "name": "1-BROMO-5-CHLOROPENTANE",
+    "cas_no": "54512-75-3",
+    "ec_number": null,
+    "molecular_formula": "C5H10BrCl",
+    "description": "1-Bromo-5-chloropentane is a difunctional haloalkane used as an alkylating agent and a C5 building block in pharmaceutical synthesis, allowing for the construction of carbon chains or cyclic systems.",
+    "characteristics": [
+      "Colorless to pale yellow liquid.",
+      "Immiscible with water, soluble in organic solvents."
+    ],
+    "typical_properties": [
+      { "name": "Boiling point", "min_value": 195, "max_value": 200, "unit": "°C", "qualifier": "~" }
+    ],
+    "packaging_options": null,
+    "applications": [
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Used as a bifunctional alkylating agent in the synthesis of pharmaceutical intermediates.",
+          "The differential reactivity of bromine and chlorine can be exploited for sequential reactions.",
+          "It can be used to form piperidine rings or other cyclic structures, or to link molecular fragments in API synthesis."
+        ]
+      },
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "General organic synthesis, intermediate for other fine chemicals."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "v6x7y8z9-a0b1-c2d3-e4f5-g6h7i8j9k0l1",
+    "name": "1-BROMO-4-CHLOROBUTANE",
+    "cas_no": "6940-78-9",
+    "ec_number": null,
+    "molecular_formula": "C4H8BrCl",
+    "description": "1-Bromo-4-chlorobutane is a C4 bifunctional haloalkane, serving as a versatile building block for creating various carbon skeletons and heterocyclic rings in pharmaceutical synthesis.",
+    "characteristics": [
+      "Colorless to light yellow liquid.",
+      "Insoluble in water, soluble in common organic solvents."
+    ],
+    "typical_properties": [
+      { "name": "Boiling point", "min_value": 175, "max_value": 177, "unit": "°C", "qualifier": "~" }
+    ],
+    "packaging_options": null,
+    "applications": [
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Employed as a bifunctional alkylating agent to synthesize pharmaceutical intermediates.",
+          "Useful for creating C4 chains or for cyclization reactions, such as forming pyrrolidine or tetrahydrofuran rings, which are common moieties in many drugs (e.g., intermediates for Buspirone)."
+        ]
+      },
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Organic synthesis intermediate."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "l1m2n3o4-p5q6-r7s8-t9u0-v1w2x3y4z5a6",
+    "name": "ETHYL BROMOACETATE",
+    "cas_no": "105-36-2",
+    "ec_number": null,
+    "molecular_formula": "C4H7BrO2",
+    "description": "Ethyl bromoacetate is a reactive α-haloester and a lachrymator, widely used as an alkylating agent to introduce the carboxymethyl (-CH2COOEt) group in the synthesis of pharmaceutical compounds.",
+    "characteristics": [
+      "Colorless to pale yellow liquid with a pungent, irritating odor.",
+      "Lachrymator.",
+      "Slightly soluble in water, soluble in organic solvents."
+    ],
+    "typical_properties": [
+      { "name": "Boiling point", "value": 159, "unit": "°C", "qualifier": "~" }
+    ],
+    "packaging_options": null,
+    "applications": [
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Key C2 electrophilic building block for alkylating various nucleophiles (amines, phenols, thiols, carbanions).",
+          "Used in the Reformatsky reaction, synthesis of β-keto esters, glycine derivatives, coumarins, and various heterocyclic systems crucial for many APIs (e.g., barbiturates, some NSAIDs intermediates)."
+        ]
+      },
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Intermediate in organic synthesis, preparation of pesticides and fragrances.",
+          "Historically used as a tear gas component."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "b7c8d9e0-f1g2-h3i4-j5k6-l7m8n9o0p1q2",
+    "name": "1,6 – DICHLOROHEXANE",
+    "cas_no": "2163-00-0",
+    "ec_number": null,
+    "molecular_formula": "C6H12Cl2",
+    "description": "1,6-Dichlorohexane is a difunctional alkylating agent providing a C6 linear chain, used in pharmaceutical synthesis for forming larger rings, polymers, or linking molecular units.",
+    "characteristics": [
+      "Colorless liquid.",
+      "Insoluble in water, soluble in organic solvents."
+    ],
+    "typical_properties": [
+      { "name": "Boiling point", "min_value": 203, "max_value": 205, "unit": "°C", "qualifier": "~" }
+    ],
+    "packaging_options": null,
+    "applications": [
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Used as a bifunctional building block or cross-linking agent in the synthesis of various pharmaceutical compounds and polymers.",
+          "It can facilitate the formation of macrocycles or link two different pharmacophoric units, essential for creating some API structures."
+        ]
+      },
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Monomer for the synthesis of polymers (e.g., polyamides, polyurethanes), solvent, organic synthesis intermediate."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "r3s4t5u6-v7w8-x9y0-z1a2-b3c4d5e6f7g8",
+    "name": "VALERONITRILE",
+    "cas_no": "110-59-8",
+    "ec_number": null,
+    "molecular_formula": "C5H9N",
+    "description": "Valeronitrile (pentanenitrile) is an aliphatic nitrile that serves as an intermediate and solvent in organic synthesis, with the nitrile group offering a pathway to amines, amides, or carboxylic acids important for pharmaceutical derivatives.",
+    "characteristics": [
+      "Colorless liquid with an almond-like odor.",
+      "Sparingly soluble in water, soluble in organic solvents."
+    ],
+    "typical_properties": [
+      { "name": "Boiling point", "min_value": 140, "max_value": 141, "unit": "°C", "qualifier": "~" }
+    ],
+    "packaging_options": null,
+    "applications": [
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Used as an intermediate in the synthesis of various pharmaceutical compounds.",
+          "The nitrile group can be hydrolyzed to valeric acid (pentanoic acid), reduced to pentylamine, or react with Grignard reagents, providing access to precursors for drugs like valproic acid derivatives or other APIs."
+        ]
+      },
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Solvent for some polymers and resins",
+          "Intermediate for rubber chemicals, plasticizers, and agrochemicals."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "h9i0j1k2-l3m4-n5o6-p7q8-r9s0t1u2v3w4",
+    "name": "DIPHENYL CHLOROPHOSPHATE",
+    "cas_no": "2524-64-3",
+    "ec_number": null,
+    "molecular_formula": "C12H10ClO3P",
+    "description": "Diphenyl chlorophosphate is a reactive phosphorylating agent used to introduce a diphenyl phosphate group to alcohols or amines, a key step in the synthesis of biologically active phosphate esters or phosphoramidates.",
+    "characteristics": [
+      "Colorless to pale yellow oily liquid with a pungent odor.",
+      "Reacts with water.",
+      "Soluble in aprotic organic solvents."
+    ],
+    "typical_properties": [
+      { "name": "Boiling point", "min_value": 185, "max_value": 190, "unit": "°C", "pressure": "reduced", "qualifier": "~" }
+    ],
+    "packaging_options": null,
+    "applications": [
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Used as a phosphorylating agent in the synthesis of phosphate esters and phosphoramidates, which are important motifs in nucleoside analogs (antiviral, anticancer drugs), phospholipids, and enzyme inhibitors.",
+          "Also employed in peptide synthesis for activating amino acids."
+        ]
+      },
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Reagent in organic synthesis, intermediate for flame retardants and plasticizers."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "o5p6q7r8-s9t0-u1v2-w3x4-y5z6a7b8c9d0",
+    "name": "TRIETHYLSILANE",
+    "cas_no": "617-86-7",
+    "ec_number": null,
+    "molecular_formula": "C6H16Si",
+    "description": "Triethylsilane (TESH) is a hydridosilane commonly used as a mild and selective reducing agent in organic synthesis, particularly for ionic hydrogenations and deoxygenations relevant to pharmaceutical intermediate preparation.",
+    "characteristics": [
+      "Colorless liquid with a characteristic pungent odor.",
+      "Highly flammable.",
+      "Reacts with water to release hydrogen.",
+      "Soluble in many organic solvents."
+    ],
+    "typical_properties": [
+      { "name": "Boiling point", "min_value": 107, "max_value": 109, "unit": "°C", "qualifier": "~" }
+    ],
+    "packaging_options": null,
+    "applications": [
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Used as a reducing agent, especially in combination with strong acids (e.g., trifluoroacetic acid) for the reduction of alkenes, aldehydes, ketones, imines, and ethers to alkanes or alcohols.",
+          "Also used for the deprotection of certain silyl ethers and in hydrosilylation reactions."
+        ]
+      },
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Reducing agent in organic synthesis",
+          "Silylating agent",
+          "Component in silicone polymer chemistry."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "c1d2e3f4-0a1b-4c5d-6e7f-890abcdef123",
+    "name": "TRIETHYLCHLOROSILANE",
+    "cas_no": "994-30-9",
+    "ec_number": null,
+    "molecular_formula": "C6H15ClSi",
+    "description": "Triethylchlorosilane (TESCl) is a silyl halide used to introduce the triethylsilyl (TES) protecting group onto hydroxyl, amino, and thiol groups in pharmaceutical synthesis. TES ethers are moderately stable and easily cleaved.",
+    "characteristics": [
+      "Colorless, fuming liquid with a pungent odor.",
+      "Reacts with water and protic solvents.",
+      "Soluble in aprotic organic solvents."
+    ],
+    "typical_properties": [
+      { "name": "Boiling point", "min_value": 144, "max_value": 146, "unit": "°C", "qualifier": "~" }
+    ],
+    "packaging_options": null,
+    "applications": [
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Used as a silylating agent to protect alcohols as TES ethers, amines as TES amines, etc., during multi-step syntheses of active pharmaceutical ingredients (APIs).",
+          "The TES group offers different stability and cleavage conditions compared to other silyl groups."
+        ]
+      },
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Silylating agent in organic synthesis",
+          "Surface modification",
+          "Intermediate for other silicon compounds."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "e4f5a6b7-8c9d-0123-4e5f-67890abcdef1",
+    "name": "TERT-BUTYLDIMETHYLCHLOROSILANE",
+    "cas_no": "18162-48-6",
+    "ec_number": null,
+    "molecular_formula": "C6H15ClSi",
+    "description": "Tert-butyldimethylchlorosilane (TBDMSCl or TBSCl) is one of the most common silylating reagents used to introduce the tert-butyldimethylsilyl (TBDMS or TBS) protecting group onto primary and secondary alcohols. TBDMS ethers are robust and widely used in pharmaceutical synthesis.",
+    "characteristics": [
+      "White to off-white crystalline solid or colorless liquid (melts around room temperature, ~28-32°C).",
+      "Pungent odor.",
+      "Reacts with moisture.",
+      "Soluble in aprotic organic solvents."
+    ],
+    "typical_properties": [],
+    "packaging_options": null,
+    "applications": [
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Extensively used to protect hydroxyl groups as TBDMS ethers during the synthesis of complex APIs like prostaglandins, macrolides, and nucleosides.",
+          "TBDMS ethers are stable to many reaction conditions but can be selectively removed, making them ideal for multi-step transformations."
+        ]
+      },
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Protecting group in organic synthesis",
+          "Silylating agent for analytical derivatization."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "g7h8i9j0-k1l2-3m4n-5o6p-7q8r9stuvwxy",
+    "name": "TERT-BUTYLDIPHENYLCHLOROSILANE",
+    "cas_no": "58479-61-1",
+    "ec_number": null,
+    "molecular_formula": "C16H21ClSi",
+    "description": "Tert-butyldiphenylchlorosilane (TBDPSCl) is a silylating agent that introduces the bulky tert-butyldiphenylsilyl (TBDPS) protecting group, which is significantly more stable than TBDMS, especially to acidic conditions. It is preferred for protecting primary alcohols selectively.",
+    "characteristics": [
+      "Colorless to pale yellow liquid or low-melting solid.",
+      "Pungent odor.",
+      "Reacts with moisture.",
+      "Soluble in aprotic organic solvents."
+    ],
+    "typical_properties": [],
+    "packaging_options": null,
+    "applications": [
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Used to protect hydroxyl groups, particularly primary alcohols, as TBDPS ethers in the synthesis of complex pharmaceutical molecules where high stability of the protecting group is required.",
+          "The steric bulk allows for selective protection.",
+          "Cleaved under harsher conditions (e.g., fluoride ions like TBAF)."
+        ]
+      },
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Protecting group in organic synthesis, particularly for primary alcohols."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "j3k4l5m6-n7o8-p9q0-r1s2-t3u4v5w6x7y8",
+    "name": "N,O-BIS(TRIMETHYLSILYL)ACETAMIDE",
+    "cas_no": "10416-59-8",
+    "ec_number": null,
+    "molecular_formula": "C8H21NOSi2",
+    "description": "N,O-Bis(trimethylsilyl)acetamide (BSA) is a powerful silylating agent used to introduce trimethylsilyl (TMS) groups onto various functional groups like hydroxyls, carboxyls, amines, and amides. It produces volatile byproducts, making it ideal for derivatization.",
+    "characteristics": [
+      "Colorless to pale yellow liquid.",
+      "Pungent, amine-like odor.",
+      "Moisture sensitive.",
+      "Soluble in most aprotic organic solvents."
+    ],
+    "typical_properties": [
+      { "name": "Boiling point", "min_value": 71, "max_value": 73, "unit": "°C", "pressure": "35 mmHg", "qualifier": "~" }
+    ],
+    "packaging_options": null,
+    "applications": [
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Widely used as a silylating reagent for protecting functional groups during pharmaceutical synthesis and for derivatizing polar compounds (e.g., drugs, metabolites, amino acids, steroids) to increase their volatility and thermal stability for analysis by gas chromatography (GC) and GC-mass spectrometry (GC-MS)."
+        ]
+      },
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Silylating agent in organic synthesis",
+          "Derivatization reagent for chromatography."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "v6x7y8z9-a0b1-c2d3-e4f5-g6h7i8j9k0l1",
+    "name": "BIS(TRIMETHYLSILYL)TRIFLUOROACETAMIDE",
+    "cas_no": "25561-30-2",
+    "ec_number": null,
+    "molecular_formula": "C8H18F3NOSi2",
+    "description": "Bis(trimethylsilyl)trifluoroacetamide (BSTFA) is a highly reactive and powerful silylating agent, even more so than BSA. It is particularly effective for derivatizing a wide range of polar compounds by converting active hydrogens to trimethylsilyl ethers, esters, or amines.",
+    "characteristics": [
+      "Colorless liquid.",
+      "Pungent odor.",
+      "Highly moisture sensitive.",
+      "Often supplied with 1% TMCS as a catalyst.",
+      "Soluble in many aprotic organic solvents."
+    ],
+    "typical_properties": [],
+    "packaging_options": null,
+    "applications": [
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Predominantly used as a derivatization reagent for GC and GC-MS analysis of pharmaceuticals, illicit drugs, metabolites, natural products, and other biologically active compounds.",
+          "It rapidly silylates hydroxyl, carboxyl, amine, thiol, and phosphate groups, enhancing volatility and detectability."
+        ]
+      },
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Strong silylating agent",
+          "Derivatization reagent for analytical chemistry."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "l1m2n3o4-p5q6-r7s8-t9u0-v1w2x3y4z5a6",
+    "name": "HEXAMETHYLDISILAZANE",
+    "cas_no": "999-97-3",
+    "ec_number": null,
+    "molecular_formula": "C6H19NSi2",
+    "description": "Hexamethyldisilazane (HMDS) is a versatile organosilicon compound used as a silylating agent, a precursor to silylating bases (like LiHMDS, NaHMDS, KHMDS), and a surface treatment agent.",
+    "characteristics": [
+      "Colorless liquid with an ammonia-like odor.",
+      "Moisture sensitive, reacts with water to form hexamethyldisiloxane and ammonia.",
+      "Soluble in many organic solvents."
+    ],
+    "typical_properties": [
+      { "name": "Boiling point", "min_value": 125, "max_value": 126, "unit": "°C", "qualifier": "~" }
+    ],
+    "packaging_options": null,
+    "applications": [
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Used as a silylating agent to protect hydroxyl groups or to derivatize compounds for GC analysis.",
+          "Crucially, it's a precursor to strong, non-nucleophilic bases (LiHMDS, NaHMDS, KHMDS) widely employed in deprotonation and C-C bond-forming reactions in pharmaceutical synthesis.",
+          "Used as an adhesion promoter for photoresists in microfabrication relevant to medical devices."
+        ]
+      },
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Silylating agent",
+          "Surface modification (hydrophobization)",
+          "Adhesion promoter in photolithography",
+          "Precursor to silicone polymers."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "b7c8d9e0-f1g2-h3i4-j5k6-l7m8n9o0p1q2",
+    "name": "HEXAMETHYLDISILOXANE",
+    "cas_no": "107-46-0",
+    "ec_number": null,
+    "molecular_formula": "C6H18OSi2",
+    "description": "Hexamethyldisiloxane (HMDSO) is the simplest member of the silicone fluid family. It is a volatile, low-viscosity liquid with excellent dielectric properties and low surface tension. Less reactive as a silylating agent than HMDS or chlorosilanes.",
+    "characteristics": [
+      "Colorless, odorless liquid.",
+      "Insoluble in water, soluble in many organic solvents.",
+      "Chemically inert under many conditions."
+    ],
+    "typical_properties": [
+      { "name": "Boiling point", "min_value": 99, "max_value": 101, "unit": "°C", "qualifier": "~" }
+    ],
+    "packaging_options": null,
+    "applications": [
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Used as a solvent or dispersing medium in some pharmaceutical formulations, especially topical preparations or aerosols due to its volatility and skin feel.",
+          "Can act as an end-capping agent in the synthesis of specialized silicone polymers used in medical devices or drug delivery.",
+          "Sometimes used for silylation under specific conditions."
+        ]
+      },
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Solvent",
+          "Standard for 1H NMR",
+          "Component in silicone oils and elastomers",
+          "Cleaning agent in semiconductor industry",
+          "Defoamer",
+          "Hydraulic fluid."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "r3s4t5u6-v7w8-x9y0-z1a2-b3c4d5e6f7g8",
+    "name": "1,1,3,3-TETRAMETHYLDISILOXANE",
+    "cas_no": "3277-26-7",
+    "ec_number": null,
+    "molecular_formula": "C4H14OSi2",
+    "description": "1,1,3,3-Tetramethyldisiloxane (TMDS) is a disiloxane containing Si-H bonds, making it useful as a mild reducing agent (hydrosilylation) and a reactive intermediate for silicone chemistry.",
+    "characteristics": [
+      "Colorless liquid.",
+      "Reactive Si-H bonds.",
+      "Moisture sensitive, especially in the presence of catalysts.",
+      "Soluble in organic solvents."
+    ],
+    "typical_properties": [
+      { "name": "Boiling point", "min_value": 70, "max_value": 71, "unit": "°C", "qualifier": "~" }
+    ],
+    "packaging_options": null,
+    "applications": [
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Used as a reducing agent in hydrosilylation reactions to reduce carbonyl compounds or for C-C bond formation, often catalyzed by transition metals.",
+          "It can also serve as a precursor for various silylating agents or silicone-based materials used in pharmaceutical applications."
+        ]
+      },
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Reducing agent",
+          "Crosslinking agent for silicone elastomers",
+          "Precursor for silicone polymers and other organosilicon compounds."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "h9i0j1k2-l3m4-n5o6-p7q8-r9s0t1u2v3w4",
+    "name": "CHLOROTRIMETHYLSILANE",
+    "cas_no": "75-77-4",
+    "ec_number": null,
+    "molecular_formula": "C3H9ClSi",
+    "description": "Chlorotrimethylsilane (TMSCl) is a highly versatile and common organosilicon compound used as a silylating agent to introduce the trimethylsilyl (TMS) protecting group, and as an activating agent or Lewis acid catalyst.",
+    "characteristics": [
+      "Colorless, volatile, fuming liquid with a pungent odor.",
+      "Highly flammable.",
+      "Reacts vigorously with water and protic solvents to form HCl and hexamethyldisiloxane.",
+      "Soluble in aprotic organic solvents."
+    ],
+    "typical_properties": [
+      { "name": "Boiling point", "min_value": 57, "max_value": 58, "unit": "°C", "qualifier": "~" }
+    ],
+    "packaging_options": null,
+    "applications": [
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Extensively used to protect alcohols, amines, thiols, and carboxylic acids as TMS derivatives, which are easily formed and cleaved.",
+          "Used as a reagent to generate trimethylsilyl enol ethers from ketones/aldehydes, important intermediates in C-C bond formation.",
+          "Employed for derivatization for GC/GC-MS analysis.",
+          "Activates certain reactions by scavenging byproducts or acting as a Lewis acid."
+        ]
+      },
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Silylating agent",
+          "Surface treatment agent (hydrophobization)",
+          "Intermediate for silicone fluids and resins",
+          "Analytical derivatization reagent."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "o5p6q7r8-s9t0-u1v2-w3x4-y5z6a7b8c9d0",
+    "name": "Sodium Nitroprusside",
+    "cas_no": "13755-38-9",
+    "ec_number": null,
+    "molecular_formula": "C5FeN6Na2O",
+    "description": "A potent vasodilator, administered intravenously, primarily used to treat hypertensive emergencies and severe heart failure.",
+    "characteristics": [
+      "Reddish-brown crystals or powder, soluble in water, sensitive to light.",
+      "Decomposes in solution."
+    ],
+    "typical_properties": [],
+    "packaging_options": null,
+    "applications": [
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Treatment of acute hypertension (hypertensive crisis), controlled hypotension during anesthesia, and acute congestive heart failure."
+        ]
+      },
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Analytical reagent (for detection of ketones, aldehydes, and sulfur compounds)."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "c1d2e3f4-0a1b-4c5d-6e7f-890abcdef123",
+    "name": "Regadenoson API",
+    "cas_no": "313348-27-5",
+    "ec_number": null,
+    "molecular_formula": "C15H18N8O2",
+    "description": "A selective A2A adenosine receptor agonist used as a pharmacologic stress agent for myocardial perfusion imaging.",
+    "characteristics": [
+      "White to off-white crystalline powder.",
+      "Soluble in water."
+    ],
+    "typical_properties": [],
+    "packaging_options": null,
+    "applications": [
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Used as a pharmacologic stress agent in radionuclide myocardial perfusion imaging (MPI) in patients unable to undergo adequate exercise stress."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "e4f5a6b7-8c9d-0123-4e5f-67890abcdef1",
+    "name": "Indocyaninegreen API",
+    "cas_no": "3599-32-4",
+    "ec_number": null,
+    "molecular_formula": "C43H47N2NaO6S2",
+    "description": "A tricarbocyanine dye used as a diagnostic agent for determining cardiac output, liver function, and ophthalmic angiography.",
+    "characteristics": [
+      "Dark green, blue, or black powder.",
+      "Soluble in water and methanol."
+    ],
+    "typical_properties": [],
+    "packaging_options": null,
+    "applications": [
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Indicator dye for determining cardiac output, hepatic function, liver blood flow, and for ophthalmic angiography."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "g7h8i9j0-k1l2-3m4n-5o6p-7q8r9stuvwxy",
+    "name": "Brivaracetam API",
+    "cas_no": "357336-20-0",
+    "ec_number": null,
+    "molecular_formula": "C11H20N2O2",
+    "description": "An anticonvulsant medication used for the treatment of partial-onset seizures.",
+    "characteristics": [
+      "White to off-white crystalline powder.",
+      "Soluble in water."
+    ],
+    "typical_properties": [],
+    "packaging_options": null,
+    "applications": [
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Treatment of partial-onset seizures in patients with epilepsy."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "j3k4l5m6-n7o8-p9q0-r1s2-t3u4v5w6x7y8",
+    "name": "Amifostine API",
+    "cas_no": "112901-68-5",
+    "ec_number": null,
+    "molecular_formula": "C5H15N2O3PS",
+    "description": "A cytoprotective adjuvant used in cancer chemotherapy and radiotherapy to reduce certain side effects.",
+    "characteristics": [
+      "White crystalline powder.",
+      "Soluble in water."
+    ],
+    "typical_properties": [],
+    "data_notes": "The provided molecular formula (C5H15N2O3PS) is for Amifostine free base (CAS 20537-88-6); the given CAS (112901-68-5) is often for the trihydrate form.",
+    "packaging_options": null,
+    "applications": [
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Used to reduce nephrotoxicity associated with cisplatin in advanced ovarian cancer or non-small cell lung cancer, and to reduce xerostomia in patients undergoing postoperative radiation treatment for head and neck cancer."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "v6x7y8z9-a0b1-c2d3-e4f5-g6h7i8j9k0l1",
+    "name": "Nicardipine Hydrochloride API",
+    "cas_no": "54527-84-3",
+    "ec_number": null,
+    "molecular_formula": "C26H30ClN3O6",
+    "description": "A calcium channel blocker of the dihydropyridine class, used to treat high blood pressure and angina.",
+    "characteristics": [
+      "Light yellow crystalline powder.",
+      "Slightly soluble in water."
+    ],
+    "typical_properties": [],
+    "packaging_options": null,
+    "applications": [
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Treatment of hypertension and chronic stable angina.",
+          "Intravenous form used for short-term treatment of hypertension when oral therapy is not feasible."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "l1m2n3o4-p5q6-r7s8-t9u0-v1w2x3y4z5a6",
+    "name": "Iopromide API",
+    "cas_no": "73334-07-3",
+    "ec_number": null,
+    "molecular_formula": "C18H24I3N3O8",
+    "description": "A non-ionic, low-osmolar iodinated contrast agent used in radiographic procedures.",
+    "characteristics": [
+      "White to off-white powder.",
+      "Soluble in water."
+    ],
+    "typical_properties": [],
+    "packaging_options": null,
+    "applications": [
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Used as a contrast medium for various X-ray examinations, including angiography, urography, and computed tomography (CT)."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "b7c8d9e0-f1g2-h3i4-j5k6-l7m8n9o0p1q2",
+    "name": "Gadoteric Acid Meglumine Salt API",
+    "cas_no": "92943-93-6",
+    "ec_number": null,
+    "molecular_formula": "C16H28GdN5O8·C7H17NO5",
+    "description": "A gadolinium-based contrast agent (GBCA) used in magnetic resonance imaging (MRI).",
+    "characteristics": [
+      "White or almost white powder.",
+      "Freely soluble in water."
+    ],
+    "typical_properties": [],
+    "packaging_options": null,
+    "applications": [
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Used as a contrast agent for cranial and spinal magnetic resonance imaging (MRI) and for general MRI of the body."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "r3s4t5u6-v7w8-x9y0-z1a2-b3c4d5e6f7g8",
+    "name": "Mivacurium Chloride API",
+    "cas_no": "106861-44-3",
+    "ec_number": null,
+    "molecular_formula": "C58H80Cl2N2O14",
+    "description": "A short-acting, non-depolarizing neuromuscular blocking agent used to induce muscle relaxation during surgery.",
+    "characteristics": [
+      "White to off-white powder."
+    ],
+    "typical_properties": [],
+    "packaging_options": null,
+    "applications": [
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Used as an adjunct to general anesthesia to facilitate endotracheal intubation and to provide skeletal muscle relaxation during surgery or mechanical ventilation."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "h9i0j1k2-l3m4-n5o6-p7q8-r9s0t1u2v3w4",
+    "name": "Isavuconazonium Sulfate API",
+    "cas_no": "946075-13-4",
+    "ec_number": null,
+    "molecular_formula": "C35H35F2N8O5S·HSO4",
+    "description": "An azole antifungal prodrug, converted in the body to isavuconazole, used to treat invasive aspergillosis and mucormycosis.",
+    "characteristics": [
+      "White to yellowish-white powder."
+    ],
+    "typical_properties": [],
+    "packaging_options": null,
+    "applications": [
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Treatment of invasive aspergillosis and invasive mucormycosis in adults."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "o5p6q7r8-s9t0-u1v2-w3x4-y5z6a7b8c9d0",
+    "name": "Gadoxetic Acid Disodium API",
+    "cas_no": "135326-22-6",
+    "ec_number": null,
+    "molecular_formula": "C23H28GdN3Na2O11",
+    "description": "A liver-specific gadolinium-based contrast agent used for magnetic resonance imaging (MRI) of the liver.",
+    "characteristics": [
+      "White to off-white powder.",
+      "Soluble in water."
+    ],
+    "typical_properties": [],
+    "packaging_options": null,
+    "applications": [
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Used as a contrast agent for detection and characterization of focal liver lesions in T1-weighted magnetic resonance imaging."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "c1d2e3f4-0a1b-4c5d-6e7f-890abcdef123",
+    "name": "Gadodiamide API",
+    "cas_no": "131410-48-5",
+    "ec_number": null,
+    "molecular_formula": "C16H26GdN5O8",
+    "description": "A non-ionic gadolinium-based contrast agent used in magnetic resonance imaging (MRI). Associated with a higher risk of nephrogenic systemic fibrosis (NSF) in certain patient populations.",
+    "characteristics": [
+      "White or almost white powder.",
+      "Freely soluble in water."
+    ],
+    "typical_properties": [],
+    "packaging_options": null,
+    "applications": [
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Used as a contrast agent for magnetic resonance imaging (MRI) of the central nervous system and other body regions.",
+          "Its use has become limited due to NSF risk."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "e4f5a6b7-8c9d-0123-4e5f-67890abcdef1",
+    "name": "Doxercalciferol API",
+    "cas_no": "54573-75-0",
+    "ec_number": null,
+    "molecular_formula": "C28H44O2",
+    "description": "A synthetic vitamin D analog (1α-hydroxyvitamin D2) used to treat secondary hyperparathyroidism in patients with chronic kidney disease.",
+    "characteristics": [
+      "White or almost white crystalline powder.",
+      "Practically insoluble in water, soluble in organic solvents."
+    ],
+    "typical_properties": [],
+    "packaging_options": null,
+    "applications": [
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Management of secondary hyperparathyroidism in patients with chronic kidney disease on dialysis or pre-dialysis."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "g7h8i9j0-k1l2-3m4n-5o6p-7q8r9stuvwxy",
+    "name": "Acetylcysteine API",
+    "cas_no": "616-91-1",
+    "ec_number": null,
+    "molecular_formula": "C5H9NO3S",
+    "description": "A mucolytic agent and an antidote for acetaminophen (paracetamol) overdose.",
+    "characteristics": [
+      "White crystalline powder with a slight acetic odor.",
+      "Freely soluble in water."
+    ],
+    "typical_properties": [],
+    "packaging_options": null,
+    "applications": [
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Used as a mucolytic agent to break down mucus in respiratory conditions (e.g., bronchitis, cystic fibrosis) and as an antidote for acetaminophen poisoning."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "j3k4l5m6-n7o8-p9q0-r1s2-t3u4v5w6x7y8",
+    "name": "Salbutamol Sulfate API",
+    "cas_no": "51022-70-9",
+    "ec_number": null,
+    "molecular_formula": "(C13H21NO3)2·H2SO4",
+    "description": "A short-acting β2-adrenergic receptor agonist used for the relief of bronchospasm in conditions such as asthma and chronic obstructive pulmonary disease (COPD). Also known as Albuterol Sulfate.",
+    "characteristics": [
+      "White or almost white crystalline powder.",
+      "Freely soluble in water."
+    ],
+    "typical_properties": [],
+    "packaging_options": null,
+    "applications": [
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Treatment or prevention of bronchospasm in patients with reversible obstructive airway disease (e.g., asthma, COPD)."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "v6x7y8z9-a0b1-c2d3-e4f5-g6h7i8j9k0l1",
+    "name": "Ivabradine Hydrochloride API",
+    "cas_no": "148849-67-6",
+    "ec_number": null,
+    "molecular_formula": "C27H37ClN2O5",
+    "description": "A heart rate lowering agent acting by selectively inhibiting the If current in the sinoatrial node, used for symptomatic treatment of chronic stable angina and chronic heart failure.",
+    "characteristics": [
+      "White to off-white crystalline powder."
+    ],
+    "typical_properties": [],
+    "packaging_options": null,
+    "applications": [
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Treatment of chronic stable angina pectoris in patients with normal sinus rhythm who have a contraindication or intolerance to beta-blockers",
+          "Treatment of chronic heart failure."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "l1m2n3o4-p5q6-r7s8-t9u0-v1w2x3y4z5a6",
+    "name": "Vardenafil Hydrochloride API",
+    "cas_no": "224785-91-5",
+    "ec_number": null,
+    "molecular_formula": "C23H33ClN6O4S",
+    "description": "A PDE5 inhibitor used for the treatment of erectile dysfunction.",
+    "characteristics": [
+      "White to off-white crystalline powder."
+    ],
+    "typical_properties": [],
+    "packaging_options": null,
+    "applications": [
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Treatment of erectile dysfunction."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "b7c8d9e0-f1g2-h3i4-j5k6-l7m8n9o0p1q2",
+    "name": "Metoclopramide Hydrochloride API",
+    "cas_no": "224785-91-5",
+    "ec_number": null,
+    "molecular_formula": "C14H23Cl2N3O2",
+    "description": "An antiemetic and prokinetic agent used to treat nausea, vomiting, gastroparesis, and to facilitate small bowel intubation.",
+    "characteristics": [
+      "White or almost white, crystalline powder.",
+      "Freely soluble in water."
+    ],
+    "typical_properties": [],
+    "data_notes": "The CAS number `224785-91-5` is also listed for Vardenafil Hydrochloride API, which suggests an error. The correct CAS for Metoclopramide Hydrochloride monohydrate is `7232-21-5`. The provided MF `C14H23Cl2N3O2` is for the monohydrate; the base is `C14H22ClN3O2`.",
+    "packaging_options": null,
+    "applications": [
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Treatment of nausea and vomiting associated with various conditions (e.g., chemotherapy, post-operative)",
+          "Symptomatic treatment of diabetic gastroparesis",
+          "Gastroesophageal reflux."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "r3s4t5u6-v7w8-x9y0-z1a2-b3c4d5e6f7g8",
+    "name": "Leukoguanine API",
+    "cas_no": "54143-57-6",
+    "ec_number": null,
+    "molecular_formula": "C5H5N5O",
+    "description": "This CAS (54143-57-6) is for Guanine, a fundamental component of nucleic acids (DNA and RNA). 'Leukoguanine' might refer to Guanine or a specific derivative/application not commonly indexed. (Guanine is not typically directly used as an 'API' in the common sense, but rather its derivatives are). This could also be the CAS for Metoclopramide Hydrochloride (anhydrous).",
+    "characteristics": [
+      "White amorphous powder or crystals (Guanine).",
+      "Insoluble in water."
+    ],
+    "typical_properties": [],
+    "data_notes": "The CAS (54143-57-6) and molecular formula (C5H5N5O) are for Guanine. 'Leukoguanine' is not a standard pharmaceutical name for Guanine as an API. The description also mentions it could be Metoclopramide Hydrochloride, creating ambiguity.",
+    "packaging_options": null,
+    "applications": [
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Guanine itself is a building block for antiviral drugs (e.g., acyclovir, ganciclovir).",
+          "If referring to Metoclopramide HCl Anhydrous: antiemetic, prokinetic."
+        ]
+      },
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Research chemical, biochemical studies."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "h9i0j1k2-l3m4-n5o6-p7q8-r9s0t1u2v3w4",
+    "name": "Naproxen API",
+    "cas_no": "22204-53-1",
+    "ec_number": null,
+    "molecular_formula": "C14H14O3",
+    "description": "A nonsteroidal anti-inflammatory drug (NSAID) used to relieve pain, fever, inflammation, and stiffness.",
+    "characteristics": [
+      "White to off-white crystalline powder.",
+      "Practically insoluble in water, soluble in organic solvents."
+    ],
+    "typical_properties": [],
+    "packaging_options": null,
+    "applications": [
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Relief of pain, tenderness, swelling, and stiffness caused by osteoarthritis, rheumatoid arthritis, juvenile arthritis, ankylosing spondylitis, tendinitis, bursitis, and gout."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "o5p6q7r8-s9t0-u1v2-w3x4-y5z6a7b8c9d0",
+    "name": "Loxoprofen sodium API",
+    "cas_no": "80382-23-6",
+    "ec_number": null,
+    "molecular_formula": "C15H17NaO3",
+    "description": "A nonsteroidal anti-inflammatory drug (NSAID) of the propionic acid derivative class, used for pain relief, fever reduction, and anti-inflammatory effects.",
+    "characteristics": [
+      "White to yellowish-white crystals or crystalline powder.",
+      "Freely soluble in water."
+    ],
+    "typical_properties": [],
+    "data_notes": "The molecular formula `C15H17NaO3` is for the anhydrous form; it is typically supplied as the dihydrate (C15H17NaO3·2H2O).",
+    "packaging_options": null,
+    "applications": [
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Treatment of pain and inflammation in conditions such as rheumatoid arthritis, osteoarthritis, lower back pain, and for post-operative or post-traumatic pain relief."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "c1d2e3f4-0a1b-4c5d-6e7f-890abcdef123",
+    "name": "Deferasirox Dispersible API",
+    "cas_no": "201530-41-8",
+    "ec_number": null,
+    "molecular_formula": "C21H15N3O4",
+    "description": "An oral iron chelator used to treat chronic iron overload, particularly in patients receiving long-term blood transfusions. The dispersible form is designed for suspension.",
+    "characteristics": [
+      "White to slightly yellow powder.",
+      "'Dispersible' indicates formulation for easy suspension in liquid."
+    ],
+    "typical_properties": [],
+    "packaging_options": null,
+    "applications": [
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Treatment of chronic iron overload due to blood transfusions (transfusional hemosiderosis) in adults and pediatric patients."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "e4f5a6b7-8c9d-0123-4e5f-67890abcdef1",
+    "name": "Phloroglucinol API",
+    "cas_no": "108-73-6",
+    "ec_number": null,
+    "molecular_formula": "C6H6O3",
+    "description": "An organic compound used as an antispasmodic agent and in chemical synthesis.",
+    "characteristics": [
+      "White or yellowish crystalline powder or flakes.",
+      "Sparingly soluble in water, soluble in ethanol."
+    ],
+    "typical_properties": [],
+    "packaging_options": null,
+    "applications": [
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Used as an antispasmodic for the treatment of gastrointestinal, biliary, and urinary tract spasms."
+        ]
+      },
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Coupling agent in printing (diazo printing)",
+          "Chemical intermediate",
+          "Reagent for detecting aldehydes and lignin."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "g7h8i9j0-k1l2-3m4n-5o6p-7q8r9stuvwxy",
+    "name": "Epinephrine API",
+    "cas_no": "51-43-4",
+    "ec_number": null,
+    "molecular_formula": "C9H13NO3",
+    "description": "A hormone and neurotransmitter, also known as adrenaline. Used as a medication to treat severe allergic reactions (anaphylaxis), cardiac arrest, and superficial bleeding.",
+    "characteristics": [
+      "White to nearly white, microcrystalline powder or granules.",
+      "Darkens on exposure to air and light.",
+      "Sparingly soluble in water."
+    ],
+    "typical_properties": [],
+    "packaging_options": null,
+    "applications": [
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Treatment of anaphylaxis, cardiac arrest (asystole and pulseless electrical activity), superficial bleeding, and to delay absorption of local anesthetics."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "j3k4l5m6-n7o8-p9q0-r1s2-t3u4v5w6x7y8",
+    "name": "Isoproterenol Hydrochloride API",
+    "cas_no": "949-36-0",
+    "ec_number": null,
+    "molecular_formula": "C11H18ClNO3",
+    "description": "A non-selective β-adrenergic agonist used to treat bradycardia (slow heart rate), heart block, and rarely for asthma.",
+    "characteristics": [
+      "White to practically white, crystalline powder.",
+      "Freely soluble in water."
+    ],
+    "typical_properties": [],
+    "packaging_options": null,
+    "applications": [
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Treatment of bradycardia, heart block, and as a bronchodilator in asthma (use for asthma is now less common)."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "v6x7y8z9-a0b1-c2d3-e4f5-g6h7i8j9k0l1",
+    "name": "Phenylephrine Hydrochloride API",
+    "cas_no": "61-76-7",
+    "ec_number": null,
+    "molecular_formula": "C9H14ClNO2",
+    "description": "A selective α1-adrenergic receptor agonist used primarily as a decongestant, to increase blood pressure, and as a mydriatic (to dilate pupils).",
+    "characteristics": [
+      "White or practically white, crystalline powder.",
+      "Freely soluble in water."
+    ],
+    "typical_properties": [],
+    "packaging_options": null,
+    "applications": [
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Nasal decongestant (oral and topical), vasopressor to treat hypotension (e.g., during anesthesia), mydriatic for eye examinations."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "l1m2n3o4-p5q6-r7s8-t9u0-v1w2x3y4z5a6",
+    "name": "Vitamin K1 API",
+    "cas_no": "84-80-0",
+    "ec_number": null,
+    "molecular_formula": "C31H46O2",
+    "description": "Also known as phylloquinone or phytomenadione, a fat-soluble vitamin essential for blood clotting and bone health.",
+    "characteristics": [
+      "Clear, yellow to amber, viscous, odorless or nearly odorless oil.",
+      "Insoluble in water, soluble in organic solvents.",
+      "Sensitive to light."
+    ],
+    "typical_properties": [],
+    "packaging_options": null,
+    "applications": [
+      {
+        "industry": "Food Industry",
+        "uses": [
+          "Used as a nutritional supplement, food fortification."
+        ]
+      },
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Prevention and treatment of vitamin K deficiency bleeding in newborns and adults",
+          "Antidote for anticoagulant overdose (e.g., warfarin)."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "b7c8d9e0-f1g2-h3i4-j5k6-l7m8n9o0p1q2",
+    "name": "Famotidine API",
+    "cas_no": "76824-35-6",
+    "ec_number": null,
+    "molecular_formula": "C8H15N7O2S3",
+    "description": "A histamine H2 receptor antagonist that inhibits stomach acid production, used to treat peptic ulcers, gastroesophageal reflux disease (GERD), and Zollinger-Ellison syndrome.",
+    "characteristics": [
+      "White to pale yellow crystalline powder.",
+      "Sparingly soluble in water."
+    ],
+    "typical_properties": [],
+    "packaging_options": null,
+    "applications": [
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Treatment of gastric and duodenal ulcers, GERD, heartburn, and conditions involving excessive stomach acid production like Zollinger-Ellison syndrome."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "r3s4t5u6-v7w8-x9y0-z1a2-b3c4d5e6f7g8",
+    "name": "Levosimendan API",
+    "cas_no": "141505-33-1",
+    "ec_number": null,
+    "molecular_formula": "C14H12N6O",
+    "description": "A calcium sensitizer and potassium channel opener used in the short-term management of acutely decompensated severe chronic heart failure.",
+    "characteristics": [
+      "Yellow to orange crystalline powder."
+    ],
+    "typical_properties": [],
+    "packaging_options": null,
+    "applications": [
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Short-term treatment of acutely decompensated severe chronic heart failure in situations where conventional therapy is not sufficient."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "h9i0j1k2-l3m4-n5o6-p7q8-r9s0t1u2v3w4",
+    "name": "Landiolol Hydrochloride API",
+    "cas_no": "144481-98-1",
+    "ec_number": null,
+    "molecular_formula": "C25H40ClN3O5S",
+    "description": "An ultra-short-acting, highly cardioselective beta-1 adrenergic receptor blocker used for rapid control of ventricular rate in atrial fibrillation or atrial flutter during surgery.",
+    "characteristics": [
+      "White crystalline powder."
+    ],
+    "typical_properties": [],
+    "packaging_options": null,
+    "applications": [
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Treatment of tachyarrhythmias (atrial fibrillation, atrial flutter, sinus tachycardia) especially in perioperative and postoperative settings."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "o5p6q7r8-s9t0-u1v2-w3x4-y5z6a7b8c9d0",
+    "name": "Norepinephrine Bitartrate",
+    "cas_no": "51-40-1",
+    "ec_number": null,
+    "molecular_formula": "C8H11NO3·C4H6O6·H2O",
+    "description": "A potent vasopressor, similar to epinephrine, used to treat life-threatening low blood pressure (hypotension) that can occur with certain medical conditions or surgical procedures.",
+    "characteristics": [
+      "White or faintly grayish crystalline powder.",
+      "Darkens on exposure to light and air.",
+      "Freely soluble in water."
+    ],
+    "typical_properties": [],
+    "data_notes": "The provided molecular formula `C8H11NO3·C4H6O6·H2O` is for the monohydrate, which is the common form (CAS 69815-49-2). The given CAS `51-40-1` is for Norepinephrine itself (free base), not the bitartrate salt.",
+    "packaging_options": null,
+    "applications": [
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Treatment of acute hypotensive states (e.g., septic shock, myocardial infarction, cardiac arrest) to raise blood pressure."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "c1d2e3f4-0a1b-4c5d-6e7f-890abcdef123",
+    "name": "Sodium Hyaluronate",
+    "cas_no": "9067-32-7",
+    "ec_number": null,
+    "molecular_formula": "(C14H20NNaO11)n",
+    "description": "The sodium salt of hyaluronic acid, a glycosaminoglycan found throughout connective, epithelial, and neural tissues. Used for its viscoelastic and moisturizing properties.",
+    "characteristics": [
+      "White to off-white powder or granules.",
+      "Soluble in water forming a viscous solution."
+    ],
+    "typical_properties": [],
+    "packaging_options": null,
+    "applications": [
+      {
+        "industry": "Food Industry",
+        "uses": [
+          "Used as a dietary supplement for joint health",
+          "Some food applications as a functional ingredient (less common)."
+        ]
+      },
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Ophthalmic surgery (viscoelastic agent)",
+          "Treatment of osteoarthritis (intra-articular injections)",
+          "Topical preparations for wound healing and skin hydration",
+          "Eye drops for dry eyes."
+        ]
+      },
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Cosmetics (moisturizer, anti-aging products)."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "e4f5a6b7-8c9d-0123-4e5f-67890abcdef1",
+    "name": "Castor oil",
+    "cas_no": "8001-79-4",
+    "ec_number": null,
+    "molecular_formula": null,
+    "description": "A vegetable oil obtained by pressing the seeds of the castor oil plant (Ricinus communis). It is known for its high content of ricinoleic acid.",
+    "characteristics": [
+      "Pale yellow or almost colorless, transparent, viscous liquid.",
+      "Slight characteristic odor.",
+      "Insoluble in water, miscible with alcohol."
+    ],
+    "typical_properties": [],
+    "packaging_options": null,
+    "applications": [
+      {
+        "industry": "Food Industry",
+        "uses": [
+          "Used as a food additive (E1503 - release agent, glazing agent)",
+          "in flavorings",
+          "and in some candy manufacturing."
+        ]
+      },
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Stimulant laxative",
+          "Pharmaceutical excipient (emulsifier, solvent)",
+          "Component in some topical medications."
+        ]
+      },
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Production of lubricants, hydraulic and brake fluids, paints, dyes, coatings, inks, cold resistant plastics, waxes and polishes, nylon, perfumes, soaps."
+        ]
+      }
+    ]
+  }
+]

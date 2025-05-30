@@ -1,0 +1,2903 @@
+[
+  {
+    "id": "c1d2e3f4-a5b6-7c8d-9e0f-1a2b3c4d5e6f",
+    "name": "Vitamin B12",
+    "cas_no": "68-19-9",
+    "ec_number": null,
+    "molecular_formula": "C63H88CoN14O14P",
+    "description": "A water-soluble vitamin essential for neurological function, DNA synthesis, and red blood cell formation. The specification indicates forms like Mecobalamin (1%) and Cyanocobalamin.",
+    "characteristics": [
+      "Dark red crystals or crystalline powder.",
+      "Soluble in water and alcohol."
+    ],
+    "typical_properties": [
+      { "name": "Specification", "value": "(Mecobalamin)1% Cyanocobalamin", "unit": null }
+    ],
+    "data_notes": "The CAS number `68-19-9` is for Cyanocobalamin; `13422-55-4` is for Mecobalamin. Molecular formula `C63H88CoN14O14P` is for Cyanocobalamin; `C63H91CoN13O14P` is for Mecobalamin. The `Specification` field combines text and percentages, which is difficult to parse perfectly without more context. Assuming '1% Cyanocobalamin' means Mecobalamin is 1% purity, but this is a common confusion with the forms themselves.",
+    "packaging_options": null,
+    "applications": [
+      {
+        "industry": "Food Industry",
+        "uses": [
+          "Widely used in food fortification (cereals, plant-based milks, infant formulas) and as a dietary supplement.",
+          "Essential component in animal feed to prevent deficiency."
+        ]
+      },
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Treatment and prevention of vitamin B12 deficiency, pernicious anemia.",
+          "Used in multivitamin preparations and injectable forms for severe deficiency."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "d2e3f4a5-b6c7-8d9e-0f1a-2b3c4d5e6f7a",
+    "name": "Vitamin B3",
+    "cas_no": "59-67-6",
+    "ec_number": null,
+    "molecular_formula": "C6H5NO2",
+    "description": "A water-soluble vitamin, also known as Niacin or Niacinamide, crucial for energy metabolism, nervous system function, and skin health.",
+    "characteristics": [
+      "White crystalline powder.",
+      "Niacin is sparingly soluble in water; Niacinamide is freely soluble."
+    ],
+    "typical_properties": [
+      { "name": "Specification", "value": 98, "unit": "%" }
+    ],
+    "data_notes": "The CAS `59-67-6` is for Niacin/Nicotinic Acid; `98-92-0` is for Niacinamide/Nicotinamide. Molecular formula `C6H5NO2` is for Niacin; `C6H6N2O` is for Niacinamide. The entry name `Vitamin B3` covers both, implying the properties might vary depending on the specific form. I've used Niacin as the primary MF.",
+    "packaging_options": null,
+    "applications": [
+      {
+        "industry": "Food Industry",
+        "uses": [
+          "Food fortification (e.g., flour, cereals), dietary supplements, and animal feed additive to improve growth and health."
+        ]
+      },
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Treatment of pellagra (niacin deficiency), management of high cholesterol levels (Niacin form).",
+          "Component of multivitamin supplements."
+        ]
+      },
+      {
+        "industry": "Cosmetics",
+        "uses": [
+          "Niacinamide for skin benefits."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "e3f4a5b6-c7d8-9e0f-1a2b-3c4d5e6f7a8b",
+    "name": "Vitamin E",
+    "cas_no": "59-02-9",
+    "ec_number": null,
+    "molecular_formula": "C29H50O2",
+    "description": "A group of fat-soluble compounds with antioxidant properties, important for immune function and skin health. Exists in various forms (tocopherols and tocotrienols).",
+    "characteristics": [
+      "Clear, yellowish to reddish viscous oil or powder form.",
+      "Insoluble in water, soluble in fats and organic solvents."
+    ],
+    "typical_properties": [
+      { "name": "Specification", "value": "50-97%/Oil /Powder", "unit": null }
+    ],
+    "data_notes": "The CAS number `59-02-9` is for d-alpha-tocopherol; `7695-91-2` is for dl-alpha-tocopheryl acetate. I've used the more common d-alpha-tocopherol CAS for the primary entry. The `Specification` is descriptive.",
+    "packaging_options": null,
+    "applications": [
+      {
+        "industry": "Food Industry",
+        "uses": [
+          "Used as a natural antioxidant (E306-E309) in foods to prevent spoilage, in dietary supplements, and for fortification.",
+          "Animal feed supplement for antioxidant properties and health benefits."
+        ]
+      },
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Treatment of vitamin E deficiency, used in topical preparations for skin health, and as an antioxidant in pharmaceutical formulations."
+        ]
+      },
+      {
+        "industry": "Cosmetics",
+        "uses": [
+          "Antioxidant, skin conditioning."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "f4a5b6c7-d8e9-0f1a-2b3c-4d5e6f7a8b9c",
+    "name": "Vitamin B2",
+    "cas_no": "83-88-5",
+    "ec_number": null,
+    "molecular_formula": "C17H20N4O6",
+    "description": "A water-soluble vitamin, also known as Riboflavin, essential for energy production, cellular function, and metabolism of fats, drugs, and steroids.",
+    "characteristics": [
+      "Yellow to orange-yellow crystalline powder.",
+      "Slightly soluble in water."
+    ],
+    "typical_properties": [
+      { "name": "Specification", "value": "80% (Riboflavin) 97-103%", "unit": null }
+    ],
+    "data_notes": "The CAS `83-88-5` is for Riboflavin; `130-40-5` is for Riboflavin-5'-phosphate sodium. The `Specification` is descriptive.",
+    "packaging_options": null,
+    "applications": [
+      {
+        "industry": "Food Industry",
+        "uses": [
+          "Food fortification (e.g., cereals, pasta, dairy products), natural food colorant (E101), dietary supplements.",
+          "Animal feed additive for growth and egg production."
+        ]
+      },
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Treatment and prevention of riboflavin deficiency (ariboflavinosis), used in multivitamin preparations.",
+          "Sometimes used for migraine prophylaxis."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "g5a6b7c8-d9e0-f1a2-b3c4-d5e6f7a8b9c0",
+    "name": "Vitamin D2",
+    "cas_no": "50-14-6",
+    "ec_number": null,
+    "molecular_formula": "C28H44O",
+    "description": "Also known as Ergocalciferol, a fat-soluble vitamin that helps the body absorb calcium, essential for bone health.",
+    "characteristics": [
+      "White, odorless crystals.",
+      "Insoluble in water; soluble in organic solvents and oils.",
+      "Sensitive to air and light."
+    ],
+    "typical_properties": [
+      { "name": "Specification", "value": 98, "unit": "%" }
+    ],
+    "packaging_options": null,
+    "applications": [
+      {
+        "industry": "Food Industry",
+        "uses": [
+          "Food fortification (e.g., milk, plant-based milks, margarine), dietary supplements.",
+          "Animal feed supplement for bone development."
+        ]
+      },
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Treatment of rickets, osteomalacia, hypoparathyroidism, and vitamin D deficiency."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "h6a7b8c9-d0e1-f2a3-b4c5-d6e7f8a9b0c1",
+    "name": "Vitamin D3",
+    "cas_no": "67-97-0",
+    "ec_number": null,
+    "molecular_formula": "C27H44O",
+    "description": "Also known as Cholecalciferol, a fat-soluble vitamin produced in the skin upon exposure to sunlight or obtained from dietary sources. Essential for calcium absorption and bone health.",
+    "characteristics": [
+      "White or slightly yellowish crystals.",
+      "Insoluble in water; soluble in organic solvents and oils.",
+      "Sensitive to air and light."
+    ],
+    "typical_properties": [
+      { "name": "Specification", "value": "10-500000IU/g", "unit": null }
+    ],
+    "packaging_options": null,
+    "applications": [
+      {
+        "industry": "Food Industry",
+        "uses": [
+          "Food fortification (e.g., milk, dairy products, cereals, orange juice), dietary supplements.",
+          "Animal feed supplement for bone health and growth."
+        ]
+      },
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Treatment and prevention of vitamin D deficiency, rickets, osteomalacia, osteoporosis.",
+          "Component of multivitamin and calcium supplements."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "i7a8b9c0-d1e2-f3a4-b5c6-d7e8f9a0b1c2",
+    "name": "Vitamin B5",
+    "cas_no": "137-08-6",
+    "ec_number": null,
+    "molecular_formula": "C9H16NO5)2Ca",
+    "description": "Also known as Pantothenic Acid, a water-soluble vitamin essential for synthesizing coenzyme A (CoA) and acyl carrier protein, vital for fatty acid metabolism.",
+    "characteristics": [
+      "White powder.",
+      "Soluble in water."
+    ],
+    "typical_properties": [
+      { "name": "Specification", "value": 98, "unit": "%" }
+    ],
+    "data_notes": "The CAS `137-08-6` is for Calcium D-pantothenate; `79-83-4` is for Pantothenic acid. The MF provided (C9H16NO5)2Ca is for Calcium pantothenate. The `Specification` states 98%, which likely refers to purity.",
+    "packaging_options": null,
+    "applications": [
+      {
+        "industry": "Food Industry",
+        "uses": [
+          "Dietary supplements, food fortification, and extensively used in animal feed to promote growth and health."
+        ]
+      },
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Component of multivitamin preparations, treatment of pantothenic acid deficiency (rare).",
+          "Dexpanthenol (alcohol analog) is used in skin and hair care products."
+        ]
+      },
+      {
+        "industry": "Cosmetics",
+        "uses": [
+          "Dexpanthenol."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "j8a9b0c1-d2e3-f4a5-b6c7-d8e9f0a1b2c3",
+    "name": "Vitamin B6",
+    "cas_no": "65-23-6",
+    "ec_number": null,
+    "molecular_formula": "C8H11NO3",
+    "description": "A water-soluble vitamin involved in numerous metabolic processes, including amino acid metabolism, neurotransmitter synthesis, and red blood cell formation. Pyridoxine HCl is a common form.",
+    "characteristics": [
+      "White or almost white crystalline powder.",
+      "Freely soluble in water."
+    ],
+    "typical_properties": [
+      { "name": "Specification", "value": "98-102% HCL", "unit": null }
+    ],
+    "data_notes": "The CAS `65-23-6` is for Pyridoxine; `58-56-0` is for Pyridoxine HCl. Molecular formula `C8H11NO3` is for Pyridoxine; `C8H12ClNO3` is for Pyridoxine HCl. The specification suggests HCl form.",
+    "packaging_options": null,
+    "applications": [
+      {
+        "industry": "Food Industry",
+        "uses": [
+          "Food fortification, dietary supplements, and animal feed additive."
+        ]
+      },
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Treatment and prevention of vitamin B6 deficiency, treatment of certain types of anemia, nausea during pregnancy.",
+          "Component of multivitamin supplements."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "k9a0b1c2-d3e4-f5a6-b7c8-d9e0f1a2b3c4",
+    "name": "Vitamin B1",
+    "cas_no": "59-43-8",
+    "ec_number": null,
+    "molecular_formula": "C12H17N4OS+",
+    "description": "Also known as Thiamine, a water-soluble vitamin crucial for carbohydrate metabolism and nerve function. Thiamine HCl is a common salt form.",
+    "characteristics": [
+      "White or almost white crystalline powder or small crystals.",
+      "Freely soluble in water."
+    ],
+    "typical_properties": [
+      { "name": "Specification", "value": "98% HCI", "unit": null }
+    ],
+    "data_notes": "The CAS `59-43-8` is for Thiamine; `67-03-8` is for Thiamine HCl. Molecular formula `C12H17N4OS+` is for Thiamine cation; `C12H18Cl2N4OS` is for Thiamine HCl. The specification suggests HCl form.",
+    "packaging_options": null,
+    "applications": [
+      {
+        "industry": "Food Industry",
+        "uses": [
+          "Food fortification (e.g., flour, rice, cereals), dietary supplements.",
+          "Essential additive in animal feed."
+        ]
+      },
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Treatment and prevention of thiamine deficiency (beriberi), Wernicke-Korsakoff syndrome.",
+          "Component of multivitamin preparations."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "l0a1b2c3-d4e5-f6a7-b8c9-d0e1f2a3b4c5",
+    "name": "Vitamins AD3 Oil/powder",
+    "cas_no": "127-47-9",
+    "ec_number": null,
+    "molecular_formula": null,
+    "description": "A combined preparation of Vitamin A and Vitamin D3, both fat-soluble vitamins, typically used for animal feed supplementation or fortified foods.",
+    "characteristics": [
+      "Available as oil or powder.",
+      "Properties depend on the carrier and form."
+    ],
+    "typical_properties": [
+      { "name": "Specification", "value": "1000000:200000IU", "unit": null, "data_notes": "Likely IU Vitamin A : IU Vitamin D3 per unit mass." }
+    ],
+    "data_notes": "The CAS `127-47-9` is for Retinyl acetate (Vitamin A acetate); `67-97-0` is for Vitamin D3. The molecular formula is variable for a mixture.",
+    "packaging_options": null,
+    "applications": [
+      {
+        "industry": "Food Industry",
+        "uses": [
+          "Primarily used in animal feed to support growth, immune function, reproduction, and bone health in livestock and poultry.",
+          "Can be used in fortified food products."
+        ]
+      },
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Used in multivitamin supplements, especially for infants or individuals with specific deficiencies."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "m1a2b3c4-d5e6-f7a8-b9c0-d1e2f3a4b5c6",
+    "name": "Vitamin k3",
+    "cas_no": "58-27-5",
+    "ec_number": null,
+    "molecular_formula": "C11H8O2",
+    "description": "A synthetic form of vitamin K, also known as Menadione. Menadione Sodium Bisulfite (MNB) is a water-soluble derivative.",
+    "characteristics": [
+      "(MNB) White or yellowish crystalline powder.",
+      "Soluble in water."
+    ],
+    "typical_properties": [
+      { "name": "Specification", "value": "MNB 96%(K-43.7%)", "unit": null }
+    ],
+    "data_notes": "The CAS `58-27-5` is for Menadione; `130-37-0` is for Menadione sodium bisulfite (MNB). The specification implies MNB 96% purity, with K content. I've used Menadione's molecular formula, as the name 'Vitamin K3' often refers to it.",
+    "packaging_options": null,
+    "applications": [
+      {
+        "industry": "Food Industry",
+        "uses": [
+          "Primarily used as an animal feed additive to prevent vitamin K deficiency and improve blood clotting, especially in poultry and swine.",
+          "Not typically used for human food fortification due to potential toxicity concerns at higher doses."
+        ]
+      },
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Limited use in human medicine; natural forms (K1, K2) are preferred.",
+          "Has been used in some veterinary applications."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n2a3b4c5-d6e7-f8a9-b0c1-d2e3f4a5b6c7",
+    "name": "D-Biotin",
+    "cas_no": "58-85-5",
+    "ec_number": null,
+    "molecular_formula": "C10H16N2O3S",
+    "description": "Also known as Vitamin B7 or Vitamin H, a water-soluble vitamin that plays a key role in the metabolism of fats, carbohydrates, and proteins. It is essential for healthy hair, skin, and nails.",
+    "characteristics": [
+      "White or off-white crystalline powder.",
+      "Very slightly soluble in water."
+    ],
+    "typical_properties": [
+      { "name": "Specification", "value": 2, "unit": "%" }
+    ],
+    "packaging_options": null,
+    "applications": [
+      {
+        "industry": "Food Industry",
+        "uses": [
+          "Dietary supplements, food fortification, and widely used as an animal feed additive to improve growth, reproductive performance, and hoof/skin/hair quality."
+        ]
+      },
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Treatment of biotin deficiency, component of multivitamin supplements, and used in supplements marketed for hair, skin, and nail health."
+        ]
+      },
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Laboratory reagent in various biochemical assays."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "o3a4b5c6-d7e8-f9a0-b1c2-d3e4f5a6b7c8",
+    "name": "Folic acid",
+    "cas_no": "59-30-3",
+    "ec_number": null,
+    "molecular_formula": "C19H19N7O6",
+    "description": "A synthetic form of folate (Vitamin B9), a water-soluble vitamin essential for DNA synthesis, cell division, and the formation of red blood cells. Crucial during pregnancy to prevent neural tube defects.",
+    "characteristics": [
+      "Yellowish-orange or yellow crystalline powder.",
+      "Very slightly soluble in water."
+    ],
+    "typical_properties": [
+      { "name": "Specification", "min_value": 95, "max_value": 99, "unit": "%" }
+    ],
+    "packaging_options": null,
+    "applications": [
+      {
+        "industry": "Food Industry",
+        "uses": [
+          "Widely used for food fortification (e.g., flour, cereals, bread), dietary supplements.",
+          "Animal feed additive."
+        ]
+      },
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Prevention and treatment of folate deficiency and megaloblastic anemia.",
+          "Prescribed to women of childbearing age and during pregnancy to prevent neural tube defects in the fetus."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "p4a5b6c7-d8e9-f0a1-b2c3-d4e5f6a7b8c9",
+    "name": "Vitamin C",
+    "cas_no": "50-81-7",
+    "ec_number": null,
+    "molecular_formula": "C6H8O6",
+    "description": "Also known as Ascorbic Acid, a water-soluble vitamin and potent antioxidant. Essential for collagen synthesis, immune function, and iron absorption.",
+    "characteristics": [
+      "White or slightly yellow crystals or powder.",
+      "Freely soluble in water."
+    ],
+    "typical_properties": [
+      { "name": "Specification", "min_value": 95, "max_value": 99, "unit": "%" }
+    ],
+    "packaging_options": null,
+    "applications": [
+      {
+        "industry": "Food Industry",
+        "uses": [
+          "Widely used as an antioxidant (E300) in food and beverages, for food fortification, and in dietary supplements.",
+          "Animal feed additive for health and stress reduction."
+        ]
+      },
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Prevention and treatment of scurvy (vitamin C deficiency), component of multivitamin supplements, used to support immune function.",
+          "High doses are investigated for various conditions."
+        ]
+      },
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Cosmetics (antioxidant, skin brightening), photography developing solutions."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "q5a6b7c8-d9e0-f1a2-b3c4-d5e6f7a8b9c0",
+    "name": "MADURAMYCIN",
+    "cas_no": "84878-61-5",
+    "ec_number": null,
+    "molecular_formula": "C47H83NO17",
+    "description": "A polyether ionophore antibiotic used as a coccidiostat in poultry feed.",
+    "characteristics": [
+      "Typically a premix containing 1% Maduramicin Ammonium.",
+      "White to off-white powder."
+    ],
+    "typical_properties": [
+      { "name": "Specification", "value": 1, "unit": "%" }
+    ],
+    "data_notes": "The CAS `84878-61-5` is for Maduramicin Ammonium. Molecular formula `C47H83NO17` is for Maduramicin (free base); `C47H86N2O17` is for Maduramicin Ammonium.",
+    "packaging_options": null,
+    "applications": [
+      {
+        "industry": "Food Industry",
+        "uses": [
+          "Exclusively used as an animal feed additive (coccidiostat) for the prevention of coccidiosis in broiler chickens."
+        ]
+      },
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Veterinary medicine only, not for human use."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "r6a7b8c9-d0e1-f2a3-b4c5-d6e7f8a9b0c1",
+    "name": "MONOCALCIUM PHOSPHATE",
+    "cas_no": "7758-23-8",
+    "ec_number": null,
+    "molecular_formula": "Ca(H2PO4)2",
+    "description": "An inorganic compound used as a leavening agent in baking, a source of calcium and phosphorus in foods and animal feeds, and a fertilizer.",
+    "characteristics": [
+      "White crystalline powder or granules.",
+      "Sparingly soluble in water."
+    ],
+    "typical_properties": [
+      { "name": "Specification", "value": 22, "unit": "%", "data_notes": "Likely refers to Phosphorus content, P2O5 equivalent, or Calcium content." }
+    ],
+    "data_notes": "The CAS `7758-23-8` is for anhydrous Monocalcium Phosphate; `10031-30-8` is for Monohydrate. Molecular formula `Ca(H2PO4)2` is for anhydrous; `Ca(H2PO4)2·H2O` is for monohydrate.",
+    "packaging_options": null,
+    "applications": [
+      {
+        "industry": "Food Industry",
+        "uses": [
+          "Leavening agent (E341(i)) in baking powders and self-rising flour, acidulant, dough conditioner, nutrient supplement (calcium and phosphorus).",
+          "Essential mineral supplement in animal feed for bone development and metabolism."
+        ]
+      },
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Source of calcium and phosphate in some supplements."
+        ]
+      },
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Fertilizer production, glass manufacturing."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s7a8b9c0-d1e2-f3a4-b5c6-d7e8f9a0b1c2",
+    "name": "L-ARGININE",
+    "cas_no": "74-79-3",
+    "ec_number": null,
+    "molecular_formula": "C6H14N4O2",
+    "description": "A semi-essential amino acid involved in protein synthesis, wound healing, immune function, and as a precursor for nitric oxide.",
+    "characteristics": [
+      "White crystalline powder.",
+      "Soluble in water."
+    ],
+    "typical_properties": [
+      { "name": "Specification", "value": 98, "unit": "%" }
+    ],
+    "packaging_options": null,
+    "applications": [
+      {
+        "industry": "Food Industry",
+        "uses": [
+          "Dietary supplements, sports nutrition products, food additive, and animal feed supplement to improve growth and immunity."
+        ]
+      },
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Used in supplements for cardiovascular health, erectile dysfunction, and to support growth and recovery.",
+          "Component of parenteral nutrition solutions."
+        ]
+      },
+      {
+        "industry": "Cosmetics",
+        "uses": [
+          "Skin conditioning."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "t8a9b0c1-d2e3-f4a5-b6c7-d8e9f0a1b2c3",
+    "name": "BETAINE",
+    "cas_no": "107-43-7",
+    "ec_number": null,
+    "molecular_formula": "C5H11NO2",
+    "description": "A modified amino acid (trimethylglycine) found in various plants and animals. Acts as an osmolyte and methyl donor.",
+    "characteristics": [
+      "White crystalline powder.",
+      "Freely soluble in water."
+    ],
+    "typical_properties": [
+      { "name": "Specification", "value": "HCL 98%", "unit": null }
+    ],
+    "data_notes": "The CAS `107-43-7` is for Betaine Anhydrous; `590-46-5` is for Betaine HCl. Molecular formula `C5H11NO2` is for Anhydrous; `C5H12ClNO2` is for HCl. The `Specification` implies HCl form.",
+    "packaging_options": null,
+    "applications": [
+      {
+        "industry": "Food Industry",
+        "uses": [
+          "Dietary supplements for liver health and athletic performance.",
+          "Widely used in animal feed as an osmoprotectant, methyl donor, and to improve carcass quality."
+        ]
+      },
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Treatment of homocystinuria.",
+          "Investigated for liver disease and other conditions."
+        ]
+      },
+      {
+        "industry": "Cosmetics",
+        "uses": [
+          "Humectant, anti-irritant."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "u9a0b1c2-d3e4-f5a6-b7c8-d9e0f1a2b3c4",
+    "name": "L-LYSINE",
+    "cas_no": "56-87-1",
+    "ec_number": null,
+    "molecular_formula": "C6H14N2O2",
+    "description": "An essential amino acid necessary for protein synthesis, calcium absorption, and the production of enzymes, hormones, and antibodies.",
+    "characteristics": [
+      "White or almost white powder.",
+      "Soluble in water."
+    ],
+    "typical_properties": [
+      { "name": "Specification", "value": 98, "unit": "%" }
+    ],
+    "data_notes": "The CAS `56-87-1` is for L-Lysine; `657-27-2` is for L-Lysine HCl. Molecular formula `C6H14N2O2` is for L-Lysine; `C6H15ClN2O2` is for L-Lysine HCl. The specification suggests L-Lysine HCl is intended.",
+    "packaging_options": null,
+    "applications": [
+      {
+        "industry": "Food Industry",
+        "uses": [
+          "Important animal feed additive, especially for swine and poultry, to ensure balanced nutrition and growth.",
+          "Used in dietary supplements."
+        ]
+      },
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Used in dietary supplements for cold sore prevention and to support protein synthesis.",
+          "Component of amino acid solutions."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "v0a1b2c3-d4e5-f6a7-b8c9-d0e1f2a3b4c5",
+    "name": "L TRYPTOPHAN",
+    "cas_no": "73-22-3",
+    "ec_number": null,
+    "molecular_formula": "C11H12N2O2",
+    "description": "An essential amino acid that is a precursor for serotonin (a neurotransmitter) and melatonin (a hormone involved in sleep).",
+    "characteristics": [
+      "White to yellowish-white crystals or crystalline powder.",
+      "Sparingly soluble in water."
+    ],
+    "typical_properties": [
+      { "name": "Specification", "value": 98, "unit": "%" }
+    ],
+    "packaging_options": null,
+    "applications": [
+      {
+        "industry": "Food Industry",
+        "uses": [
+          "Dietary supplements for sleep, mood, and appetite control.",
+          "Animal feed additive, particularly for young animals."
+        ]
+      },
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Used in supplements for insomnia, depression, and anxiety.",
+          "Component of nutritional formulas."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "w1a2b3c4-d5e6-f7a8-b9c0-d1e2f3a4b5c6",
+    "name": "L THREONINE",
+    "cas_no": "72-19-5",
+    "ec_number": null,
+    "molecular_formula": "C4H9NO3",
+    "description": "An essential amino acid involved in protein synthesis, collagen and elastin formation, liver function, and immune system support.",
+    "characteristics": [
+      "White crystalline powder.",
+      "Soluble in water."
+    ],
+    "typical_properties": [
+      { "name": "Specification", "value": 98, "unit": "%" }
+    ],
+    "packaging_options": null,
+    "applications": [
+      {
+        "industry": "Food Industry",
+        "uses": [
+          "Key animal feed additive, especially for swine and poultry, to optimize growth and feed efficiency.",
+          "Used in dietary supplements."
+        ]
+      },
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Component of amino acid solutions for parenteral nutrition.",
+          "Supplements used to support muscle and connective tissue health."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "x2a3b4c5-d6e7-f8a9-b0c1-d2e3f4a5b6c7",
+    "name": "L-LYSINE MONOHYDROCHLORI",
+    "cas_no": "657-27-2",
+    "ec_number": null,
+    "molecular_formula": "C6H15ClN2O2",
+    "description": "The hydrochloride salt of L-Lysine, an essential amino acid vital for protein synthesis, growth, and tissue repair.",
+    "characteristics": [
+      "White or pale yellow crystalline powder.",
+      "Freely soluble in water."
+    ],
+    "typical_properties": [
+      { "name": "Specification", "min_value": 95, "max_value": 99, "unit": "%" }
+    ],
+    "packaging_options": null,
+    "applications": [
+      {
+        "industry": "Food Industry",
+        "uses": [
+          "Major animal feed additive (especially for poultry and swine) to ensure adequate lysine levels for optimal growth and protein utilization.",
+          "Used in dietary supplements."
+        ]
+      },
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Supplements for preventing herpes simplex outbreaks, promoting calcium absorption.",
+          "Component of amino acid IV solutions."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "y3a4b5c6-d7e8-f9a0-b1c2-d3e4f5a6b7c8",
+    "name": "L-threonine",
+    "cas_no": "72-19-5",
+    "ec_number": null,
+    "molecular_formula": "C4H9NO3",
+    "description": "An essential amino acid important for protein synthesis, formation of collagen and elastin, liver function, and the immune system.",
+    "characteristics": [
+      "White crystalline powder.",
+      "Soluble in water."
+    ],
+    "typical_properties": [
+      { "name": "Specification", "min_value": 95, "max_value": 99, "unit": "%" }
+    ],
+    "packaging_options": null,
+    "applications": [
+      {
+        "industry": "Food Industry",
+        "uses": [
+          "Widely used as an animal feed additive (especially for swine and poultry) to balance amino acid profiles and support growth.",
+          "Used in dietary supplements."
+        ]
+      },
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Used in amino acid mixtures for nutritional support.",
+          "Supplements for neurological conditions (spasticity) have been explored."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "z4a5b6c7-d8e9-f0a1-b2c3-d4e5f6a7b8c9",
+    "name": "L-tryptophan",
+    "cas_no": "73-22-3",
+    "ec_number": null,
+    "molecular_formula": "C11H12N2O2",
+    "description": "An essential amino acid, precursor to serotonin (neurotransmitter involved in mood) and melatonin (hormone regulating sleep).",
+    "characteristics": [
+      "White to yellowish-white crystalline powder.",
+      "Sparingly soluble in water."
+    ],
+    "typical_properties": [
+      { "name": "Specification", "min_value": 95, "max_value": 99, "unit": "%" }
+    ],
+    "packaging_options": null,
+    "applications": [
+      {
+        "industry": "Food Industry",
+        "uses": [
+          "Dietary supplements (for sleep, mood).",
+          "Animal feed additive to improve well-being and growth, especially in young animals or under stress."
+        ]
+      },
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Used in supplements to aid sleep, reduce anxiety, and improve mood.",
+          "Historically used for depression and insomnia."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "a5b6c7d8-e9f0-1a2b-3c4d-5e6f7a8b9c0d",
+    "name": "L-arginine",
+    "cas_no": "74-79-3",
+    "ec_number": null,
+    "molecular_formula": "C6H14N4O2",
+    "description": "A semi-essential amino acid that plays a role in protein building, vasodilation (through nitric oxide production), immune function, and hormone secretion.",
+    "characteristics": [
+      "White crystalline powder.",
+      "Soluble in water."
+    ],
+    "typical_properties": [
+      { "name": "Specification", "min_value": 95, "max_value": 99, "unit": "%" }
+    ],
+    "packaging_options": null,
+    "applications": [
+      {
+        "industry": "Food Industry",
+        "uses": [
+          "Commonly used in dietary supplements and sports nutrition products for muscle growth, performance, and recovery.",
+          "Animal feed additive."
+        ]
+      },
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Used in supplements for cardiovascular health, erectile dysfunction.",
+          "Component in nutritional therapies and wound healing preparations."
+        ]
+      },
+      {
+        "industry": "Cosmetics",
+        "uses": [
+          "Conditioning agent."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "b6c7d8e9-f0a1-2b3c-4d5e-6f7a8b9c0d1e",
+    "name": "L-leucine",
+    "cas_no": "61-90-5",
+    "ec_number": null,
+    "molecular_formula": "C6H13NO2",
+    "description": "An essential branched-chain amino acid (BCAA) critical for protein synthesis, muscle repair, and regulation of blood sugar levels.",
+    "characteristics": [
+      "White crystalline powder.",
+      "Sparingly soluble in water."
+    ],
+    "typical_properties": [
+      { "name": "Specification", "min_value": 95, "max_value": 99, "unit": "%" }
+    ],
+    "packaging_options": null,
+    "applications": [
+      {
+        "industry": "Food Industry",
+        "uses": [
+          "Key component in sports nutrition supplements (BCAA products) and protein powders.",
+          "Animal feed additive to promote muscle growth."
+        ]
+      },
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Used in medical foods and nutritional support for conditions involving muscle wasting.",
+          "Component of amino acid solutions."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "c7d8e9f0-a1b2-3c4d-5e6f-7a8b9c0d1e2f",
+    "name": "L-isoleucine",
+    "cas_no": "73-32-5",
+    "ec_number": null,
+    "molecular_formula": "C6H13NO2",
+    "description": "An essential branched-chain amino acid (BCAA) involved in muscle metabolism, hemoglobin formation, and energy regulation.",
+    "characteristics": [
+      "White crystalline powder or flakes.",
+      "Soluble in water."
+    ],
+    "typical_properties": [
+      { "name": "Specification", "min_value": 95, "max_value": 99, "unit": "%" }
+    ],
+    "packaging_options": null,
+    "applications": [
+      {
+        "industry": "Food Industry",
+        "uses": [
+          "Component of sports nutrition supplements (BCAA products) and protein formulas.",
+          "Animal feed additive."
+        ]
+      },
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Used in nutritional support and amino acid therapies, especially for patients with trauma or sepsis.",
+          "Component of parenteral nutrition."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "d8e9f0a1-b2c3-4d5e-6f7a-8b9c0d1e2f3a",
+    "name": "L-valine",
+    "cas_no": "72-18-4",
+    "ec_number": null,
+    "molecular_formula": "C5H11NO2",
+    "description": "An essential branched-chain amino acid (BCAA) that promotes muscle growth and repair, and is involved in energy production.",
+    "characteristics": [
+      "White crystalline powder.",
+      "Soluble in water."
+    ],
+    "typical_properties": [
+      { "name": "Specification", "min_value": 95, "max_value": 99, "unit": "%" }
+    ],
+    "packaging_options": null,
+    "applications": [
+      {
+        "industry": "Food Industry",
+        "uses": [
+          "Used in sports nutrition supplements (BCAA products), protein powders.",
+          "Animal feed additive for growth."
+        ]
+      },
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Component of amino acid solutions for nutritional therapy.",
+          "Used in medical foods for liver disease or muscle maintenance."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "e9f0a1b2-c3d4-5e6f-7a8b-9c0d1e2f3a4b",
+    "name": "L-methionine",
+    "cas_no": "63-68-3",
+    "ec_number": null,
+    "molecular_formula": "C5H11NO2S",
+    "description": "An essential sulfur-containing amino acid, important for protein synthesis, metabolism, and as a precursor for other sulfur compounds like cysteine and taurine.",
+    "characteristics": [
+      "White crystalline flakes or powder with a characteristic slight odor.",
+      "Sparingly soluble in water."
+    ],
+    "typical_properties": [
+      { "name": "Specification", "min_value": 95, "max_value": 99, "unit": "%" }
+    ],
+    "packaging_options": null,
+    "applications": [
+      {
+        "industry": "Food Industry",
+        "uses": [
+          "Crucial animal feed additive (especially for poultry) to improve growth, feathering, and egg production.",
+          "Dietary supplements."
+        ]
+      },
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Used in treatment of acetaminophen poisoning, liver disorders, and as a urinary acidifier.",
+          "Component of nutritional formulas."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "f0a1b2c3-d4e5-6f7a-8b9c-0d1e2f3a4b5c",
+    "name": "L-phenylalanine",
+    "cas_no": "63-91-2",
+    "ec_number": null,
+    "molecular_formula": "C9H11NO2",
+    "description": "An essential amino acid that is a precursor for tyrosine, dopamine, norepinephrine, and epinephrine. Important for protein structure and function.",
+    "characteristics": [
+      "White crystalline powder.",
+      "Sparingly soluble in water."
+    ],
+    "typical_properties": [
+      { "name": "Specification", "min_value": 95, "max_value": 99, "unit": "%" }
+    ],
+    "packaging_options": null,
+    "applications": [
+      {
+        "industry": "Food Industry",
+        "uses": [
+          "Used in dietary supplements (sometimes for mood, pain relief).",
+          "Component of the artificial sweetener aspartame (as L-phenylalanine methyl ester).",
+          "Animal feed additive."
+        ]
+      },
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Used in supplements for depression, pain, and vitiligo.",
+          "Must be avoided by individuals with phenylketonuria (PKU)."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "g1a2b3c4-d5e6-f7a8-b9c0-d1e2f3a4b5c6",
+    "name": "aspartic acid",
+    "cas_no": "56-84-8",
+    "ec_number": null,
+    "molecular_formula": "C4H7NO4",
+    "description": "A non-essential amino acid involved in the urea cycle, DNA synthesis, and as a neurotransmitter (L-aspartate).",
+    "characteristics": [
+      "White crystalline powder.",
+      "Soluble in water."
+    ],
+    "typical_properties": [
+      { "name": "Specification", "min_value": 95, "max_value": 99, "unit": "%" }
+    ],
+    "data_notes": "The CAS `56-84-8` is for L-Aspartic acid; `617-45-8` is for DL-Aspartic acid. Molecular formula `C4H7NO4` is for both L and DL forms.",
+    "packaging_options": null,
+    "applications": [
+      {
+        "industry": "Food Industry",
+        "uses": [
+          "Used in dietary supplements (often as magnesium or potassium aspartate for athletic performance or fatigue).",
+          "Component of the artificial sweetener aspartame."
+        ]
+      },
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Component of some parenteral nutrition solutions.",
+          "Mineral aspartates used in supplements."
+        ]
+      },
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Biodegradable polymers, chemical synthesis."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "h2a3b4c5-d6e7-f8a9-b0c1-d2e3f4a5b6c7",
+    "name": "serine",
+    "cas_no": "56-45-1",
+    "ec_number": null,
+    "molecular_formula": "C3H7NO3",
+    "description": "A non-essential amino acid important for the biosynthesis of proteins, purines, pyrimidines, and other amino acids like glycine and cysteine. Plays a role in brain function.",
+    "characteristics": [
+      "White crystalline powder.",
+      "Soluble in water."
+    ],
+    "typical_properties": [
+      { "name": "Specification", "min_value": 95, "max_value": 99, "unit": "%" }
+    ],
+    "data_notes": "The CAS `56-45-1` is for L-Serine; `302-84-1` is for DL-Serine. Molecular formula `C3H7NO3` is for both L and DL forms.",
+    "packaging_options": null,
+    "applications": [
+      {
+        "industry": "Food Industry",
+        "uses": [
+          "Dietary supplements (often for cognitive function or sleep).",
+          "Animal feed additive."
+        ]
+      },
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Investigated for use in neurological disorders.",
+          "Component of amino acid solutions."
+        ]
+      },
+      {
+        "industry": "Cosmetics",
+        "uses": [
+          "Moisturizer, skin conditioning."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "i3a4b5c6-d7e8-f9a0-b1c2-d3e4f5a6b7c8",
+    "name": "glutamine",
+    "cas_no": "56-85-9",
+    "ec_number": null,
+    "molecular_formula": "C5H10N2O3",
+    "description": "The most abundant conditionally essential amino acid in the human body. Important for immune function, intestinal health, and muscle protein synthesis.",
+    "characteristics": [
+      "White crystalline powder.",
+      "Soluble in water."
+    ],
+    "typical_properties": [
+      { "name": "Specification", "min_value": 95, "max_value": 99, "unit": "%" }
+    ],
+    "packaging_options": null,
+    "applications": [
+      {
+        "industry": "Food Industry",
+        "uses": [
+          "Popular dietary supplement for athletes (muscle recovery, immune support) and for gut health.",
+          "Animal feed additive for gut integrity and stress periods."
+        ]
+      },
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Used in clinical nutrition to support critically ill patients, those with burns, or undergoing surgery.",
+          "Can aid gut barrier function."
+        ]
+      },
+      {
+        "industry": "Cell Culture",
+        "uses": []
+      }
+    ]
+  },
+  {
+    "id": "j4a5b6c7-d8e9-f0a1-b2c3-d4e5f6a7b8c9",
+    "name": "glycine",
+    "cas_no": "56-40-6",
+    "ec_number": null,
+    "molecular_formula": "C2H5NO2",
+    "description": "The simplest amino acid, non-essential, and an inhibitory neurotransmitter in the central nervous system. Component of collagen.",
+    "characteristics": [
+      "White crystalline powder.",
+      "Freely soluble in water.",
+      "Sweet taste."
+    ],
+    "typical_properties": [
+      { "name": "Specification", "min_value": 95, "max_value": 99, "unit": "%" }
+    ],
+    "packaging_options": null,
+    "applications": [
+      {
+        "industry": "Food Industry",
+        "uses": [
+          "Flavor enhancer, sweetener, buffering agent in foods.",
+          "Dietary supplements (for sleep, cognitive function).",
+          "Animal feed additive."
+        ]
+      },
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Used in some antacid formulations, as an irrigating solution during surgery.",
+          "Investigated for schizophrenia and sleep disorders."
+        ]
+      },
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Metal complexing agent, component in some pesticides."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "k5a6b7c8-d9e0-f1a2-b3c4-d5e6f7a8b9c0",
+    "name": "alanine",
+    "cas_no": "56-41-7",
+    "ec_number": null,
+    "molecular_formula": "C3H7NO2",
+    "description": "A non-essential amino acid involved in glucose metabolism and protein synthesis. The table likely refers to L-Alanine, but Beta-Alanine is also common in supplements.",
+    "characteristics": [
+      "White crystalline powder.",
+      "Soluble in water."
+    ],
+    "typical_properties": [
+      { "name": "Specification", "min_value": 95, "max_value": 99, "unit": "%" }
+    ],
+    "data_notes": "The CAS `56-41-7` is for L-Alanine; `302-72-7` is for DL-Alanine; `338-69-2` is for Beta-Alanine. The description notes that Beta-Alanine is also common in supplements.",
+    "packaging_options": null,
+    "applications": [
+      {
+        "industry": "Food Industry",
+        "uses": [
+          "Dietary supplements (L-Alanine for general amino acid support; Beta-Alanine for athletic performance by increasing carnosine levels).",
+          "Flavoring agent.",
+          "Animal feed additive."
+        ]
+      },
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Component of amino acid solutions for parenteral nutrition."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "l6a7b8c9-d0e1-f2a3-b4c5-d6e7f8a9b0c1",
+    "name": "Niacin",
+    "cas_no": "59-67-6",
+    "ec_number": null,
+    "molecular_formula": "C6H5NO2",
+    "description": "Also known as Vitamin B3 or Nicotinic Acid, a water-soluble vitamin involved in over 400 enzymatic reactions, primarily related to energy metabolism.",
+    "characteristics": [
+      "White crystalline powder or crystals.",
+      "Sparingly soluble in hot water, slightly soluble in cold water."
+    ],
+    "typical_properties": [
+      { "name": "Specification", "min_value": 95, "max_value": 99, "unit": "%" }
+    ],
+    "packaging_options": null,
+    "applications": [
+      {
+        "industry": "Food Industry",
+        "uses": [
+          "Food fortification (flour, cereals), dietary supplements.",
+          "Animal feed additive."
+        ]
+      },
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Treatment of pellagra (niacin deficiency).",
+          "Used in high doses to lower cholesterol and triglyceride levels."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "m7a8b9c0-d1e2-f3a4-b5c6-d7e8f9a0b1c2",
+    "name": "niacinamide",
+    "cas_no": "98-92-0",
+    "ec_number": null,
+    "molecular_formula": "C6H6N2O",
+    "description": "Also known as Nicotinamide, a form of Vitamin B3. It is involved in energy metabolism and DNA repair. Unlike niacin, it does not typically cause flushing.",
+    "characteristics": [
+      "White crystalline powder.",
+      "Freely soluble in water."
+    ],
+    "typical_properties": [
+      { "name": "Specification", "min_value": 95, "max_value": 99, "unit": "%" }
+    ],
+    "packaging_options": null,
+    "applications": [
+      {
+        "industry": "Food Industry",
+        "uses": [
+          "Food fortification, dietary supplements.",
+          "Animal feed additive."
+        ]
+      },
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Treatment of pellagra.",
+          "Used in multivitamin preparations.",
+          "Topical forms used for skin conditions like acne and rosacea."
+        ]
+      },
+      {
+        "industry": "Cosmetics",
+        "uses": [
+          "Skin brightening, anti-inflammatory, barrier repair."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n8a9b0c1-d2e3-f4a5-b6c7-d8e9f0a1b2c3",
+    "name": "calcium pantothenate",
+    "cas_no": "137-08-6",
+    "ec_number": null,
+    "molecular_formula": "(C9H16NO5)2Ca",
+    "description": "The calcium salt of D-pantothenic acid (Vitamin B5), which is the biologically active form. Used in supplements and feeds as a stable source of Vitamin B5.",
+    "characteristics": [
+      "White, slightly hygroscopic powder.",
+      "Odorless and has a slightly bitter taste.",
+      "Freely soluble in water."
+    ],
+    "typical_properties": [
+      { "name": "Specification", "min_value": 98, "max_value": 102, "unit": "%" }
+    ],
+    "data_notes": "The CAS `137-08-6` is for D-form; `63552-37-4` is for DL-form. The specification is a range of purity/content.",
+    "packaging_options": null,
+    "applications": [
+      {
+        "industry": "Food Industry",
+        "uses": [
+          "Common form of Vitamin B5 used in dietary supplements, food fortification, and extensively in animal feed for metabolism, growth, and overall health."
+        ]
+      },
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Component in multivitamin tablets and capsules.",
+          "Dexpanthenol (related compound) used in skin creams.",
+          "Used to treat pantothenic acid deficiency."
+        ]
+      },
+      {
+        "industry": "Cosmetics",
+        "uses": [
+          "As panthenol/dexpanthenol."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "o9a0b1c2-d3e4-f5a6-b7c8-d9e0f1a2b3c4",
+    "name": "β-carotene",
+    "cas_no": "7235-40-7",
+    "ec_number": "E160a(i) or E160a(ii) depending on source/mixture",
+    "molecular_formula": "C40H56",
+    "description": "A red-orange pigment found in plants and fruits, especially carrots. It's a provitamin A carotenoid, meaning it can be converted into Vitamin A in the body. Potent antioxidant.",
+    "characteristics": [
+      "Red, reddish-brown, or purple-violet crystals or crystalline powder, or oily solutions/suspensions.",
+      "Insoluble in water, soluble in oils and organic solvents."
+    ],
+    "typical_properties": [
+      { "name": "Specification", "min_value": 1, "max_value": 98, "unit": "%" }
+    ],
+    "data_notes": "The `cins_no` `E160a(i) or E160a(ii)` indicates it is an EU food additive number for mixtures of carotenoids. I've kept it as a string.",
+    "packaging_options": null,
+    "applications": [
+      {
+        "industry": "Food Industry",
+        "uses": [
+          "Food colorant (E160a), antioxidant, source of Vitamin A in fortified foods (margarine, juices, dairy products) and dietary supplements.",
+          "Animal feed additive for pigmentation (e.g., egg yolks, fish flesh) and as a vitamin source."
+        ]
+      },
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Used in supplements for its antioxidant properties and as a source of Vitamin A.",
+          "Investigated for sun protection and eye health."
+        ]
+      },
+      {
+        "industry": "Cosmetics",
+        "uses": [
+          "Colorant, antioxidant."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "p0a1b2c3-d4e5-f6a7-b8c9-d0e1f2a3b4c5",
+    "name": "lutein",
+    "cas_no": "127-40-2",
+    "ec_number": "E161b",
+    "molecular_formula": "C40H56O2",
+    "description": "A xanthophyll carotenoid pigment found in green leafy vegetables (like spinach and kale) and egg yolks. Concentrates in the macula of the human eye.",
+    "characteristics": [
+      "Typically extracted from marigold flowers.",
+      "Yellow to orange crystalline powder or oily suspension.",
+      "Insoluble in water."
+    ],
+    "typical_properties": [
+      { "name": "Specification", "min_value": 1, "max_value": 10, "unit": "%" }
+    ],
+    "packaging_options": null,
+    "applications": [
+      {
+        "industry": "Food Industry",
+        "uses": [
+          "Dietary supplements for eye health (age-related macular degeneration, cataracts).",
+          "Natural food colorant (E161b).",
+          "Animal feed additive for pigmenting egg yolks and poultry skin."
+        ]
+      },
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Used in supplements for eye health, particularly to protect against blue light and oxidative damage."
+        ]
+      },
+      {
+        "industry": "Cosmetics",
+        "uses": []
+      }
+    ]
+  },
+  {
+    "id": "q1a2b3c4-d5e6-f7a8-b9c0-d1e2f3a4b5c6",
+    "name": "Astaxanthin",
+    "cas_no": "472-61-7",
+    "ec_number": "E161j",
+    "molecular_formula": "C40H52O4",
+    "description": "A keto-carotenoid pigment found in microalgae (Haematococcus pluvialis), yeast, salmon, trout, krill, and crustaceans. A powerful antioxidant.",
+    "characteristics": [
+      "Dark red crystalline powder or oily suspension.",
+      "Lipid-soluble."
+    ],
+    "typical_properties": [
+      { "name": "Specification", "min_value": 1, "max_value": 95, "unit": "%", "form": "Powder/Oil" }
+    ],
+    "packaging_options": null,
+    "applications": [
+      {
+        "industry": "Food Industry",
+        "uses": [
+          "Dietary supplements (antioxidant, for skin, eye, and joint health).",
+          "Food colorant for farmed salmon and trout.",
+          "Animal feed additive for aquaculture (pigmentation) and poultry."
+        ]
+      },
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Investigated for various health benefits due to its antioxidant and anti-inflammatory properties."
+        ]
+      },
+      {
+        "industry": "Cosmetics",
+        "uses": [
+          "Antioxidant."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "r2a3b4c5-d6e7-f8a9-b0c1-d2e3f4a5b6c7",
+    "name": "monascus red",
+    "cas_no": null,
+    "ec_number": null,
+    "molecular_formula": "Various (mixture of pigments)",
+    "description": "A natural food colorant produced by the fermentation of rice or other grains with Monascus purpureus mold. Contains various pigments like monascorubrin and rubropunctatin.",
+    "characteristics": [],
+    "typical_properties": [
+      { "name": "Specification", "min_value": 95, "max_value": 99, "unit": "%", "data_notes": "Likely color value or pigment concentration." },
+      { "name": "Appearance", "value": "Red to reddish-purple powder or liquid", "unit": null },
+      { "name": "Properties", "value": "Vary with specific pigments", "unit": null }
+    ],
+    "data_notes": "CAS is for a mixture of pigments. Examples include Monascorubramine: `51979-85-6`, Rubropunctamine: `56518-70-2`.",
+    "packaging_options": null,
+    "applications": [
+      {
+        "industry": "Food Industry",
+        "uses": [
+          "Natural food colorant used in a variety of food products like meat, soy products, beverages, and confections, especially in Asia.",
+          "Also known as red yeast rice extract, which may contain monacolin K (lovastatin-like compound)."
+        ]
+      },
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Red yeast rice extracts are used as dietary supplements for cholesterol management (due to monacolin K content).",
+          "The pure pigment itself is mainly for food coloring."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s3a4b5c6-d7e8-f9a0-b1c2-d3e4f5a6b7c8",
+    "name": "lycopene",
+    "cas_no": "502-65-8",
+    "ec_number": "E160d",
+    "molecular_formula": "C40H56",
+    "description": "A bright red carotenoid pigment found in tomatoes and other red fruits and vegetables. A potent antioxidant.",
+    "characteristics": [
+      "Deep red crystals, powder, or oily suspension.",
+      "Insoluble in water, soluble in oils and organic solvents."
+    ],
+    "typical_properties": [
+      { "name": "Specification", "min_value": 0.5, "max_value": 40, "unit": "%", "form": "Powder/Oil" }
+    ],
+    "packaging_options": null,
+    "applications": [
+      {
+        "industry": "Food Industry",
+        "uses": [
+          "Natural food colorant (E160d).",
+          "Dietary supplements for antioxidant properties, prostate health, and cardiovascular health.",
+          "Fortification of some foods."
+        ]
+      },
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Used in supplements for its antioxidant effects.",
+          "Investigated for cancer prevention and cardiovascular disease."
+        ]
+      },
+      {
+        "industry": "Cosmetics",
+        "uses": [
+          "Antioxidant."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "t4a5b6c7-d8e9-f0a1-b2c3-d4e5f6a7b8c9",
+    "name": "astragalus polysaccharide",
+    "cas_no": "89250-26-0",
+    "ec_number": null,
+    "molecular_formula": "Complex mixture of polysaccharides",
+    "description": "Polysaccharides extracted from the root of Astragalus membranaceus, a plant used in Traditional Chinese Medicine. Known for immunomodulatory effects.",
+    "characteristics": [
+      "Yellowish-brown to brown powder.",
+      "Soluble in hot water."
+    ],
+    "typical_properties": [
+      { "name": "Specification", "min_value": 10, "max_value": 95, "unit": "%", "data_notes": "Polysaccharide content." }
+    ],
+    "packaging_options": null,
+    "applications": [
+      {
+        "industry": "Food Industry",
+        "uses": [
+          "Dietary supplements for immune support, adaptogenic properties.",
+          "Functional food ingredient."
+        ]
+      },
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Investigated for immune-enhancing, anti-inflammatory, and anti-aging properties.",
+          "Used as an adjuvant in some therapies."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "u5a6b7c8-d9e0-f1a2-b3c4-d5e6f7a8b9c0",
+    "name": "lentinan",
+    "cas_no": "37339-90-5",
+    "ec_number": null,
+    "molecular_formula": "(C6H10O5)n",
+    "description": "A beta-glucan polysaccharide isolated from shiitake mushrooms (Lentinula edodes). Known for its immunomodulatory and anti-tumor properties.",
+    "characteristics": [
+      "Off-white to light brown powder.",
+      "Soluble in hot water."
+    ],
+    "typical_properties": [
+      { "name": "Specification", "min_value": 10, "max_value": 95, "unit": "%", "data_notes": "Lentinan or beta-glucan content." }
+    ],
+    "packaging_options": null,
+    "applications": [
+      {
+        "industry": "Food Industry",
+        "uses": [
+          "Dietary supplements for immune support.",
+          "Functional food ingredient."
+        ]
+      },
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Used as an immunoadjuvant in cancer therapy in some countries (e.g., Japan).",
+          "Investigated for various immune-related conditions."
+        ]
+      },
+      {
+        "industry": "Cosmetics",
+        "uses": [
+          "Skin conditioning."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "v6a7b8c9-d0e1-f2a3-b4c5-d6e7f8a9b0c1",
+    "name": "linguine polysaccharide",
+    "cas_no": null,
+    "ec_number": null,
+    "molecular_formula": "Complex mixture of polysaccharides",
+    "description": "A general term for polysaccharides potentially extracted from a source sometimes referred to as 'linguine' (could be a typo or local name for a mushroom e.g. Lingzhi/Reishi or a seaweed). Typically these are beta-glucans or other complex carbohydrates with immunomodulatory properties.",
+    "characteristics": [
+      "Off-white to brown powder.",
+      "Solubility varies based on source, generally soluble in hot water."
+    ],
+    "typical_properties": [
+      { "name": "Specification", "min_value": 10, "max_value": 95, "unit": "%" }
+    ],
+    "data_notes": "The name 'linguine polysaccharide' is not a standard chemical term. It is likely a typo for 'Lingzhi polysaccharide' (from Reishi mushroom) or refers to polysaccharides from another unspecified source.",
+    "packaging_options": null,
+    "applications": [
+      {
+        "industry": "Food Industry",
+        "uses": [
+          "If referring to mushroom polysaccharides: Dietary supplements for immune support, functional food ingredient."
+        ]
+      },
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "If referring to mushroom polysaccharides: Investigated for immune-modulating and anti-cancer properties."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "w7a8b9c0-d1e2-f3a4-b5c6-d7e8f9a0b1c2",
+    "name": "chitosan",
+    "cas_no": "9012-76-4",
+    "ec_number": null,
+    "molecular_formula": "(C6H11NO4)n",
+    "description": "A linear polysaccharide derived from chitin (found in crustacean shells, insect exoskeletons, and fungal cell walls) by deacetylation. It is biocompatible and biodegradable.",
+    "characteristics": [
+      "White to off-white flakes or powder.",
+      "Insoluble in water, soluble in dilute acidic solutions."
+    ],
+    "typical_properties": [
+      { "name": "Specification", "min_value": 95, "max_value": 99, "unit": "%", "data_notes": "Likely deacetylation degree or purity." }
+    ],
+    "packaging_options": null,
+    "applications": [
+      {
+        "industry": "Food Industry",
+        "uses": [
+          "Dietary supplements (for weight loss, cholesterol reduction by binding fats).",
+          "Food preservative (antimicrobial film).",
+          "Clarifying agent in beverages.",
+          "Animal feed additive."
+        ]
+      },
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Drug delivery systems, wound dressings, tissue engineering scaffolds.",
+          "Hemostatic agent."
+        ]
+      },
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Water treatment (flocculant), agriculture (biopesticide, plant growth enhancer), cosmetics (film-former, moisturizer)."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "x8a9b0c1-d2e3-f4a5-b6c7-d8e9f0a1b2c3",
+    "name": "choline",
+    "cas_no": "62-49-7",
+    "ec_number": null,
+    "molecular_formula": "C5H14NO+",
+    "description": "An essential nutrient, often grouped with B vitamins. Important for cell membrane structure, neurotransmitter synthesis (acetylcholine), lipid metabolism, and homocysteine regulation.",
+    "characteristics": [
+      "White crystalline powder or viscous liquid depending on the form.",
+      "Soluble in water."
+    ],
+    "typical_properties": [
+      { "name": "Specification", "min_value": 95, "max_value": 99, "unit": "%", "data_notes": "Usually as a salt like Choline Chloride or Bitartrate." }
+    ],
+    "data_notes": "The CAS `62-49-7` is for Choline base; `67-48-1` is for Choline chloride; `87-67-2` is for Choline bitartrate. Molecular formula `C5H14NO+` is for Choline cation.",
+    "packaging_options": null,
+    "applications": [
+      {
+        "industry": "Food Industry",
+        "uses": [
+          "Dietary supplements (for liver health, cognitive function).",
+          "Fortification of infant formulas and some foods.",
+          "Major animal feed additive, especially for poultry and swine, for growth and liver function."
+        ]
+      },
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Component of nutritional support formulas.",
+          "Used in managing conditions related to liver fat accumulation."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "y9a0b1c2-d3e4-f5a6-b7c8-d9e0f1a2b3c4",
+    "name": "Lactobacillus acidophilus",
+    "cas_no": null,
+    "ec_number": null,
+    "molecular_formula": null,
+    "description": "A species of Gram-positive bacteria in the genus Lactobacillus. It's a common probiotic, naturally found in the human gut and fermented foods.",
+    "characteristics": [
+      "Off-white to light yellow powder (lyophilized form)."
+    ],
+    "typical_properties": [
+      { "name": "Specification", "min_value": 95, "max_value": 99, "unit": "%", "data_notes": "Likely refers to cell count/viability, e.g., CFU/g." }
+    ],
+    "data_notes": "CAS and Molecular Formula are not applicable for a biological organism.",
+    "packaging_options": null,
+    "applications": [
+      {
+        "industry": "Food Industry",
+        "uses": [
+          "Used in probiotic dietary supplements and added to fermented dairy products (yogurt, kefir), and other functional foods for gut health.",
+          "Animal feed additive (probiotic)."
+        ]
+      },
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Probiotic preparations for managing diarrhea, irritable bowel syndrome (IBS), and promoting vaginal health."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "z0a1b2c3-d4e5-f6a7-b8c9-d0e1f2a3b4c5",
+    "name": "Bifidobacterium",
+    "cas_no": null,
+    "ec_number": null,
+    "molecular_formula": null,
+    "description": "A genus of Gram-positive, anaerobic bacteria. Various species (e.g., B. bifidum, B. longum, B. lactis) are common probiotics found in the human gut, particularly in infants.",
+    "characteristics": [
+      "Off-white to light yellow powder (lyophilized form)."
+    ],
+    "typical_properties": [
+      { "name": "Specification", "min_value": 95, "max_value": 99, "unit": "%", "data_notes": "Likely refers to cell count/viability, e.g., CFU/g, for a specific species or blend." }
+    ],
+    "data_notes": "CAS and Molecular Formula are not applicable for a group of organisms.",
+    "packaging_options": null,
+    "applications": [
+      {
+        "industry": "Food Industry",
+        "uses": [
+          "Key component of probiotic dietary supplements and functional foods (yogurt, infant formula) for digestive health and immune support.",
+          "Animal feed probiotic."
+        ]
+      },
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Probiotic formulations for restoring gut flora, managing digestive disorders, and potentially boosting immunity."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "a1b2c3d4-d5e6-f7a8-b9c0-d1e2f3a4b5c6",
+    "name": "Bacillus subtilis",
+    "cas_no": "68038-70-0",
+    "ec_number": null,
+    "molecular_formula": null,
+    "description": "A Gram-positive, rod-shaped bacterium commonly found in soil. Known for its ability to form endospores, making it a robust probiotic.",
+    "characteristics": [
+      "Off-white to tan powder."
+    ],
+    "typical_properties": [
+      { "name": "Specification", "min_value": 95, "max_value": 99, "unit": "%", "data_notes": "Likely spore count/viability." }
+    ],
+    "data_notes": "Molecular Formula is not applicable for a biological organism.",
+    "packaging_options": null,
+    "applications": [
+      {
+        "industry": "Food Industry",
+        "uses": [
+          "Probiotic dietary supplements for gut health.",
+          "Used in animal feed as a probiotic to improve gut health and nutrient absorption.",
+          "Used in the production of Natto (fermented soybeans)."
+        ]
+      },
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Probiotic preparations.",
+          "Source of enzymes (e.g., amylase, protease) for various applications."
+        ]
+      },
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Production of industrial enzymes, agricultural biofertilizer/biopesticide."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "b2c3d4e5-e6f7-g8h9-i0j1-k2l3m4n5o6p7",
+    "name": "Bacillus licheniformis",
+    "cas_no": null,
+    "ec_number": null,
+    "molecular_formula": null,
+    "description": "A Gram-positive, thermophilic bacterium found in soil and on bird feathers. Known for producing various enzymes and antimicrobial substances.",
+    "characteristics": [
+      "Off-white to tan powder."
+    ],
+    "typical_properties": [
+      { "name": "Specification", "min_value": 95, "max_value": 99, "unit": "%", "data_notes": "Likely spore count/viability." }
+    ],
+    "data_notes": "CAS and Molecular Formula are not applicable for a biological organism.",
+    "packaging_options": null,
+    "applications": [
+      {
+        "industry": "Food Industry",
+        "uses": [
+          "Used as a probiotic in animal feed to enhance gut health, nutrient utilization, and disease resistance.",
+          "Source of industrial enzymes (e.g., proteases for detergents, alpha-amylase for starch processing)."
+        ]
+      },
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Source of bacitracin (antibiotic).",
+          "Probiotic applications."
+        ]
+      },
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Enzyme production (detergents, textiles, food processing), bioremediation."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "c3d4e5f6-f7g8-h9i0-j1k2-l3m4n5o6p7q8",
+    "name": "Saccharomyces boulardii",
+    "cas_no": null,
+    "ec_number": null,
+    "molecular_formula": null,
+    "description": "A tropical strain of yeast, closely related to Saccharomyces cerevisiae (baker's yeast). It is used as a probiotic to treat and prevent diarrhea.",
+    "characteristics": [
+      "Off-white to light tan powder (lyophilized form)."
+    ],
+    "typical_properties": [
+      { "name": "Specification", "min_value": 95, "max_value": 99, "unit": "%", "data_notes": "Likely cell count/viability, e.g., CFU/g." }
+    ],
+    "data_notes": "CAS and Molecular Formula are not applicable for a biological organism.",
+    "packaging_options": null,
+    "applications": [
+      {
+        "industry": "Food Industry",
+        "uses": [
+          "Probiotic dietary supplements."
+        ]
+      },
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Well-established probiotic for the prevention and treatment of various forms of diarrhea, including antibiotic-associated diarrhea and traveler's diarrhea.",
+          "May help with Clostridium difficile infection."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "d4e5f6g7-g8h9-i0j1-k2l3-m4n5o6p7q8r9",
+    "name": "Bacillus coagulans",
+    "cas_no": null,
+    "ec_number": null,
+    "molecular_formula": null,
+    "description": "A lactic acid-forming, spore-forming Gram-positive bacterium. Its spore-forming ability makes it stable in various conditions, suitable for probiotics.",
+    "characteristics": [
+      "Off-white powder."
+    ],
+    "typical_properties": [
+      { "name": "Specification", "min_value": 95, "max_value": 99, "unit": "%", "data_notes": "Likely spore count/viability." }
+    ],
+    "data_notes": "CAS and Molecular Formula are not applicable for a biological organism.",
+    "packaging_options": null,
+    "applications": [
+      {
+        "industry": "Food Industry",
+        "uses": [
+          "Probiotic dietary supplements for digestive health, immune support.",
+          "Used in some functional food products due to its stability.",
+          "Animal feed probiotic."
+        ]
+      },
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Probiotic preparations for irritable bowel syndrome (IBS), diarrhea, and other digestive issues."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "e5f6g7h8-h9i0-j1k2-l3m4-n5o6p7q8r9s0",
+    "name": "xylo-oligosaccharides",
+    "cas_no": null,
+    "ec_number": null,
+    "molecular_formula": "(C5H8O4)n",
+    "description": "Non-digestible oligosaccharides composed of xylose units. They are prebiotic fibers that promote the growth of beneficial gut bacteria.",
+    "characteristics": [
+      "White to light yellow powder.",
+      "Soluble in water.",
+      "Slightly sweet."
+    ],
+    "typical_properties": [
+      { "name": "Specification", "min_value": 95, "max_value": 99, "unit": "%", "data_notes": "XOS content." }
+    ],
+    "data_notes": "The provided CAS `87-99-0` is for Xylitol (a related sugar alcohol), not XOS itself; specific XOS structures have different CAS. The molecular formula `(C5H8O4)n` represents polymers of xylose, which is consistent.",
+    "packaging_options": null,
+    "applications": [
+      {
+        "industry": "Food Industry",
+        "uses": [
+          "Prebiotic dietary supplements, functional food ingredient (e.g., dairy products, beverages, bakery goods) to improve gut health.",
+          "Animal feed additive to promote beneficial gut flora."
+        ]
+      },
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Investigated for improving gut microbiota, reducing constipation, and potential metabolic benefits."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "f6g7h8i9-i0j1-k2l3-m4n5-o6p7q8r9s0t1",
+    "name": "chito-oligosaccharides",
+    "cas_no": "148411-57-8",
+    "ec_number": null,
+    "molecular_formula": null,
+    "description": "Oligomers derived from the depolymerization of chitosan or chitin. They are water-soluble and have various biological activities.",
+    "characteristics": [
+      "White to light yellow powder.",
+      "Soluble in water."
+    ],
+    "typical_properties": [
+      { "name": "Specification", "min_value": 95, "max_value": 99, "unit": "%", "data_notes": "COS content." }
+    ],
+    "data_notes": "Molecular formula is Oligomers of D-glucosamine (deacetylated) and N-acetyl-D-glucosamine.",
+    "packaging_options": null,
+    "applications": [
+      {
+        "industry": "Food Industry",
+        "uses": [
+          "Dietary supplements (prebiotic, antioxidant, immune support).",
+          "Functional food ingredient.",
+          "Animal feed additive for growth promotion and immune enhancement."
+        ]
+      },
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Investigated for anti-inflammatory, antimicrobial, antioxidant, and anti-tumor properties.",
+          "Potential in drug delivery and wound healing."
+        ]
+      },
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Agriculture (plant elicitor, biopesticide), cosmetics."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "g7h8i9j0-j1k2-l3m4-n5o6-p7q8r9s0t1u2",
+    "name": "isomalto-oligosaccharides",
+    "cas_no": null,
+    "ec_number": null,
+    "molecular_formula": "Mixture of glucose oligomers with α-(1→6) linkages",
+    "description": "A mixture of short-chain carbohydrates that are partially digestible. They function as prebiotics and have a mildly sweet taste.",
+    "characteristics": [
+      "White powder or viscous syrup.",
+      "Soluble in water."
+    ],
+    "typical_properties": [
+      { "name": "Specification", "min_value": 95, "max_value": 99, "unit": "%", "data_notes": "IMO content." }
+    ],
+    "data_notes": "No single CAS for IMO mixture. The provided CAS `499-40-1` is for Isomaltose; `9004-54-0` is for general dextran.",
+    "packaging_options": null,
+    "applications": [
+      {
+        "industry": "Food Industry",
+        "uses": [
+          "Prebiotic dietary supplements, functional food ingredient (e.g., health bars, beverages, dairy products) as a low-calorie sweetener and fiber source.",
+          "Animal feed."
+        ]
+      },
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Used to promote gut health by stimulating beneficial bacteria."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "h8i9j0k1-k2l3-m4n5-o6p7-q8r9s0t1u2v3",
+    "name": "fructo-oligosaccharides",
+    "cas_no": "308066-66-2",
+    "ec_number": null,
+    "molecular_formula": "(C6H10O5)n",
+    "description": "Non-digestible carbohydrates composed of short chains of fructose molecules. They are well-known prebiotics that stimulate the growth of beneficial gut bacteria like Bifidobacteria.",
+    "characteristics": [
+      "White powder or syrup.",
+      "Soluble in water.",
+      "Sweet taste."
+    ],
+    "typical_properties": [
+      { "name": "Specification", "min_value": 95, "max_value": 99, "unit": "%", "data_notes": "FOS content." }
+    ],
+    "data_notes": "The CAS `308066-66-2` is generic for FOS. Molecular formula `(C6H10O5)n` represents polymers of fructose.",
+    "packaging_options": null,
+    "applications": [
+      {
+        "industry": "Food Industry",
+        "uses": [
+          "Widely used as a prebiotic dietary supplement and functional food ingredient (e.g., infant formulas, dairy products, cereals, beverages) for gut health.",
+          "Animal feed additive."
+        ]
+      },
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Used to improve bowel regularity, enhance mineral absorption, and support gut microbiota."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "i9j0k1l2-l3m4-n5o6-p7q8-r9s0t1u2v3w4",
+    "name": "manno-oligosaccharides",
+    "cas_no": null,
+    "ec_number": null,
+    "molecular_formula": "Polymers of mannose",
+    "description": "Complex carbohydrates derived from the cell walls of Saccharomyces cerevisiae yeast. They act as prebiotics and can bind to pathogens, preventing their attachment to the intestinal wall.",
+    "characteristics": [
+      "Light tan to brown powder.",
+      "Dispersible in water."
+    ],
+    "typical_properties": [
+      { "name": "Specification", "min_value": 95, "max_value": 99, "unit": "%", "data_notes": "MOS content or related active components like beta-glucans." }
+    ],
+    "data_notes": "CAS is for a mixture, specific structures vary. No single CAS for general MOS.",
+    "packaging_options": null,
+    "applications": [
+      {
+        "industry": "Food Industry",
+        "uses": [
+          "Primarily used as an animal feed additive (especially poultry, swine, aquaculture) to improve gut health, immune response, and growth performance.",
+          "Limited use in human dietary supplements."
+        ]
+      },
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Veterinary applications for gut health."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "j0k1l2m3-m4n5-o6p7-q8r9-s0t1u2v3w4x5",
+    "name": "ethoxyquinoline",
+    "cas_no": "91-53-2",
+    "ec_number": "E324",
+    "molecular_formula": "C14H19NO",
+    "description": "A quinoline-based antioxidant primarily used to prevent scald (a storage disorder) in pears and apples, and as a preservative in animal feeds and spices to prevent rancidity and loss of fat-soluble vitamins.",
+    "characteristics": [
+      "Dark amber to brown viscous liquid or solid.",
+      "Insoluble in water, soluble in organic solvents."
+    ],
+    "typical_properties": [
+      { "name": "Specification", "min_value": 95, "max_value": 99, "unit": "%" }
+    ],
+    "packaging_options": null,
+    "applications": [
+      {
+        "industry": "Food Industry",
+        "uses": [
+          "Permitted as an antioxidant (E324) in certain animal feeds (e.g., fish meal, poultry feed) and in some spices (e.g., chili powder, paprika) to prevent lipid peroxidation and vitamin degradation.",
+          "Its use in human food is controversial and restricted in some regions."
+        ]
+      },
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Rubber industry (antidegradant)."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "k1l2m3n4-n5o6-p7q8-r9s0-t1u2v3w4x5y6",
+    "name": "butylated hydroxyanisole BHA",
+    "cas_no": "25013-16-5",
+    "ec_number": "E320",
+    "molecular_formula": "C11H16O2",
+    "description": "A synthetic antioxidant consisting of a mixture of two isomeric organic compounds. It is used to prevent oxidative rancidity in foods containing fats and oils.",
+    "characteristics": [
+      "White or slightly yellow waxy solid with a faint characteristic odor.",
+      "Insoluble in water, soluble in fats, oils, and organic solvents."
+    ],
+    "typical_properties": [
+      { "name": "Specification", "min_value": 95, "max_value": 99, "unit": "%" }
+    ],
+    "data_notes": "The CAS `25013-16-5` is for the mixture of isomers; `121-00-6` is for 3-tert-butyl-4-hydroxyanisole; `88-32-4` is for 2-tert-butyl-4-hydroxyanisole.",
+    "packaging_options": null,
+    "applications": [
+      {
+        "industry": "Food Industry",
+        "uses": [
+          "Widely used antioxidant (E320) in fatty foods, oils, shortenings, cereals, chewing gum, potato chips, and packaging materials to extend shelf life."
+        ]
+      },
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Used as an antioxidant in pharmaceutical preparations, particularly those containing fats or oils."
+        ]
+      },
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Cosmetics, animal feed, petroleum products, rubber."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "l2m3n4o5-p6q7-890a-bcde-f0123456789a",
+    "name": "Butylated hydroxytoluene BHT",
+    "cas_no": "128-37-0",
+    "ec_number": "E321",
+    "molecular_formula": "C15H24O",
+    "description": "A synthetic phenolic antioxidant used to prevent autoxidation in products containing fats and oils, thus extending their shelf life.",
+    "characteristics": [
+      "White crystalline powder or solid with a faint characteristic odor.",
+      "Insoluble in water, soluble in oils and organic solvents."
+    ],
+    "typical_properties": [
+      { "name": "Specification", "min_value": 95, "max_value": 99, "unit": "%" }
+    ],
+    "packaging_options": null,
+    "applications": [
+      {
+        "industry": "Food Industry",
+        "uses": [
+          "Common antioxidant (E321) in a wide range of foods including processed fats and oils, cereals, snack foods, baked goods, and animal feeds."
+        ]
+      },
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Used as an antioxidant in pharmaceutical products, especially oil-based formulations."
+        ]
+      },
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Cosmetics, plastics, rubber, petroleum products (jet fuels, lubricating oils)."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "m3n4o5p6-q7r8-90ab-cdef-0123456789ab",
+    "name": "Propyl gallate",
+    "cas_no": "121-79-9",
+    "ec_number": "E310",
+    "molecular_formula": "C10H12O5",
+    "description": "An ester of gallic acid and propanol. It is used as a synthetic antioxidant in foods, particularly to protect oils and fats from oxidation.",
+    "characteristics": [
+      "White to creamy-white crystalline powder, odorless or with a slight characteristic odor.",
+      "Slightly soluble in water, soluble in alcohol and oils."
+    ],
+    "typical_properties": [
+      { "name": "Specification", "min_value": 95, "max_value": 99, "unit": "%" }
+    ],
+    "packaging_options": null,
+    "applications": [
+      {
+        "industry": "Food Industry",
+        "uses": [
+          "Antioxidant (E310) in edible oils, fats, margarines, baked goods, snack foods, and chewing gum.",
+          "Often used in combination with BHA and BHT."
+        ]
+      },
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Antioxidant in pharmaceutical formulations."
+        ]
+      },
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Cosmetics, lubricating oils."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n4o5p6q7-r8s9-0abc-def0-123456789abc",
+    "name": "Sodium glutamate",
+    "cas_no": "142-47-2",
+    "ec_number": "E621",
+    "molecular_formula": "C5H8NNaO4",
+    "description": "The sodium salt of glutamic acid, one of the most abundant naturally occurring non-essential amino acids. It is widely used as a flavor enhancer to provide an umami taste.",
+    "characteristics": [
+      "White crystalline powder or crystals.",
+      "Freely soluble in water."
+    ],
+    "typical_properties": [
+      { "name": "Specification", "min_value": 95, "max_value": 99, "unit": "%" }
+    ],
+    "data_notes": "The CAS `142-47-2` is for Monosodium L-glutamate, MSG; `6106-04-3` is for MSG monohydrate. Molecular formula `C5H8NNaO4` is for the anhydrous form.",
+    "packaging_options": null,
+    "applications": [
+      {
+        "industry": "Food Industry",
+        "uses": [
+          "Flavor enhancer (E621) in a vast array of processed foods, including soups, sauces, snack foods, processed meats, and ready-to-eat meals."
+        ]
+      },
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Limited use, sometimes as a component in nutritional therapies under medical supervision."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "o5p6q7r8-s9t0-abcd-ef01-234567890123",
+    "name": "Citrate",
+    "cas_no": null,
+    "ec_number": null,
+    "molecular_formula": "C6H5O7³⁻",
+    "description": "Refers to salts or esters of citric acid. Citrates are widely used in food as acidulants, flavorings, preservatives, and sequestrants (chelating agents).",
+    "characteristics": [
+      "Typically white crystalline powders.",
+      "Solubility varies with the cation."
+    ],
+    "typical_properties": [
+      { "name": "Specification", "min_value": 95, "max_value": 99, "unit": "%", "data_notes": "For a specific citrate salt." }
+    ],
+    "data_notes": "The CAS numbers are variable depending on the salt (e.g., Sodium citrate: `68-04-2`, Potassium citrate: `866-84-2`, Calcium citrate: `813-94-5`). The `cins_no` refers to E-numbers for citric acid and its various salts. Molecular formula `C6H5O7^3-` is for the Citrate ion.",
+    "packaging_options": null,
+    "applications": [
+      {
+        "industry": "Food Industry",
+        "uses": [
+          "Used as acidulants, emulsifiers, sequestrants, and flavor enhancers in beverages, dairy products (cheese), jams, desserts, and processed foods (E330-E333)."
+        ]
+      },
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Anticoagulant (sodium citrate for blood collection), buffering agents, effervescent formulations, mineral supplements (e.g., calcium citrate, potassium citrate for kidney stones)."
+        ]
+      },
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Cleaning agents, cosmetics, metal finishing."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "p6q7r8s9-t0u1-abcd-ef01-234567890123",
+    "name": "Silymarin (Milk thistle extract)",
+    "cas_no": "65666-07-1",
+    "ec_number": null,
+    "molecular_formula": "C25H22O10",
+    "description": "A standardized extract from the seeds of milk thistle (Silybum marianum), containing a complex of flavonolignans, with silybin (or silibinin) being the major active component. Known for hepatoprotective properties.",
+    "characteristics": [
+      "Yellowish to brownish powder.",
+      "Poorly soluble in water, soluble in organic solvents."
+    ],
+    "typical_properties": [
+      { "name": "Specification", "value": "UV80% HPLC20", "unit": null, "data_notes": "Indicates 80% total flavonolignans by UV, with specific components like Silybin at 20% by HPLC." }
+    ],
+    "data_notes": "The CAS `65666-07-1` is for Silymarin complex; `22888-70-6` is for Silybin (main component). Molecular formula `C25H22O10` is for Silybin.",
+    "packaging_options": null,
+    "applications": [
+      {
+        "industry": "Food Industry",
+        "uses": [
+          "Dietary supplements for liver health, detoxification, and antioxidant support.",
+          "Functional food ingredient."
+        ]
+      },
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Used in the treatment of liver diseases (e.g., alcoholic liver disease, viral hepatitis, toxin-induced liver damage).",
+          "Investigated for anti-cancer and other properties."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "q7r8s9t0-u1v2-abcd-ef01-234567890123",
+    "name": "Monensin",
+    "cas_no": "17090-79-8",
+    "ec_number": null,
+    "molecular_formula": "C36H62O11",
+    "description": "A polyether ionophore antibiotic produced by Streptomyces cinnamonensis. Used in veterinary medicine as a coccidiostat and to improve feed efficiency in ruminants.",
+    "characteristics": [
+      "White to off-white crystalline powder.",
+      "Poorly soluble in water."
+    ],
+    "typical_properties": [
+      { "name": "Specification", "min_value": 8, "max_value": 98, "unit": "%", "data_notes": "Typically supplied as a premix or technical grade." }
+    ],
+    "data_notes": "The CAS `17090-79-8` is for Monensin A; `22373-78-0` is for Monensin sodium. Molecular formula `C36H62O11` is for Monensin A.",
+    "packaging_options": null,
+    "applications": [
+      {
+        "industry": "Food Industry",
+        "uses": [
+          "Animal feed additive for cattle (improves feed efficiency, growth promotion, bloat prevention) and poultry (coccidiostat).",
+          "Not for human consumption."
+        ]
+      },
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Veterinary medicine only."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "r8s9t0u1-v2w3-abcd-ef01-234567890123",
+    "name": "Ascorbic acid",
+    "cas_no": "50-81-7",
+    "ec_number": "E300",
+    "molecular_formula": "C6H8O6",
+    "description": "The chemical name for Vitamin C, a water-soluble vitamin and antioxidant essential for various biological functions including collagen synthesis and immune support.",
+    "characteristics": [
+      "White or slightly yellow crystals or powder.",
+      "Freely soluble in water."
+    ],
+    "typical_properties": [
+      { "name": "Specification", "value": "97% Granukation(SFC-97)", "unit": null, "data_notes": "Likely refers to 97% purity, granulated form, possibly 'Sodium Free Coating' or similar grade." }
+    ],
+    "packaging_options": null,
+    "applications": [
+      {
+        "industry": "Food Industry",
+        "uses": [
+          "Antioxidant (E300), nutrient supplement, dough improver, color stabilizer in beverages, fruits, meats.",
+          "Dietary supplements."
+        ]
+      },
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Prevention and treatment of scurvy.",
+          "Component of multivitamin and immune-support supplements."
+        ]
+      },
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Cosmetics, photography."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s9t0u1v2-w3x4-abcd-ef01-234567890123",
+    "name": "Vitamin K2",
+    "cas_no": "863-61-6",
+    "ec_number": null,
+    "molecular_formula": "C31H40O2",
+    "description": "A group of fat-soluble vitamins called menaquinones (MK-n), essential for blood clotting and bone metabolism (directing calcium to bones). MK-7 and MK-4 are common forms.",
+    "characteristics": [
+      "Yellow crystalline powder or oil.",
+      "Insoluble in water, soluble in fats."
+    ],
+    "typical_properties": [
+      { "name": "Specification", "value": "MK7 1% / 2000ppm", "unit": null }
+    ],
+    "data_notes": "The CAS `863-61-6` is for MK-4; `2124-57-4` or `27670-94-6` for MK-7. Molecular formula `C31H40O2` is for MK-4; `C46H64O2` is for MK-7. The specification mentions MK7, but the formula is for MK4.",
+    "packaging_options": null,
+    "applications": [
+      {
+        "industry": "Food Industry",
+        "uses": [
+          "Dietary supplements for bone and cardiovascular health.",
+          "Fortification of some foods (e.g., dairy, oils).",
+          "Animal feed."
+        ]
+      },
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Used in supplements to support bone density and cardiovascular health.",
+          "Investigated for osteoporosis."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "t0u1v2w3-x4y5-abcd-ef01-234567890123",
+    "name": "N-Acetyl L-Carnitine HCL",
+    "cas_no": "5080-50-2",
+    "ec_number": null,
+    "molecular_formula": "C9H18ClNO4",
+    "description": "An acetylated form of L-carnitine, an amino acid derivative. It plays a role in energy metabolism by transporting fatty acids into mitochondria and has neuroprotective properties.",
+    "characteristics": [
+      "White crystalline powder, hygroscopic.",
+      "Freely soluble in water."
+    ],
+    "typical_properties": [
+      { "name": "Specification", "min_value": 95, "max_value": 99, "unit": "%" }
+    ],
+    "packaging_options": null,
+    "applications": [
+      {
+        "industry": "Food Industry",
+        "uses": [
+          "Dietary supplements for cognitive function, nerve health, energy production, and male fertility."
+        ]
+      },
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Investigated and used for various neurological conditions (e.g., diabetic neuropathy, Alzheimer's disease, depression) and age-related decline."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "u1v2w3x4-y5z6-abcd-ef01-234567890123",
+    "name": "Tricreatine Malate",
+    "cas_no": null,
+    "ec_number": null,
+    "molecular_formula": "C16H29N9O11",
+    "description": "A compound formed by bonding three creatine molecules with one molecule of malic acid. Claimed to offer better solubility and absorption than creatine monohydrate.",
+    "characteristics": [
+      "White crystalline powder.",
+      "More soluble in water than creatine monohydrate."
+    ],
+    "typical_properties": [
+      { "name": "Specification", "value": "Malate", "unit": null, "data_notes": "Likely refers to a specific malate content or ratio." }
+    ],
+    "data_notes": "No single CAS for the compound. CAS for Creatine Monohydrate: `6020-87-7`; Malic Acid: `6915-15-7` / `97-67-6` (L-Malic). Molecular formula `C16H29N9O11` is an approximate for 3 creatine molecules + 1 malic acid.",
+    "packaging_options": null,
+    "applications": [
+      {
+        "industry": "Food Industry",
+        "uses": [
+          "Sports nutrition supplement used to enhance athletic performance, muscle strength, and power."
+        ]
+      },
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Not a standard pharmaceutical; creatine itself has been studied for muscle disorders."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "v2w3x4y5-z6a7-bcde-f012-345678901234",
+    "name": "Magnesium bisglysinate",
+    "cas_no": "14783-68-7",
+    "ec_number": null,
+    "molecular_formula": "C4H8MgN2O4",
+    "description": "A chelated form of magnesium where magnesium is bound to two glycine molecules. It is known for high bioavailability and good tolerability.",
+    "characteristics": [
+      "White powder.",
+      "Soluble in water."
+    ],
+    "typical_properties": [
+      { "name": "Specification", "value": "20%mg", "unit": null, "data_notes": "Likely refers to 20% elemental magnesium content by weight." }
+    ],
+    "data_notes": "The CAS `14783-68-7` is for Magnesium glycinate; `35947-07-0` is for Magnesium bisglycinate chelate. The name suggests bisglysinate, so the MF `C4H8MgN2O4` is for Magnesium glycinate, the simplest chelate.",
+    "packaging_options": null,
+    "applications": [
+      {
+        "industry": "Food Industry",
+        "uses": [
+          "Dietary supplement for magnesium repletion, often preferred for its gentleness on the stomach.",
+          "Used for muscle relaxation, sleep support, and stress relief."
+        ]
+      },
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Used as a source of magnesium to treat or prevent deficiency."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "w3x4y5z6-a7b8-cdef-0123-456789012345",
+    "name": "Spirulina Powder",
+    "cas_no": "724424-92-4",
+    "ec_number": null,
+    "molecular_formula": null,
+    "description": "A biomass of cyanobacteria (blue-green algae), typically from Arthrospira platensis or Arthrospira maxima. Rich in protein, vitamins, minerals, and antioxidants like phycocyanin.",
+    "characteristics": [
+      "Dark green to blue-green powder with a characteristic seaweed-like odor.",
+      "Forms a suspension in water."
+    ],
+    "typical_properties": [
+      { "name": "Specification", "value": "Powder", "unit": null }
+    ],
+    "data_notes": "The CAS `724424-92-4` is general for Spirulina extract; specific compounds within have their own. Molecular formula is not applicable for a complex biomass.",
+    "packaging_options": null,
+    "applications": [
+      {
+        "industry": "Food Industry",
+        "uses": [
+          "Popular dietary supplement (superfood) for its nutritional content and antioxidant properties.",
+          "Used as a food ingredient in smoothies, health bars.",
+          "Natural food colorant.",
+          "Animal feed and aquaculture feed additive."
+        ]
+      },
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Investigated for various health benefits including immune modulation, anti-inflammatory effects, and lipid-lowering potential."
+        ]
+      },
+      {
+        "industry": "Cosmetics",
+        "uses": []
+      }
+    ]
+  },
+  {
+    "id": "x4y5z6a7-b8c9-def0-1234-567890123456",
+    "name": "BCAA Fermentation",
+    "cas_no": null,
+    "ec_number": null,
+    "molecular_formula": "Mixture (C6H13NO2, C6H13NO2, C5H11NO2)",
+    "description": "Branched-Chain Amino Acids (Leucine, Isoleucine, Valine) produced through a fermentation process rather than extraction from protein sources. Often supplied in specific ratios.",
+    "characteristics": [],
+    "typical_properties": [
+      { "name": "Specification", "value": "02:01:01", "unit": null, "data_notes": "Commonly refers to a 2:1:1 ratio of Leucine:Isoleucine:Valine." },
+      { "name": "Appearance", "value": "White crystalline powder", "unit": null }
+    ],
+    "data_notes": "CAS numbers for individual components are L-Leucine: `61-90-5`; L-Isoleucine: `73-32-5`; L-Valine: `72-18-4`.",
+    "packaging_options": null,
+    "applications": [
+      {
+        "industry": "Food Industry",
+        "uses": [
+          "Widely used in sports nutrition supplements to promote muscle protein synthesis, reduce muscle breakdown, and aid recovery.",
+          "Functional food ingredient."
+        ]
+      },
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Used in medical nutrition for patients with liver disease, catabolic states, or requiring enhanced muscle repair."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "y5z6a7b8-c9d0-ef12-3456-789012345678",
+    "name": "Gamma-Aminobutyric Acid (GABA)",
+    "cas_no": "56-12-2",
+    "ec_number": null,
+    "molecular_formula": "C4H9NO2",
+    "description": "The chief inhibitory neurotransmitter in the mammalian central nervous system. As a supplement, it is used for its purported calming and relaxing effects.",
+    "characteristics": [
+      "White crystalline powder.",
+      "Soluble in water."
+    ],
+    "typical_properties": [
+      { "name": "Specification", "value": "GABA", "unit": null, "data_notes": "Likely refers to high purity GABA." }
+    ],
+    "packaging_options": null,
+    "applications": [
+      {
+        "industry": "Food Industry",
+        "uses": [
+          "Dietary supplements for stress reduction, anxiety relief, mood improvement, and sleep aid.",
+          "Functional food ingredient in some relaxation-promoting products."
+        ]
+      },
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "GABA analogs (e.g., gabapentin, pregabalin) are used as medications, but GABA itself has limited blood-brain barrier permeability.",
+          "Investigated for various neurological applications."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "z6a7b8c9-d0e1-f234-5678-901234567890",
+    "name": "Seaweed Oil Powder",
+    "cas_no": null,
+    "ec_number": null,
+    "molecular_formula": null,
+    "description": "An oil extracted from marine microalgae, often rich in omega-3 fatty acids like Docosahexaenoic Acid (DHA) and/or Eicosapentaenoic Acid (EPA). The powder form is typically an encapsulated oil.",
+    "characteristics": [
+      "Off-white to yellowish powder.",
+      "Dispersible in water (if encapsulated)."
+    ],
+    "typical_properties": [
+      { "name": "Specification", "value": "20%DHA", "unit": null, "data_notes": "Indicates 20% DHA content by weight of the oil or powder." }
+    ],
+    "data_notes": "CAS is variable based on specific algal source and oil composition (e.g., DHA-rich algal oil has specific identifiers). Molecular Formula is not applicable for a complex mixture of lipids, encapsulated.",
+    "packaging_options": null,
+    "applications": [
+      {
+        "industry": "Food Industry",
+        "uses": [
+          "Vegetarian/vegan source of DHA/EPA for dietary supplements and food fortification (e.g., infant formulas, dairy products, beverages) for brain, eye, and heart health.",
+          "Animal feed, especially aquaculture."
+        ]
+      },
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Source of DHA/EPA for pharmaceutical-grade omega-3 supplements."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "a7b8c9d0-e1f2-3456-7890-123456789012",
+    "name": "L-Glutathione Reduced",
+    "cas_no": "70-18-8",
+    "ec_number": null,
+    "molecular_formula": "C10H17N3O6S",
+    "description": "A tripeptide (glutamate-cysteine-glycine) and a major endogenous antioxidant in cells. The 'reduced' form (GSH) is the active antioxidant form.",
+    "characteristics": [
+      "White crystalline powder.",
+      "Soluble in water."
+    ],
+    "typical_properties": [
+      { "name": "Specification", "min_value": 98, "max_value": 101, "unit": "%", "data_notes": "Indicates high purity, likely produced by chemical synthesis or fermentation." }
+    ],
+    "packaging_options": null,
+    "applications": [
+      {
+        "industry": "Food Industry",
+        "uses": [
+          "Dietary supplements for antioxidant support, detoxification, immune function, and skin health (lightening)."
+        ]
+      },
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Used for treating acetaminophen poisoning, liver diseases, and conditions associated with oxidative stress.",
+          "Investigated for numerous other applications."
+        ]
+      },
+      {
+        "industry": "Cosmetics",
+        "uses": [
+          "Skin lightening, antioxidant."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "b8c9d0e1-f234-5678-9012-345678901234",
+    "name": "L-Citrulline",
+    "cas_no": "372-75-8",
+    "ec_number": null,
+    "molecular_formula": "C6H13N3O3",
+    "description": "A non-essential amino acid that plays a role in the urea cycle and is a precursor to L-arginine, thereby involved in nitric oxide production.",
+    "characteristics": [
+      "White crystalline powder.",
+      "Soluble in water."
+    ],
+    "typical_properties": [
+      { "name": "Specification", "min_value": 98, "max_value": 101, "unit": "%", "data_notes": "Synthesis." }
+    ],
+    "packaging_options": null,
+    "applications": [
+      {
+        "industry": "Food Industry",
+        "uses": [
+          "Popular sports nutrition supplement for improving athletic performance, reducing fatigue, and enhancing blood flow (often as L-Citrulline Malate).",
+          "Dietary supplements."
+        ]
+      },
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Investigated for cardiovascular health, erectile dysfunction, and conditions benefiting from enhanced nitric oxide production."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "c9d0e1f2-g3h4-5678-9012-345678901234",
+    "name": "Beta Alanine",
+    "cas_no": "107-95-9",
+    "ec_number": null,
+    "molecular_formula": "C3H7NO2",
+    "description": "A naturally occurring beta-amino acid. It is a precursor to carnosine, a dipeptide found in muscle tissue that buffers acid and may reduce fatigue.",
+    "characteristics": [
+      "White crystalline powder.",
+      "Soluble in water."
+    ],
+    "typical_properties": [
+      { "name": "Specification", "value": "Beta Alanine 99%", "unit": null }
+    ],
+    "packaging_options": null,
+    "applications": [
+      {
+        "industry": "Food Industry",
+        "uses": [
+          "Widely used sports nutrition supplement to increase muscle carnosine levels, thereby improving high-intensity exercise performance and delaying muscle fatigue."
+        ]
+      },
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Not a primary pharmaceutical, but carnosine (which it helps synthesize) is studied for various health benefits."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "d0e1f2g3-h4i5-6789-0123-456789012345",
+    "name": "Vitamin A Acetate powder",
+    "cas_no": "127-47-9",
+    "ec_number": null,
+    "molecular_formula": "C22H32O2",
+    "description": "The acetate ester of retinol (Vitamin A), a fat-soluble vitamin essential for vision, immune function, reproduction, and cellular communication. Powder form is usually stabilized.",
+    "characteristics": [
+      "Light yellow to yellow crystalline powder.",
+      "Insoluble in water, soluble in fats and organic solvents.",
+      "Sensitive to light and air."
+    ],
+    "typical_properties": [
+      { "name": "Specification", "value": "1000-500000IU/g", "unit": null }
+    ],
+    "packaging_options": null,
+    "applications": [
+      {
+        "industry": "Food Industry",
+        "uses": [
+          "Food fortification (e.g., margarine, dairy products, cereals), dietary supplements.",
+          "Major animal feed additive for all species to ensure adequate Vitamin A status."
+        ]
+      },
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Treatment and prevention of Vitamin A deficiency.",
+          "Component of multivitamin preparations.",
+          "Topical forms used for skin conditions (e.g., acne, photoaging)."
+        ]
+      },
+      {
+        "industry": "Cosmetics",
+        "uses": [
+          "Anti-aging."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "e1f2g3h4-i5j6-7890-1234-567890abcdef",
+    "name": "D-Calcium Pantothenate",
+    "cas_no": "137-08-6",
+    "ec_number": null,
+    "molecular_formula": "(C9H16NO5)2Ca",
+    "description": "The calcium salt of the D-isomer of pantothenic acid (Vitamin B5), which is the biologically active form. Used in supplements and feeds as a stable source of Vitamin B5.",
+    "characteristics": [
+      "White, slightly hygroscopic powder.",
+      "Odorless and has a slightly bitter taste.",
+      "Freely soluble in water."
+    ],
+    "typical_properties": [
+      { "name": "Specification", "min_value": 98, "max_value": 102, "unit": "%" }
+    ],
+    "packaging_options": null,
+    "applications": [
+      {
+        "industry": "Food Industry",
+        "uses": [
+          "Common form of Vitamin B5 used in dietary supplements, food fortification, and extensively in animal feed for metabolism, growth, and overall health."
+        ]
+      },
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Component in multivitamin preparations and B-complex vitamins.",
+          "Used to treat pantothenic acid deficiency."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "f2g3h4i5-j6k7-890a-bcde-f0123456789a",
+    "name": "Chitosan Oligosaccharide",
+    "cas_no": "148411-57-8",
+    "ec_number": null,
+    "molecular_formula": null,
+    "description": "Short-chain polymers derived from chitosan (which comes from chitin). They are water-soluble and possess various biological activities, including prebiotic and immunomodulatory effects.",
+    "characteristics": [
+      "White to light yellow powder.",
+      "Soluble in water."
+    ],
+    "typical_properties": [
+      { "name": "Specification", "value": "CS/SL 10%", "unit": null, "data_notes": "Possibly refers to 10% content of a specific grade or form, 'CS' for Chitosan, 'SL' for soluble/short length." }
+    ],
+    "data_notes": "Molecular formula is Oligomers of D-glucosamine and N-acetyl-D-glucosamine.",
+    "packaging_options": null,
+    "applications": [
+      {
+        "industry": "Food Industry",
+        "uses": [
+          "Dietary supplements (prebiotic, antioxidant).",
+          "Functional food ingredient.",
+          "Animal feed additive for growth promotion and disease resistance."
+        ]
+      },
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Investigated for anti-inflammatory, antimicrobial, antioxidant, and anti-tumor activities.",
+          "Potential applications in drug delivery and wound healing."
+        ]
+      },
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Agriculture (plant growth promoter, biopesticide), cosmetics."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "g3h4i5j6-k7l8-90ab-cdef-0123456789ab",
+    "name": "Chitosan / chitin",
+    "cas_no": "9012-76-4",
+    "ec_number": null,
+    "molecular_formula": null,
+    "description": "Chitin is a natural polysaccharide found in crustacean shells and fungal cell walls. Chitosan is its deacetylated derivative. 'SPK/NYK/GYK/DZK/NMK' likely refer to specific product grades or types based on source, deacetylation degree, or particle size.",
+    "characteristics": [
+      "Chitin: White amorphous solid.",
+      "Chitosan: White to off-white flakes/powder.",
+      "Chitin is insoluble in water and most organic solvents; Chitosan is insoluble in water but soluble in dilute acids."
+    ],
+    "typical_properties": [
+      { "name": "Specification", "value": "SPK/NYK/GYK/DZK/NMK", "unit": null }
+    ],
+    "data_notes": "CAS `9012-76-4` is for Chitosan; `1398-61-4` is for Chitin. Molecular formula for Chitosan: `(C6H11NO4)n`; for Chitin: `(C8H13NO5)n`. The name 'Chitosan / chitin' covers both, with specific grades listed under `typical_properties`.",
+    "packaging_options": null,
+    "applications": [
+      {
+        "industry": "Food Industry",
+        "uses": [
+          "Chitosan: Dietary supplements (fat binder), food preservative, clarifying agent.",
+          "Animal feed."
+        ]
+      },
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Chitosan: Drug delivery, wound dressings, hemostatic agents.",
+          "Chitin: Surgical sutures, wound healing materials."
+        ]
+      },
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Water treatment, cosmetics, agriculture, textiles."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "h4i5j6k7-l8m9-0abc-def0-123456789abc",
+    "name": "5-HTP",
+    "cas_no": "56-69-9",
+    "ec_number": null,
+    "molecular_formula": "C11H12N2O3",
+    "description": "5-Hydroxytryptophan is an amino acid precursor to the neurotransmitter serotonin and the hormone melatonin. It is extracted from the seeds of the Griffonia simplicifolia plant.",
+    "characteristics": [
+      "White to off-white crystalline powder.",
+      "Sparingly soluble in water."
+    ],
+    "typical_properties": [
+      { "name": "Specification", "min_value": 10, "max_value": 99, "unit": "%" }
+    ],
+    "data_notes": "The CAS `56-69-9` is for L-5-Hydroxytryptophan; `4350-09-8` is for DL-5-Hydroxytryptophan. The `Specification` indicates a range of purity/content.",
+    "packaging_options": null,
+    "applications": [
+      {
+        "industry": "Food Industry",
+        "uses": [
+          "Dietary supplement used to support mood, sleep, appetite control, and reduce anxiety by increasing serotonin levels."
+        ]
+      },
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Investigated and sometimes used for depression, anxiety, insomnia, fibromyalgia, and migraine headaches.",
+          "Its efficacy and safety require careful consideration."
+        ]
+      }
+    ]
+  }
+]

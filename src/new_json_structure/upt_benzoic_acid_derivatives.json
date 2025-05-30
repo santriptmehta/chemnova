@@ -1,0 +1,622 @@
+[
+  {
+    "id": "e4f8d2c0-a7b1-4c3d-8e9f-0a1b2c3d4e5f",
+    "name": "Benzaldehyde",
+    "cas_no": "100-52-7",
+    "ec_number": "202-860-4",
+    "molecular_formula": "C7H6O",
+    "description": "Benzaldehyde is the simplest representative of the aromatic aldehydes. It is a colorless liquid aldehyde with a characteristic almond odor. It is the first step in the synthesis for fragrances. It undergoes simultaneous oxidation and reduction with alcoholic potassium hydroxide, giving potassium benzoate and benzyl alcohol. It is converted to benzoin with alcoholic potassium cyanide, with anhydrous sodium acetate and acetic anhydride, giving cinnamic acid.",
+    "characteristics": [
+      "Colorless to yellow liquid with bitter almonds odor.",
+      "Flammable when near heat, open flame or oxidant.",
+      "Poorly soluble in water; soluble in a variety of organic solvents like benzene, ethyl alcohol, ethyl ether, and chloroform."
+    ],
+    "typical_properties": [
+      { "name": "Boiling Point", "value": 179, "unit": "℃" },
+      { "name": "Freezing Point", "value": -26, "unit": "℃" },
+      { "name": "Color (Hazen)", "value": 50, "unit": null, "qualifier": "max", "grade": "Tech" },
+      { "name": "Color (Hazen)", "value": 50, "unit": null, "qualifier": "max", "grade": "Perfumery" },
+      { "name": "Purity", "value": 99.0, "unit": "%", "qualifier": "min", "grade": "Tech" },
+      { "name": "Purity", "value": 99.9, "unit": "%", "qualifier": "min", "grade": "Perfumery" }
+    ],
+    "packaging_options": [
+      "200kg/drum",
+      "ISO tank",
+      "IBC drum"
+    ],
+    "applications": [
+      {
+        "industry": "General Industry",
+        "uses": [
+          "Important raw material for the pharmaceutical, dye, fragrance and resin industries.",
+          "Used to make lauric aldehyde, lauric acid, lauric green, etc.",
+          "Can be used as a solvent, plasticizer and low-temperature lubricant.",
+          "Raw material for organic synthesis to make cinnamaldehyde, cinnamic acid and its esters.",
+          "Can also be used to prepare a mixture of benzyl alcohol and benzoic acid and herbicides.",
+          "Intermediate for the synthesis of chloramphenicol, DL-phenylglycine, and 2-nitrobenzaldehyde."
+        ]
+      },
+      {
+        "industry": "Flavor Industry",
+        "uses": [
+          "Mainly used to prepare edible flavors.",
+          "A small amount is used in daily chemical flavors and tobacco flavors."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "f8d2c0e4-a7b1-4c3d-8e9f-0a1b2c3d4e5f",
+    "name": "Benzoic acid",
+    "cas_no": "65-85-0",
+    "ec_number": "200-618-2",
+    "molecular_formula": "C7H6O2",
+    "description": "Benzoic acid is an aromatic acid organic compound and the simplest aromatic acid. Benzoic acid is widely present in nature in the form of free acid, ester or its derivatives. It is mainly used to prepare sodium benzoate preservatives, and is used in the synthesis of drugs and dyes. It is also used in the preparation of plasticizers, mordants, fungicides and fragrances.",
+    "characteristics": [
+      "Form: White crystalline powder.",
+      "Aroma: Has a benzoic smell.",
+      "Sublimation: Can sublime when heated.",
+      "Solubility: Soluble in ethanol; slightly soluble in water."
+    ],
+    "typical_properties": [
+      { "name": "Appearance", "value": "White flakes", "unit": null },
+      { "name": "Phthalic Acid", "value": 0.5, "unit": "%", "qualifier": "max" },
+      { "name": "Moisture", "value": 0.7, "unit": "%", "qualifier": "max" },
+      { "name": "Chloride", "value": 0.3, "unit": "%", "qualifier": "max" },
+      { "name": "Residue on Ignition", "value": 0.05, "unit": "%", "qualifier": "max" },
+      { "name": "Ash", "value": 0.1, "unit": "%", "qualifier": "max" },
+      { "name": "Heavy Metals (as Pb)", "value": 2, "unit": "ppm", "qualifier": "max" },
+      { "name": "Melting Point", "min_value": 121, "max_value": 123, "unit": "℃" },
+      { "name": "Readily Carbonizable Substance", "value": "Passed", "unit": null },
+      { "name": "Readily Oxidizable Substance", "value": 0.5, "unit": "ml", "qualifier": "max" },
+      { "name": "Congealing Temperature", "min_value": 121, "max_value": 123, "unit": "℃" }
+    ],
+    "grade_specific_properties": [
+      {
+        "grade": "Tech",
+        "properties": [
+          { "name": "Purity", "value": 99, "unit": "%", "qualifier": "min" }
+        ]
+      },
+      {
+        "grade": "Food/Pharm",
+        "properties": [
+          { "name": "Assay", "min_value": 99.5, "max_value": 100.5, "unit": "%" },
+          { "name": "Ir/Retention Time/Benzoate", "value": "Positive", "unit": null }
+        ]
+      }
+    ],
+    "packaging_options": [
+      "25kgs/bag",
+      "500kg/bag",
+      "1000kg/bag",
+      "polyethylene plastic bag",
+      "coating bag",
+      "super sack"
+    ],
+    "applications": [
+      {
+        "industry": "Food & Pharmaceutical Industry",
+        "uses": [
+          "Used as a preservative for food, medicine, cosmetics, toothpaste, spices, tobacco, feed.",
+          "Has the effect of sterilization and inhibition of bacterial growth (best when pH is 2.5-4.5)."
+        ]
+      },
+      {
+        "industry": "Coatings Industry",
+        "uses": [
+          "Can improve the gloss, viscosity, strength and chemical corrosion resistance of various alkyd resin coatings.",
+          "Terminates the chain growth of alkyd resins, and changes the crystallinity of products."
+        ]
+      },
+      {
+        "industry": "Dye Industry",
+        "uses": [
+          "Can be used as a carrier of dyes when hydrophobic polyester fibers are colored."
+        ]
+      },
+      {
+        "industry": "Chemical Synthesis",
+        "uses": [
+          "Used as a raw material for synthesizing benzoyl chloride and various plasticizers."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "a7b1c3d4-e5f6-7890-1234-567890abcdef",
+    "name": "Benzyl alcohol",
+    "cas_no": "100-51-6",
+    "ec_number": "202-859-9",
+    "molecular_formula": "C7H8O",
+    "description": "Benzyl alcohol is used as a general solvent for inks, paints, lacquers, and epoxy resin coatings. It is also a precursor to a variety of esters, used in the soap, perfume, and flavor industries. It is often added to intravenous medication solutions as a preservative. It is also used as a photographic developer.",
+    "characteristics": [
+      "Transparent liquid with slight fragrance smell.",
+      "If long time exposure, it will be oxidized into benzaldehyde and benzyl acid, so it smells like the bitter almond.",
+      "Soluble in water with ratio 1:30; easily soluble in alcohol, ether and chloroform."
+    ],
+    "typical_properties": [
+      { "name": "Boiling Point", "value": 205.4, "unit": "℃" },
+      { "name": "Freezing Point", "value": -15.3, "unit": "℃" }
+    ],
+    "packaging_options": [
+      "210kg/iron drum",
+      "IBC drum",
+      "ISO tank",
+      "Flexitank"
+    ],
+    "applications": [
+      {
+        "industry": "General Solvent",
+        "uses": [
+          "For inks, paints, lacquers, and epoxy resin coatings."
+        ]
+      },
+      {
+        "industry": "Ester Precursor",
+        "uses": [
+          "For a variety of esters used in the soap, perfume, and flavor industries."
+        ]
+      },
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Often added to intravenous medication solutions as a preservative.",
+          "Can also be used in medicine, cosmetics, pesticides, etc., and can play a role in decontamination."
+        ]
+      },
+      {
+        "industry": "Photographic Industry",
+        "uses": [
+          "Used as a photographic developer."
+        ]
+      },
+      {
+        "industry": "Dye Industry",
+        "uses": [
+          "Can also be used to prepare dyes, which can make the color of dyes more uniform, and can also play an antibacterial role."
+        ]
+      },
+      {
+        "industry": "Food Industry",
+        "uses": [
+          "Can also be used as a food additive to improve the taste of food and make it taste better, thereby promoting appetite and enhancing appetite to a certain extent."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "e5f6g7h8-i9j0-1234-5678-90abcdef1234",
+    "name": "Benzyl benzoate",
+    "cas_no": "120-51-4",
+    "ec_number": "204-402-9",
+    "molecular_formula": "C14H12O2",
+    "description": "Benzyl benzoate is used in flavor spice, pharmacy, and plasticizer. In textile auxiliaries, Benzyl Benzoate is used as lead agent, leveler and repair agent. With constant development of textile industry in worldwide, especially in dyeing, the difficulty of coloring and uniformity, becomes the main problem, while Benzyl Benzoate has a good plasticizer performance, it can treat and draw away the fiber to facilitate dye, because Benzyl Benzoate is a good solvent itself to dissolve easily and disperse dye evenly. Relative products of same property to Benzyl Benzoate, are Methylnaphthalene, Dimethylnaphthalene, Methyl Salicylate, etc. Among of them, Benzyl Benzoate is more precise, thanks to its better overall-performance.",
+    "characteristics": [
+      "Colorless or light yellow transparent liquid (General).",
+      "Insoluble in water; soluble in a variety of organic solvents like ethyl alcohol, ethyl ether and oils."
+    ],
+    "typical_properties": [
+      { "name": "Boiling Point", "value": 324, "unit": "℃" }
+    ],
+    "grade_specific_properties": [
+      {
+        "grade": "Tech",
+        "properties": [
+          { "name": "Appearance", "value": "Light-yellow transparent liquid", "unit": null },
+          { "name": "Fragrance", "value": "-", "unit": null },
+          { "name": "Purity", "value": 99.0, "unit": "%", "qualifier": "min" },
+          { "name": "Acidity", "value": 0.2, "unit": "mg/g", "qualifier": "max" },
+          { "name": "Specific Gravity (20℃)", "min_value": 1.118, "max_value": 1.122, "unit": null },
+          { "name": "Refractive Index (ND 20℃)", "min_value": 1.568, "max_value": 1.570, "unit": null },
+          { "name": "Ash", "value": 0.1, "unit": "%", "qualifier": "max" },
+          { "name": "Freezing Point", "value": 17, "unit": "℃", "qualifier": "min" },
+          { "name": "Water", "value": 0.2, "unit": "%", "qualifier": "max" }
+        ]
+      },
+      {
+        "grade": "Perfumery",
+        "properties": [
+          { "name": "Appearance", "value": "Colorless", "unit": null },
+          { "name": "Fragrance", "value": "Very light scent of florae", "unit": null },
+          { "name": "Purity", "value": 99.8, "unit": "%", "qualifier": "min" },
+          { "name": "Acidity", "value": 0.2, "unit": "mg/g", "qualifier": "max" },
+          { "name": "Specific Gravity (20℃)", "min_value": 1.118, "max_value": 1.122, "unit": null },
+          { "name": "Refractive Index (ND 20℃)", "min_value": 1.568, "max_value": 1.570, "unit": null },
+          { "name": "Ash", "value": 0.1, "unit": "%", "qualifier": "max" },
+          { "name": "Freezing Point", "value": 17, "unit": "℃", "qualifier": "min" },
+          { "name": "Water", "value": 0.2, "unit": "%", "qualifier": "max" }
+        ]
+      }
+    ],
+    "packaging_options": [
+      "220kgs/drum",
+      "225kgs/drum",
+      "1100kgs/IBC drum",
+      "plastic drum",
+      "iron drum"
+    ],
+    "applications": [
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Used as a solvent and carrier for drugs.",
+          "Can help drugs dissolve, stabilize and deliver, commonly found in oral drugs, injections and topical ointments."
+        ]
+      },
+      {
+        "industry": "Dye and Pigment Industry",
+        "uses": [
+          "Can be used as a solvent, diluent and plasticizer for dyes and pigments.",
+          "Provides good solubility and stability, helping dyes and pigments to be evenly dispersed in products such as coatings, inks and plastics."
+        ]
+      },
+      {
+        "industry": "Flavor and Fragrance Industry",
+        "uses": [
+          "Has a fragrant and mild fragrance, so it is widely used in fragrance products such as perfumes, soaps, shampoos and cosmetics to add fragrance to them."
+        ]
+      },
+      {
+        "industry": "Plastic Industry",
+        "uses": [
+          "A commonly used plasticizer that can be used in the production process of polyvinyl chloride (PVC) and other plastics to improve the flexibility, plasticity and durability of plastics."
+        ]
+      },
+      {
+        "industry": "Textile Auxiliaries",
+        "uses": [
+          "Used as lead agent, leveler and repair agent.",
+          "Good plasticizer performance, treats and draws away the fiber to facilitate dye."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "g7h8i9j0-k1l2-3456-7890-abcdef123456",
+    "name": "Benzyl chloride",
+    "cas_no": "100-44-7",
+    "ec_number": "202-853-6",
+    "molecular_formula": "C7H7Cl",
+    "description": "Benzyl chloride is widely used as an intermediate for manufacturing organic compounds including benzyl alcohol, Benzyl Cyanide and other benzyl compounds. It is used in fuel as a gum inhibitor. Its oxidation reaction with an alkali produces Benzaldehyde, alpha-Chlorinated Toluenes, used in the end applications of perfumery, dyes, pharmaceuticals, synthetic resins, photographic chemicals, warfare chemicals, Penicillins, quaternary ammonium compounds, plasticizer and esters.",
+    "characteristics": [
+      "Clear liquid with unpleasant pungent smell.",
+      "Not soluble in water; soluble in benzene, ethanol, ether, chloroform and other organic solvents.",
+      "Flammable when near heat, open flame or oxidant."
+    ],
+    "typical_properties": [
+      { "name": "Boiling Point", "value": 179.6, "unit": "℃" },
+      { "name": "Freezing Point", "value": -39.2, "unit": "℃" }
+    ],
+    "grade_specific_properties": [
+      {
+        "grade": "Qualified",
+        "properties": [
+          { "name": "Color (Hazen)", "value": 30, "unit": null, "qualifier": "max" },
+          { "name": "Purity", "value": 99.0, "unit": "%", "qualifier": "min" },
+          { "name": "Water", "value": 0.03, "unit": "%", "qualifier": "max" },
+          { "name": "Acidity (as HCl)", "value": 0.03, "unit": "%", "qualifier": "max" }
+        ]
+      },
+      {
+        "grade": "Superior",
+        "properties": [
+          { "name": "Color (Hazen)", "value": 20, "unit": null, "qualifier": "max" },
+          { "name": "Purity", "value": 99.5, "unit": "%", "qualifier": "min" },
+          { "name": "Water", "value": 0.03, "unit": "%", "qualifier": "max" },
+          { "name": "Benzylidene Chloride", "value": 0.25, "unit": "%", "qualifier": "max" },
+          { "name": "Toluene", "value": 0.05, "unit": "%", "qualifier": "max" },
+          { "name": "Chlorotoluene", "value": 0.15, "unit": "%", "qualifier": "max" },
+          { "name": "Acidity (as HCl)", "value": 0.03, "unit": "%", "qualifier": "max" }
+        ]
+      }
+    ],
+    "packaging_options": [
+      "200kgs plastic drum",
+      "ISO tank",
+      "IBC drum"
+    ],
+    "applications": [
+      {
+        "industry": "Chemical Intermediate",
+        "uses": [
+          "For manufacturing organic compounds including benzyl alcohol, Benzyl Cyanide and other benzyl compounds.",
+          "Intermediate for perfumery, dyes, pharmaceuticals, synthetic resins, photographic chemicals, warfare chemicals, Penicillins, quaternary ammonium compounds, plasticizer and esters."
+        ]
+      },
+      {
+        "industry": "Fuel Additives",
+        "uses": [
+          "Used in fuel as a gum inhibitor."
+        ]
+      },
+      {
+        "industry": "Pharmaceutical & Pesticide Industries",
+        "uses": [
+          "Used as a dye intermediate and in the synthesis of tannins, spices, and medicines.",
+          "Can be used to synthesize benzyl nitrile, phenylacetic acid."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "h8i9j0k1-l2m3-4567-890a-bcdef1234567",
+    "name": "Methyl benzoate",
+    "cas_no": "93-58-3",
+    "ec_number": "202-259-7",
+    "molecular_formula": "C8H8O2",
+    "description": "Methyl benzoate is an organic compound belonging to the ester class, which is used to prepare flavors and artificial essential oils, and is also used as an organic solvent and pesticide to attract insects. Methyl benzoate can be used as a food additive. It can not only be used to prepare flavors such as pineapple, strawberry, and cherry, but can also be used as a raw material and widely used in organic synthesis and as a solvent.",
+    "characteristics": [
+      "Colorless oily liquid with a fruity aroma.",
+      "Soluble in methanol, ether; insoluble in water and glycerin."
+    ],
+    "typical_properties": [
+      { "name": "Purity", "value": 99, "unit": "%", "qualifier": "min" },
+      { "name": "Water", "value": 0.1, "unit": "%", "qualifier": "max" },
+      { "name": "Acidity (as NaOH)", "value": 1.0, "unit": "mg/g", "qualifier": "max" }
+    ],
+    "packaging_options": [
+      "200kgs/drum"
+    ],
+    "applications": [
+      {
+        "industry": "Spice Industry",
+        "uses": [
+          "Used as a spice, with a strong aroma of wintergreen oil and cananga oil.",
+          "Used to prepare artificial ylang-ylang oil and moonflower oil for soap and cosmetics."
+        ]
+      },
+      {
+        "industry": "Food Industry",
+        "uses": [
+          "Used to prepare edible flavors (strawberry, pineapple, cherry, rum).",
+          "Used in baked foods, frozen dairy products, and puddings."
+        ]
+      },
+      {
+        "industry": "Chemical Synthesis & Solvents",
+        "uses": [
+          "Used as a raw material in organic synthesis.",
+          "Used as a solvent for cellulose esters, cellulose ethers, resins, rubber, etc."
+        ]
+      },
+      {
+        "industry": "Pesticides",
+        "uses": [
+          "Used to attract insects."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "i9j0k1l2-m3n4-5678-90ab-cdef12345678",
+    "name": "4-Tert-Butybenzoic acid",
+    "cas_no": "98-73-7",
+    "ec_number": "202-696-3",
+    "molecular_formula": "C11H14O2",
+    "description": "4-Tert-butylbenzoic acid is an important organic synthesis intermediate, used in polypropylene nucleating agent, PVC heat stabilizer, additives for metal processing cutting and lubricating oil, antioxidants, alkyd resin modifiers, flux and dyes, etc. Among them, polyvinyl chloride is divided into soft and hard, and its stabilizers are divided into powder and liquid. PTBBA is mainly used for barium-zinc and calcium-zinc liquid stabilizers suitable for soft polyvinyl chloride, and can also be used for barium-cadmium-zinc stabilizers. The performance is far better than benzoic acid, with good thermal stability, transparency and weathering resistance, etc., suitable for advanced stabilizers (or polyvinyl chloride) and other products.",
+    "characteristics": [
+      "Form: Colorless needle-shaped crystals or crystalline powder.",
+      "Solubility: Soluble in alcohol and benzene; insoluble in water.",
+      "Toxicity: This product has moderate toxicity."
+    ],
+    "typical_properties": [
+      { "name": "Melting Point", "min_value": 164.0, "max_value": 166.0, "unit": "℃" },
+      { "name": "Relative Density", "value": 1.142, "temperature": "20/4℃" },
+      { "name": "Appearance", "value": "White crystalline powder", "unit": null },
+      { "name": "Assay", "value": 99, "unit": "%", "qualifier": "min" },
+      { "name": "Ash", "value": 0.01, "unit": "%", "qualifier": "max" },
+      { "name": "Moisture", "value": 0.1, "unit": "%", "qualifier": "max" },
+      { "name": "Acidity", "min_value": 312.0, "max_value": 315.0, "unit": "mg KOH/g" },
+      { "name": "Fe", "value": 3, "unit": "ppm", "qualifier": "max" },
+      { "name": "Color (Hazen)", "value": 20, "unit": null, "qualifier": "max" }
+    ],
+    "packaging_options": [
+      "25kgs/bag"
+    ],
+    "applications": [
+      {
+        "industry": "Alkyd Resins",
+        "uses": [
+          "Used as an improver in the production of alkyd resins."
+        ]
+      },
+      {
+        "industry": "Metal Processing",
+        "uses": [
+          "Used as a cutting oil and lubricant additive."
+        ]
+      },
+      {
+        "industry": "Polymers",
+        "uses": [
+          "Used as a polypropylene nucleating agent.",
+          "Its barium salt, sodium salt, zinc salt, etc. can be used as a stabilizer for polyvinyl chloride.",
+          "A regulator for polyester polymerization."
+        ]
+      },
+      {
+        "industry": "Food Industry",
+        "uses": [
+          "Used as a food preservative."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "j0k1l2m3-n4o5-6789-0abc-def123456789",
+    "name": "p-Toluic Acid",
+    "cas_no": "99-94-5",
+    "ec_number": "202-803-3",
+    "molecular_formula": "C8H8O2",
+    "description": "p-Toluic Acid is used as an intermediate for polymer stabilizers, pesticides, light sensitive compounds, animal feed supplements and other organic chemicals (pharmaceuticals, pigments and dyestuff). They are also used as intermediates for the manufacture of a variety of target compounds. The almost infinite esters provide a wide range of viscosity, specific gravity, vapor pressure, and other physical and chemical properties for the proper application selections.",
+    "characteristics": [
+      "Form: White or light yellow crystalline powder.",
+      "Solubility: Soluble in methanol and ether; insoluble in hot water.",
+      "Evaporation: Can evaporate with water vapor.",
+      "Oxidation: Oxidized to phthalic acid."
+    ],
+    "typical_properties": [
+      { "name": "Melting Point", "min_value": 178, "max_value": 182, "unit": "°C" },
+      { "name": "Boiling Point", "min_value": 274, "max_value": 275, "unit": "°C" },
+      { "name": "Appearance", "value": "White to off-white crystalline powder", "unit": null },
+      { "name": "Assay", "value": 99, "unit": "%", "qualifier": "min" },
+      { "name": "Ash", "value": 0.05, "unit": "%", "qualifier": "max" },
+      { "name": "Moisture", "value": 0.2, "unit": "%", "qualifier": "max" }
+    ],
+    "packaging_options": [
+      "25kgs/bag",
+      "25kgs/drum"
+    ],
+    "applications": [
+      {
+        "industry": "Chemical Intermediate",
+        "uses": [
+          "For polymer stabilizers, pesticides, light sensitive compounds, animal feed supplements and other organic chemicals (pharmaceuticals, pigments and dyestuff).",
+          "Mainly used in the manufacture of hemostatic aromatic acid, p-methyl nitrile, p-toluoyl chloride, photosensitive materials."
+        ]
+      },
+      {
+        "industry": "Pesticide Industry",
+        "uses": [
+          "Used in the preparation of fungicide phosphamide."
+        ]
+      },
+      {
+        "industry": "Other Industries",
+        "uses": [
+          "Can also be used in spices and film."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "k1l2m3n4-o5p6-7890-abcd-ef1234567890",
+    "name": "Potassium benzoate",
+    "cas_no": "582-25-2",
+    "ec_number": "209-481-3",
+    "molecular_formula": "C7H5KO2",
+    "description": "Potassium Benzoate is an alternative to sodium benzoate. Potassium Benzoate replaces Sodium Benzoate where low sodium content is required. A preservative is an additive for foods, pharmaceuticals, personal care products, cosmetics and other industrial products to reduce spoilage that air, fungi, bacteria, or yeast can cause. Mainly used in fruit juice, carbonated drinks, margarine, artificial cream and wine.",
+    "characteristics": [
+      "Form: White granules, flakes or crystalline powder.",
+      "Odorless.",
+      "Solubility: Easily soluble in water; soluble in ethanol."
+    ],
+    "typical_properties": [
+      { "name": "Melting Point", "min_value": 121.5, "max_value": 123.5, "unit": "℃" },
+      { "name": "Appearance", "value": "White crystalline powder", "unit": null },
+      { "name": "Assay", "min_value": 99, "max_value": 100.5, "unit": "%" },
+      { "name": "Moisture", "value": 1.5, "unit": "%", "qualifier": "max" },
+      { "name": "Organic Compounds", "value": 0.05, "unit": "%", "qualifier": "max" },
+      { "name": "Heavy Metals (as Pb)", "value": 10, "unit": "ppm", "qualifier": "max" },
+      { "name": "Arsenic (As)", "value": 3, "unit": "ppm", "qualifier": "max" }
+    ],
+    "packaging_options": [
+      "25kgs/bag"
+    ],
+    "applications": [
+      {
+        "industry": "Food Industry",
+        "uses": [
+          "Food preservative",
+          "Antimicrobial agent",
+          "Mainly used in fruit juice, carbonated drinks, margarine, artificial cream and wine."
+        ]
+      },
+      {
+        "industry": "Analytical Reagent",
+        "uses": []
+      },
+      {
+        "industry": "Pyrotechnics",
+        "uses": [
+          "Can be used as a pyrotechnic material whistle agent."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "l2m3n4o5-p6q7-890a-bcde-f12345678901",
+    "name": "Sodium benzoate",
+    "cas_no": "532-32-1",
+    "ec_number": "208-534-8",
+    "molecular_formula": "C7H5NaO2",
+    "description": "Sodium Benzoate is an important acid food preservative. It is naturally in cranberries, prunes, cinnamon, cloves, can be used for frozen fish sticks, fish fillets, fish paste products, but not for meat products. When used, it is converted into an effective form of Benzoic Acid. In addition, it can also be used as a preservative for feed. Also used in the pharmaceutical industry, a mordant in the dye industry, a plasticizer in the plastic industry, and also as an intermediate in organic synthesis such as spices, as Co-solvent for serum bilirubin test, Fungicide, Preservative, Dye intermediates, Polymer additives, etc.",
+    "characteristics": [
+      "Form: White crystalline (powder/ granular/column).",
+      "Solubility: Easily soluble in water; slightly soluble in ethanol.",
+      "Aqueous solution pH: Weakly alkaline; pH 8."
+    ],
+    "typical_properties": [
+      { "name": "Appearance", "value": "White power/granular/column", "unit": null },
+      { "name": "Content (As dried basis)", "min_value": 99, "max_value": 100.5, "unit": "%" },
+      { "name": "Loss on Drying", "value": 1.5, "unit": "%", "qualifier": "max" },
+      { "name": "Acidity or Alkalinity", "value": "Pass test", "unit": null },
+      { "name": "Heavy Metals (As Pb)", "value": 10, "unit": "ppm", "qualifier": "max" },
+      { "name": "Ionized Chlorine", "value": 200, "unit": "ppm", "qualifier": "max" },
+      { "name": "Total Chlorine", "value": 300, "unit": "ppm", "qualifier": "max" },
+      { "name": "Transparency and Color", "value": "In conformity with regulations", "unit": null }
+    ],
+    "packaging_options": [
+      "25kgs/bag",
+      "500kg/bag",
+      "1000kg/bag",
+      "PP open bag with PE inner",
+      "super sack"
+    ],
+    "applications": [
+      {
+        "industry": "Food & Feed Preservation",
+        "uses": [
+          "Important acid food preservative.",
+          "Used for frozen fish sticks, fish fillets, fish paste products (but not for meat products).",
+          "Used as a preservative for feed.",
+          "Widely used as a preservative for food, medicine, cosmetics, toothpaste, spices, tobacco leaves."
+        ]
+      },
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Can be used to make various drugs to treat arthritis, abscesses, bronchitis, skin diseases, etc."
+        ]
+      },
+      {
+        "industry": "Dye Industry",
+        "uses": [
+          "Mordant in the dye industry.",
+          "Dye intermediates."
+        ]
+      },
+      {
+        "industry": "Plastic Industry",
+        "uses": [
+          "Plasticizer in the plastic industry.",
+          "Polymer additives."
+        ]
+      },
+      {
+        "industry": "Organic Synthesis",
+        "uses": [
+          "Intermediate for spices."
+        ]
+      },
+      {
+        "industry": "Medical Diagnostics",
+        "uses": [
+          "Co-solvent for serum bilirubin test."
+        ]
+      },
+      {
+        "industry": "Corrosion Prevention",
+        "uses": [
+          "Good effect on rust and corrosion prevention in automobile cooling systems.",
+          "Can also be used in packaging pulp, latex coatings, paints, cutting oils and machines to prevent metal corrosion."
+        ]
+      },
+      {
+        "industry": "Fungicide",
+        "uses": []
+      }
+    ]
+  }
+]

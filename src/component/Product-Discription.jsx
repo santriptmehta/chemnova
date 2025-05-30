@@ -6,40 +6,137 @@ import {
   Clock,
   FileText,
   Globe,
-  Download,
   CheckCircle2,
-  Star,
   ChevronRight,
-  AlertCircle,
   Beaker,
   Sparkles,
+  Package,
+  Award,
+  Info,
 } from "lucide-react"
 import { motion, AnimatePresence } from "framer-motion"
-import emailjs from '@emailjs/browser';
+import emailjs from "@emailjs/browser"
 
 export default function ProductDescription({ product, onBack }) {
   // If no product is provided, use a default example product
   const productData = product || {
-    name: "Aluminum Chlorohydrate 50%",
-    cas_no: "12042-91-0",
-    cins_no: "",
-    molecular_formula: "Al2 (OH)5ClnH2O or Al₂Cl₅OH·2H₂O",
-    discription:
-      "Aluminum Chlorohydrate 50% Solution is an aqueous solution used predominantly in water treatment processes as a coagulant. It is also used in cosmetic formulations, especially in antiperspirants. This compound has high efficiency in removing impurities and suspended solids from water, and it acts as an essential component in flocculation.",
-    typical_properties:
-      "Color: Clear to slightly haze; Odor: Odorless; Ph value: 4.0 - 4.4 (30% w/v); Solubility: Soluble in water",
-    packing:
-      "Available in 600 lb drums and bulk quantities, suitable for both small-scale and industrial applications.",
-    food_idustry: "",
-    pharmaceutical_industry: "",
-    other_industries: "",
+    id: "prod-1a2b3c4d-5e6f-7890-1234-567890abcdef",
+    name: "Acme Polymer Modifier X100",
+    other_names: ["PolyMod X100", "AcmeImpactEnhancer"],
+    cas_no: "9003-07-0",
+    ec_number: "618-356-6",
+    molecular_formula: "(C3H6)n(C4H8)m",
+    description:
+      "A high-performance polyolefin elastomer designed to significantly enhance the impact strength and flexibility of various polymer compounds. It's a versatile additive for demanding applications.",
+    characteristics: [
+      "Excellent impact strength at low temperatures.",
+      "Outstanding toughness and flexibility.",
+      "Good filler acceptance.",
+      "Low thermal sealing temperature.",
+      "Contributes to weight reduction in final product.",
+      "Compatible with polyolefin-based compounds.",
+    ],
+    typical_properties: [
+      { name: "Appearance", value: "White granular solid", unit: null },
+      { name: "Melting Point", value: 65, unit: "°C" },
+      { name: "Density", value: 0.88, unit: "g/cm³", temperature: 23 },
+      {
+        name: "Melt Flow Index (MFI)",
+        min_value: 8,
+        max_value: 12,
+        unit: "g/10 min",
+        temperature: 190,
+        load: "2.16 kg",
+      },
+      { name: "Mooney Viscosity", value: 15, unit: null, temperature: 121, sub_property: "ML1+4" },
+      { name: "Tensile Strength at Break", value: 7.2, unit: "MPa", qualifier: "min" },
+      { name: "Elongation at Break", value: 850, unit: "%", qualifier: "min" },
+      { name: "Hardness", value: 75, unit: "Shore A" },
+      { name: "Shelf Life", value: 3, unit: "years" },
+    ],
+    grade_specific_properties: [
+      {
+        grade: "Standard Grade",
+        properties: [
+          { name: "Volatile Content", value: 0.2, unit: "%", qualifier: "max" },
+          { name: "Ash Content", value: 0.1, unit: "%", qualifier: "max" },
+        ],
+      },
+      {
+        grade: "Food Contact Grade",
+        properties: [
+          { name: "Volatile Content", value: 0.1, unit: "%", qualifier: "max" },
+          { name: "Ash Content", value: 0.05, unit: "%", qualifier: "max" },
+          { name: "FDA Compliance", value: "21 CFR 177.1520", unit: null },
+        ],
+      },
+    ],
+    packaging_options: ["25 kg bags", "1000 kg jumbo bags", "Bulk truckload"],
+    applications: [
+      {
+        industry: "Automotive",
+        uses: [
+          "Interior and exterior components (e.g., bumpers, dashboards)",
+          "Impact modifiers for automotive plastics.",
+        ],
+      },
+      {
+        industry: "Footwear",
+        uses: ["Shoe soles (enhanced flexibility and durability)", "Foam components."],
+      },
+      {
+        industry: "Adhesives",
+        uses: ["Hot melt adhesives", "Pressure-sensitive adhesives (improved tack and flexibility)."],
+      },
+      {
+        industry: "Molded Plastic Products",
+        uses: ["General-purpose thermoplastic elastomers", "Toughness enhancer for engineering plastics."],
+      },
+      {
+        industry: "Films & Sheets",
+        uses: ["High-performance films (increased puncture resistance)", "Flexible packaging."],
+      },
+    ],
   }
 
-  // Extract properties from the product data for the new JSON structure
+  // Format property value with unit and qualifiers
+  const formatPropertyValue = (property) => {
+    let valueStr = ""
+
+    if (property.min_value !== undefined && property.max_value !== undefined) {
+      valueStr = `${property.min_value} - ${property.max_value}`
+    } else if (property.value !== undefined) {
+      valueStr = property.value.toString()
+    }
+
+    if (property.unit) {
+      valueStr += ` ${property.unit}`
+    }
+
+    if (property.qualifier) {
+      valueStr += ` (${property.qualifier})`
+    }
+
+    if (property.temperature) {
+      valueStr += ` @ ${property.temperature}°C`
+    }
+
+    if (property.load) {
+      valueStr += ` (${property.load})`
+    }
+
+    if (property.sub_property) {
+      valueStr += ` ${property.sub_property}`
+    }
+
+    return valueStr
+  }
+
+  // Extract properties from the new JSON structure
   const extractProperties = () => {
     const properties = []
 
-    // Add molecular formula if available
+    // Add basic chemical information
     if (productData.molecular_formula) {
       properties.push({
         key: "Molecular Formula",
@@ -47,7 +144,6 @@ export default function ProductDescription({ product, onBack }) {
       })
     }
 
-    // Add CAS number if available
     if (productData.cas_no) {
       properties.push({
         key: "CAS Number",
@@ -55,79 +151,56 @@ export default function ProductDescription({ product, onBack }) {
       })
     }
 
-    // Add CINS number if available
-    if (productData.cins_no && productData.cins_no.trim() !== "") {
+    if (productData.ec_number) {
       properties.push({
-        key: "CINS Number",
-        value: productData.cins_no,
+        key: "EC Number",
+        value: productData.ec_number,
       })
     }
 
-    if (productData.typical_properties) {
-      if (typeof productData.typical_properties === "string") {
-        // Split by period to separate logical blocks
-        const blocks = productData.typical_properties.split(",").map(block => block.trim()).filter(Boolean);
-
-        blocks.forEach((block) => {
-          if (block.includes(":")) {
-            const items = block.split(",").map(item => item.trim());
-            items.forEach((item) => {
-              if (item.includes(":")) {
-                const [key, value] = item.split(":").map(part => part.trim());
-                properties.push({ key, value });
-              } else if (item) {
-                properties.push({ key: "Property", value: item });
-              }
-            });
-          } else if (block) {
-            // Treat as a general property
-            properties.push({ key: "Property", value: block });
-          }
-        });
-      }
+    // Add typical properties
+    if (productData.typical_properties && Array.isArray(productData.typical_properties)) {
+      productData.typical_properties.forEach((prop) => {
+        properties.push({
+          key: prop.name,
+          value: formatPropertyValue(prop),
+        })
+      })
     }
 
     return properties
   }
 
-  // Extract applications from the product data
+  // Extract applications from the new JSON structure
   const extractApplications = () => {
-    if (product && product.applications) {
-      if (Array.isArray(product.applications)) {
-        return product.applications
-      } else if (typeof product.applications === "string") {
-        // If applications is a string, convert it to our expected format
-        return [{ key: "General Application", value: product.applications }]
-      }
-    }
-    return productData.applications
-  }
-
-  
-
-  const extractPacking = () => {
-    if (productData.packing && productData.packing.trim() !== "") {
-      return [{ key: "Packaging", value: productData.packing }]
+    if (productData.applications && Array.isArray(productData.applications)) {
+      return productData.applications
     }
     return []
   }
 
-  const extractIndustries = () => {
-    const industries = []
-
-    if (productData.food_idustry && productData.food_idustry.trim() !== "") {
-      industries.push({ key: "Food Industry", value: productData.food_idustry })
+  // Extract packaging information
+  const extractPackaging = () => {
+    if (productData.packaging_options && Array.isArray(productData.packaging_options)) {
+      return productData.packaging_options
     }
+    return []
+  }
 
-    if (productData.pharmaceutical_industry && productData.pharmaceutical_industry.trim() !== "") {
-      industries.push({ key: "Pharmaceutical Industry", value: productData.pharmaceutical_industry })
+  // Extract characteristics
+  const extractCharacteristics = () => {
+    if (productData.characteristics && Array.isArray(productData.characteristics)) {
+      return productData.characteristics
     }
+    return []
+  }
 
-    if (productData.other_industries && productData.other_industries.trim() !== "") {
-      industries.push({ key: "Other Industries", value: productData.other_industries })
+  // Extract grade-specific properties
+  const extractGradeProperties = () => {
+    if (productData.grade_specific_properties && Array.isArray(productData.grade_specific_properties)) {
+      return productData.grade_specific_properties
     }
-
-    return industries
+    return []
   }
 
   const [activeTab, setActiveTab] = useState("description")
@@ -144,9 +217,9 @@ export default function ProductDescription({ product, onBack }) {
   const [showTooltip, setShowTooltip] = useState(null)
   const [properties, setProperties] = useState([])
   const [applications, setApplications] = useState([])
-  const [safety, setSafety] = useState([])
-  const [packing, setPacking] = useState([])
-  const [industries, setIndustries] = useState([])
+  const [packaging, setPackaging] = useState([])
+  const [characteristics, setCharacteristics] = useState([])
+  const [gradeProperties, setGradeProperties] = useState([])
 
   // Generate features based on product data
   const generateFeatures = () => {
@@ -157,21 +230,31 @@ export default function ProductDescription({ product, onBack }) {
       features.push(`CAS: ${productData.cas_no}`)
     }
 
+    // Add EC number as a feature if available
+    if (productData.ec_number) {
+      features.push(`EC: ${productData.ec_number}`)
+    }
+
     // Add molecular formula as a feature if available
     if (productData.molecular_formula) {
-      features.push("Has Molecular Formula")
+      features.push("Molecular Formula Available")
     }
 
     // Add packaging as a feature if available
-    if (productData.packing && productData.packing.trim() !== "") {
-      features.push("Packaging Available")
+    if (productData.packaging_options && productData.packaging_options.length > 0) {
+      features.push("Multiple Packaging Options")
+    }
+
+    // Add grade-specific properties as a feature
+    if (productData.grade_specific_properties && productData.grade_specific_properties.length > 0) {
+      features.push("Multiple Grades Available")
     }
 
     // If we couldn't generate enough features, use some defaults
     if (features.length < 3) {
-      features.push("High quality product")
-      features.push("Multiple applications")
-      features.push("Industry standard specifications")
+      features.push("High Quality Product")
+      features.push("Multiple Applications")
+      features.push("Industry Standard Specifications")
     }
 
     return features
@@ -188,45 +271,47 @@ export default function ProductDescription({ product, onBack }) {
     e.preventDefault()
     setIsSubmitting(true)
 
-    emailjs.send(
-      'service_gy3iygv',
-      'template_z0l9ze5',
-      {
-        from_name : formData.name,
-        from_email : formData.email,
-        product_name : productData.name,
-        product_casno : (productData.cas_no == "") ? "CAS NO not available" : productData.cas_no,
-        company : formData.company,
-        quantity : formData.quantity,
-        message : formData.message
-      },
-      'ieS7UQCYWheobj8fc'
-    )
-    .then((result) =>{
-      console.log("Email Sent", result.text);
-      setIsSubmitting(false)
-      setSubmitSuccess(true)
+    emailjs
+      .send(
+        "service_gy3iygv",
+        "template_z0l9ze5",
+        {
+          from_name: formData.name,
+          from_email: formData.email,
+          product_name: productData.name,
+          product_casno: productData.cas_no == "" ? "CAS NO not available" : productData.cas_no,
+          company: formData.company,
+          quantity: formData.quantity,
+          message: formData.message,
+        },
+        "ieS7UQCYWheobj8fc",
+      )
+      .then((result) => {
+        console.log("Email Sent", result.text)
+        setIsSubmitting(false)
+        setSubmitSuccess(true)
 
-      setTimeout(() =>{
-        setIsQuoteFormOpen(false);
-        setSubmitSuccess(false);
-        setFormData({
-          name : "",
-          email : "",
-          company : "",
-          quantity : "",
-          message : "",
-        });
-      }, 3000);
-    })
+        setTimeout(() => {
+          setIsQuoteFormOpen(false)
+          setSubmitSuccess(false)
+          setFormData({
+            name: "",
+            email: "",
+            company: "",
+            quantity: "",
+            message: "",
+          })
+        }, 3000)
+      })
   }
 
-  // Initialize properties, applications, and safety data
+  // Initialize data
   useEffect(() => {
     setProperties(extractProperties())
     setApplications(extractApplications())
-    setPacking(extractPacking())
-    setIndustries(extractIndustries())
+    setPackaging(extractPackaging())
+    setCharacteristics(extractCharacteristics())
+    setGradeProperties(extractGradeProperties())
   }, [product])
 
   // Simulate loading state
@@ -265,14 +350,18 @@ export default function ProductDescription({ product, onBack }) {
         </motion.button>
 
         {/* Product Title */}
-        <motion.h1
-          className="text-white text-2xl md:text-3xl font-bold mb-6"
+        <motion.div
+          className="mb-6"
           initial={{ y: -20, opacity: 0 }}
           animate={{ y: 0, opacity: 1 }}
           transition={{ duration: 0.4, delay: 0.1 }}
         >
-          {productData.name} {productData.cas_no && `(CAS NO: ${productData.cas_no})`}
-        </motion.h1>
+          <h1 className="text-white text-2xl md:text-3xl font-bold mb-2">{productData.name}</h1>
+          {productData.other_names && productData.other_names.length > 0 && (
+            <p className="text-indigo-200 text-sm">Also known as: {productData.other_names.join(", ")}</p>
+          )}
+          {productData.cas_no && <p className="text-indigo-200 text-sm">CAS NO: {productData.cas_no}</p>}
+        </motion.div>
 
         {/* Feature Pills */}
         <div className="flex flex-wrap gap-3 mb-8">
@@ -300,50 +389,61 @@ export default function ProductDescription({ product, onBack }) {
           >
             <div className="bg-white p-6 rounded-xl shadow-xl h-full border border-indigo-100">
               <div className="prose max-w-none">
-                <p className="text-gray-700 leading-relaxed">{productData.discription}</p>
+                <p className="text-gray-700 leading-relaxed mb-6">{productData.description}</p>
               </div>
 
-              <div className="mt-8 space-y-6">
-                <div className="flex items-center gap-4">
-                  <div className="bg-indigo-600 text-white p-3 rounded-full shadow-md">
-                    <Beaker className="h-5 w-5" />
-                  </div>
-                  <div>
-                    <h3 className="font-semibold text-gray-800">Industries</h3>
-                    <p className="text-gray-600">
-                      {product?.industry || productData.industries?.join(", ") || "Industrial Chemicals"}
-                    </p>
-                  </div>
+              {/* Characteristics */}
+              {characteristics.length > 0 && (
+                <div className="mb-6">
+                  <h3 className="font-semibold text-gray-800 mb-3 flex items-center gap-2">
+                    <Sparkles className="h-5 w-5 text-indigo-600" />
+                    Key Characteristics
+                  </h3>
+                  <ul className="space-y-2">
+                    {characteristics.map((char, index) => (
+                      <li key={index} className="flex items-start gap-2 text-gray-700">
+                        <CheckCircle2 className="h-4 w-4 text-green-500 mt-0.5 flex-shrink-0" />
+                        <span className="text-sm">{char}</span>
+                      </li>
+                    ))}
+                  </ul>
                 </div>
+              )}
 
-                <div className="flex items-center gap-4">
-                  <div className="bg-indigo-600 text-white p-3 rounded-full shadow-md">
-                    <Beaker className="h-5 w-5" />
-                  </div>
-                  <div>
-                    <h3 className="font-semibold text-gray-800">Category</h3>
-                    <p className="text-gray-600">
-                      {product?.categories
-                        ? Array.isArray(product.categories)
-                          ? product.categories.join(", ")
-                          : product.categories
-                        : productData.categories?.join(", ") || "Inorganic Chemicals"}
-                    </p>
-                  </div>
-                </div>
-
-                {product?.sub_categories && (
+              {/* Basic Info */}
+              <div className="space-y-4">
+                {productData.molecular_formula && (
                   <div className="flex items-center gap-4">
                     <div className="bg-indigo-600 text-white p-3 rounded-full shadow-md">
                       <Beaker className="h-5 w-5" />
                     </div>
                     <div>
-                      <h3 className="font-semibold text-gray-800">Sub-Category</h3>
-                      <p className="text-gray-600">
-                        {Array.isArray(product.sub_categories)
-                          ? product.sub_categories.join(", ")
-                          : product.sub_categories}
-                      </p>
+                      <h3 className="font-semibold text-gray-800">Molecular Formula</h3>
+                      <p className="text-gray-600">{productData.molecular_formula}</p>
+                    </div>
+                  </div>
+                )}
+
+                {applications.length > 0 && (
+                  <div className="flex items-center gap-4">
+                    <div className="bg-indigo-600 text-white p-3 rounded-full shadow-md">
+                      <Globe className="h-5 w-5" />
+                    </div>
+                    <div>
+                      <h3 className="font-semibold text-gray-800">Industries</h3>
+                      <p className="text-gray-600">{applications.map((app) => app.industry).join(", ")}</p>
+                    </div>
+                  </div>
+                )}
+
+                {packaging.length > 0 && (
+                  <div className="flex items-center gap-4">
+                    <div className="bg-indigo-600 text-white p-3 rounded-full shadow-md">
+                      <Package className="h-5 w-5" />
+                    </div>
+                    <div>
+                      <h3 className="font-semibold text-gray-800">Packaging</h3>
+                      <p className="text-gray-600">{packaging.join(", ")}</p>
                     </div>
                   </div>
                 )}
@@ -568,7 +668,8 @@ export default function ProductDescription({ product, onBack }) {
             {[
               { id: "description", label: "Description" },
               { id: "properties", label: "Properties" },
-              { id: "industries", label: "Industries" },
+              { id: "applications", label: "Applications" },
+              { id: "grades", label: "Grades" },
             ].map((tab) => (
               <button
                 key={tab.id}
@@ -594,7 +695,7 @@ export default function ProductDescription({ product, onBack }) {
                   animate={{ opacity: 1, y: 0 }}
                   exit={{ opacity: 0, y: -10 }}
                   transition={{ duration: 0.3 }}
-                  className="space-y-4"
+                  className="space-y-6"
                 >
                   <div className="flex items-center gap-2 mb-4">
                     <div className="bg-indigo-100 p-2 rounded-full">
@@ -602,22 +703,31 @@ export default function ProductDescription({ product, onBack }) {
                     </div>
                     <h3 className="text-xl font-semibold text-gray-800">Product Description</h3>
                   </div>
-                  <p className="text-gray-700 leading-relaxed">{productData.discription}</p>
-                  <p className="text-gray-700 leading-relaxed mt-4">
-                    {productData.name} is widely used in industrial applications.
-                    {productData.discription
-                      ? ""
-                      : " The high quality formulation provides excellent performance with minimal impact on surrounding environments, making it ideal for applications where quality and reliability are critical."}
-                  </p>
+                  <p className="text-gray-700 leading-relaxed">{productData.description}</p>
 
-                  <div className="bg-indigo-50 border-l-4 border-indigo-500 p-4 rounded-r-lg mt-6">
-                    <div className="flex gap-3">
-                      <Star className="h-5 w-5 text-indigo-600 flex-shrink-0 mt-0.5" />
-                      <p className="text-gray-700">
-                        For detailed specifications and technical information, please request a Technical Data Sheet.
-                      </p>
+                  {characteristics.length > 0 && (
+                    <div>
+                      <h4 className="text-lg font-semibold text-gray-800 mb-4">Key Characteristics</h4>
+                      <div className="grid md:grid-cols-2 gap-3">
+                        {characteristics.map((char, index) => (
+                          <div key={index} className="flex items-start gap-2">
+                            <CheckCircle2 className="h-4 w-4 text-green-500 mt-1 flex-shrink-0" />
+                            <span className="text-gray-700">{char}</span>
+                          </div>
+                        ))}
+                      </div>
                     </div>
-                  </div>
+                  )}
+
+                  {packaging.length > 0 && (
+                    <div className="bg-indigo-50 border-l-4 border-indigo-500 p-4 rounded-r-lg">
+                      <div className="flex items-center gap-2 mb-2">
+                        <Package className="h-5 w-5 text-indigo-600" />
+                        <h4 className="font-semibold text-gray-800">Available Packaging</h4>
+                      </div>
+                      <p className="text-gray-700">{packaging.join(", ")}</p>
+                    </div>
+                  )}
                 </motion.div>
               )}
 
@@ -653,28 +763,12 @@ export default function ProductDescription({ product, onBack }) {
                       </motion.div>
                     ))}
                   </div>
-
-                  {packing.length > 0 && (
-                    <div className="mt-8">
-                      <h4 className="text-lg font-semibold text-gray-800 mb-4">Packaging Information</h4>
-                      <div className="bg-gray-50 p-4 rounded-lg border border-gray-100">
-                        {packing.map((pack, index) => (
-                          <p key={index} className="text-gray-700">
-                            {pack.value}
-                          </p>
-                        ))}
-                      </div>
-                    </div>
-                  )}
                 </motion.div>
               )}
 
-
-            
-
-              {activeTab === "industries" && (
+              {activeTab === "applications" && (
                 <motion.div
-                  key="industries"
+                  key="applications"
                   initial={{ opacity: 0, y: 10 }}
                   animate={{ opacity: 1, y: 0 }}
                   exit={{ opacity: 0, y: -10 }}
@@ -687,29 +781,79 @@ export default function ProductDescription({ product, onBack }) {
                     <h3 className="text-xl font-semibold text-gray-800">Industry Applications</h3>
                   </div>
 
-                  {industries.length > 0 ? (
-                    <div className="grid md:grid-cols-2 gap-6">
-                      {industries.map((industry, index) => (
+                  {applications.length > 0 ? (
+                    <div className="space-y-6">
+                      {applications.map((app, index) => (
                         <motion.div
                           key={index}
-                          className="bg-gray-50 p-5 rounded-lg border border-gray-100 hover:border-indigo-200 hover:shadow-md transition-all group"
+                          className="bg-gray-50 p-5 rounded-lg border border-gray-100 hover:border-indigo-200 hover:shadow-md transition-all"
                           initial={{ opacity: 0, y: 10 }}
                           animate={{ opacity: 1, y: 0 }}
                           transition={{ duration: 0.3, delay: index * 0.1 }}
-                          whileHover={{ y: -2 }}
                         >
-                          <div className="flex items-center gap-2 mb-2">
-                            <Sparkles className="h-4 w-4 text-indigo-600" />
-                            <h4 className="text-indigo-700 font-medium group-hover:text-indigo-800 transition-colors">
-                              {industry.key}
-                            </h4>
+                          <div className="flex items-center gap-2 mb-3">
+                            <Sparkles className="h-5 w-5 text-indigo-600" />
+                            <h4 className="text-lg font-semibold text-indigo-700">{app.industry}</h4>
                           </div>
-                          <p className="text-gray-700">{industry.value}</p>
+                          <ul className="space-y-2">
+                            {app.uses.map((use, useIndex) => (
+                              <li key={useIndex} className="flex items-start gap-2">
+                                <ChevronRight className="h-4 w-4 text-gray-400 mt-0.5 flex-shrink-0" />
+                                <span className="text-gray-700">{use}</span>
+                              </li>
+                            ))}
+                          </ul>
                         </motion.div>
                       ))}
                     </div>
                   ) : (
-                    <p className="text-gray-500">No industry-specific information available.</p>
+                    <p className="text-gray-500">No application information available.</p>
+                  )}
+                </motion.div>
+              )}
+
+              {activeTab === "grades" && (
+                <motion.div
+                  key="grades"
+                  initial={{ opacity: 0, y: 10 }}
+                  animate={{ opacity: 1, y: 0 }}
+                  exit={{ opacity: 0, y: -10 }}
+                  transition={{ duration: 0.3 }}
+                >
+                  <div className="flex items-center gap-2 mb-6">
+                    <div className="bg-indigo-100 p-2 rounded-full">
+                      <Award className="h-5 w-5 text-indigo-700" />
+                    </div>
+                    <h3 className="text-xl font-semibold text-gray-800">Grade-Specific Properties</h3>
+                  </div>
+
+                  {gradeProperties.length > 0 ? (
+                    <div className="space-y-6">
+                      {gradeProperties.map((grade, index) => (
+                        <motion.div
+                          key={index}
+                          className="bg-gray-50 p-5 rounded-lg border border-gray-100 hover:border-indigo-200 hover:shadow-md transition-all"
+                          initial={{ opacity: 0, y: 10 }}
+                          animate={{ opacity: 1, y: 0 }}
+                          transition={{ duration: 0.3, delay: index * 0.1 }}
+                        >
+                          <h4 className="text-lg font-semibold text-indigo-700 mb-4">{grade.grade}</h4>
+                          <div className="grid md:grid-cols-2 gap-4">
+                            {grade.properties.map((prop, propIndex) => (
+                              <div key={propIndex} className="bg-white p-3 rounded border">
+                                <h5 className="font-medium text-gray-800 mb-1">{prop.name}</h5>
+                                <p className="text-gray-600">{formatPropertyValue(prop)}</p>
+                              </div>
+                            ))}
+                          </div>
+                        </motion.div>
+                      ))}
+                    </div>
+                  ) : (
+                    <div className="text-center py-8">
+                      <Info className="h-12 w-12 text-gray-400 mx-auto mb-4" />
+                      <p className="text-gray-500">No grade-specific information available for this product.</p>
+                    </div>
                   )}
                 </motion.div>
               )}

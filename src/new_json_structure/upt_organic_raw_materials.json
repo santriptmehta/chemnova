@@ -1,0 +1,2628 @@
+[
+  {
+    "id": "a1b2c3d4-e5f6-7890-1234-567890abcdef",
+    "name": "1,3-Propane Sultone (1,3-PS)",
+    "cas_no": "1120-71-4",
+    "ec_number": "214-317-9",
+    "molecular_formula": "C3H6O3S",
+    "description": "1,3-PS is one of the most important intermediates in organic synthesis. Widely used in electroplating industry, its derivatives can improve the surface properties of materials. As an additive in electrolyte, addition of PS to none aqueous electrolytes can improve cycle life and storage stability of power lithium ion battery.",
+    "characteristics": [
+      "Colorless liquid (≥31℃) with relative density 1.392 g/mL or white crystal below 31℃."
+    ],
+    "typical_properties": [
+      { "name": "Melting point", "min_value": 30, "max_value": 33, "unit": "℃" },
+      { "name": "Boiling point", "value": 180, "unit": "℃" },
+      { "name": "Flashing point", "value": 110, "unit": "℃" },
+      { "name": "Appearance", "value": "Colorless liquid (crystal when temp is low)", "unit": null },
+      { "name": "Purity (by GC)", "value": 99.5, "unit": "%", "qualifier": "min" },
+      { "name": "Chromaticity (APHA, Hazen)", "value": 20, "unit": null, "qualifier": "max" },
+      { "name": "Moisture", "value": 0.1, "unit": "%", "qualifier": "max" },
+      { "name": "Acidity", "value": 0.07, "unit": "%", "qualifier": "max" }
+    ],
+    "packaging_options": [
+      "50kg/200L",
+      "100kg/100L",
+      "25kg/25L"
+    ],
+    "applications": [
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Mainly used as a surfactant.",
+          "Used in leather making, inks and sensitizing dyes to synthesize sulfonating agents.",
+          "Widely used in pharmaceutical chemicals, photosensitive materials, lithium batteries, biochemistry, textiles, lubrication, wastewater treatment, surface treatment and other industries."
+        ]
+      },
+      {
+        "industry": "Cosmetics",
+        "uses": [
+          "Preparation of cosmetics."
+        ]
+      },
+      {
+        "industry": "Pharmaceutical Intermediates",
+        "uses": []
+      },
+      {
+        "industry": "Electroplating Industry",
+        "uses": [
+          "Derivatives can improve the surface properties of materials."
+        ]
+      },
+      {
+        "industry": "Lithium Ion Battery",
+        "uses": [
+          "As an additive in electrolyte, addition of PS to non-aqueous electrolytes can improve cycle life and storage stability."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "b2c3d4e5-f6a7-8901-2345-67890abcdef0",
+    "name": "2-Hydroxyethyl Methacrylate (HEMA)",
+    "cas_no": "123-86-4",
+    "ec_number": "212-782-2",
+    "molecular_formula": "C6H10O3",
+    "description": "2-Hydroxyethyl methacrylate is an organic substance, a colorless, transparent, and easy-flowing liquid. Used in the synthesis of medical polymer materials, thermosetting coatings, adhesives, etc.",
+    "characteristics": [
+      "Colorless transparent liquid, easy to polymerize",
+      "Soluble with water, alcohol, ether and other organic solvents."
+    ],
+    "typical_properties": [
+      { "name": "Boiling point", "value": 95, "unit": "℃", "pressure": "1333.22Pa" },
+      { "name": "Ester Content", "value": 98, "unit": "%", "qualifier": "min" },
+      { "name": "Free Acid", "value": 0.2, "unit": "%", "qualifier": "max" },
+      { "name": "Inhibitor", "min_value": 180, "max_value": 220, "unit": "ppm" },
+      { "name": "Color", "value": 20, "unit": null, "qualifier": "max" },
+      { "name": "Water Content (m/m)", "value": 0.15, "unit": "%", "qualifier": "max" }
+    ],
+    "data_notes": "The provided CAS number `123-86-4` is for n-Butyl Acetate. The correct CAS for 2-Hydroxyethyl Methacrylate (HEMA) is `868-77-9`.",
+    "packaging_options": [
+      "200kg iron-plastic drum",
+      "plastic drum"
+    ],
+    "applications": [
+      {
+        "industry": "Plastic Industry",
+        "uses": [
+          "Used for the production of acrylic acid resin."
+        ]
+      },
+      {
+        "industry": "Coating Industry",
+        "uses": [
+          "Used for the production of double-component coating with epoxy resin, diisocyanate, melamino-formaldehyde resin."
+        ]
+      },
+      {
+        "industry": "Oil Industry",
+        "uses": [
+          "Used as additive for cleaning of lubricant."
+        ]
+      },
+      {
+        "industry": "Electronic Industry",
+        "uses": [
+          "Used as dehydrating agent of electron microscope."
+        ]
+      },
+      {
+        "industry": "Textile Industry",
+        "uses": [
+          "As the adhesive for the production of fabric."
+        ]
+      },
+      {
+        "industry": "Analytical Chemistry",
+        "uses": [
+          "As chemical reagent."
+        ]
+      },
+      {
+        "industry": "Other Applications",
+        "uses": [
+          "Fiber treatment agent",
+          "Adhesive",
+          "Photosensitive resin",
+          "Medical macromolecular material."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "c3d4e5f6-a7b8-9012-3456-7890abcdef01",
+    "name": "Acetonitrile",
+    "cas_no": "75-05-8",
+    "ec_number": "200-835-2",
+    "molecular_formula": "C2H3N",
+    "description": "Acetonitrile, primary use is as an extraction solvent for unsaturated hydrocarbons (especially butadiene) and as a general purpose solvent for many compounds including fatty acids and oils based on its selective miscibility. It is used as a general purpose solvent for many compounds. It is used in the production of fibers, rubbers, and resins. It is used as a chemical intermediate in pesticide, perfume and pharmaceutical manufacturing. It is used in high-performance liquid and gas chromatographic analysis, in extraction and refining of copper.",
+    "characteristics": [
+      "Miscible with water, soluble in most organic solvents such as ethanol and ether."
+    ],
+    "typical_properties": [
+      { "name": "Purity", "value": 99.9, "unit": "%", "qualifier": "min" },
+      { "name": "Acidity", "value": 0.03, "unit": "%", "qualifier": "max" },
+      { "name": "Water", "value": 0.03, "unit": "%", "qualifier": "max" },
+      { "name": "HCN", "value": 0.001, "unit": "%", "qualifier": "max" },
+      { "name": "Acrylonitrile", "value": 0.0025, "unit": "%", "qualifier": "max" },
+      { "name": "Propionitrile", "value": 0.03, "unit": "%", "qualifier": "max" },
+      { "name": "Acetone", "value": 0.0005, "unit": "%", "qualifier": "max" },
+      { "name": "Ammonia", "value": 5, "unit": "ppm", "qualifier": "max" },
+      { "name": "Allyl alcohol", "value": 1, "unit": "ppm", "qualifier": "max" }
+    ],
+    "packaging_options": [
+      "150 kgs in drum",
+      "160 kgs in drum",
+      "ISOTANK"
+    ],
+    "applications": [
+      {
+        "industry": "Chemical Analysis",
+        "uses": [
+          "Chemical analysis and instrumental analysis."
+        ]
+      },
+      {
+        "industry": "Solvent",
+        "uses": [
+          "Hydrocarbon extraction and separation solvent.",
+          "General purpose solvent for many compounds.",
+          "Used in the production of fibers, rubbers, and resins.",
+          "Used as a chemical intermediate in pesticide, perfume and pharmaceutical manufacturing.",
+          "Used in high-performance liquid and gas chromatographic analysis, in extraction and refining of copper."
+        ]
+      },
+      {
+        "industry": "Chemical Intermediate",
+        "uses": [
+          "Intermediate for the synthesis of medicines and pesticides."
+        ]
+      },
+      {
+        "industry": "Semiconductor Industry",
+        "uses": [
+          "Semiconductor cleaning agent."
+        ]
+      },
+      {
+        "industry": "Other Applications",
+        "uses": [
+          "Raw material for organic synthesis",
+          "Catalyst or a component of transition metal complex catalyst.",
+          "Used in fabric dyeing and coating compounds.",
+          "Effective stabilizer for chlorinated solvents."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "d4e5f6a7-b8c9-0123-4567-890abcdef012",
+    "name": "Adipic Acid",
+    "cas_no": "124-04-9",
+    "ec_number": "204-673-3",
+    "molecular_formula": "C6H10O4",
+    "description": "Almost all of the commercial adipic acid is produced from cyclohexane through two sequent oxidation processes. Adipic acid has two carboxylic acid, -COOH, groups, which can yield two kinds of salts. Its derivatives, acyl halides, anhydrides, esters, amides and nitriles, are used in making target products such as flavoring agents, internal plasticizers, pesticides, dyes, textile treatment agents, fungicides, and pharmaceuticals through further reactions of substitution, catalytic reduction, metal hydride reduction, diborane reduction, keto formation with organometallic reagents, electrophile bonding at oxygen, and condensation.",
+    "characteristics": [
+      "White crystals or crystalline powder.",
+      "Slightly soluble in water, slightly soluble in ether, easily soluble in alcohol, insoluble in benzene."
+    ],
+    "typical_properties": [
+      { "name": "Appearance", "value": "White crystal powder", "unit": null },
+      { "name": "Purity", "value": 99.7, "unit": "%", "qualifier": "min" },
+      { "name": "Solution Color", "value": 5, "unit": null, "qualifier": "max" },
+      { "name": "Moisture", "value": 0.2, "unit": "%", "qualifier": "max" },
+      { "name": "Ash", "value": 7, "unit": "ppm", "qualifier": "max" },
+      { "name": "Iron", "value": 1.0, "unit": "ppm", "qualifier": "max" },
+      { "name": "Nitrates", "value": 10.0, "unit": "ppm", "qualifier": "max" }
+    ],
+    "packaging_options": [
+      "25 kgs in bag",
+      "500 kgs in bag",
+      "1,000 kgs in bag"
+    ],
+    "applications": [
+      {
+        "industry": "Polymer Industry",
+        "uses": [
+          "Main intermediate of polyamide and polyurethane.",
+          "Main raw material of nylon 66 fiber and engineering plastics, biodegradable plastics, polyurethane resin, synthetic leather (PU), synthetic rubber."
+        ]
+      },
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Food acidifier",
+          "Ester plasticizer and textile treatment agent",
+          "Production of advanced lubricants, pharmaceutical intermediates, flavor and fragrance control agents, new single crystal materials, plastic foaming agents, coatings, pesticides, adhesives and flux."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "e5f6a7b8-c9d0-1234-5678-90abcdef0123",
+    "name": "N,N-Dimethylbenzylamine (BDMA)",
+    "cas_no": "103-83-3",
+    "ec_number": "203-572-1",
+    "molecular_formula": "C9H13N",
+    "description": "N,N-dimethylbenzylamine is an organic compound with the chemical formula C9H13N. It is commonly used as a catalyst, corrosion inhibitor, neutralizer, and also used in organic synthesis.",
+    "characteristics": [
+      "Colorless to light yellow liquid with ammonia smell",
+      "Miscible with alcohol and ether",
+      "Soluble in hot water",
+      "Slightly soluble in cold water."
+    ],
+    "typical_properties": [
+      { "name": "Appearance", "value": "Colorless to light yellow liquid", "unit": null },
+      { "name": "Assay (GC)", "value": 99.0, "unit": "%", "qualifier": "min" },
+      { "name": "Colour (Hazen)", "value": 100, "unit": null, "qualifier": "max" },
+      { "name": "Moisture", "value": 0.5, "unit": "%", "qualifier": "max" }
+    ],
+    "packaging_options": [
+      "180 kgs in drum"
+    ],
+    "applications": [
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Dehydrogenation catalyst",
+          "Preservative",
+          "Intermediate for the synthesis of 18-methylnorethindrone and triene norgestrel",
+          "Precursor of D ring in the total synthesis of steroidal compounds",
+          "Used to synthesize quaternary ammonium salts",
+          "Catalyst for the production of new chlorpyrifos dehydrogenation halides",
+          "Corrosion inhibitor",
+          "Acid neutralizer",
+          "Accelerator for electron microscope section embedding."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "f6a7b8c9-d0e1-2345-6789-0abcdef01234",
+    "name": "Benzalkonium Chloride",
+    "cas_no": "8001-54-5",
+    "ec_number": "264-151-6",
+    "molecular_formula": "C17H30ClN",
+    "description": "Benzalkonium chloride is a quaternary ammonium-based cationic surfactant and a heterogeneous mixture of various even-numbered alkyl chain alkylbenzyl chlorides. Quaternary ammonium compounds are any of a group of ammonium salts in which organic radicals have been substituted for all four hydrogens of the original ammonium cation. They are prepared by treatment of an amine with an alkylating agent, show a variety of physical, chemical, and biological properties and most compounds are soluble in water and strong electrolytes.",
+    "characteristics": [
+      "Clear to light-straw colored liquid",
+      "Very soluble in water or ethanol, slightly soluble in ether."
+    ],
+    "typical_properties": [],
+    "grade_specific_properties": [
+      {
+        "grade": "80% Content",
+        "properties": [
+          { "name": "Appearance", "value": "Clear to light-straw colored liquid", "unit": null },
+          { "name": "Content", "value": 80, "unit": "%" },
+          { "name": "Carbon distribution", "value": "60% C14 + 25% C12 + 15% C16 (Typical)", "unit": null },
+          { "name": "Alcohol + Water", "value": "Balance", "unit": null },
+          { "name": "Color, APHA", "value": 150, "unit": null, "qualifier": "max" },
+          { "name": "Free amine", "value": 2.0, "unit": "%", "qualifier": "max" }
+        ]
+      },
+      {
+        "grade": "50% Content",
+        "properties": [
+          { "name": "Appearance", "value": "Clear to light-straw colored liquid", "unit": null },
+          { "name": "Content", "value": 50, "unit": "%" },
+          { "name": "Carbon distribution", "value": "60% C14 + 25% C12 + 15% C16 (Typical)", "unit": null },
+          { "name": "Ethanol + Water", "value": "Balance", "unit": null },
+          { "name": "Color, APHA", "value": 150, "unit": null, "qualifier": "max" },
+          { "name": "Free amine", "value": 1.5, "unit": "%", "qualifier": "max" }
+        ]
+      }
+    ],
+    "packaging_options": [
+      "200kgs drum",
+      "950kgs IBC drum"
+    ],
+    "applications": [
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Cationic surfactant and a non-oxidizing fungicide.",
+          "Has a broad-spectrum and highly efficient bactericidal and algaecidal ability.",
+          "Can effectively control the reproduction of bacteria and algae and the growth of slime in water.",
+          "Has good slime stripping effect and certain dispersing and penetrating effects.",
+          "Also has certain degreasing, deodorizing and corrosion inhibition effects."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "g7b8c9d0-e1f2-3456-7890-abcdef012345",
+    "name": "Benzyl Acetate",
+    "cas_no": "140-11-4",
+    "ec_number": "205-399-7",
+    "molecular_formula": "C9H10O2",
+    "description": "Benzyl acetate is an organic compound with a chemical formula of C9H10O2. It is a colorless liquid with a rich jasmine aroma. Benzyl Acetate is used as a composition of perfumery (floral, fruity; reminiscent of jasmine) and flavouring (Reminiscent of apple and pear). It is used as a solvent in plastics and resin, cellulose acetate, nitrate, oils, lacquers, polishes and inks.",
+    "characteristics": [
+      "Clear colourless liquid.",
+      "Insoluble in glycerol, but miscible with alcohols, ethers, ketones, aliphatic hydrocarbons, aromatic hydrocarbons, etc."
+    ],
+    "typical_properties": [
+      { "name": "Appearance", "value": "Colorless transparent liquid", "unit": null },
+      { "name": "Odor", "value": "Sweet, floral, fruity, fresh odor", "unit": null },
+      { "name": "Assay", "value": 99, "unit": "%", "qualifier": "min" },
+      { "name": "Specific gravity", "min_value": 1.052, "max_value": 1.056, "unit": null },
+      { "name": "Refractive index", "min_value": 1.500, "max_value": 1.504, "unit": null },
+      { "name": "Acidity (mg KOH/g)", "value": 0.5, "unit": null, "qualifier": "max" },
+      { "name": "Chloride test", "value": "Negative", "unit": null }
+    ],
+    "packaging_options": [
+      "200 kgs iron drum",
+      "IBC drum",
+      "ISO Tank"
+    ],
+    "applications": [
+      {
+        "industry": "Flavor & Fragrance",
+        "uses": [
+          "Mainly used as the main ingredient of jasmine extracts, soap flavoring agents and other ingredients of spices and flavors."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "h8c9d0e1-f2g3-4567-8901-234567890abc",
+    "name": "Benzyl Chloride",
+    "cas_no": "100-44-7",
+    "ec_number": "202-853-6",
+    "molecular_formula": "C7H7Cl",
+    "description": "Benzyl chloride is widely used as an intermediate for manufacturing organic compounds including benzyl alcohol, Benzyl Cyanide and other benzyl compounds. It is used in fuel as a gum inhibitor. Its oxidation reaction with an alkali produces Benzaldehyde, alpha-Chlorinated Toluenes, used in the end applications of perfumery, dyes, pharmaceuticals, synthetic resins, photographic chemicals, warfare chemicals, Penicillins, quaternary ammonium compounds, plasticizer and esters.",
+    "characteristics": [
+      "Clear liquid with unpleasant pungent smell.",
+      "Not soluble in water, but soluble in benzene, ethanol, ether, chloroform and other organic solvents.",
+      "Flammable when near heat, open flame or oxidant."
+    ],
+    "typical_properties": [
+      { "name": "Boiling point", "value": 179.6, "unit": "℃" },
+      { "name": "Freezing point", "value": -39.2, "unit": "℃" }
+    ],
+    "grade_specific_properties": [
+      {
+        "grade": "Qualified",
+        "properties": [
+          { "name": "Color (Hazen)", "value": 30, "unit": null, "qualifier": "max" },
+          { "name": "Purity", "value": 99.0, "unit": "%", "qualifier": "min" },
+          { "name": "Water", "value": 0.03, "unit": "%", "qualifier": "max" },
+          { "name": "Acidity (as HCl)", "value": 0.03, "unit": "%", "qualifier": "max" }
+        ]
+      },
+      {
+        "grade": "Superior",
+        "properties": [
+          { "name": "Color (Hazen)", "value": 20, "unit": null, "qualifier": "max" },
+          { "name": "Purity", "value": 99.5, "unit": "%", "qualifier": "min" },
+          { "name": "Water", "value": 0.03, "unit": "%", "qualifier": "max" },
+          { "name": "Benzylidene Chloride", "value": 0.25, "unit": "%", "qualifier": "max" },
+          { "name": "Toluene", "value": 0.05, "unit": "%", "qualifier": "max" },
+          { "name": "Chlorotoluene", "value": 0.15, "unit": "%", "qualifier": "max" },
+          { "name": "Acidity (as HCl)", "value": 0.03, "unit": "%", "qualifier": "max" }
+        ]
+      }
+    ],
+    "packaging_options": [
+      "200kgs plastic drum",
+      "ISO tank",
+      "IBC drum"
+    ],
+    "applications": [
+      {
+        "industry": "Chemical Intermediate",
+        "uses": [
+          "Important chemical and pharmaceutical intermediate.",
+          "Used as a dye intermediate and in the synthesis of tannins, spices, and medicines.",
+          "In the pharmaceutical and pesticide industries, can be used to synthesize benzyl nitrile, phenylacetic acid."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "i9d0e1f2-g3h4-5678-9012-34567890abcd",
+    "name": "Butyl Acetate",
+    "cas_no": "123-86-4",
+    "ec_number": "204-658-1",
+    "molecular_formula": "CH3COOC4H9",
+    "description": "Butyl acetate is an excellent organic solvent with good solubility for ethyl cellulose, cellulose acetate butyrate, polystyrene, methacrylate resin, chlorinated rubber, and a variety of natural gums.",
+    "characteristics": [
+      "Colorless, transparent liquid with pleasant fruity odor.",
+      "Lower homologues are insoluble in water; miscible with organic solvents such as alcohol, ether, and ketone.",
+      "Flammable.",
+      "Acute toxicity is low, but it is highly irritating to the eyes and nose, and can cause anesthesia at high concentrations."
+    ],
+    "typical_properties": [
+      { "name": "Appearance", "value": "Clear liquid", "unit": null },
+      { "name": "Purity (GC)", "value": 99.5, "unit": "%", "qualifier": "min" },
+      { "name": "Water", "value": 0.05, "unit": "%", "qualifier": "max" },
+      { "name": "Acidity (as HAc)", "value": 0.005, "unit": "%", "qualifier": "max" },
+      { "name": "Residue on ignation", "value": 0.005, "unit": "%", "qualifier": "max" },
+      { "name": "Color (Pt-Co)", "value": 10, "unit": null, "qualifier": "max" }
+    ],
+    "packaging_options": [
+      "170 kgs in drum",
+      "bulk into ISOTANK"
+    ],
+    "applications": [
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Used as a solvent in the production of nitrocellulose varnish, fabrics, artificial leather and plastics.",
+          "Extractant in the petroleum and pharmaceutical industries.",
+          "Used in the compounding of spices and as a component of various flavors such as banana, pineapple, apricot and pear."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "j0e1f2g3-h4i5-6789-0123-4567890abcde",
+    "name": "Cyanuric Acid",
+    "cas_no": "108-80-5",
+    "ec_number": "203-618-0",
+    "molecular_formula": "C3H3N3O3",
+    "description": "Cyanuric acid (also known as tricyanic acid), (2,4,6-triazinettriol); s-triazinetriol (sym-triazinetriol). The chemical formula is C3H3N3O3. There are two isomers, namely keto and enol structures, and it usually exists as a mixture of the two isomers. Cyanuric acid is mainly used to make chlorinated derivatives, used to synthesize cyanuric acid formaldehyde resin, epoxy resin, herbicide, etc.",
+    "characteristics": [
+      "White crystals, precipitated from water, with two crystal waters.",
+      "Slightly bitter, basically non-toxic.",
+      "Soluble in hot water, slightly soluble in cold water, the aqueous solution is acidic.",
+      "Soluble in potassium hydroxide and sodium hydroxide aqueous solutions.",
+      "Insoluble in cold alcohol, ether, benzene and other organic solvents."
+    ],
+    "typical_properties": [
+      { "name": "Appearance", "value": "White crystalline powder or granular or tablet", "unit": null },
+      { "name": "Content", "value": 98.5, "unit": "%", "qualifier": "min" },
+      { "name": "pH", "min_value": 4, "max_value": 5, "unit": null },
+      { "name": "Water", "value": 0.5, "unit": "%", "qualifier": "max" },
+      { "name": "Insolubles in DMF", "value": 0.5, "unit": "%", "qualifier": "max" },
+      { "name": "Ash", "value": 0.1, "unit": "%", "qualifier": "max" }
+    ],
+    "data_notes": "The molecular formula `C4H6O3` given in the source is incorrect for Cyanuric Acid. The correct formula is `C3H3N3O3`.",
+    "packaging_options": [
+      "25 kgs net bag",
+      "1,000 kgs net jumbo bag"
+    ],
+    "applications": [
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Used in making of salts and esters of Cyanuric acid.",
+          "Used in the synthesis of new antiseptic, water treatment agent, bleaching agent, chlorinated agent, brominating agent, antioxidant, coating, herbicide, cyanidation moderator of metal.",
+          "Used as chlorine stabilizer, fire retardant of nylon, plastic and polyester.",
+          "Cosmetic additives.",
+          "Used in resin."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "k1f2g3h4-i5j6-7890-1234-567890abcdef",
+    "name": "Cyclohexylamine",
+    "cas_no": "108-91-8",
+    "ec_number": "203-629-0",
+    "molecular_formula": "C6H13N",
+    "description": "Cyclohexylamine is used in the manufacturing of chemical intermediates, insecticide intermediates, rubber accelerators, water treatment chemicals and corrosion inhibitors.",
+    "characteristics": [
+      "Colorless to yellow liquid",
+      "Soluble in water and miscible in most organic solvents."
+    ],
+    "typical_properties": [
+      { "name": "Appearance", "value": "Colorless to light yellow clear liquid", "unit": null },
+      { "name": "Cyclohexylamine (GC)", "value": 99.3, "unit": "%", "qualifier": "min" },
+      { "name": "Aniline", "value": 0.1, "unit": "%", "qualifier": "max" },
+      { "name": "Dicyclohexylamine", "value": 0.1, "unit": "%", "qualifier": "max" },
+      { "name": "Chroma", "value": 30, "unit": null, "qualifier": "max" },
+      { "name": "Water", "value": 0.1, "unit": "%", "qualifier": "max" }
+    ],
+    "packaging_options": [
+      "180 kg/iron drum"
+    ],
+    "applications": [
+      {
+        "industry": "Chemical Synthesis",
+        "uses": [
+          "For the synthesis of desulfurizers, corrosion inhibitors, vulcanization promoters, emulsifiers, antistatic agents, latex coagulants, petroleum product additives, corrosion inhibitors, fungicides, pesticides."
+        ]
+      },
+      {
+        "industry": "Food Additive Sweetener",
+        "uses": [
+          "Raw material for Cyclohexylamine sulfonate and sodium cyclamate (sweetener 30 times sweeter than sucrose, product name is cyclamate)."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "l2g3h4i5-j6k7-890a-bcde-f0123456789a",
+    "name": "Dicyclopentadiene",
+    "cas_no": "77-73-6",
+    "ec_number": "201-052-9",
+    "molecular_formula": "C10H12",
+    "description": "DCPD hydrogenated resin is a water-white tackifying resin prepared by polymerization and hydrogenation with dicyclopentadiene (DCPD) as the main raw material. It has good tackifying properties, compatibility, thermal stability and light stability. Product use: DCPD hydrogenated resin is widely used in rubber, adhesives, printing inks, high-grade coatings, hot melt adhesives and other fields.",
+    "characteristics": [
+      "Colorless to light yellow liquid with ammonia smell",
+      "Miscible with alcohol and ether",
+      "Soluble in hot water",
+      "Slightly soluble in cold water."
+    ],
+    "typical_properties": [],
+    "data_notes": "The listed characteristics ('Colorless to light yellow liquid with ammonia smell, miscible with alcohol and ether, soluble in hot water, slightly soluble in cold water') seem like a copy-paste error from an amine-based product, not characteristic of Dicyclopentadiene itself.",
+    "grade_specific_properties": [
+      {
+        "grade": "97% Min",
+        "properties": [
+          { "name": "Appearance", "value": "Transparent liquid, without mechanical impurities", "unit": null },
+          { "name": "Colority", "value": 50, "unit": "Hazen", "qualifier": "max" },
+          { "name": "DCPD Content", "value": 97, "unit": "%", "qualifier": "min" },
+          { "name": "Inhibitor (BHT)", "min_value": 100, "max_value": 150, "unit": "ppm" },
+          { "name": "Moisture", "value": 100, "unit": "ppm", "qualifier": "max" },
+          { "name": "SO4", "value": 0.005, "unit": "%", "qualifier": "max" },
+          { "name": "Heavy metals (as Pb)", "value": 0.001, "unit": "%", "qualifier": "max" }
+        ]
+      },
+      {
+        "grade": "85% Min",
+        "properties": [
+          { "name": "Appearance", "value": "Transparent liquid, without mechanical impurities", "unit": null },
+          { "name": "Colority", "value": 100, "unit": "Hazen", "qualifier": "max" },
+          { "name": "DCPD Content", "value": 85, "unit": "%", "qualifier": "min" },
+          { "name": "Inhibitor (DMF)", "value": 1000, "unit": "ppm", "qualifier": "max" },
+          { "name": "Inhibitor (PTBC)", "min_value": 50, "max_value": 200, "unit": "ppm" },
+          { "name": "Moisture", "value": 200, "unit": "ppm", "qualifier": "max" },
+          { "name": "SO4", "value": 0.005, "unit": "%", "qualifier": "max" },
+          { "name": "Heavy metals (as Pb)", "value": 0.001, "unit": "%", "qualifier": "max" }
+        ]
+      }
+    ],
+    "packaging_options": [
+      "Bulk into ISOTANK"
+    ],
+    "applications": [
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Used in high energy fuel, metal derivatives, DCPD petroleum resin, epoxy resin, unsaturated polyesters resins, polymer, norbornene, drug, flavor and fine chemicals.",
+          "Can be also used to produce value-added chemicals such as pesticide, drug, flavor and fire retardant."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "m3h4i5j6-k7l8-90ab-cdef-0123456789ab",
+    "name": "Di Basic Ester (DBE)",
+    "cas_no": "95481-62-2",
+    "ec_number": null,
+    "molecular_formula": "C21H36O12",
+    "description": "Environmental-friendly high boiling point solvent DBE is the environmental-friendly high boiling point solvent with biodegradation, and is widely used in dope industry, printing ink industry and other fields.",
+    "characteristics": [],
+    "typical_properties": [
+      { "name": "Appearance", "value": "Colorless transparent liquid", "unit": null },
+      { "name": "Ester Content", "value": 99.0, "unit": "%", "qualifier": "min" },
+      { "name": "Dimethyl Glutarate", "min_value": 55, "max_value": 65, "unit": "%" },
+      { "name": "Dimethyl Succinate", "min_value": 15, "max_value": 25, "unit": "%" },
+      { "name": "Dimethyl Adipate", "min_value": 10, "max_value": 25, "unit": "%" },
+      { "name": "Moisture", "value": 0.1, "unit": "%", "qualifier": "max" },
+      { "name": "Acid Value (mg KOH /g)", "value": 0.2, "unit": null, "qualifier": "max" },
+      { "name": "Color (APHA)", "value": 15, "unit": null, "qualifier": "max" },
+      { "name": "Density (20℃)", "min_value": 1.076, "max_value": 1.096, "unit": "g/ml" },
+      { "name": "Distillation Range", "min_value": 195, "max_value": 230, "unit": "℃" }
+    ],
+    "packaging_options": [
+      "Iron drum",
+      "special plastic drum",
+      "220kgs for net weight",
+      "IBC",
+      "ISOTANK"
+    ],
+    "applications": [
+      {
+        "industry": "Coatings & Paints",
+        "uses": [
+          "Extensively applied in coil coating, auto painting, packaging coating, carpentry coating, can coating, insulating varnish coating."
+        ]
+      },
+      {
+        "industry": "Printing Ink",
+        "uses": [
+          "High-grade ink."
+        ]
+      },
+      {
+        "industry": "Foundry Resin Industry",
+        "uses": []
+      },
+      {
+        "industry": "Solvent Replacement",
+        "uses": [
+          "Can be the substitute of isophorone, cyclohexanone, ether type of toxic and traditional pungent odor solvents."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n4i5j6k7-l8m9-0abc-def0-123456789abc",
+    "name": "Dimer Acid",
+    "cas_no": "61788-89-4",
+    "ec_number": "500-148-0",
+    "molecular_formula": "C36H64O4",
+    "description": "Dimer acid, usually refers to dimer fatty acid, is a complex mixture, dimer acid refers to the dimer of linear unsaturated fatty acid or unsaturated fatty acid ester with linoleic acid of natural oil as the main component, which is self-condensed by Diels-Alder cycloaddition reaction under the catalysis of white clay. It is a mixture of multiple isomers, in which the main components are dimer, a small amount of trimer or polymer and a trace amount of unreacted monomer.",
+    "characteristics": [
+      "Light yellow liquid, flash point 280-350℃.",
+      "Soluble in acetone, ethanol, ether, aliphatic, naphtha and almost all other solvents."
+    ],
+    "typical_properties": [
+      { "name": "Appearance", "value": "Light yellow liquid", "unit": null },
+      { "name": "Dimer acid", "value": 76, "unit": "%", "qualifier": "min" },
+      { "name": "Mono acid", "value": 20, "unit": "%", "qualifier": "max" },
+      { "name": "Trimer acid", "value": 4, "unit": "%", "qualifier": "max" },
+      { "name": "Colority", "value": 5, "unit": "Garner", "qualifier": "max" },
+      { "name": "Acidity (mg KOH/g)", "value": 190, "unit": null, "qualifier": "min" },
+      { "name": "Saponification (mg KOH/g)", "value": 192, "unit": null, "qualifier": "min" },
+      { "name": "Viscosity (25 °C)", "min_value": 2000, "max_value": 3000, "unit": "mPa.s" }
+    ],
+    "packaging_options": [
+      "190 kgs net in drum",
+      "950 kgs net in IBC drum"
+    ],
+    "applications": [
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Widely used in the fields of synthetic printed circuit board materials, ink manufacturing, rocket engine materials."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "o5j6k7l8-m9n0-abcd-ef01-23456789abcd",
+    "name": "Dimethyl Carbonate",
+    "cas_no": "616-38-6",
+    "ec_number": "210-478-4",
+    "molecular_formula": "C3H6O3",
+    "description": "Dimethyl carbonate is an organic compound with the chemical formula C3H6O3. It is a low-toxic, environmentally friendly, and widely used chemical raw material. It is an important organic synthesis intermediate. Its molecular structure contains functional groups such as carbonyl, methyl, and methoxy. It has a variety of reaction properties and is safe, convenient, less polluting, and easy to transport in production.",
+    "characteristics": [
+      "Clear, colorless liquid with a pleasant odor.",
+      "Denser than water and slightly soluble in water.",
+      "Vapors are heavier than air.",
+      "Used to make other chemicals and as a special purpose solvent."
+    ],
+    "typical_properties": [
+      { "name": "Appearance", "value": "Colorless transparent liquid", "unit": null },
+      { "name": "Content", "value": 99.90, "unit": "%", "qualifier": "min" },
+      { "name": "Moisture", "value": 0.02, "unit": "%", "qualifier": "max" },
+      { "name": "MeOH Content", "value": 0.02, "unit": "%", "qualifier": "max" },
+      { "name": "Density (20°C)", "min_value": 1.066, "max_value": 1.076, "unit": "g/cm³" },
+      { "name": "Color (APHA Color)", "value": 5, "unit": null, "qualifier": "max" }
+    ],
+    "packaging_options": [
+      "200kg iron drum",
+      "IBC drum",
+      "ISO TANK"
+    ],
+    "applications": [
+      {
+        "industry": "Paints & Adhesives",
+        "uses": [
+          "Environmentally friendly green chemical product.",
+          "Low toxicity solvents for toluene, xylene, ethyl acetate, butyl acetate, acetone or butanone."
+        ]
+      },
+      {
+        "industry": "Chemical Synthesis",
+        "uses": [
+          "Ideal substitute of highly toxic product such as phosgene, dimethyl sulfate, and methyl chloroformate.",
+          "Synthesis for polycarbonate, diphenyl carbonate, and isocyanate.",
+          "Synthesis of anti-infective drugs, anti-inflammatory medicines, vitamin-class medicines and central nervous system drugs.",
+          "Production of methyl isocyanate, carbamate drugs, anisole."
+        ]
+      },
+      {
+        "industry": "Automotive",
+        "uses": [
+          "Gasoline additives."
+        ]
+      },
+      {
+        "industry": "Lithium Battery",
+        "uses": [
+          "Electrolyte."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "p6k7l8m9-n0o1-2345-6789-abcdef012345",
+    "name": "Dimethyl Disulfide (DMDS)",
+    "cas_no": "624-92-0",
+    "ec_number": "210-871-0",
+    "molecular_formula": "C2H6S2",
+    "description": "Dimethyl disulfide (DMDS) is an organic chemical compound with the molecular formula CH3SSCH3. It is a flammable liquid with an unpleasant, garlic-like odor. The compound is colorless although impure samples often appear yellowish.",
+    "characteristics": [
+      "Light yellow transparent liquid.",
+      "Insoluble in water, miscible with ethanol, ether and acetic acid.",
+      "Has a foul odor, boiling point 109.7℃.",
+      "Melting point -85℃."
+    ],
+    "typical_properties": [
+      { "name": "Appearance", "value": "Clear liquid", "unit": null },
+      { "name": "Assay", "value": 99.5, "unit": "%", "qualifier": "min" },
+      { "name": "Color, APHA", "value": 30, "unit": null, "qualifier": "max" },
+      { "name": "Water", "value": 0.3, "unit": "%", "qualifier": "max" }
+    ],
+    "packaging_options": [
+      "200kgs drum"
+    ],
+    "applications": [
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Widely used sulfur-containing organic compound, used in organic synthesis, methylsulfonic acid, tetramethylsulfonyl chloride and pesticide intermediates",
+          "Organic solvent."
+        ]
+      },
+      {
+        "industry": "Petroleum Technology",
+        "uses": [
+          "Anti-corrosion and anti-coking agent for ethane cracking furnaces",
+          "Vulcanizing agent for gasoline hydrogenation catalysis",
+          "Inhibitor of hydrogenation cracking in benzene nuclear dehydroxylation reactions."
+        ]
+      },
+      {
+        "industry": "Rubber Industry",
+        "uses": [
+          "Solvent",
+          "Regeneration agent",
+          "Softener",
+          "Plasticizer."
+        ]
+      },
+      {
+        "industry": "Other Applications",
+        "uses": [
+          "Additive for fuels and lubricants",
+          "Intermediate for the preparation of pesticides and insecticides",
+          "Inhibitor for some organic chemical reactions."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "q7l8m9n0-o1p2-3456-789a-bcdef0123456",
+    "name": "N,N-Dimethylcyclohexylamine (DMCHA)",
+    "cas_no": "98-94-2",
+    "ec_number": "202-715-5",
+    "molecular_formula": "C8H17N",
+    "description": "N,N-dimethylcyclohexylamine is an organic compound with the chemical formula C8H17N. It is mainly used as an intermediate of catalysts and rubber accelerators, and can also be used for fabric treatment.",
+    "characteristics": [
+      "Colorless transparent liquid",
+      "Insoluble in water, soluble in most organic solvents such as ethanol and ether."
+    ],
+    "typical_properties": [
+      { "name": "Appearance", "value": "Clear liquid", "unit": null },
+      { "name": "Purity (GC)", "value": 99, "unit": "%", "qualifier": "min" },
+      { "name": "Moisture", "value": 0.5, "unit": "%", "qualifier": "max" }
+    ],
+    "packaging_options": [
+      "160kgs drum"
+    ],
+    "applications": [
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Mainly used as an intermediate for catalysts and rubber accelerators.",
+          "Can also be used for fabric treatment."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "r8m9n0o1-p2q3-4567-89ab-cdef01234567",
+    "name": "2,2-Dimorpholinodiethylether (DMDEE)",
+    "cas_no": "6425-39-4",
+    "ec_number": "229-194-7",
+    "molecular_formula": null,
+    "description": null,
+    "characteristics": [],
+    "typical_properties": [
+      { "name": "Active content (GC)", "value": 99, "unit": "%", "qualifier": "min" },
+      { "name": "Appearance", "value": "colorless to yellow liquid", "unit": null },
+      { "name": "Water", "value": 0.5, "unit": "%", "qualifier": "max", "data_notes": "Also available with max 0.1% water." }
+    ],
+    "packaging_options": [
+      "210 kg drums"
+    ],
+    "applications": []
+  },
+  {
+    "id": "s9n0o1p2-q3r4-5678-9abc-def012345678",
+    "name": "Dimethyl Sulfoxide (DMSO)",
+    "cas_no": "67-68-5",
+    "ec_number": "200-664-3",
+    "molecular_formula": "C2H6OS",
+    "description": "Dimethyl sulfoxide (DMSO) is a sulfur-containing organic compound with the molecular formula (CH3)2SO. It is a colorless, odorless, transparent liquid at room temperature and a hygroscopic flammable liquid. It has the characteristics of high polarity, high boiling point, aprotic, miscible with water, extremely low toxicity, good thermal stability, and can be dissolved in most organic substances such as ethanol, propanol, benzene and chloroform. It is known as the \"universal solvent.\"",
+    "characteristics": [],
+    "typical_properties": [],
+    "packaging_options": [],
+    "applications": []
+  },
+  {
+    "id": "t0o1p2q3-r4s5-6789-abcd-ef0123456789",
+    "name": "Dioctyl Sebacate (DOS)",
+    "cas_no": "122-62-3",
+    "ec_number": "204-558-8",
+    "molecular_formula": "C26H50O4",
+    "description": "Dioctyl sebacate, also known as dioctyl sebacate, has a molecular formula of C26H50O4 and is an ester organic compound, mainly used as a low-temperature plasticizer.",
+    "characteristics": [
+      "Transparent liquid.",
+      "Insoluble in water, miscible with ethanol, ether and acetic acid.",
+      "Has a foul odor, boiling point 109.7℃.",
+      "Melting point -85℃."
+    ],
+    "typical_properties": [
+      { "name": "Appearance", "value": "Transparent liquid, no suspension object", "unit": null },
+      { "name": "Colority (Pt-Co)", "value": 30, "unit": null, "qualifier": "max" },
+      { "name": "Purity", "value": 99, "unit": "%", "qualifier": "min" },
+      { "name": "Moisture", "value": 0.1, "unit": "%", "qualifier": "max" },
+      { "name": "Acidity (mgKOH/g)", "value": 0.04, "unit": null, "qualifier": "max" },
+      { "name": "Specific gravity", "min_value": 0.913, "max_value": 0.916, "unit": "g/cm³" }
+    ],
+    "data_notes": "The characteristics regarding 'foul odor, boiling point 109.7℃, melting point -85℃' appear to be copy-pasted in error from Dimethyl Disulfide (DMDS), as these are not typical properties of Dioctyl Sebacate.",
+    "packaging_options": [
+      "200kgs drum"
+    ],
+    "applications": [
+      {
+        "industry": "Plasticizer",
+        "uses": [
+          "Used as a plasticizer for PVC, Nitrocelluloses, Styrene resins, and synthetic rubbers where low temperature performance is required.",
+          "Compliant with FDA CFR 21 for food contact materials.",
+          "Used as anti-frosting cable, artificial leather, outdoor cable, PVC linoleum, resins and synthetic rubbers."
+        ]
+      },
+      {
+        "industry": "Lubricants",
+        "uses": [
+          "Used in lubricants to allow more mobility at lower temperatures."
+        ]
+      },
+      {
+        "industry": "Personal Care",
+        "uses": [
+          "Provides a silky feel and spreads easily.",
+          "Found in deodorants and antiperspirants, makeup, skin conditioners, lotions, and sunscreens."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "u1p2q3r4-s5t6-789a-bcde-f0123456789a",
+    "name": "Formic Acid",
+    "cas_no": "64-18-6",
+    "ec_number": "200-579-1",
+    "molecular_formula": "CH2O2",
+    "description": "Formic acid is colorless fuming and inflammable liquid with strong irritating smell. Formic acid and its aqueous solution can dissolve many metals, metal oxides, hydroxides and salts. Formate can be dissolved in water and can be used as chemical cleaning agent. Formic acid does not contain chloride ion and can be used for cleaning equipment containing stainless steel materials.",
+    "characteristics": [
+      "A colorless, transparent, fuming liquid with a pungent odor",
+      "Easily soluble in water, alcohol and ether.",
+      "Has strong acidity and reducing properties."
+    ],
+    "typical_properties": [
+      { "name": "Appearance", "value": "Clear liquid", "unit": null },
+      { "name": "Assay", "value": 85, "unit": "%", "qualifier": "min" },
+      { "name": "Color index", "value": 20, "unit": null, "qualifier": "max" },
+      { "name": "Ash", "value": 0.02, "unit": "%", "qualifier": "max" },
+      { "name": "Sulfate", "value": 0.002, "unit": "%", "qualifier": "max" },
+      { "name": "Chloride", "value": 0.005, "unit": "%", "qualifier": "max" },
+      { "name": "Iron", "value": 0.0005, "unit": "%", "qualifier": "max" }
+    ],
+    "data_notes": "The molecular formula `C4H6O2` given in the source is incorrect for Formic Acid. The correct formula is `CH2O2`.",
+    "packaging_options": [
+      "250kgs drum"
+    ],
+    "applications": [
+      {
+        "industry": "Pesticides",
+        "uses": [
+          "Triadimefon",
+          "MET",
+          "Insecticidal ether."
+        ]
+      },
+      {
+        "industry": "Leather Industry",
+        "uses": [
+          "Tanning agents for leather."
+        ]
+      },
+      {
+        "industry": "Dye Industry",
+        "uses": [
+          "Acid dye."
+        ]
+      },
+      {
+        "industry": "Rubber Industry",
+        "uses": [
+          "Nature Rubber's coagulation."
+        ]
+      },
+      {
+        "industry": "Steel Industry",
+        "uses": [
+          "Acid Cleaning for steel."
+        ]
+      },
+      {
+        "industry": "Paper Industry",
+        "uses": [
+          "Pulp manufacturing."
+        ]
+      },
+      {
+        "industry": "Feed Industry",
+        "uses": [
+          "Make feed."
+        ]
+      },
+      {
+        "industry": "General Chemical",
+        "uses": [
+          "Formamide",
+          "Dimethylformamide",
+          "Antioxidant."
+        ]
+      },
+      {
+        "industry": "Medicine Industry",
+        "uses": [
+          "Amino acid",
+          "Caffeine",
+          "Vitamins B1."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "v2w3x4y5-z6a7-bcde-f012-345678901234",
+    "name": "Furfuryl Alcohol",
+    "cas_no": "98-00-0",
+    "ec_number": "202-626-1",
+    "molecular_formula": "C5H6O2",
+    "description": "Furfuryl alcohol is an important organic chemical raw material with a wide range of uses. It is an important heterocyclic compound and organic synthesis raw material in industrial production.",
+    "characteristics": [
+      "Colorless to light yellow transparent liquid",
+      "Soluble in water, miscible in ethanol, ether, benzene, chloroform",
+      "Its vapor forms explosive mixture with air.",
+      "Easy to polymerize in acid to form a resin that is difficult to melt."
+    ],
+    "typical_properties": [
+      { "name": "Appearance", "value": "Colorless to light yellow transparent liquid", "unit": null },
+      { "name": "Content", "value": 98.50, "unit": "%", "qualifier": "min" },
+      { "name": "Water", "value": 0.20, "unit": "%", "qualifier": "max" },
+      { "name": "Aldehyde", "value": 0.40, "unit": "%", "qualifier": "max" },
+      { "name": "Acidity", "value": 0.01, "unit": "mol/L" },
+      { "name": "Cloud point", "value": 9.0, "unit": "℃", "qualifier": "max" },
+      { "name": "Refractive index", "min_value": 1.485, "max_value": 1.488, "unit": null },
+      { "name": "Density", "min_value": 1.129, "max_value": 1.135, "unit": null }
+    ],
+    "packaging_options": [
+      "250kg iron drum"
+    ],
+    "applications": [
+      {
+        "industry": "Polymer & Resin",
+        "uses": [
+          "Used to produce acetylactic acid and furan resins with various properties.",
+          "Used in furfuryl alcohol resin, silt-formaldehyde resin and phenolic resin.",
+          "Used to make plasticizers (cold resistance is better than that of esters of butanol and octanol)."
+        ]
+      },
+      {
+        "industry": "Solvent & Lubricant",
+        "uses": [
+          "Selective solvent, dispersant and lubricant.",
+          "Good solvent for varnish and pigment and rocket fuel."
+        ]
+      },
+      {
+        "industry": "Chemical Synthesis",
+        "uses": [
+          "Hydrogenation can produce tetrahydrofurfuryl alcohol.",
+          "Intermediate for synthesizing dyes and medicines, manufacturing chemical intermediates, and making pyridine.",
+          "Produces calcium fructose."
+        ]
+      },
+      {
+        "industry": "Other Industries",
+        "uses": [
+          "Synthetic fibers",
+          "Rubber",
+          "Pesticides",
+          "Foundry industries."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "w3x4y5z6-a7b8-cdef-0123-456789012345",
+    "name": "Glutaraldehyde",
+    "cas_no": "111-30-8",
+    "ec_number": "203-856-5",
+    "molecular_formula": "C5H8O2",
+    "description": "Glutaraldehyde is an organic compound with the chemical formula C5H8O2. It is often used as a fungicide, food industry processing aid, disinfectant, tanning agent, wood preservative, medicine and raw material for polymer synthesis, etc.",
+    "characteristics": [
+      "Colorless or light yellow transparent liquid.",
+      "Soluble in water and easily soluble in organic solvents such as ethanol and ether."
+    ],
+    "typical_properties": [],
+    "grade_specific_properties": [
+      {
+        "grade": "50% Solution, industrial grade",
+        "properties": [
+          { "name": "Content", "value": 50, "unit": "%", "qualifier": "min" },
+          { "name": "pH", "min_value": 3, "max_value": 5, "unit": null },
+          { "name": "Boiling point", "value": 187, "unit": "℃", "qualifier": "ca" },
+          { "name": "Melting point", "value": -14, "unit": "℃" },
+          { "name": "Density", "min_value": 1.01, "max_value": 1.02, "unit": null },
+          { "name": "Methanol", "value": 0.5, "unit": "ppm", "qualifier": "max", "data_notes": "Original text: '0.5 max/3 max/7 max'. Using the lowest 'max' value." }
+        ]
+      },
+      {
+        "grade": "25% Solution",
+        "properties": [
+          { "name": "Content", "value": 25, "unit": "%", "qualifier": "min" },
+          { "name": "Water", "value": "Balance", "unit": null },
+          { "name": "Color, APHA", "value": 50, "unit": null, "qualifier": "max" },
+          { "name": "Methanol", "value": 0.5, "unit": "%", "qualifier": "max" }
+        ]
+      }
+    ],
+    "packaging_options": [
+      "220kgs drum"
+    ],
+    "applications": [
+      {
+        "industry": "Disinfectant & Sterilizer",
+        "uses": [
+          "Used as a disinfectant.",
+          "Used in sterilizing medical and dental equipment which cannot be heat sterilized."
+        ]
+      },
+      {
+        "industry": "Tissue & Leather Processing",
+        "uses": [
+          "Used as a fixative for biological tissues and for leather tanning."
+        ]
+      },
+      {
+        "industry": "Chemical Intermediate",
+        "uses": [
+          "Used to produce other compounds."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "x4y5z6a7-b8c9-def0-1234-567890123456",
+    "name": "Glutaric Acid",
+    "cas_no": "110-94-1",
+    "ec_number": "203-817-2",
+    "molecular_formula": "C5H8O4",
+    "description": null,
+    "characteristics": [],
+    "typical_properties": [
+      { "name": "Appearance", "value": "White crystalline powder", "unit": null },
+      { "name": "Assay", "value": 99, "unit": "%", "qualifier": "min" },
+      { "name": "Melting point", "min_value": 96, "max_value": 99, "unit": "C" },
+      { "name": "Moisture", "value": 0.2, "unit": "%", "qualifier": "max" },
+      { "name": "Water insolubles", "value": 0.1, "unit": "%", "qualifier": "max" },
+      { "name": "Residue on ignition", "value": 0.1, "unit": "%", "qualifier": "max" }
+    ],
+    "data_notes": "Molecular formula `HOOC(CH2)3COOH` converted to `C5H8O4` for consistency.",
+    "packaging_options": [
+      "25 kgs net in drum"
+    ],
+    "applications": [
+      {
+        "industry": "Polymer Production",
+        "uses": [
+          "Used in the production of polyester polyols, polyamides, ester plasticizers."
+        ]
+      },
+      {
+        "industry": "Corrosion Inhibitors",
+        "uses": []
+      },
+      {
+        "industry": "Chemical Synthesis",
+        "uses": [
+          "Used in the synthesis of pharmaceuticals, surfactants and metal finishing compounds."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "y5z6a7b8-c9d0-ef12-3456-789012345678",
+    "name": "Glyoxal",
+    "cas_no": "107-22-2",
+    "ec_number": "203-474-9",
+    "molecular_formula": "C2H2O2",
+    "description": "Glyoxal is an organic compound with a molecular formula of C2H2O2 and a molecular weight of 58.036. It is a white or off-white crystalline powder (yellow prisms or irregular flakes, turning white after cooling). It is used as a pharmaceutical intermediate, fabric finishing agent, dye and dye intermediate.",
+    "characteristics": [
+      "Colorless or yellow deliquescent crystals or liquids, with green vapor.",
+      "Soluble in ethanol, ether, and water."
+    ],
+    "typical_properties": [
+      { "name": "Appearance", "value": "Colorless liquid", "unit": null },
+      { "name": "Glyoxal", "min_value": 39.5, "max_value": 40.5, "unit": "%", "data_notes": "Parsed '40+/-0.5' to min/max." },
+      { "name": "Acidity (as HAc)", "value": 0.2, "unit": "%", "qualifier": "max" },
+      { "name": "Color (APHA)", "value": 15, "unit": null, "qualifier": "max" },
+      { "name": "Formaldehyde", "value": 200, "unit": "ppm", "qualifier": "max" }
+    ],
+    "packaging_options": [
+      "250kgs drum"
+    ],
+    "applications": [
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Highly reactive intermediate used for the preparation of copolymers, dyes, pharmaceuticals, pesticides, corrosion inhibitors and photographic chemicals.",
+          "Dispersant for water soluble polymers, starches, cellulosic materials, proteins (casein, gelatin and animal glue), and polyhydroxyl groups.",
+          "Used in soil and cement stabilizing.",
+          "Used to improve moisture resistance in paper, leather and glue.",
+          "Used in embalming fluids, for leather tanning, and for rayon shrink-proofing.",
+          "Sulfide scavenger."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "z6a7b8c9-d0e1-f234-5678-901234567890",
+    "name": "m-CHLOROANILINE",
+    "cas_no": "108-42-9",
+    "ec_number": "203-581-0",
+    "molecular_formula": "C6H6ClN",
+    "description": null,
+    "characteristics": [],
+    "typical_properties": [
+      { "name": "Appearance", "value": "Clear to light amber liquid", "unit": null },
+      { "name": "Purity", "value": 99.9, "unit": "%", "qualifier": "min" },
+      { "name": "Aniline", "value": 0.02, "unit": "%", "qualifier": "max" },
+      { "name": "OCA", "value": 0.03, "unit": "%", "qualifier": "max" },
+      { "name": "PCA", "value": 0.02, "unit": "%", "qualifier": "max" },
+      { "name": "Water", "value": 0.1, "unit": "%", "qualifier": "max" }
+    ],
+    "data_notes": "Molecular formula `ClC6H4NH2` converted to `C6H6ClN` for consistency.",
+    "packaging_options": [
+      "250 kgs in drum",
+      "bulk into ISOTANK"
+    ],
+    "applications": [
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Mainly used as an intermediate in the production of agricultural chemicals, AZO dyes and pigments, bactericide or biocide and pharmaceuticals."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "a7b8c9d0-e1f2-3456-7890-123456789012",
+    "name": "Maleic Anhydride",
+    "cas_no": "108-31-6",
+    "ec_number": "203-571-6",
+    "molecular_formula": "C4H2O3",
+    "description": "Maleic Anhydride's biggest single use is in the manufacture of unsaturated polyester resins for use in fibre-reinforced plastics in the automotive, construction, marine, consumer goods and agricultural industries. Producers are working at capacity, but maleic supplies are barely adequate for market requirements due to planned and unplanned downtime in recent days and continued strong demand.",
+    "characteristics": [
+      "At room temperature, it is white crystal with a strong pungent odor.",
+      "Soluble in water, acetone, benzene, chloroform and most other organic solvents."
+    ],
+    "typical_properties": [
+      { "name": "Appearance", "value": "White briquettes", "unit": null },
+      { "name": "Purity", "value": 99.5, "unit": "%", "qualifier": "min" },
+      { "name": "Solidification point", "value": 52.40, "unit": "°C", "qualifier": "min" },
+      { "name": "Molten color (APHA)", "value": 25, "unit": null, "qualifier": "max" }
+    ],
+    "packaging_options": [
+      "25kgs bag",
+      "ISO TANK"
+    ],
+    "applications": [
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Mainly used as raw material for the production of unsaturated polyester resin, alkyd resin, pesticide malathion, high-efficiency and low-toxic pesticide 4049, long-acting iodine amine."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "b8c9d0e1-f234-5678-9012-345678901234",
+    "name": "Melamine",
+    "cas_no": "108-78-1",
+    "ec_number": "203-615-4",
+    "molecular_formula": "C3H6N6",
+    "description": "Melamine also called Cyanuramide, or Triaminotriazine, a colourless, is a crystalline substance belonging to the family of heterocyclic organic compounds, which are used principally as a starting material for the manufacture of synthetic resins. Mainly used in Melamine-formaldehyde resins, Lamination, Adhesive agents, Tableware, Flame retardant, Polyurethane foams, Paints, coating, paper, plastics, Pigments, Thermosetting plastics..",
+    "characteristics": [
+      "A white monoclinic crystal, almost odorless.",
+      "Slightly soluble in water (3.1g/L at room temperature).",
+      "Soluble in formaldehyde, acetic acid, hot ethylene glycol, glycerin, pyridine.",
+      "Insoluble in acetone and ethers.",
+      "Harmful to the body, and cannot be used in food processing or food additives."
+    ],
+    "typical_properties": [
+      { "name": "Appearance", "value": "White crystalline powder", "unit": null },
+      { "name": "Assay", "value": 99.8, "unit": "%", "qualifier": "min" },
+      { "name": "Moisture", "value": 0.1, "unit": "%", "qualifier": "max" },
+      { "name": "Ash", "value": 0.03, "unit": "%", "qualifier": "max" },
+      { "name": "pH", "min_value": 7.5, "max_value": 9.5, "unit": null },
+      { "name": "Colority (APHA)", "value": 20, "unit": null, "qualifier": "max" },
+      { "name": "Turbidity (Kaolin)", "value": 20, "unit": null, "qualifier": "max" }
+    ],
+    "packaging_options": [
+      "25kgs in bag",
+      "big bag"
+    ],
+    "applications": [
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Important nitrogen heterocyclic organic chemical intermediate with urea as raw material.",
+          "Widely used in wood processing, plastics, coatings, water reducers, papermaking, adhesives, textiles, leather, electrical appliances, medicine, flame retardants and other industries."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "c9d0e1f2-g3h4-5678-9012-345678901234",
+    "name": "Methane Sulfonic Acid (MSA)",
+    "cas_no": "75-75-2",
+    "ec_number": "200-898-6",
+    "molecular_formula": "CH4O3S",
+    "description": "Methane sulfonic acid is an organic compound with the chemical formula CH4O3S. Methanesulfonic acid is a raw material for medicine and pesticides. It can also be used as a dehydrating agent, coating curing accelerator, fiber treatment agent, solvent, and catalyst for esterification, esterification and polymerization reactions.",
+    "characteristics": [
+      "Clear, colorless liquid",
+      "Soluble in water, alcohol and ether, but insoluble in alkanes, benzene, toluene.",
+      "Does not decompose in boiling water or hot alkali solution.",
+      "Has a strong corrosive effect on metals such as iron, copper and lead."
+    ],
+    "typical_properties": [],
+    "grade_specific_properties": [
+      {
+        "grade": "70% Purity",
+        "properties": [
+          { "name": "Appearance", "value": "Colorless to pale yellow liquid", "unit": null },
+          { "name": "Purity", "value": 70, "unit": "%", "qualifier": "min" },
+          { "name": "Oxidizable matter", "value": 20, "unit": "ppm", "qualifier": "max" },
+          { "name": "Cl", "value": 10, "unit": "ppm", "qualifier": "max" },
+          { "name": "Fe", "value": 10, "unit": "ppm", "qualifier": "max" },
+          { "name": "Sulfate", "value": 200, "unit": "ppm", "qualifier": "max" },
+          { "name": "Heavy metals", "value": 10, "unit": "ppm", "qualifier": "max" },
+          { "name": "COLOR (APHA)", "value": 25, "unit": null, "qualifier": "max" }
+        ]
+      },
+      {
+        "grade": "99% Purity",
+        "properties": [
+          { "name": "Appearance", "value": "Colorless to pale yellow liquid", "unit": null },
+          { "name": "Purity", "value": 99, "unit": "%", "qualifier": "min" },
+          { "name": "Oxidizable matter", "value": 20, "unit": "ppm", "qualifier": "max" },
+          { "name": "Cl", "value": 100, "unit": "ppm", "qualifier": "max" },
+          { "name": "Fe", "value": 10, "unit": "ppm", "qualifier": "max" },
+          { "name": "Sulfate", "value": 200, "unit": "ppm", "qualifier": "max" },
+          { "name": "Heavy metals", "value": 10, "unit": "ppm", "qualifier": "max" },
+          { "name": "COLOR (APHA)", "value": 50, "unit": null, "qualifier": "max" }
+        ]
+      }
+    ],
+    "packaging_options": [
+      "250kgs drum"
+    ],
+    "applications": [
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Electroplating and electrochemical processes",
+          "Alkylation, esterification and condensation reactions",
+          "Lead recovery",
+          "Chemical intermediate for manufacture of drugs and pesticides",
+          "Petroleum refining and lube oil additives",
+          "Extraction and process solvent",
+          "Plastic stabilizers."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "d0e1f2g3-h4i5-6789-0123-456789012345",
+    "name": "Methyl Acetate",
+    "cas_no": "79-20-9",
+    "ec_number": "201-185-2",
+    "molecular_formula": "C3H6O2",
+    "description": "Methyl acetate is mainly used to replace traditional solvents such as acetone, butanone, ethyl acetate, and cyclopentane. The United States used methyl acetate to replace acetone solvent in 2005. As a new type of organic solvent, methyl acetate is an organic solvent substance that is not restricted for use internationally. It can meet the new environmental protection standards of coatings, inks, resins, and adhesives. It is a green and environmentally friendly product encouraged by industrial policies.",
+    "characteristics": [
+      "Colorless transparent liquid, slightly soluble in water, miscible in organic solvents such as ethanol and ether."
+    ],
+    "typical_properties": [
+      { "name": "Appearance", "value": "Colorless transparent liquid", "unit": null },
+      { "name": "Chromaticity (Hazen, Pt-Co)", "value": 10, "unit": null, "qualifier": "max" },
+      { "name": "Water", "value": 0.05, "unit": "%", "qualifier": "max" },
+      { "name": "Acidity", "value": 0.05, "unit": "%", "qualifier": "max" },
+      { "name": "Purity", "value": 99.5, "unit": "%", "qualifier": "min" },
+      { "name": "Total aldehyde ketone", "value": 0.10, "unit": "%", "qualifier": "max" }
+    ],
+    "packaging_options": [
+      "180kg iron drum",
+      "ISO Tank"
+    ],
+    "applications": [
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Mainly used in pharmaceutical, coating, ink, paint, adhesive, organic solvent required in leather production process, polyurethane foam blowing agent, thinner and other industrial fields."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "e1f2g3h4-i5j6-7890-1234-567890abcdef",
+    "name": "Methyl Ethyl Ketone (MEK)",
+    "cas_no": "78-93-3",
+    "ec_number": null,
+    "molecular_formula": "C4H8O",
+    "description": "Methyl ethyl ketone is used as a solvent for lacquers, adhesives, cleaning materials to be electroplated, degreasing, rubber and rubber cement, printing inks, and paints, wood stains and varnishes, paint removers, in cleaning solutions, as a catalyst, and as a carrier.",
+    "characteristics": [
+      "A colourless liquid with a faint sweet odour.",
+      "Flammable liquid.",
+      "Partially soluble in water, and soluble in most other organic solvents.",
+      "Will float on water while it rapidly dissolves in it."
+    ],
+    "typical_properties": [
+      { "name": "Purity (m/m)", "value": 99.7, "unit": "%", "qualifier": "min" },
+      { "name": "Moisture", "value": 0.05, "unit": "%", "qualifier": "max" },
+      { "name": "Acidity (as acetic acid, m/m)", "value": 0.003, "unit": "%", "qualifier": "max" },
+      { "name": "Alcohol (as butanol, m/m)", "value": 0.3, "unit": "%", "qualifier": "max" },
+      { "name": "Density (20°C)", "min_value": 0.804, "max_value": 0.806, "unit": "g/cm3" },
+      { "name": "Initial boiling point", "value": 78.5, "unit": "°C", "qualifier": "min" },
+      { "name": "Dry point", "value": 81.0, "unit": "°C", "qualifier": "max" },
+      { "name": "Involatile matter", "value": 5, "unit": "mg/100ml", "qualifier": "max" },
+      { "name": "Chroma (in Hazen, Pt-Co)", "value": 10, "unit": null, "qualifier": "max" }
+    ],
+    "packaging_options": [
+      "165kg iron drum",
+      "iso tank"
+    ],
+    "applications": [
+      {
+        "industry": "Solvent",
+        "uses": [
+          "For various coating systems (vinyl, adhesives, nitrocellulose, acrylic coatings).",
+          "In paint removers, lacquers, varnishes, spray paints, sealers, glues, magnetic tapes, printing inks, resins, rosins, cleaning solutions.",
+          "For polymerization."
+        ]
+      },
+      {
+        "industry": "Consumer Products",
+        "uses": [
+          "Household and hobby cements",
+          "Wood-filling products."
+        ]
+      },
+      {
+        "industry": "Petroleum Industry",
+        "uses": [
+          "Dewaxing lubricating oils",
+          "Degreasing of metals."
+        ]
+      },
+      {
+        "industry": "Chemical Intermediate",
+        "uses": [
+          "Production of synthetic leathers, transparent paper and aluminum foil.",
+          "Catalyst."
+        ]
+      },
+      {
+        "industry": "Food Processing",
+        "uses": [
+          "Extraction solvent in the processing of foodstuffs and food ingredients."
+        ]
+      },
+      {
+        "industry": "Medical",
+        "uses": [
+          "Used to sterilize surgical and dental equipment."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "f2g3h4i5-j6k7-890a-bcde-f0123456789a",
+    "name": "Methyl Isobutyl Ketone (MIBK)",
+    "cas_no": "108-10-1",
+    "ec_number": "203-550-1",
+    "molecular_formula": "C6H12O",
+    "description": "Methyl isobutyl ketone (MIBK, 4-methylpentan-2-one) is an organic compound with the condensed chemical formula (CH3)2CHCH2C(O)CH3. This ketone is a colourless liquid that is used as a solvent for gums, resins, paints, varnishes, lacquers, and nitrocellulose.",
+    "characteristics": [
+      "Colorless liquid with pleasant odor.",
+      "Stable.",
+      "Slightly soluble in water and most organic solvents.",
+      "Steam forms an explosive mixture with air.",
+      "With strong local irritation and toxicity."
+    ],
+    "typical_properties": [
+      { "name": "Purity", "value": 99.7, "unit": "%", "qualifier": "min" },
+      { "name": "Chrominance APHA", "value": 10, "unit": null },
+      { "name": "Relative density d202", "min_value": 0.800, "max_value": 0.804, "unit": null },
+      { "name": "Boiling range (95%)", "min_value": 114, "max_value": 117, "unit": null },
+      { "name": "Acidity as Acetic Acid", "value": 0.01, "unit": "%", "qualifier": "max" },
+      { "name": "Non-Volatile Matter", "value": 2, "unit": "%" },
+      { "name": "Water Content WT", "value": 0.1, "unit": "%", "qualifier": "max" }
+    ],
+    "packaging_options": [
+      "Galvanized iron drum package, 165kg/drum"
+    ],
+    "applications": [
+      {
+        "industry": "Solvent",
+        "uses": [
+          "For nitrocellulose, lacquers, and certain polymers and resins."
+        ]
+      },
+      {
+        "industry": "Tire Industry",
+        "uses": [
+          "Precursor to N-(1,3-dimethylbutyl)-N'-phenyl-p-phenylene diamine (6PPD), an antiozonant used in tires (prepared by reductive coupling of MIBK with 4-aminodiphenylamine)."
+        ]
+      },
+      {
+        "industry": "Extraction Solvent",
+        "uses": [
+          "Has low solubility in water, making it useful for liquid-liquid extraction.",
+          "Can be used to extract gold, silver and other precious metals from cyanide solutions.",
+          "Diisobutyl ketone (DIBK), a related lipophilic ketone, is also used for this purpose."
+        ]
+      },
+      {
+        "industry": "Alcohol Denaturant",
+        "uses": [
+          "Used as a denaturing agent for denatured alcohol."
+        ]
+      },
+      {
+        "industry": "Lithography",
+        "uses": [
+          "When mixed with water or isopropyl alcohol, serves as a developer for PMMA electron beam lithography resist."
+        ]
+      },
+      {
+        "industry": "Safety & Defense",
+        "uses": [
+          "Used as a solvent for CS in the preparation of the CS spray used currently by American and British police forces."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "g3h4i5j6-k7l8-90ab-cdef-0123456789ab",
+    "name": "Methyl Methacrylate (MMA)",
+    "cas_no": "80-62-6",
+    "ec_number": "201-297-1",
+    "molecular_formula": "C4H6O2",
+    "description": "Methyl methacrylate, referred to as MMA, is an unsaturated ester. Methyl methacrylate is used in adhesives, lubricants, wood impregnating agents, motor coil impregnating agents, paper polishing agents, textile printing and dyeing auxiliaries, leather treatment agents and insulation perfusion materials, etc.",
+    "characteristics": [
+      "Colorless transparent liquid at room temperature.",
+      "Volatile, explosive, and flammable.",
+      "Its volatile gas has a pungent odor.",
+      "Soluble in alcohols, ethers, ketones, and chlorinated hydrocarbons.",
+      "Slightly soluble in aliphatic ethers and alcohols, and slightly soluble in water."
+    ],
+    "typical_properties": [
+      { "name": "Appearance", "value": "Colorless clear liquid", "unit": null },
+      { "name": "Purity", "value": 99.9, "unit": "%", "qualifier": "min" },
+      { "name": "Water", "value": 0.05, "unit": "%", "qualifier": "max" },
+      { "name": "Inhibitor", "min_value": 5, "max_value": 12, "unit": "ppm" },
+      { "name": "Color (Pt-Co)", "value": 10, "unit": null, "qualifier": "max" }
+    ],
+    "data_notes": "The molecular formula `C4H6O2` given in the source is incorrect for Methyl Methacrylate (MMA). The correct formula is `C5H8O2`.",
+    "packaging_options": [
+      "190kgs net iron drum"
+    ],
+    "applications": [
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Used in the manufacture of organic glass, coatings, lubricant additives, plastics, adhesives, resins, wood impregnation agents, motor coil impregnation agents, ion exchange resins, paper polishes, textile printing and dyeing auxiliaries, leather treatment agents, printing and dyeing auxiliaries and insulation potting materials."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "h4i5j6k7-l8m9-0abc-def0-123456789abc",
+    "name": "Mono Propylene Glycol",
+    "cas_no": "57-55-6",
+    "ec_number": "200-338-0",
+    "molecular_formula": "C3H8O2",
+    "description": "Mono propylene glycol is a synthetic organic compound with the chemical formula C3H802. The substance name is 1,2-propylene glycol. Propylene glycol is an important raw material for unsaturated polyesters, epoxy resins, polyurethane resins, plasticizers, and surfactants. Mainly used to create polymers, but also used as a food additives.",
+    "characteristics": [
+      "Under normal conditions, it is a colorless viscous liquid, almost odorless, slightly sweet when smelled carefully, and miscible with water, ethanol and a variety of organic solvents."
+    ],
+    "typical_properties": [
+      { "name": "Appearance", "value": "Clear liquid", "unit": null },
+      { "name": "Assay", "value": 99.5, "unit": "%", "qualifier": "min" },
+      { "name": "Water", "value": 0.2, "unit": "%", "qualifier": "max" },
+      { "name": "Color (Pt/Co)", "value": 10, "unit": null, "qualifier": "max" },
+      { "name": "Specific gravity", "min_value": 1.035, "max_value": 1.037, "unit": null },
+      { "name": "Refractive index", "min_value": 1.4310, "max_value": 1.4340, "unit": null }
+    ],
+    "data_notes": "The molecular formula `C5H8O2` given in the source is incorrect for Mono Propylene Glycol. The correct formula is `C3H8O2`.",
+    "packaging_options": [
+      "215 kgs in drum",
+      "23 mts/Felixtank",
+      "25mts/ISOTANK"
+    ],
+    "applications": [
+      {
+        "industry": "Automotive & Hydraulic",
+        "uses": [
+          "Used as a main ingredient in automobile antifreeze and engine-cooling liquids and in brake and hydraulic fluids due to its useful properties of low freezing point, involatility and low corrosive activity.",
+          "Replacing ethylene glycol and ethanol as it is less toxic than ethylene glycol."
+        ]
+      },
+      {
+        "industry": "Personal Care",
+        "uses": [
+          "Used in the preparation of body-care surfactants."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "i5j6k7l8-m9n0-abcd-ef01-23456789abcd",
+    "name": "N,N-Dimethylaniline",
+    "cas_no": "121-69-7",
+    "ec_number": "204-493-5",
+    "molecular_formula": "C8H11N",
+    "description": "N,N-dimethylaniline is an organic compound with the chemical formula C8H11N. It is mainly used as a dye intermediate for the preparation of vanillin, azo dyes, and triphenylmethane dyes. It can also be used as a solvent, stabilizer, analytical reagent, etc.",
+    "characteristics": [
+      "Colorless or light yellow transparent liquid.",
+      "Soluble in water and easily soluble in organic solvents such as ethanol and ether."
+    ],
+    "typical_properties": [
+      { "name": "Appearance", "value": "Pale Yellow to brown oily liquid, amine-like odor", "unit": null },
+      { "name": "Purity", "value": 99, "unit": "%", "qualifier": "min" },
+      { "name": "Aniline", "value": 0.3, "unit": "%", "qualifier": "max" },
+      { "name": "N-Methylaniline", "value": 0.5, "unit": "%", "qualifier": "max" },
+      { "name": "Others & Moisture", "value": 0.2, "unit": "%", "qualifier": "max" }
+    ],
+    "packaging_options": [
+      "190 kgs in drum",
+      "ISOTANK"
+    ],
+    "applications": [
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Used as an intermediate to manufacture dyes, vanillin, tetramethyldiaminobenzophenone (white to greenish solid used as important intermediate for making dyes, pigments and photosensitizers) and other organic products.",
+          "Used as a stabilizer for colorimetric peroxidase determination."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "j6k7l8m9-n0o1-2345-6789-abcdef012345",
+    "name": "N,N-Dimethylformamide (DMF)",
+    "cas_no": "68-12-2",
+    "ec_number": "200-679-5",
+    "molecular_formula": "C3H7NO",
+    "description": "Dimethylformamide, DMF is an organic compound with the chemical formula HCON(CH3)2. Its structure is HC(=O)−N(−CH3)2. Commonly abbreviated as DMF (although this initialism is sometimes used for dimethylfuran, or dimethyl fumarate), this colourless liquid is miscible with water and the majority of organic liquids. DMF is a common solvent for chemical reactions. Dimethylformamide is odorless, but technical-grade or degraded samples often have a fishy smell due to impurity of dimethylamine. Dimethylamine degradation impurities can be removed by sparging samples with an inert gas such as argon or by sonicating the samples under reduced pressure. As its name indicates, it is structurally related to formamide, having two methyl groups in the place of the two hydrogens. DMF is a polar (hydrophilic) aprotic solvent with a high boiling point. It facilitates reactions that follow polar mechanisms, such as SN2 reactions.",
+    "characteristics": [
+      "Colorless, transparent liquid that is compatible with water and most organic solvents.",
+      "Pure Dimethylformamide have a special odour, while industrial or spoiled Dimethylformamide have a fishy odor due to the presence of a dimethylamine impurity."
+    ],
+    "typical_properties": [
+      { "name": "DMF", "value": 99.9, "unit": "%", "qualifier": "min" },
+      { "name": "Methanol", "value": 0.0010, "unit": "%", "qualifier": "max" },
+      { "name": "Moisture", "value": 0.050, "unit": "%", "qualifier": "max" },
+      { "name": "Chrominance (Pt-Co)", "value": 5, "unit": null, "qualifier": "max" },
+      { "name": "Alkalinity (Dimethylamine)", "value": 0.0010, "unit": "%", "qualifier": "max" },
+      { "name": "Acidity (Formic acid)", "value": 0.0010, "unit": "%", "qualifier": "max" },
+      { "name": "pH (25°C, 20% Aqueous solution)", "min_value": 6.5, "max_value": 8.0, "unit": null },
+      { "name": "Electric conductivity (25°C)", "value": 2.0, "unit": "us/cm", "qualifier": "max" },
+      { "name": "Fe", "value": 0.05, "unit": "mg/kg", "qualifier": "max" },
+      { "name": "Heavy component (Dimethy acetamide)", "value": null, "unit": null }
+    ],
+    "packaging_options": null,
+    "applications": []
+  },
+  {
+    "id": "k7l8m9n0-o1p2-3456-789a-bcdef0123456",
+    "name": "N-Methylaniline",
+    "cas_no": "100-61-8",
+    "ec_number": "202-870-9",
+    "molecular_formula": "C7H9N",
+    "description": "N-methylaniline is an organic compound with the chemical formula C7H9N. It is mainly used as an intermediate, acid absorbent, and solvent for organic synthesis. In the dye industry, it is used for the production of cationic brilliant red 5GN, cationic pink FG, cationic pink B, reactive yellow brown KGR, reactive yellow brown KGR, reactive brilliant blue X-BR, reaction orange K-2RL, acid blue BR, etc.t, etc.",
+    "characteristics": [
+      "Colorless to light yellow liquid",
+      "Slightly soluble in water, soluble in ethanol, ether, and chloroform."
+    ],
+    "typical_properties": [
+      { "name": "Appearance", "value": "Colorless to light yellow liquid", "unit": null },
+      { "name": "Purity", "value": 99, "unit": "%", "qualifier": "min" },
+      { "name": "Aniline", "value": 0.3, "unit": "%", "qualifier": "max" },
+      { "name": "N,N-Dimethylaniline", "value": 0.5, "unit": "%", "qualifier": "max" },
+      { "name": "Moisture and others", "value": 0.2, "unit": "%", "qualifier": "max" }
+    ],
+    "packaging_options": [
+      "200kgs drum"
+    ],
+    "applications": [
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Mainly used as an intermediate, acid absorbent and solvent in organic synthesis."
+        ]
+      },
+      {
+        "industry": "Dye Industry",
+        "uses": [
+          "Used for the production of Cationic Brilliant Red 5GN, Cationic Pink FG, Cationic Pink B, Reactive Yellow Brown KGR, Reactive Brilliant Blue X-BR, Reactive Orange K-2RL, Acid Blue BR."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "l8m9n0o1-p2q3-4567-89ab-cdef01234567",
+    "name": "N-Methyl Pyrrolidone (NMP)",
+    "cas_no": "872-50-4",
+    "ec_number": "212-828-1",
+    "molecular_formula": "C5H9NO",
+    "description": "N-Methyl-2-pyrrolidone (NMP) is an organic compound consisting of a 5-membered lactam. It is a colorless liquid, although impure samples can appear yellow. It is miscible with water and with most common organic solvents. It also belongs to the class of dipolar aprotic solvents such as dimethylformamide and dimethyl sulfoxide. It is used in the petrochemical, polymer and battery industries as a solvent, exploiting its nonvolatility and ability to dissolve diverse materials (including polyvinylidene difluoride, PVDF). The low toxicity is also a reason to use this solvent.",
+    "characteristics": [
+      "Colorless to light yellow transparent liquid with a slight ammonia smell",
+      "Miscible with water in any proportion",
+      "Soluble in ether, acetone and various organic solvents such as esters, halogenated hydrocarbons, aromatic hydrocarbons, and completely miscible with almost all solvents."
+    ],
+    "typical_properties": [],
+    "grade_specific_properties": [
+      {
+        "grade": "Micro-electronic",
+        "properties": [
+          { "name": "Purity", "value": 99.9, "unit": "%", "qualifier": "min" },
+          { "name": "Water", "value": 0.01, "unit": "%", "qualifier": "max" },
+          { "name": "Chroma (Hazen)", "value": 5, "unit": null, "qualifier": "max" },
+          { "name": "Density (20°C)", "min_value": 1.026, "max_value": 1.036, "unit": "g/ml" },
+          { "name": "Refractive index", "min_value": 1.46, "max_value": 1.475, "unit": null },
+          { "name": "pH value (20°C) 50%", "min_value": 6.5, "max_value": 9.0, "unit": null },
+          { "name": "Total amine", "value": 10, "unit": "ppm", "qualifier": "max" },
+          { "name": "Heavy metals", "value": 10, "unit": "ppm", "qualifier": "max" }
+        ]
+      },
+      {
+        "grade": "Electronic",
+        "properties": [
+          { "name": "Purity", "value": 99.9, "unit": "%", "qualifier": "min" },
+          { "name": "Water", "value": 0.02, "unit": "%", "qualifier": "max" },
+          { "name": "Chroma (Hazen)", "value": 10, "unit": null, "qualifier": "max" },
+          { "name": "Density (20°C)", "min_value": 1.026, "max_value": 1.036, "unit": "g/ml" },
+          { "name": "Refractive index", "min_value": 1.465, "max_value": 1.475, "unit": null },
+          { "name": "pH value (20°C) 50%", "min_value": 6.5, "max_value": 9.0, "unit": null },
+          { "name": "Total amine", "value": 20, "unit": "ppm", "qualifier": "max" },
+          { "name": "Heavy metals", "value": 20, "unit": "ppm", "qualifier": "max" }
+        ]
+      },
+      {
+        "grade": "Pharmaceutical",
+        "properties": [
+          { "name": "Purity", "value": 99.8, "unit": "%", "qualifier": "min" },
+          { "name": "Water", "value": 0.03, "unit": "%", "qualifier": "max" },
+          { "name": "Chroma (Hazen)", "value": 20, "unit": null, "qualifier": "max" },
+          { "name": "Density (20°C)", "min_value": 1.026, "max_value": 1.036, "unit": "g/ml" },
+          { "name": "Refractive index", "min_value": 1.465, "max_value": 1.475, "unit": null },
+          { "name": "pH value (20°C) 50%", "min_value": 6.5, "max_value": 9.0, "unit": null },
+          { "name": "Total amine", "value": 30, "unit": "ppm", "qualifier": "max" },
+          { "name": "Heavy metals", "value": 50, "unit": "ppm", "qualifier": "max" }
+        ]
+      },
+      {
+        "grade": "Industrial",
+        "properties": [
+          { "name": "Purity", "value": 99.5, "unit": "%", "qualifier": "min" },
+          { "name": "Water", "value": 0.05, "unit": "%", "qualifier": "max" },
+          { "name": "Chroma (Hazen)", "value": 25, "unit": null, "qualifier": "max" },
+          { "name": "Density (20°C)", "min_value": 1.026, "max_value": 1.036, "unit": "g/ml" },
+          { "name": "Refractive index", "min_value": 1.465, "max_value": 1.475, "unit": null },
+          { "name": "pH value (20°C) 50%", "min_value": 6.5, "max_value": 9.0, "unit": null },
+          { "name": "Total amine", "value": 50, "unit": "ppm", "qualifier": "max" },
+          { "name": "Heavy metals", "value": 100, "unit": "ppm", "qualifier": "max" }
+        ]
+      }
+    ],
+    "packaging_options": [
+      "200 kgs in drum",
+      "Bulk into ISOTANK"
+    ],
+    "applications": [
+      {
+        "industry": "Micro-electronic Industry",
+        "uses": [
+          "Applicable to LCD, semiconductor, circuit boards, carbon nano tubes and other high-end microelectronic industry."
+        ]
+      },
+      {
+        "industry": "Electronic Industry",
+        "uses": [
+          "Applicable to lithium batteries, aramid fiber, PPS, ultrafiltration film and other industries."
+        ]
+      },
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Applicable to medical, pharmaceutical, solvents, intermediates and other industries."
+        ]
+      },
+      {
+        "industry": "Industrial Grade",
+        "uses": [
+          "Applicable to the acetylene concentration, butandiene extraction, electrical insulating materials, high-grade paints, pesticide adjuvants, inks, paints, industrial cleaning agent and other industries."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "m9n0o1p2-q3r4-5678-9abc-def012345678",
+    "name": "1,3:2,4-bis-O-( 4-methylbenzylidene )-D-sorbitol (MDBS)",
+    "cas_no": "54686-97-4",
+    "ec_number": null,
+    "molecular_formula": "C22H26O6",
+    "description": null,
+    "characteristics": [],
+    "typical_properties": [
+      { "name": "Purity", "value": 98, "unit": "%", "qualifier": "min" },
+      { "name": "Melting point", "min_value": 249, "max_value": 255, "unit": null, "data_notes": "Range covers both MDBS (249-253) and DMDBS (250-255)." },
+      { "name": "Ash", "value": 0.2, "unit": "%", "qualifier": "max" }
+    ],
+    "packaging_options": [
+      "10 kgs paper bag with pallet"
+    ],
+    "applications": [
+      {
+        "industry": "Polyolefin Nucleating Agent",
+        "uses": [
+          "Secondary (MDBS) and Third (DMDBS) generation of sorbierite type of polyolefin Nucleating agent, dosage in polyolefin is about 0.25%."
+        ]
+      },
+      {
+        "industry": "Other Industries",
+        "uses": [
+          "Rubber",
+          "Chemical fiber",
+          "Textile",
+          "Printing",
+          "Coating",
+          "Pigment."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n0o1p2q3-r4s5-6789-abcd-ef0123456789",
+    "name": "1,3:2,4-bis-O-( 3,4-dimethylbenzylidene )-D-sorbitol (DMDBS)",
+    "cas_no": "135861-56-2",
+    "ec_number": null,
+    "molecular_formula": "C24H30O6",
+    "description": null,
+    "characteristics": [],
+    "typical_properties": [
+      { "name": "Purity", "value": 98, "unit": "%", "qualifier": "min" },
+      { "name": "Melting point", "min_value": 249, "max_value": 255, "unit": null, "data_notes": "Range covers both MDBS (249-253) and DMDBS (250-255)." },
+      { "name": "Ash", "value": 0.2, "unit": "%", "qualifier": "max" }
+    ],
+    "packaging_options": [
+      "10 kgs paper bag with pallet"
+    ],
+    "applications": [
+      {
+        "industry": "Polyolefin Nucleating Agent",
+        "uses": [
+          "Secondary (MDBS) and Third (DMDBS) generation of sorbierite type of polyolefin Nucleating agent, dosage in polyolefin is about 0.25%."
+        ]
+      },
+      {
+        "industry": "Other Industries",
+        "uses": [
+          "Rubber",
+          "Chemical fiber",
+          "Textile",
+          "Printing",
+          "Coating",
+          "Pigment."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "o1p2q3r4-s5t6-789a-bcde-f0123456789a",
+    "name": "p-Dichlorobenzene (PDCB)",
+    "cas_no": "106-46-7",
+    "ec_number": "203-400-5",
+    "molecular_formula": "C6H4Cl2",
+    "description": "It is an organic compound with the chemical formula C6H4Cl2. It is a white crystalline powder. It is mainly used as an insecticide, mildewproof agent, analytical reagent, and can also be used in organic synthesis.",
+    "characteristics": [
+      "White crystal flake",
+      "Insoluble in water",
+      "Soluble in ethanol, ether and benzene."
+    ],
+    "typical_properties": [
+      { "name": "Appearance", "value": "White crystal flakes", "unit": null },
+      { "name": "Purity", "value": 99.8, "unit": "%", "qualifier": "min" },
+      { "name": "Moisture", "value": 0.1, "unit": "%", "qualifier": "max" },
+      { "name": "Crystal point", "value": 52, "unit": "°C", "qualifier": "min" }
+    ],
+    "packaging_options": [
+      "25kgs bag"
+    ],
+    "applications": [
+      {
+        "industry": "Pesticides & Disinfectants",
+        "uses": [
+          "Used mainly as an insecticidal fumigant against moths",
+          "As a space deodorizer",
+          "As a general insecticide and fungicide on crops."
+        ]
+      },
+      {
+        "industry": "Chemical Intermediate",
+        "uses": [
+          "Intermediate for 2,5-dichloroaniline, plastics (e.g polyphenylene sulfide resins used for surface coatings and molding resins), dyes, pharmaceuticals, agrochemicals and other organic synthesis."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "p2q3r4s5-t6u7-89ab-cdef-0123456789ab",
+    "name": "p-Toluene Sulfonamide",
+    "cas_no": "70-55-3",
+    "ec_number": "200-741-1",
+    "molecular_formula": "C7H9NO2S",
+    "description": "p-Toluene sulfonamide is an organic compound used in the synthesis of chloramine-T and chloramphenicol sulfonate, fluorescent dyes, plasticizers, synthetic resins, coatings, disinfectants and wood processing brighteners.",
+    "characteristics": [
+      "White flake or leaf-shaped crystals",
+      "Soluble in ethanol, hardly soluble in water."
+    ],
+    "typical_properties": [
+      { "name": "Appearance", "value": "White crystalline powder", "unit": null },
+      { "name": "Assay", "value": 99, "unit": "%" },
+      { "name": "Color (APHA)", "value": 25, "unit": null, "qualifier": "max" },
+      { "name": "Moisture", "value": 0.2, "unit": "%", "qualifier": "max" },
+      { "name": "Melting point", "value": 136, "unit": "℃" },
+      { "name": "Isomer impurity", "value": 0.5, "unit": "%", "qualifier": "max" },
+      { "name": "Ash", "value": 0.05, "unit": "%", "qualifier": "max" },
+      { "name": "Heavy metals", "value": 20, "unit": "ppm", "qualifier": "max" },
+      { "name": "SO4", "value": 40, "unit": "ppm", "qualifier": "max" },
+      { "name": "Chloride", "value": 70, "unit": "ppm", "qualifier": "max" }
+    ],
+    "packaging_options": [
+      "25kg bag"
+    ],
+    "applications": [
+      {
+        "industry": "Organic Synthesis",
+        "uses": [
+          "Used to synthesize chloramine-T and chloramphenicol (Tevenel).",
+          "Used to synthesize fluorescent dyes, manufacture plasticizers, synthetic resins, coatings, disinfectants and wood processing brighteners.",
+          "Mainly used as a toughening agent for synthesizing water-soluble melamine formaldehyde resins."
+        ]
+      },
+      {
+        "industry": "Electroplating",
+        "uses": [
+          "Used as a primary brightener in bright nickel plating.",
+          "Used in bright multi-layer nickel plating to make the coating bright and uniform."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "q3r4s5t6-u7v8-9abc-def0-123456789abc",
+    "name": "Pentaerythritol",
+    "cas_no": "115-77-5",
+    "ec_number": "253-404-6",
+    "molecular_formula": "C5H12O4",
+    "description": "Pentaerythritol is used in the manufacture of Alkyd resins, fatty acid rosin and tall oil esters and to make paint and coatings, printing ink, coating adhesives, explosives, sealants, varnish, lacquer, vinyl chloride, synthetic rubber and miscellaneous including pentaerythritol tetranitrate (PETN), urethane coatings, flame retardant paints, polyvinyl chloride stabilizers, olefins antioxidant and pentaerythritol triacrylate.",
+    "characteristics": [
+      "White crystal powder without any visible foreign matters.",
+      "Soluble in water, slightly soluted in alcohol, dissolvable in benzene, ether and petroleum ether.",
+      "Esters will be formed by reaction with common organic acid.",
+      "No reaction take place when it is heated with dilute caustic solution."
+    ],
+    "typical_properties": [],
+    "grade_specific_properties": [
+      {
+        "grade": "95% Purity",
+        "properties": [
+          { "name": "Purity", "value": 95, "unit": "%" }
+        ]
+      },
+      {
+        "grade": "98% Purity",
+        "properties": [
+          { "name": "Purity", "value": 98, "unit": "%" }
+        ]
+      },
+      {
+        "grade": "General",
+        "properties": [
+          { "name": "Appearance", "value": "White crystal powder or particles", "unit": null },
+          { "name": "Solubility", "value": "Easily soluble in water", "unit": null }
+        ]
+      }
+    ],
+    "data_notes": "Molecular formula `C(CH2OH)4` converted to `C5H12O4` for consistency.",
+    "packaging_options": [
+      "25kgs plastic woven bag"
+    ],
+    "applications": [
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Manufacture of Alkyd resins, fatty acid rosin and tall oil esters.",
+          "Used to make paint and coatings, printing ink, coating adhesives, explosives, sealants, varnish, lacquer, vinyl chloride, synthetic rubber.",
+          "Used in miscellaneous products including pentaerythritol tetranitrate (PETN), urethane coatings, flame retardant paints, polyvinyl chloride stabilizers, olefins antioxidant and pentaerythritol triacrylate."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "r4s5t6u7-v8w9-0abc-def0-123456789abc",
+    "name": "Phthalic Anhydride",
+    "cas_no": "85-44-9",
+    "ec_number": "201-607-5",
+    "molecular_formula": "C8H4O3",
+    "description": "Phthalic anhydride is an organic compound with the chemical formula C8H4O3. It is a cyclic anhydride formed by dehydration of phthalic acid molecules. It is a white crystalline powder, insoluble in cold water, slightly soluble in hot water and ether, soluble in ethanol, pyridine, benzene, carbon disulfide, etc. It is an important organic chemical raw material and an important intermediate for the preparation of phthalate plasticizers, coatings, saccharin, dyes and organic compounds.",
+    "characteristics": [
+      "White crystalline powder",
+      "Insoluble in cold water, slightly soluble in hot water and ether",
+      "Soluble in ethanol, pyridine, benzene, carbon disulfide."
+    ],
+    "typical_properties": [
+      { "name": "Appearance", "value": "White flake or powder", "unit": null },
+      { "name": "Content (GC)", "value": 99.85, "unit": "%", "qualifier": "min" },
+      { "name": "Solidification point", "value": 130.5, "unit": "℃", "qualifier": "min" },
+      { "name": "Thermally stable chroma", "value": 50, "unit": null, "qualifier": "max" },
+      { "name": "Molten color", "value": 20, "unit": null, "qualifier": "max" },
+      { "name": "Sulphuric acid color", "value": 40, "unit": null, "qualifier": "max" },
+      { "name": "Free acid", "value": 0.2, "unit": "%", "qualifier": "max" }
+    ],
+    "packaging_options": [
+      "25kgs bag",
+      "1000kg jumbo bag"
+    ],
+    "applications": [
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "One of the most important organic chemical raw materials.",
+          "Main derivatives include dibutyl phthalate, dioctyl phthalate and diisobutyl phthalate (used as a plasticizer for PVC - easy to process and soften).",
+          "Can also be used to produce unsaturated polyester resins, alkyd resins, dyes and pigments, various paints, food additives, phenolphthalein (a laxative in medicine), phosmet, bentazon and saccharin sodium in pesticides."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s5t6u7v8-w9x0-abcd-ef01-23456789abcd",
+    "name": "Potassium Acetate",
+    "cas_no": "127-08-2",
+    "ec_number": "204-822-2",
+    "molecular_formula": "C2H3KO2",
+    "description": "Potassium acetate is a colorless crystalline solid with a pungent taste. It is a salt compound of acetic acid and potassium ions. Potassium acetate solution is a catalyst that has catalytic effect on the reaction of isocyanate trimerization to form polyisocyanurate. It can be used together with other catalysts such as tertiary amines and potassium isooctanoate to meet various rigid foam casting and spraying processes, and has the characteristics of fast foaming and gelling. The cost of this catalyst is relatively low. Potassium acetate powder is mainly used in the production of potassium salt of penicillin and as a chemical reagent.",
+    "characteristics": [
+      "White crystalline powder, easily deliquescent, with alkaline taste.",
+      "Soluble in water and ethanol, insoluble in ether."
+    ],
+    "typical_properties": [
+      { "name": "Appearance", "value": "White powder", "unit": null },
+      { "name": "Assay", "min_value": 99.0, "max_value": 100.5, "unit": "%" },
+      { "name": "pH (5% solution, 25°C)", "min_value": 7.5, "max_value": 8.5, "unit": null },
+      { "name": "Chloride", "value": 0.2, "unit": "%", "qualifier": "max" },
+      { "name": "Water insolubles", "value": 0.05, "unit": "%", "qualifier": "max" },
+      { "name": "Fe", "value": 0.05, "unit": "%", "qualifier": "max" }
+    ],
+    "data_notes": "CAS `0127-08-02` cleaned to `127-08-2`. Molecular formula `CH3CO2K` converted to `C2H3KO2` for consistency.",
+    "packaging_options": [
+      "25kgs/bag"
+    ],
+    "applications": [
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Used as a textile conditioner",
+          "Catalyst in the production of polyurethanes, polymers and carbon black",
+          "Used in manufacturing of crystal glass.",
+          "Used as a chemical reagent."
+        ]
+      },
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Used in the synthesis of medicines (antibiotics, potassium penicillins).",
+          "Mainly used in the production of potassium salt of penicillin."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "t6u7v8w9-x0y1-abcd-ef01-23456789abcd",
+    "name": "Polyquat DMA/E 50",
+    "cas_no": "25988-97-0",
+    "ec_number": "607-843-9",
+    "molecular_formula": "C5H12ClNO",
+    "description": "Polyquat DMA/E 50 is a Cationic water-soluble polymeric quaternary ammonium compound. It is particularly effective against Chlorella vulgaris, the green algae in swimming pools. Polyquat DMA/E 50 has been specially developed for the treatment of swimming pool water and offers many advantages over other swimming pool water treatment chemicals, such as Benzalkonium Chloride, Hypochlorite and Chloro-isocyanate. Polyquat DMA/E 50 has enduring biocidal properties and is nonvolatile. It is a non-foaming quat and not corrosive to pumps. At the beginning of the season, an initial shock-treatment of the swimming pool water using 20-40 ppm. Polyquat DMA/E 50 is recommended to inhibit the growth of algae and fungi. After which, only a weekly dosage of 2 -5 ppm (1 ppm = 1g/m³) is necessary. As Polyquat DMA/E 50 is polymeric quaternary compound (positively charged), it adhers to leaves, dust etc. It is therefore recommended to first mechanically clean the swimming pool with an appropriate brush/suction cleaner before using.",
+    "characteristics": [
+      "Clear, colourless to light yellow liquid."
+    ],
+    "typical_properties": [
+      { "name": "Appearance", "value": "Colorless transparent liquid", "unit": null },
+      { "name": "Content", "min_value": 49.0, "max_value": 52.0, "unit": "%" },
+      { "name": "pH", "min_value": 6.5, "max_value": 8.5, "unit": null },
+      { "name": "Specific gravity", "min_value": 1.140, "max_value": 1.170, "unit": "g/cm3" }
+    ],
+    "packaging_options": [
+      "200 kgs net drum",
+      "1,100 kgs net IBC drum"
+    ],
+    "applications": [
+      {
+        "industry": "Swimming Pool Water Treatment",
+        "uses": [
+          "Specially developed for the treatment of swimming pool water and offers many advantages over other swimming pool water treatment chemicals such as benzalkonium chloride, hypochlorite and chlorisocyanate.",
+          "Has enduring biocidal properties and is nonvolatile.",
+          "Non-foaming quat and not corrosive to pumps.",
+          "Helps deposit dust particles and other contaminants, giving swimming pool water a cleaner look."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "u7v8w9x0-y1z2-abcd-ef01-23456789abcd",
+    "name": "Propylene Carbonate",
+    "cas_no": "108-32-7",
+    "ec_number": "203-572-1",
+    "molecular_formula": "C4H6O3",
+    "description": "Propylene carbonate (molecular formula: C4H6O3) is a colorless, odorless, flammable liquid. In industry, propylene oxide is added to carbon dioxide under a certain pressure and then distilled under reduced pressure. It can be used as oily solvent, spinning solvent, olefin, aromatic extractant, carbon dioxide absorbent, dispersant for water-soluble dyes and pigments, etc.",
+    "characteristics": [
+      "Clear liquid",
+      "Colorless, odorless, flammable liquid.",
+      "Miscible with ether, acetone, benzene, chloroform, vinyl acetate, etc.",
+      "Soluble in water and carbon tetrachloride."
+    ],
+    "typical_properties": [
+      { "name": "Appearance", "value": "Clear liquid", "unit": null },
+      { "name": "Purity", "value": 99.5, "unit": "%", "qualifier": "min" },
+      { "name": "Moisture", "value": 0.1, "unit": "%", "qualifier": "max" },
+      { "name": "Colority", "value": 20, "unit": null, "qualifier": "max" }
+    ],
+    "data_notes": "The EC number `203-572-1` is shared with N,N-Dimethylbenzylamine, which might be an error or indicate a shared industrial registration.",
+    "packaging_options": [
+      "250 kgs in drum"
+    ],
+    "applications": [
+      {
+        "industry": "Electronics Industry",
+        "uses": [
+          "Used as an excellent medium for high-energy batteries and capacitors."
+        ]
+      },
+      {
+        "industry": "Polymer Industry",
+        "uses": [
+          "Used as a solvent and plasticizer for polymers.",
+          "Used as a plasticizer for adhesives and sealants.",
+          "Used as a phenolic resin curing accelerator and a dispersant for water-soluble adhesive pigments and fillers."
+        ]
+      },
+      {
+        "industry": "Chemical Industry",
+        "uses": [
+          "Main raw material for the synthesis of dimethyl carbonate.",
+          "Can also be used to remove carbon dioxide and hydrogen sulfide from natural gas and petroleum cracking gas."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "v8w9x0y1-z2a3-bcde-f012-345678901234",
+    "name": "Polytetramethylene Ether Glycol",
+    "cas_no": "112945-52-5",
+    "ec_number": "231-545-4",
+    "molecular_formula": "O2Si",
+    "description": "Polytetrahydrofuran is an organic polymer compound with a molecular formula of nOH₂ and a structural formula of HO-n-H. It can be regarded as a product of the intermolecular polymerization of tetrahydrofuran ring opening; or a product of the intermolecular condensation of 1,4-butanediol. As an important chemical raw material, polytetrahydrofuran is mainly used to prepare spandex in the chemical fiber field, and in the non-fiber field for the preparation of elastomers, adhesives, coatings, sealants and other fields. The polyurethane products prepared with it are wear-resistant, chemical-resistant, and have good flexibility and resilience. At present, the top three uses of polytetrahydrofuran abroad are polyurethane elastic fiber (49%), polyurethane elastomer (36%) and ester-ether copolymer elastomer (15%).",
+    "characteristics": [
+      "White waxy solid that is easily soluble in alcohols, esters, ketones, aromatic hydrocarbons and chlorinated hydrocarbons, but insoluble in aliphatic hydrocarbons and water.",
+      "Becomes a transparent liquid when the temperature exceeds room temperature."
+    ],
+    "typical_properties": [],
+    "data_notes": "The provided CAS number `112945-52-5`, EC number `231-545-4`, and molecular formula `O2Si` are incorrect for Polytetramethylene Ether Glycol (PTMEG). These values correspond to Fumed Silica. The typical CAS for PTMEG is `25190-06-1`. The `other_industries` section in the original data describes handling and storage, not industrial uses, so it's omitted from `applications`.",
+    "grade_specific_properties": [
+      {
+        "grade": "PTMEG 650",
+        "properties": [
+          { "name": "Molecular Weight", "min_value": 625, "max_value": 675, "unit": "g/mol" },
+          { "name": "Hydroxyl Number", "min_value": 166.24, "max_value": 179.54, "unit": "mgKOH/g" }
+        ]
+      },
+      {
+        "grade": "PTMEG 1000",
+        "properties": [
+          { "name": "Molecular Weight", "min_value": 950, "max_value": 1050, "unit": "g/mol" },
+          { "name": "Hydroxyl Number", "min_value": 106.87, "max_value": 118.12, "unit": "mgKOH/g" }
+        ]
+      },
+      {
+        "grade": "PTMEG 1800",
+        "properties": [
+          { "name": "Molecular Weight", "min_value": 1750, "max_value": 1850, "unit": "g/mol" },
+          { "name": "Hydroxyl Number", "min_value": 60.65, "max_value": 64.12, "unit": "mgKOH/g" }
+        ]
+      },
+      {
+        "grade": "PTMEG 2000",
+        "properties": [
+          { "name": "Molecular Weight", "min_value": 1950, "max_value": 2050, "unit": "g/mol" },
+          { "name": "Hydroxyl Number", "min_value": 60.65, "max_value": 64.12, "unit": "mgKOH/g" }
+        ]
+      },
+      {
+        "grade": "General Properties",
+        "properties": [
+          { "name": "Water Content", "value": 100, "unit": "ug/g", "qualifier": "max" },
+          { "name": "Color (Pt-Co)", "value": 30, "unit": null, "qualifier": "max" },
+          { "name": "Acidity Value", "value": 0.05, "unit": "mg/g", "qualifier": "max" },
+          { "name": "Peroxides (as H2O2)", "value": 5, "unit": "wt.ug/g", "qualifier": "max" },
+          { "name": "Stability (as BHT)", "value": "Consultation between Supply and Requisition Parties", "unit": null }
+        ]
+      }
+    ],
+    "packaging_options": [
+      "10 kgs net plastic bag",
+      "20 kgs net plastic bag"
+    ],
+    "applications": [
+      {
+        "industry": "Chemical Fiber",
+        "uses": [
+          "Mainly used to prepare spandex (49% of global use)."
+        ]
+      },
+      {
+        "industry": "Non-Fiber Field",
+        "uses": [
+          "Preparation of elastomers (36% of global use), adhesives, coatings, sealants.",
+          "Ester-ether copolymer elastomer (15% of global use)."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "y9x0y1z2-a3b4-cdef-0123-456789012345",
+    "name": "p-Toluene Sulfonic Acid (PTSA)",
+    "cas_no": "6192-52-5",
+    "ec_number": "203-180-0",
+    "molecular_formula": "C7H8O3S",
+    "description": "p-Toluenesulfonyl isocyanate(PTSI) is a commonly used monoisocyanate and a dehydrating agent commonly used in chemical products,referred to as TI.TI is effectively used in moisture-curing one-component and conventional two-component polyurethane paint systems as a dehydrating agent for solvents, fillers, pigments, etc. In addition, TI can also be used as a stabilizer in purified diisocyanates to prevent them from deteriorating or changing color.",
+    "characteristics": [
+      "Low viscosity, colorless transparent liquid, specific gravity: 1.29, viscosity: 10mpa.s; boiling point: 270℃; freezing point: 5℃; flash point:＞100℃."
+    ],
+    "typical_properties": [
+      { "name": "Appearance", "value": "White crystal powder", "unit": null },
+      { "name": "Total Acidity (C7H8O3S)", "value": 99, "unit": "%", "qualifier": "min" },
+      { "name": "Free Acid (H2SO4)", "value": 0.2, "unit": "%", "qualifier": "max" },
+      { "name": "Fe", "value": 10, "unit": "ppm", "qualifier": "max" },
+      { "name": "Moisture", "value": 1.5, "unit": "%", "qualifier": "max" },
+      { "name": "Ash", "value": 0.02, "unit": "%", "qualifier": "max" },
+      { "name": "Melting point", "value": 102, "unit": "℃", "qualifier": "min" },
+      { "name": "Water dissolution test", "value": "Conforms", "unit": null },
+      { "name": "Ethanol dissolution test", "value": "Conforms", "unit": null }
+    ],
+    "data_notes": "The characteristics listed ('Low viscosity, colorless transparent liquid... boiling point: 270℃; freezing point: 5℃; flash point:＞100℃') describe p-Toluenesulfonyl Isocyanate (PTSI, CAS 4083-64-1), not p-Toluene Sulfonic Acid (PTSA) which is a solid with a melting point of 102°C. This appears to be an error in the original data where description of PTSI was copied to PTSA.",
+    "packaging_options": [
+      "25kgs bag"
+    ],
+    "applications": [
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Chemical reagents.",
+          "Dyes.",
+          "Organic synthesis."
+        ]
+      },
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Intermediates of medicine (such as Doxycycline).",
+          "Catalyst synthetic medicine."
+        ]
+      },
+      {
+        "industry": "Pesticides",
+        "uses": [
+          "Intermediates (such as Dicofol).",
+          "Catalyst synthetic pesticides."
+        ]
+      },
+      {
+        "industry": "Other Industries",
+        "uses": [
+          "Detergents",
+          "Plastics",
+          "Coatings",
+          "Polymerization stabilizer and organic synthesis (Esters).",
+          "Paint intermediates and resin curing agent."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "z0y1z2a3-b4c5-def0-1234-567890123456",
+    "name": "p-Toluene Sulfonyl Isocyanate (PTSI)",
+    "cas_no": "4083-64-1",
+    "ec_number": "223-810-8",
+    "molecular_formula": "C8H7NO3S",
+    "description": "p-Toluenesulfonyl isocyanate (PTSI) is a commonly used monoisocyanate and a dehydrating agent commonly used in chemical products, referred to as TI. TI is effectively used in moisture-curing one-component and conventional two-component polyurethane paint systems as a dehydrating agent for solvents, fillers, pigments, etc. In addition, TI can also be used as a stabilizer in purified diisocyanates to prevent them from deteriorating or changing color.",
+    "characteristics": [
+      "Low viscosity, colorless transparent liquid",
+      "Specific gravity: 1.29",
+      "Viscosity: 10mpa.s",
+      "Boiling point: 270℃",
+      "Freezing point: 5℃",
+      "Flash point: ＞100℃",
+      "Hue: ≤1."
+    ],
+    "typical_properties": [
+      { "name": "Appearance", "value": "Colorless transparent liquid", "unit": null },
+      { "name": "Content", "value": 98.0, "unit": "%", "qualifier": "min" },
+      { "name": "PTSC", "value": 1, "unit": "%", "qualifier": "max" },
+      { "name": "Free acid", "value": 0.5, "unit": "%", "qualifier": "max" },
+      { "name": "Colority (APHA)", "value": 50, "unit": null, "qualifier": "max" }
+    ],
+    "packaging_options": [
+      "200kgs iron drum"
+    ],
+    "applications": [
+      {
+        "industry": "Chemical Synthesis",
+        "uses": [
+          "Used for Synthesis of medicine or pesticide intermediates, for the synthesis of doxazosin.",
+          "Chemical dehydrating agent, used in paints, coatings and adhesives."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "a3b4c5d6-e7f8-1234-5678-901234567890",
+    "name": "Sebacic Acid",
+    "cas_no": "111-20-6",
+    "ec_number": "203-845-5",
+    "molecular_formula": "C10H18O4",
+    "description": "Sebacic acid is an aliphatic dibasic acid and is found in flue-cured tobacco leaves, burley tobacco leaves, and oriental tobacco leaves. Sebacic Acid and its derivatives such as Azelaic Acid have a variety of industrial uses as plasticizers, lubricants, hydraulic fluids, cosmetics, candles, etc. It is used in the synthesis of polyamide and alkyd resins. It is also used as an intermediate for aromatics, antiseptics and painting materials.",
+    "characteristics": [
+      "White powder or granules",
+      "Slightly soluble in water, poorly soluble in benzene, petroleum ether, carbon tetrachloride, and easily soluble in ethanol and ether."
+    ],
+    "typical_properties": [
+      { "name": "Appearance", "value": "White powder, granules", "unit": null },
+      { "name": "Sebacic acid", "value": 99.5, "unit": "%", "qualifier": "min" },
+      { "name": "Ash", "value": 0.02, "unit": "%", "qualifier": "max" },
+      { "name": "Moisture", "value": 0.15, "unit": "%", "qualifier": "max" },
+      { "name": "Melting point", "min_value": 131, "max_value": 134.5, "unit": "°C" }
+    ],
+    "packaging_options": [
+      "25 kg in bag",
+      "500 kg in bag",
+      "1,000 kg in bag"
+    ],
+    "applications": [
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Mainly used to prepare esters of sebacic acid (e.g., dibutyl sebacate, dioctyl sebacate, and diisooctyl sebacate).",
+          "Esters can be used as plasticizers for plastics and cold-resistant rubbers, and can also be used to make polyamides, polyurethanes, alkyd resins, synthetic lubricants, lubricant additives, as well as fragrances, coatings, cosmetics.",
+          "Raw material for the production of nylon 1010, nylon 910, nylon 810, nylon 610, nylon 9.",
+          "Raw material for high-temperature resistant lubricant diethylhexyl ester.",
+          "Raw material for the production of alkyd resins (used as surface coatings, plasticized nitrocellulose coatings, and urea resin varnishes) and plasticizers, softeners, and solvents for polyurethane rubber, cellulose resins, vinyl resins, and synthetic rubbers."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "b4c5d6e7-f8a9-1234-5678-901234567890",
+    "name": "Sodium Acetate",
+    "cas_no": "127-09-3",
+    "ec_number": "204-823-8",
+    "molecular_formula": "C2H3NaO2",
+    "description": "Sodium acetate is an organic substance that can be used as a buffer, mordant, for the determination of lead, copper, nickel, and iron, culture medium preparation, organic synthesis, and film printing.",
+    "characteristics": [
+      "Colorless and odorless, transparent crystals or white granules",
+      "Easily soluble in water, slightly soluble in ethanol and ether."
+    ],
+    "typical_properties": [
+      { "name": "Appearance", "value": "White or colorless crystals", "unit": null },
+      { "name": "Purity", "min_value": 58.0, "max_value": 60.0, "unit": "%" },
+      { "name": "Free alkali", "value": 0.03, "unit": "%", "qualifier": "max" },
+      { "name": "Insoluble matters", "value": 0.03, "unit": "%", "qualifier": "max" },
+      { "name": "Chloride", "value": 0.04, "unit": "%", "qualifier": "max" },
+      { "name": "Phosphate", "value": 0.1, "unit": "%", "qualifier": "max" },
+      { "name": "Sulfate", "value": 0.02, "unit": "%", "qualifier": "max" },
+      { "name": "Iron", "value": 5, "unit": "ppm", "qualifier": "max" },
+      { "name": "Heavy metal (as Pb)", "value": 5, "unit": "ppm", "qualifier": "max" }
+    ],
+    "data_notes": "CAS `0127-09-03` cleaned to `127-09-3`.",
+    "packaging_options": [
+      "25kg bag"
+    ],
+    "applications": [
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Used as buffers in petroleum production and drilling muds.",
+          "Used in food preservations",
+          "Used in electroplating.",
+          "Used as a retardant in elastomer industry.",
+          "Used in tanning to effect a more even and rapid penetration of the tan in the leather industry.",
+          "Used as a mordant in dyeing processes.",
+          "Intermediate to manufacture organic compounds like dyes, pigments, pharmaceuticals, cinnamic acid.",
+          "Used in soap industry and purification of glucose."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "c5d6e7f8-a9b0-1234-5678-901234567890",
+    "name": "Sodium Dichloroisocyanurate (SDIC)",
+    "cas_no": "2893-78-9",
+    "ec_number": "220-767-7",
+    "molecular_formula": "C3Cl2N3NaO3",
+    "description": "Sodium dichloroisocyanurate (DCCNa) is an organic compound. Sodium dichloroisocyanurate is a commonly used disinfectant with strong oxidizing properties. It has a strong killing effect on various pathogenic microorganisms such as viruses, bacterial spores, fungi, etc. It is a widely applicable and highly effective bactericide.",
+    "characteristics": [
+      "White powder crystals or granules",
+      "Easily soluble in water, difficult to dissolve in organic solvents."
+    ],
+    "typical_properties": [
+      { "name": "Appearance", "value": "White crystalline granular or powder or Tablets", "unit": null },
+      { "name": "Chlorine content", "values": [56.0, 60.0], "unit": "%", "qualifier": "min" },
+      { "name": "pH", "min_value": 5.5, "max_value": 7.0, "unit": null }
+    ],
+    "packaging_options": [
+      "50kgs in plastic drum"
+    ],
+    "applications": [
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Widely used broad-spectrum, high-efficiency, low-toxic disinfectant.",
+          "Ideal replacement product for traditional disinfection products such as sodium hypochlorite, bleaching powder and bleaching essence.",
+          "Mainly used as a wool shrink-proof treatment agent.",
+          "Bleaching in the bleaching industry.",
+          "Disinfectant for kitchens, tableware and food.",
+          "Additive for household dry bleach, bleaching laundry detergent, cleaning powder, tableware detergent and other detergents to play a bleaching and sterilization role, improve the function of detergents, especially for protein and juice.",
+          "Can also be used for civil sanitation disinfection, such as tableware disinfection, swimming pool water disinfection, drinking water disinfection, industrial circulating water treatment, food companies, public places cleaning and disinfection and other fields."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "d6e7f8a9-b0c1-2345-6789-012345678901",
+    "name": "Sodium Formate",
+    "cas_no": "141-53-7",
+    "ec_number": "205-488-0",
+    "molecular_formula": "CHNaO2",
+    "description": "Sodium formate contains two crystal waters in its crystals, so it is also called sodium formate dihydrate, sodium formate dihydrate, and sodium formate dihydrate. Sodium formate is the simplest organic carboxylic acid. It is used as Raw material/Reductive bleaching agent/Tanning of leather/Deicing chemical/Buffering agent/Animal feed additive. Sodium Formate is also used in liquid detergent as a builder or an enzyme stabilizer. It is used in dyeing, in electroplating, in silage preservation.",
+    "characteristics": [
+      "White, odorless crystalline powder",
+      "Soluble in water, sparingly soluble in alcohols, and insoluble in organic solvents."
+    ],
+    "typical_properties": [
+      { "name": "Appearance", "value": "White crystalline powder", "unit": null },
+      { "name": "Purity", "value": 95.0, "unit": "%", "qualifier": "min" },
+      { "name": "NaOH", "value": 1.0, "unit": "%", "qualifier": "max" },
+      { "name": "NaCl", "value": 1.0, "unit": "%", "qualifier": "max" },
+      { "name": "NaCO3", "value": 3.0, "unit": "%", "qualifier": "max" },
+      { "name": "NaS", "value": 0.1, "unit": "%", "qualifier": "max" },
+      { "name": "Moisture", "value": 1.0, "unit": "%", "qualifier": "max" }
+    ],
+    "packaging_options": [
+      "25kg bag"
+    ],
+    "applications": [
+      {
+        "industry": "Leather Industry",
+        "uses": []
+      },
+      {
+        "industry": "Chemical Production",
+        "uses": [
+          "Mainly used in the production of formic acid, oxalic acid and hydrosulfite.",
+          "Used in the production of dimethylformamide.",
+          "Used in the pharmaceutical and printing and dyeing industries."
+        ]
+      },
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Reagent for the determination of phosphorus and arsenic",
+          "Disinfectant and a mordant.",
+          "Preservative.",
+          "Used in alkyd resin coatings, plasticizers, and strong.",
+          "Used as explosives, acid-resistant materials, aviation lubricants, and adhesive additives."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "e7f8a9b0-c1d2-3456-7890-123456789012",
+    "name": "Stearic Acid",
+    "cas_no": "57-11-4",
+    "ec_number": "266-928-5",
+    "molecular_formula": "C18H36O2",
+    "description": "Stearic acid, another name for octadecanoic acid CH3(CH2)16COOH, is one of the most common fatty acids. It exists as a glycerol ester in most animal and plant fats (Beare-Rogers, Dieffenbacher, & Holm, 2001). It is an ingredient found in skin care products for protection against dryness or irritation.",
+    "characteristics": [
+      "A waxy solid that is insoluble in water, with the chemical formula C18H36O2.",
+      "Soluble in ethanol and acetone, and easily soluble in solvents such as ether, chloroform, carbon tetrachloride, benzene and carbon disulfide."
+    ],
+    "typical_properties": [
+      { "name": "Iodine Value", "value": 5.0, "unit": "g/100g" },
+      { "name": "Saponification Value", "min_value": 199, "max_value": 217, "unit": "mg/g" },
+      { "name": "Acid Value", "min_value": 198, "max_value": 216, "unit": "mg/g" },
+      { "name": "Color (Hazen)", "value": 400, "unit": null },
+      { "name": "Freezing Point", "value": 52, "unit": "℃", "qualifier": ">" },
+      { "name": "Moisture", "value": 0.30, "unit": "%" },
+      { "name": "Inorganic Acid", "value": 0.001, "unit": "%" }
+    ],
+    "packaging_options": [
+      "25 kgs kraft paper bag"
+    ],
+    "applications": [
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Widely used for cosmetics, plastic cold resistant plasticizer, release agent, stabilizer, surfactant, rubber vulcanization accelerator, waterproofing agent, polishing agent, metal soap, metal mineral flotation agent, softener, pharmaceuticals and other organic chemicals.",
+          "Can also be used as oil soluble pigment solvent, crayons, paper lighting agent transfer slip agent, stearic acid glyceride emulsifier.",
+          "Widely used in the manufacture of PVC plastic pipe, sheet, profiles, thin films.",
+          "PVC heat stabilizer, with lubrication and good optical, thermal stability."
+        ]
+      },
+      {
+        "industry": "Food Industry",
+        "uses": [
+          "Used as a lubricant, defoaming agent and food additive monostearate, stearic acid, sorbitan esters, sucrose ester as raw material.",
+          "Used as auxiliary raw materials and chemical products for daily use of raw materials."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "f8a9b0c1-d2e3-4567-8901-234567890123",
+    "name": "Succinic Acid",
+    "cas_no": "1210-15-6",
+    "ec_number": "203-740-4",
+    "molecular_formula": "C4H6O4",
+    "description": "Succinic acid, also known as butyric acid, is a dicarboxylic acid. An important use of succinic acid is to prepare five-membered heterocyclic compounds. For example, succinic acid loses water rapidly when heated to form succinic anhydride, which is a furan ring compound. Succinic anhydride is an important raw material for manufacturing drugs, dyes and alkyd resins. Succinic anhydride and ammonia are heated together to form succinimide. The hydrogen on the imino group of succinimide can be replaced by bromine to form N-bromosuccinimide, which is a brominating agent and mild oxidant for organic synthesis. Succinic acid has antispasmodic, expectorant and diuretic effects in medicine. Diethyl succinate is an important intermediate in organic synthesis. Dibutyl succinate and dioctyl succinate are plasticizers for plastics. Diallyl succinate is copolymerized with 1,3-butadiene to make artificial rubber.",
+    "characteristics": [
+      "Colorless crystals, flammable",
+      "Soluble in water, ethanol, ether",
+      "Insoluble in carbon tetrachloride."
+    ],
+    "typical_properties": [
+      { "name": "Appearance", "value": "White crystal powder", "unit": null },
+      { "name": "Content", "value": 99.5, "unit": "%", "qualifier": "min" },
+      { "name": "Melting point", "min_value": 185.0, "max_value": 190.0, "unit": null },
+      { "name": "Fumaric acid", "value": 0.1, "unit": "%", "qualifier": "max" },
+      { "name": "Ash", "value": 0.1, "unit": "%", "qualifier": "max" },
+      { "name": "Sulfate", "value": 0.02, "unit": "%", "qualifier": "max" },
+      { "name": "Chloride", "value": 0.005, "unit": "%", "qualifier": "max" },
+      { "name": "KMNO4 Reducings", "value": "Complies", "unit": null },
+      { "name": "Heavy metals (As Pb)", "value": 10, "unit": "ppm", "qualifier": "max" },
+      { "name": "As", "value": 2, "unit": "ppm", "qualifier": "max" }
+    ],
+    "data_notes": "The provided CAS number `1210-15-6` is incorrect for Succinic Acid. The correct CAS is `110-15-6`.",
+    "packaging_options": [
+      "25 kgs bag",
+      "1,000 kgs jumbo bag"
+    ],
+    "applications": [
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Commonly used in various industries.",
+          "Used as an intermediate in the production of various chemicals.",
+          "Used in the food industry as a flavoring agent and acidity regulator."
+        ]
+      },
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Used as an excipient in the formulation of drugs.",
+          "Can be used as a pH regulator, buffering agent, and solubilizing agent.",
+          "Mechanism of action in pharmaceutical applications involves succinic acid's ability to maintain the stability and efficacy of drugs.",
+          "Has antispasmodic, expectorant and diuretic effects."
+        ]
+      },
+      {
+        "industry": "Chemical Synthesis",
+        "uses": [
+          "Diethyl succinate is an important intermediate in organic synthesis.",
+          "Dibutyl succinate and dioctyl succinate are plasticizers for plastics.",
+          "Diallyl succinate is copolymerized with 1,3-butadiene to make artificial rubber."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "g9b0c1d2-e3f4-5678-9012-345678901234",
+    "name": "Trichloroisocyanuric Acid (TCCA)",
+    "cas_no": "87-90-1",
+    "ec_number": "201-782-8",
+    "molecular_formula": "C3Cl3N3O3",
+    "description": "Trichloroisocyanuric acid is one of the products in the chloroisocyanuric acid series, referred to as TCCA. The pure product is a powdery white crystal, slightly soluble in water and easily soluble in organic solvents. The active chlorine content is 2 to 3 times higher than that of bleaching powder. Trichloroisocyanuric acid is an upgraded product of bleaching powder and bleaching spirit. The three wastes are much lower than bleaching spirit. There is a trend in developed countries to use it to replace bleaching spirit.",
+    "characteristics": [
+      "White powder crystals",
+      "Slightly soluble in water",
+      "Easily soluble in organic solvents."
+    ],
+    "typical_properties": [
+      { "name": "Appearance", "value": "White crystalline powder, granule or tablet (20gr - 200gr)", "unit": null },
+      { "name": "Chlorine content", "value": 90.0, "unit": "%", "qualifier": "min" },
+      { "name": "Water", "value": 0.5, "unit": "%", "qualifier": "max" },
+      { "name": "pH (1% sol.)", "value": 3, "unit": null, "qualifier": "ca" }
+    ],
+    "data_notes": "The `other_industries` field in the original data incorrectly describes applications for Triisopropanolamine (TIPA), not Trichloroisocyanuric Acid (TCCA). This section has been omitted from `applications` for this entry.",
+    "packaging_options": [
+      "50 kgs in plastic drum"
+    ],
+    "applications": []
+  },
+  {
+    "id": "h0c1d2e3-f4g5-6789-0123-456789012345",
+    "name": "Triisopropanolamine (TIPA)",
+    "cas_no": "122-20-3",
+    "ec_number": "204-528-4",
+    "molecular_formula": "C9H21NO3",
+    "description": "Triisopropanolamine is an organic compound. This product is mainly used as synthetic detergent, cosmetics, surfactant raw material, fiber industry refining agent, antistatic agent, dyeing auxiliary, fiber wetting agent, antioxidant for lubricating oil and cutting oil, plasticizer, emulsifier, solvent, etc.",
+    "characteristics": [
+      "A light yellow or colorless transparent liquid above 0℃ and condenses into a solid below 0℃",
+      "Soluble in water, ethanol, ether."
+    ],
+    "typical_properties": [],
+    "grade_specific_properties": [
+      {
+        "grade": "85% AQ.Solution",
+        "properties": [
+          { "name": "Appearance", "value": "Clear to light yellow liquid", "unit": null },
+          { "name": "Content", "value": 85.0, "unit": "%", "qualifier": "min" },
+          { "name": "Water", "value": "Balance", "unit": null }
+        ]
+      }
+    ],
+    "packaging_options": [
+      "200 kgs in drum",
+      "ISOTANK"
+    ],
+    "applications": [
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Used as an emulsifier to make zincate additives, ferrous metal rust inhibitors, cutting coolants, cement enhancers, printing and dyeing softeners, gas absorbents and antioxidants, as well as additives for soaps, detergents and cosmetics.",
+          "Can also be used as a pharmaceutical raw material and a solvent for photographic developer.",
+          "Used as a solvent for paraffin oil in the artificial fiber industry.",
+          "Used as a grinding aid in the cement industry.",
+          "Used as a refining agent, antistatic agent, dyeing auxiliary, and fiber wetting agent in the fiber industry.",
+          "Used as an antioxidant and plasticizer in lubricating oils and cutting oils.",
+          "Used as a crosslinking agent in the plastics industry.",
+          "Can also be used as a dispersant for titanium dioxide and minerals and a maturation agent in the polyurethane industry."
+        ]
+      }
+    ]
+  }
+]

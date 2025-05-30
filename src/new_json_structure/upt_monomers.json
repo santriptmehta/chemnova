@@ -1,0 +1,323 @@
+[
+  {
+    "id": "e4f8d2c0-a7b1-4c3d-8e9f-0a1b2c3d4e5f",
+    "name": "Acrylamide",
+    "cas_no": "79-06-1",
+    "ec_number": null,
+    "molecular_formula": "C3H5NO",
+    "description": "Acrylamide is an organic compound, a white, odorless crystalline solid. It is a monomer used to produce polyacrylamides and acrylamide copolymers. It is highly soluble in water and is a known neurotoxin and potential carcinogen.",
+    "characteristics": [],
+    "typical_properties": [
+      { "name": "Content", "value": 98.0, "unit": "%", "qualifier": "≥" },
+      { "name": "Moisture", "value": 0.8, "unit": "%", "qualifier": "≤" },
+      { "name": "PH", "min_value": 6, "max_value": 8, "unit": null },
+      { "name": "Polymerization inhibitor", "min_value": 3, "max_value": 10, "unit": "ppm" },
+      { "name": "Chroma", "value": 10, "unit": null, "qualifier": "≤" },
+      { "name": "Conductivity", "value": 20, "unit": "µs/cm", "qualifier": "≤" },
+      { "name": "Iron content", "value": 1, "unit": "ppm", "qualifier": "≤" }
+    ],
+    "packaging_options": null,
+    "applications": [
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Primarily used in the laboratory for preparing polyacrylamide gels for electrophoresis (e.g., PAGE) to separate proteins and nucleic acids.",
+          "Not for direct therapeutic human use."
+        ]
+      },
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Major use as a monomer for the synthesis of polyacrylamides (PAM) and copolymers, which are used in water and wastewater treatment (flocculant), paper manufacturing, ore processing, soil conditioning, gel electrophoresis, oil recovery, and manufacturing of dyes and permanent press fabrics."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "f8d2c0e4-a7b1-4c3d-8e9f-0a1b2c3d4e5f",
+    "name": "WFCP 92-1 DADMAC (Diallyldimethylammonium chloride)",
+    "cas_no": null,
+    "ec_number": null,
+    "molecular_formula": "C8H16NCl",
+    "description": "Diallyldimethylammonium chloride (DADMAC) is a quaternary ammonium salt and a cationic monomer. It is primarily used for the synthesis of poly(diallyldimethylammonium chloride) (POLYDADMAC), a flocculant in water treatment and a component in various industrial applications. It is typically supplied as a liquid solution.",
+    "characteristics": [
+      "Transparent Liquid."
+    ],
+    "typical_properties": [
+      { "name": "Grade", "value": "WFCP 92-1", "unit": null },
+      { "name": "Solid Content", "value": 60, "unit": "%" },
+      { "name": "PH", "min_value": 5, "max_value": 7, "unit": null },
+      { "name": "Color (AHPA)", "value": 50, "unit": null, "qualifier": "≤" },
+      { "name": "NaCl", "value": 3, "unit": "%", "qualifier": "≤" }
+    ],
+    "packaging_options": null,
+    "applications": [
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "The monomer itself has limited direct pharmaceutical use.",
+          "Polymers derived from DADMAC (POLYDADMAC) may find applications as excipients or in specific biomedical contexts."
+        ]
+      },
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Primarily used as a monomer to produce POLYDADMAC.",
+          "Applications of its polymer include water purification (coagulant, flocculant), paper industry (retention aid, drainage aid, charge neutralizer), textile industry (dye fixing agent), mining (flocculant), and in cosmetics."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "a7b1c3d4-e5f6-7890-1234-567890abcdef",
+    "name": "WFCP 92-2 DADMAC (Diallyldimethylammonium chloride)",
+    "cas_no": null,
+    "ec_number": null,
+    "molecular_formula": "C8H16NCl",
+    "description": "Diallyldimethylammonium chloride (DADMAC) is a quaternary ammonium salt and a cationic monomer. It is primarily used for the synthesis of poly(diallyldimethylammonium chloride) (POLYDADMAC), a flocculant in water treatment and a component in various industrial applications. It is typically supplied as a liquid solution.",
+    "characteristics": [
+      "Transparent Liquid."
+    ],
+    "typical_properties": [
+      { "name": "Grade", "value": "WFCP 92-2", "unit": null },
+      { "name": "Solid Content", "value": 65, "unit": "%" },
+      { "name": "PH", "min_value": 5, "max_value": 7, "unit": null },
+      { "name": "Color (AHPA)", "value": 50, "unit": null, "qualifier": "≤" },
+      { "name": "NaCl", "value": 3, "unit": "%", "qualifier": "≤" }
+    ],
+    "packaging_options": null,
+    "applications": [
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "The monomer itself has limited direct pharmaceutical use.",
+          "Polymers derived from DADMAC (POLYDADMAC) may find applications as excipients or in specific biomedical contexts."
+        ]
+      },
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Primarily used as a monomer to produce POLYDADMAC.",
+          "Applications of its polymer include water purification (coagulant, flocculant), paper industry (retention aid, drainage aid, charge neutralizer), textile industry (dye fixing agent), mining (flocculant), and in cosmetics."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "e5f6g7h8-i9j0-1234-5678-90abcdef1234",
+    "name": "DAC (Acryloyloxyethyltrimethylammonium chloride)",
+    "cas_no": "44992-01-0",
+    "ec_number": null,
+    "molecular_formula": "C9H18ClNO2",
+    "description": "(2-Acryloyloxyethyl)trimethylammonium chloride, also known as Choline Acrylate Chloride or ADAMQUAT, is a cationic monomer. It is used in the synthesis of cationic polymers (polyquaterniums) for various applications including flocculation and conditioning.",
+    "characteristics": [
+      "Colorless or light-yellow transparent liquid."
+    ],
+    "typical_properties": [
+      { "name": "Solid Content", "value": 78, "unit": "%", "qualifier": "≥" },
+      { "name": "Acidity (as acrylic acid)", "value": 0.9, "unit": "%", "qualifier": "≤" },
+      { "name": "Color (AHPA)", "value": 50, "unit": null, "qualifier": "≤" },
+      { "name": "Chroma", "value": 100, "unit": null, "qualifier": "≤" },
+      { "name": "Storage (≤25°C)", "value": "3 months", "unit": null },
+      { "name": "Storage (2°C-8°C)", "value": "6 months", "unit": null }
+    ],
+    "packaging_options": null,
+    "applications": [
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Polymers derived from DAC, such as certain polyquaternium compounds, can be used as excipients in pharmaceutical formulations, or in drug delivery systems.",
+          "The monomer itself is not for direct therapeutic use."
+        ]
+      },
+      {
+        "industry": "General Industrial",
+        "uses": [
+          "Used as a monomer for producing cationic polymers which serve as flocculants in water treatment, retention aids and wet strength resins in the paper industry, conditioning agents in personal care products (cosmetics, hair care), textile finishing agents, and in coatings."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "g7h8i9j0-k1l2-3456-7890-abcdef123456",
+    "name": "POLYDADMAC",
+    "cas_no": "26062-79-3",
+    "ec_number": null,
+    "molecular_formula": "(C8H16NCl)n",
+    "description": "Poly(diallyldimethylammonium chloride), or POLYDADMAC, is a cationic polyelectrolyte polymer. It is commonly used as a primary coagulant and flocculant in water treatment processes due to its high charge density. It is effective in a wide pH range.",
+    "characteristics": [
+      "Transparent Liquid."
+    ],
+    "typical_properties": [
+      { "name": "Solid content", "value": 40, "unit": "%", "qualifier": "≥" },
+      { "name": "pH value", "min_value": 4, "max_value": 7, "unit": null },
+      { "name": "Viscosity", "min_value": 4000, "max_value": 7000, "unit": "mPa·s" },
+      { "name": "Dissolving time", "value": 10, "unit": "min", "qualifier": "≤" }
+    ],
+    "packaging_options": null,
+    "applications": [
+      {
+        "industry": "Food Industry",
+        "uses": [
+          "Can be used in the clarification of raw sugar juice, beverage clarification, and treatment of wastewater from food processing plants."
+        ]
+      },
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "May be used as an excipient in some pharmaceutical formulations or in biomedical applications for surface modification due to its cationic nature.",
+          "Investigated for use in drug delivery systems."
+        ]
+      },
+      {
+        "industry": "Water Treatment",
+        "uses": [
+          "Widely used in water treatment (potable water, industrial wastewater, sewage) as a coagulant and flocculant."
+        ]
+      },
+      {
+        "industry": "Paper Industry",
+        "uses": [
+          "Retention aid",
+          "Drainage aid",
+          "Fixing agent for anionic trash."
+        ]
+      },
+      {
+        "industry": "Textile Industry",
+        "uses": [
+          "Color fixing agent",
+          "Formaldehyde-free fixing agent."
+        ]
+      },
+      {
+        "industry": "Mining Industry",
+        "uses": [
+          "Flocculant for mineral processing."
+        ]
+      },
+      {
+        "industry": "Oil and Gas Industry",
+        "uses": [
+          "Clay stabilizer",
+          "In drilling fluids."
+        ]
+      },
+      {
+        "industry": "Cosmetics",
+        "uses": [
+          "Antistatic agent",
+          "Film former in hair care products."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "h8i9j0k1-l2m3-4567-890a-bcdef1234567",
+    "name": "Polyacrylamide (PAM)",
+    "cas_no": "9003-05-8",
+    "ec_number": null,
+    "molecular_formula": "(C3H5NO)n",
+    "description": "Polyacrylamide (PAM) is a high molecular weight polymer formed from acrylamide monomers. It can be non-ionic, or by incorporating other monomers or through post-polymerization modification, it can be anionic or cationic. It's a water-soluble polymer used widely as a flocculant, thickener, soil conditioner, and in various industrial processes.",
+    "characteristics": [
+      "Typically a white to off-white, odorless, granular solid or powder.",
+      "Highly soluble in water, forming viscous solutions.",
+      "Molecular weight, charge type (anionic, cationic, non-ionic), and charge density are key varying properties."
+    ],
+    "typical_properties": [],
+    "packaging_options": null,
+    "applications": [
+      {
+        "industry": "Food Industry",
+        "uses": [
+          "Used in food processing applications such as clarification of sugar juice, wine, and beer (as a flocculant).",
+          "Treatment of wastewater from food processing plants.",
+          "As an indirect food additive in packaging adhesives or paper in contact with food (subject to regulations)."
+        ]
+      },
+      {
+        "industry": "Pharmaceutical Industry",
+        "uses": [
+          "Used in making polyacrylamide gels for electrophoresis (e.g., SDS-PAGE).",
+          "As a binder or disintegrant in tablets.",
+          "In some topical preparations.",
+          "For controlled drug release systems.",
+          "Certain derivatives in soft contact lenses or as biocompatible coatings."
+        ]
+      },
+      {
+        "industry": "Water Treatment",
+        "uses": [
+          "Urban sewage treatment (flocculant).",
+          "All kinds of industrial wastewater treatment."
+        ]
+      },
+      {
+        "industry": "Paper Making",
+        "uses": [
+          "Dry strength agent",
+          "Retention agent",
+          "Filter aid",
+          "To improve paper quality and production capacity."
+        ]
+      },
+      {
+        "industry": "Petrochemical Industry",
+        "uses": [
+          "Wastewater treatment."
+        ]
+      },
+      {
+        "industry": "Metallurgical Ore Dressing",
+        "uses": [
+          "Flocculant."
+        ]
+      },
+      {
+        "industry": "Dyeing Industry",
+        "uses": [
+          "Wastewater treatment",
+          "Thickener."
+        ]
+      },
+      {
+        "industry": "Sugar Making",
+        "uses": [
+          "Clarification."
+        ]
+      },
+      {
+        "industry": "Oil Fields",
+        "uses": [
+          "Anti-clay swelling agent",
+          "Acidification thickening agent",
+          "Oil wastewater treatment agent",
+          "Enhanced oil recovery (EOR)."
+        ]
+      },
+      {
+        "industry": "Soil Conditioning",
+        "uses": [
+          "Erosion control."
+        ]
+      },
+      {
+        "industry": "Mining",
+        "uses": []
+      },
+      {
+        "industry": "Textiles",
+        "uses": [
+          "Sizing."
+        ]
+      },
+      {
+        "industry": "Cosmetics",
+        "uses": [
+          "Thickener",
+          "Film former."
+        ]
+      }
+    ]
+  }
+]
