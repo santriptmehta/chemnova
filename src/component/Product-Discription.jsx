@@ -669,7 +669,7 @@ export default function ProductDescription({ product, onBack }) {
               { id: "description", label: "Description" },
               { id: "properties", label: "Properties" },
               { id: "applications", label: "Applications" },
-              { id: "grades", label: "Grades" },
+            //  { id: "grades", label: "Grades" },
             ].map((tab) => (
               <button
                 key={tab.id}

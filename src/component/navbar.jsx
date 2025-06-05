@@ -4,17 +4,11 @@ import { useState } from "react"
 import { Link } from "react-router-dom"
 import { Dialog, DialogPanel, Disclosure, DisclosureButton, DisclosurePanel, PopoverGroup } from "@headlessui/react"
 import {
-  BeakerIcon,
-  UserIcon,
-  FunnelIcon,
-  ArrowPathIcon,
   Bars3Icon,
-  SquaresPlusIcon,
   XMarkIcon,
   MagnifyingGlassIcon,
 } from "@heroicons/react/24/outline"
 
-import "./style/navbar.css"
 
 import { ChevronDownIcon, PhoneIcon, PlayCircleIcon } from "@heroicons/react/20/solid"
 
@@ -169,14 +163,16 @@ export default function NavBar() {
           </Link>
 
           <div className="relative group">
-            <button className="flex items-center gap-x-1 text-sm/6 font-semibold text-gray-900">
+            <button className="flex items-center gap-x-1 text-sm font-semibold leading-6 text-gray-900">
               Product
-              <ChevronDownIcon aria-hidden="true" className="size-5 flex-none text-gray-400" />
+              <ChevronDownIcon className="h-5 w-5 flex-none text-gray-400" />
             </button>
 
-            <div className="absolute top-full -left-8 z-10 mt-3 w-screen max-w-md overflow-hidden rounded-3xl bg-white shadow-lg ring-1 ring-gray-900/5 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 ease-in-out">
-              <div className="p-4">
-                {products.map((item) => (
+            {/* Desktop Dropdown - 3 Column Grid */}
+            <div className="absolute top-full -left-8 z-10 mt-3 w-screen max-w-5xl overflow-hidden rounded-3xl bg-white shadow-lg ring-1 ring-gray-900/5 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 ease-in-out">
+              <div className="p-6">
+                <div className="grid grid-cols-3 gap-3">
+                  {products.map((item) => (
                   <Link
                     key={item.name}
                     to={item.href}
@@ -187,6 +183,7 @@ export default function NavBar() {
                     </div>
                   </Link>
                 ))}
+                </div>
               </div>
             </div>
           </div>
