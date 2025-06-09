@@ -176,7 +176,7 @@ export default function NavBar() {
                   <Link
                     key={item.name}
                     to={item.href}
-                    className="group relative flex items-center gap-x-6 rounded-lg p-4 text-sm/6 hover:bg-gray-50 cursor-pointer"
+                    className="group relative flex items-center gap-x-6 rounded-lg p-4 text-sm/6 hover-effect cursor-pointer"
                   >
                     <div className="flex-auto">
                       <div className="block font-semibold text-gray-900">{item.name}</div>
