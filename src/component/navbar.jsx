@@ -169,17 +169,17 @@ export default function NavBar() {
             </button>
 
             {/* Desktop Dropdown - 3 Column Grid */}
-            <div className="absolute top-full -left-8 z-10 mt-3 w-screen max-w-5xl overflow-hidden rounded-3xl bg-white shadow-lg ring-1 ring-gray-900/5 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 ease-in-out">
-              <div className="p-6">
+            <div className="absolute top-full -left-8 z-10 mt-3 w-screen max-w-3xl overflow-hidden rounded-3xl bg-white shadow-lg ring-1 ring-gray-900/5 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 ease-in-out">
+              <div className="p-4">
                 <div className="grid grid-cols-3 gap-3">
                   {products.map((item) => (
                   <Link
                     key={item.name}
                     to={item.href}
-                    className="group relative flex items-center gap-x-6 rounded-lg p-4 text-sm/6 hover-effect cursor-pointer"
+                    className="group relative flex items-center gap-x-4 rounded-lg p-2 text-sm/4 hover:bg-indigo-800 cursor-pointer"
                   >
                     <div className="flex-auto">
-                      <div className="block font-semibold text-gray-900">{item.name}</div>
+                      <div className="block font-semibold  hover:text-white">{item.name}</div>
                     </div>
                   </Link>
                 ))}
