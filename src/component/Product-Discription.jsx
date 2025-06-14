@@ -208,6 +208,7 @@ export default function ProductDescription({ product, onBack }) {
   const [formData, setFormData] = useState({
     name: "",
     email: "",
+    phone_no: "",
     company: "",
     quantity: "",
     message: "",
@@ -270,7 +271,6 @@ export default function ProductDescription({ product, onBack }) {
   const handleSubmit = (e) => {
     e.preventDefault()
     setIsSubmitting(true)
-
     emailjs
       .send(
         "service_gy3iygv",
@@ -278,6 +278,7 @@ export default function ProductDescription({ product, onBack }) {
         {
           from_name: formData.name,
           from_email: formData.email,
+          from_phone_no: formData.phone_no,
           product_name: productData.name,
           product_casno: productData.cas_no == "" ? "CAS NO not available" : productData.cas_no,
           company: formData.company,
@@ -303,9 +304,18 @@ export default function ProductDescription({ product, onBack }) {
           })
         }, 3000)
       })
+      console.log({
+        from_name: formData.name,
+        from_email: formData.email,
+        from_phone_no : formData.phone_no,
+        product_name: productData.name,  // No need for .toString()
+        product_casno: productData.cas_no || "CAS NO not available",
+        company: formData.company,
+        quantity: formData.quantity,
+        message: formData.message,
+      })
   }
 
-  // Initialize data
   useEffect(() => {
     setProperties(extractProperties())
     setApplications(extractApplications())
@@ -483,9 +493,7 @@ export default function ProductDescription({ product, onBack }) {
                       <ChevronRight className="h-4 w-4 group-hover:translate-x-1 transition-transform" />
                     </button>
 
-                    <button className="w-full bg-transparent hover:bg-indigo-800 border border-indigo-400 text-indigo-400 font-medium py-3 rounded-lg transition-all duration-300 shadow-md hover:shadow-lg">
-                      Request a Sample
-                    </button>
+              
                   </motion.div>
                 ) : (
                   <motion.form
@@ -538,6 +546,21 @@ export default function ProductDescription({ product, onBack }) {
                             required
                             className="w-full bg-indigo-800/50 border border-indigo-700 rounded-lg px-3 py-2 text-white placeholder-indigo-300 focus:outline-none focus:ring-2 focus:ring-indigo-400"
                             placeholder="your@email.com"
+                          />
+                        </div>
+                        <div>
+                          <label htmlFor="phone_no" className="block text-sm font-medium mb-1">
+                            Phone Number
+                          </label>
+                          <input
+                            type="text"
+                            id="phone_no"
+                            name="phone_no"
+                            value={formData.phone_no}
+                            onChange={handleFormChange}
+                            required
+                            className="w-full bg-indigo-800/50 border border-indigo-700 rounded-lg px-3 py-2 text-white placeholder-indigo-300 focus:outline-none focus:ring-2 focus:ring-indigo-400"
+                            placeholder="+91-1234567890"
                           />
                         </div>
                         <div>

@@ -199,7 +199,7 @@ export default function NavBar() {
         <div className="hidden lg:flex lg:flex-1 lg:justify-end">
           <a href="#" className="p-2 text-gray-400 hover:text-gray-500">
             <span className="sr-only">Search</span>
-            <MagnifyingGlassIcon aria-hidden="true" className="size-6" />
+            {/* <MagnifyingGlassIcon aria-hidden="true" className="size-6" /> */}
           </a>
         </div>
       </nav>
