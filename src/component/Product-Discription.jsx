@@ -636,7 +636,7 @@ export default function ProductDescription({ product, onBack }) {
                 )}
               </AnimatePresence>
 
-              <div className="mt-8">
+              {/* <div className="mt-8">
                 <h3 className="font-semibold mb-4">Details add in quote!</h3>
 
                 <div className="space-y-4">
@@ -675,7 +675,7 @@ export default function ProductDescription({ product, onBack }) {
                     </motion.div>
                   ))}
                 </div>
-              </div>
+              </div> */}
             </div>
           </motion.div>
         </div>
