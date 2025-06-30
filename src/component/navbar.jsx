@@ -29,7 +29,7 @@ const products = [
     href: "/product/Amines-Ketone",
   },
   {
-    name: "Beauty and Personal Care",
+    name: "Cosmetics Raw Materials",
     description: "Ingredients and formulations that cater to skincare, haircare, and wellness.",
     href: "/product/Beauty-and-Personal-Care",
   },

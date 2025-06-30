@@ -25,7 +25,7 @@ const products = [
     button: "View Trips",
   },
   {
-    name: "Beauty & Personal Care",
+    name: "Cosmetics Raw Materials",
     description: "Ingredients and formulations that cater to skincare, haircare, and wellness.",
     href: "/product/Beauty-Personal-Care",
     bg: "/assets/Beauty_Personal_Care_chemicals.jpg",

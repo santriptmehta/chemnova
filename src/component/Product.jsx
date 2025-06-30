@@ -8,7 +8,7 @@ import { ProductProvider, useProductContext } from "./product-context"
 import IndustrialData from "../new_json_structure/upt_Industrial_chemicals.json"
 import FoodAndFeedData from "../new_json_structure/upt_food_feed_addatives.json"
 import PharmIntermediates from "../new_json_structure/upt_pharma_intermediates.json"
-import Beauty from "../new_json_structure/upt_beauty.json"
+import Beauty from "../new_json_structure/upt_cosmetics.json"
 import OtherTradingChemical from "../new_json_structure/upt_other_trading_chemicals.json"
 import ConstructionChemical from "../new_json_structure/upt_construction_chemical.json"
 import AdhesiveMaterial from "../new_json_structure/upt_adhesive_material.json"
@@ -18,7 +18,6 @@ import AminesKetone from "../new_json_structure/upt_amines_ketone.json"
 import EthyleMonolEther from "../new_json_structure/upt_ethyl_monol_ethers.json"
 import Functional_monomer_2_3 from "../new_json_structure/upt_functional_monomers_2_3.json"
 import Glycol_Ether_Capping from "../new_json_structure/upt_glycol_ether_capping.json"
-import InorganicChemicals from "../new_json_structure/upt_inorganic_chemicals.json"
 import MethylAcrylicMonomers from "../new_json_structure/upt_methyl_acrylic_monomers.json"
 import Monomers from "../new_json_structure/upt_monomers.json"
 import OrganicRawMaterials from "../new_json_structure/upt_organic_raw_materials.json"
@@ -73,7 +72,7 @@ function ProductListingContent() {
     "Amines & Ketone": {
       data: AminesKetone,
     },
-    "Beauty and Personal Care": {
+    "Cosmetics Raw Materials": {
       data: Beauty,
     },
     "Benzoic Acid Derivatives": {
@@ -93,9 +92,6 @@ function ProductListingContent() {
     },
     "Industrial Chemicals": {
       data: IndustrialData,
-    },
-    "Inorganic Chemicals": {
-      data: InorganicChemicals,
     },
     "Inorganic Raw Materials": {
       data: Inorganic_Raw_Material,
