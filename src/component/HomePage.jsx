@@ -8,97 +8,9 @@ import "./style/headComponent.css";
 import Footer from "./footer.jsx";
 import AboutUs from "./AboutUs.jsx";
 import Product from "./Product.jsx";
+import products from "./product_items.jsx";
 
-const products = [
-  {
-    name: "Industrial Chemical",
-    description: "High-performance chemicals used across manufacturing and processing industries.",
-    href: "/product/Industrial-Chemical",
-    bg: "/assets/industrialChemical.jpg",
-    button: "View Trips",
-  },
-  {
-    name: "Construction Chemical",
-    description: "Enhancing durability, workability, and sustainability in building materials.",
-    href: "/product/Construction-Chemical",
-    bg: "/assets/constructionChemical.jpg",
-    button: "View Trips",
-  },
-  {
-    name: "Cosmetics Raw Materials",
-    description: "Ingredients and formulations that cater to skincare, haircare, and wellness.",
-    href: "/product/Beauty-Personal-Care",
-    bg: "/assets/Beauty_Personal_Care_chemicals.jpg",
-    button: "View Trips",
-  },
-  {
-    name: "Food & Feed Additives",
-    description: "Nutritional and functional additives for safe and enriched food/feed production.",
-    href: "/product/Food-Feed-Additives",
-    bg: "/assets/Food&FeedAdditives.jpg",
-    button: "View Trips",
-  },
-  {
-    name: "Speciality Chemicals",
-    description: "Tailored chemical solutions for specific industrial and consumer applications.",
-    href: "/product/Speciality-Chemicals",
-    bg: "/assets/SpecialityChemicals.jpg",
-    button: "View Trips",
-  },
-  {
-    name: "Pharma Intermediates",
-    description: "Essential building blocks used in the synthesis of active pharmaceutical ingredients.",
-    href: "/product/Pharma-Intermediates",
-    bg: "/assets/PharmaIntermediates.jpg",
-    button: "View Trips",
-  },
-  ,
-  {
-    name: "Adhesive Material",
-    description: "Diverse range of high-quality imported materials for Adhesive",
-    href: "/product/Other-Trading-Materials",
-    bg: "/assets/adhesive_material.jpg",
-    button: "View Trips",
-  },
-  ,
-  {
-    name: "Inorganic Raw Materials",
-    description: "Diverse range of high-quality imported Inorganic Raw Materials",
-    href: "/product/Other-Trading-Materials",
-    bg: "/assets/inorganicRawMaterial.jpg",
-    button: "View Trips",
-  },
-  ,
-  {
-    name: "Monomers",
-    description: "Diverse range of high-quality of monomers",
-    href: "/product/Other-Trading-Materials",
-    bg: "/assets/monomers.jpg",
-    button: "View Trips",
-  },
-  ,
-  {
-    name: "Vitamins",
-    description: "Diverse range of Vitamins",
-    href: "/product/Other-Trading-Materials",
-    bg: "/assets/vitamins.jpg",
-    button: "View Trips",
-  },
-  {
-    name: "Resin and Curing Agent",
-    description: "Diverse range of high-quality imported materials for Resin and Curing Agent.",
-    href: "/product/Other-Trading-Materials",
-    bg: "/assets/ResinCuringAgent.jpg",
-    button: "View Trips",
-  },
-  {
-    name: "Other Trading Imported Materials",
-    description: "Diverse range of high-quality imported materials for industrial trading needs.",
-    href: "/product/Other-Trading-Materials",
-    bg: "/assets/OtherTradingImportedMaterials.jpg",
-    button: "View Trips",
-  },
-];
+
 
 
 export default function HomePage() {
@@ -137,7 +49,7 @@ export default function HomePage() {
           All Products
         </h2>
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 max-w-screen-xl mx-auto">
-          {products.map((item, index) => (
+          {products.filter(item => item.tile).map((item, index) => (
             <div
               key={index}
               className="relative group flex items-end text-white h-[350px] rounded-xl overflow-hidden shadow-xl bg-black/20"
@@ -165,7 +77,56 @@ export default function HomePage() {
           ))}
         </div>
       </section>
+      
+      <section className="w-full py-12 md:py-16 lg:py-20 ">
+        <div className="container mx-auto px-4 md:px-6">
+          <div className="text-center mb-8 md:mb-12">
+            <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-4">Certified & Trusted</h2>
+            <p className="text-gray-600 max-w-2xl mx-auto">
+              We are proud to be certified by leading industry organizations and trusted by thousands of customers
+              worldwide.
+            </p>
+          </div>
 
+          <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5 gap-6 md:gap-8 items-center justify-items-center">
+            {/* Logo 1 */}
+            <div className="flex items-center justify-center p-4 bg-white rounded-lg shadow-sm hover:shadow-md transition-shadow duration-300 w-full h-24 md:h-28">
+              <img
+                src="/certified_logos/FSSC-22000.png"
+                alt="Certification Logo 1"
+                className="max-w-full max-h-full object-contain opacity-70 hover:opacity-100 transition-opacity duration-300"
+              />
+            </div>
+
+            {/* Logo 2 */}
+            <div className="flex items-center justify-center p-4 bg-white rounded-lg shadow-sm hover:shadow-md transition-shadow duration-300 w-full h-24 md:h-28">
+              <img
+                src="/certified_logos/FSSC-logo.png"
+                alt="Certification Logo 2"
+                className="max-w-full max-h-full object-contain opacity-70 hover:opacity-100 transition-opacity duration-300"
+              />
+            </div>
+
+            {/* Logo 3 */}
+            <div className="flex items-center justify-center p-4 bg-white rounded-lg shadow-sm hover:shadow-md transition-shadow duration-300 w-full h-24 md:h-28">
+              <img
+                src="/certified_logos/ISO_9001-2015.png"
+                alt="Certification Logo 3"
+                className="max-w-full max-h-full object-contain opacity-70 hover:opacity-100 transition-opacity duration-300"
+              />
+            </div>
+
+            {/* Logo 4 */}
+            <div className="flex items-center justify-center p-4 bg-white rounded-lg shadow-sm hover:shadow-md transition-shadow duration-300 w-full h-24 md:h-28">
+              <img
+                src="/certified_logos/Logo-FSSC_blue_square-scaled.webp"
+                alt="Certification Logo 4"
+                className="max-w-full max-h-full object-contain opacity-70 hover:opacity-100 transition-opacity duration-300"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
     </>
   );
 }

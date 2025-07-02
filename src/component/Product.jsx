@@ -26,7 +26,7 @@ import ResinsCuringAgent from "../new_json_structure/upt_resins_curing_agents.js
 import RubberPlasticMaterial from "../new_json_structure/upt_rubber_plastic_material.json"
 import SpecialityMonomers from "../new_json_structure/upt_speciality_monomers.json"
 import Vitamins from "../new_json_structure/upt_vitamins.json"
-import tableData from "../data/table_data.json"
+import tableData from "../new_json_structure/table_data.json"
 
 export default function ProductListing() {
   return (
