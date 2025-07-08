@@ -1,0 +1,552 @@
+[
+  {
+    "id": "prod-c9a1b2d3-e4f5-6789-a0b1-c2d3e4f56789",
+    "name": "Phosphatidylserine (PS)",
+    "other_names": ["PS", "Soy Lecithin Phosphatidylserine"],
+    "cas_no": "51446-62-9",
+    "ec_number": "257-226-7",
+    "molecular_formula": "C42H82NO10P (example, varies by fatty acid chains)",
+    "description": "Phosphatidylserine (PS) is a vital phospholipid and a key component of cell membranes. It is found in high concentrations in the brain and is widely used in dietary supplements to support cognitive function, memory, and focus.",
+    "characteristics": [
+      "Light yellow fine powder.",
+      "Supports brain health and cognitive function.",
+      "Improves memory and learning.",
+      "Derived from soy or sunflower lecithin."
+    ],
+    "typical_properties": [
+      { "name": "Appearance", "value": "Light yellow powder", "unit": null },
+      { "name": "Solubility", "value": "Soluble in fats, insoluble in water", "unit": null },
+      { "name": "Shelf Life", "value": 2, "unit": "years" }
+    ],
+    "grade_specific_properties": [
+      {
+        "grade": "20% Grade",
+        "properties": [
+          { "name": "Assay (Phosphatidylserine)", "value": 20, "unit": "%", "qualifier": "min", "test_method": "HPLC" }
+        ]
+      },
+      {
+        "grade": "50% Grade",
+        "properties": [
+          { "name": "Assay (Phosphatidylserine)", "value": 50, "unit": "%", "qualifier": "min", "test_method": "HPLC" }
+        ]
+      },
+      {
+        "grade": "70% Grade",
+        "properties": [
+          { "name": "Assay (Phosphatidylserine)", "value": 70, "unit": "%", "qualifier": "min", "test_method": "HPLC" }
+        ]
+      }
+    ],
+    "packaging_options": [
+      "1 kg aluminum foil bags",
+      "25 kg fiber drums"
+    ],
+    "applications": [
+      {
+        "industry": "Dietary Supplements",
+        "uses": [ "Cognitive health formulas", "Memory enhancement capsules", "Anti-aging supplements" ]
+      },
+      {
+        "industry": "Functional Foods",
+        "uses": [ "Fortified dairy products", "Nutritional bars", "Health beverages" ]
+      }
+    ]
+  },
+  {
+    "id": "prod-f0a1b2c3-d4e5-f678-90a1-b2c3d4e5f678",
+    "name": "Bakuchiol",
+    "other_names": ["Psoralea corylifolia extract", "Babchi extract"],
+    "cas_no": "10309-37-2",
+    "ec_number": "685-649-3",
+    "molecular_formula": "C18H24O",
+    "description": "Bakuchiol is a meroterpene phenol found primarily in the seeds of the Psoralea corylifolia plant. It is renowned in skincare as a natural, gentler alternative to retinol, offering similar anti-aging and skin-clearing benefits without the associated irritation.",
+    "characteristics": [
+      "Potent antioxidant properties.",
+      "Clinically proven to reduce the appearance of fine lines and wrinkles.",
+      "Improves skin elasticity and firmness.",
+      "Known as a natural and gentle retinol alternative."
+    ],
+    "typical_properties": [
+      { "name": "Appearance", "value": "Pale yellow to brownish viscous liquid", "unit": null },
+      { "name": "Assay (Purity)", "value": 99, "unit": "%", "qualifier": "min", "test_method": "HPLC" },
+      { "name": "Solubility", "value": "Soluble in oils and esters", "unit": null }
+    ],
+    "packaging_options": [ "1 kg aluminum bottles", "5 kg HDPE jerry cans", "25 kg HDPE drums" ],
+    "applications": [
+      {
+        "industry": "Cosmetics & Personal Care",
+        "uses": [ "Anti-aging serums and creams", "Acne treatment products", "Skin brightening formulations", "Moisturizers and lotions" ]
+      }
+    ]
+  },
+  {
+    "id": "prod-a1b2c3d4-e5f6-7890-a1b2-c3d4e5f67890",
+    "name": "Nicotinamide Riboside (NR)",
+    "other_names": ["NR", "Niagen"],
+    "cas_no": "1341-23-7",
+    "ec_number": null,
+    "molecular_formula": "C11H15N2O5+",
+    "description": "Nicotinamide Riboside (NR) is a pyridine-nucleoside form of vitamin B3 that functions as a precursor to nicotinamide adenine dinucleotide (NAD+). It is valued for its role in boosting NAD+ levels, which supports cellular energy, metabolism, and healthy aging.",
+    "characteristics": [
+      "White to off-white crystalline powder.",
+      "Highly efficient precursor to NAD+.",
+      "Supports cellular energy and metabolism.",
+      "Promotes healthy aging and longevity."
+    ],
+    "typical_properties": [
+      { "name": "Appearance", "value": "White crystalline powder", "unit": null },
+      { "name": "Assay (Purity)", "value": 99, "unit": "%", "qualifier": "min" },
+      { "name": "Water Solubility", "value": "Highly soluble", "unit": null }
+    ],
+    "packaging_options": [ "1 kg aluminum foil bags", "25 kg fiber drums" ],
+    "applications": [
+      {
+        "industry": "Dietary Supplements",
+        "uses": [ "Anti-aging and longevity formulas", "Energy and metabolism boosters", "Cellular health capsules and powders" ]
+      },
+      {
+        "industry": "Functional Foods & Beverages",
+        "uses": [ "Energy drinks", "Nutritional powders" ]
+      }
+    ]
+  },
+  {
+    "id": "prod-b2c3d4e5-f6a7-8901-b2c3-d4e5f6a78901",
+    "name": "Nicotinamide Mononucleotide (NMN)",
+    "other_names": ["NMN", "β-NMN"],
+    "cas_no": "1094-61-7",
+    "ec_number": "214-136-5",
+    "molecular_formula": "C11H15N2O8P",
+    "description": "Nicotinamide Mononucleotide (NMN) is a nucleotide derived from ribose and nicotinamide. It is a potent precursor to NAD+, playing a crucial role in cellular energy production, DNA repair, and the regulation of sirtuins for healthy aging.",
+    "characteristics": [
+      "White to off-white powder.",
+      "Direct precursor to the essential coenzyme NAD+.",
+      "Supports mitochondrial function and energy levels.",
+      "Investigated for its anti-aging and metabolic benefits."
+    ],
+    "typical_properties": [
+      { "name": "Appearance", "value": "White powder", "unit": null },
+      { "name": "Assay (Purity)", "value": 99, "unit": "%", "qualifier": "min", "test_method": "HPLC" }
+    ],
+    "packaging_options": [ "1 kg aluminum foil bags", "25 kg fiber drums" ],
+    "applications": [
+      {
+        "industry": "Dietary Supplements",
+        "uses": [ "Healthy aging and longevity supplements", "Metabolic support formulas", "Energy boosting products" ]
+      },
+      {
+        "industry": "Research & Development",
+        "uses": [ "Study of metabolic pathways and aging" ]
+      }
+    ]
+  },
+  {
+    "id": "prod-c3d4e5f6-a7b8-9012-c3d4-e5f6a7b89012",
+    "name": "Nicotinamide Adenine Dinucleotide (NAD+)",
+    "other_names": ["NAD+", "Coenzyme I"],
+    "cas_no": "53-84-9",
+    "ec_number": "200-184-4",
+    "molecular_formula": "C21H27N7O14P2",
+    "description": "Nicotinamide Adenine Dinucleotide (NAD+) is a pivotal coenzyme found in all living cells. It is essential for hundreds of metabolic processes, acting as a key regulator of cellular energy, DNA repair, and cell signaling. Its levels decline with age.",
+    "characteristics": [
+      "White, hygroscopic powder.",
+      "Central molecule in cellular metabolism (glycolysis, Krebs cycle).",
+      "Essential for converting food into energy.",
+      "Activates sirtuins, proteins linked to healthy aging."
+    ],
+    "typical_properties": [
+      { "name": "Appearance", "value": "White powder", "unit": null },
+      { "name": "Assay (Purity)", "value": 99, "unit": "%", "qualifier": "min" }
+    ],
+    "packaging_options": [ "100g foil pouches", "1 kg aluminum foil bags" ],
+    "applications": [
+      {
+        "industry": "Dietary Supplements",
+        "uses": [ "Sublingual powders and tablets", "Intravenous (IV) therapy", "Anti-aging supplements" ]
+      },
+      {
+        "industry": "Biotechnology & Research",
+        "uses": [ "Enzyme assays", "Cell culture media", "Metabolic research" ]
+      }
+    ]
+  },
+  {
+    "id": "prod-b0c1d2e3-f4a5-b6c7-8901-c1d2e3f4a5b6",
+    "name": "L-Glutathione",
+    "other_names": ["GSH", "Reduced Glutathione"],
+    "cas_no": "70-18-8",
+    "ec_number": "200-725-4",
+    "molecular_formula": "C10H17N3O6S",
+    "description": "L-Glutathione is a tripeptide composed of glutamate, cysteine, and glycine, and is the body's master antioxidant. It plays a critical role in neutralizing free radicals, detoxifying harmful substances, and maintaining the function of the immune system.",
+    "characteristics": [
+      "White crystalline powder.",
+      "The most powerful endogenous antioxidant.",
+      "Supports detoxification processes in the liver.",
+      "Plays a key role in immune function.",
+      "Involved in skin brightening by inhibiting melanin production."
+    ],
+    "typical_properties": [
+      { "name": "Appearance", "value": "White crystalline powder", "unit": null },
+      { "name": "Assay (Reduced Form)", "value": 98, "unit": "%", "qualifier": "min", "test_method": "HPLC" }
+    ],
+    "packaging_options": [ "1 kg aluminum foil bags", "25 kg fiber drums" ],
+    "applications": [
+      {
+        "industry": "Dietary Supplements",
+        "uses": [ "Antioxidant and detoxification formulas", "Immune support supplements", "Skin health and brightening capsules" ]
+      },
+      {
+        "industry": "Cosmetics",
+        "uses": [ "Topical creams and lotions for skin brightening" ]
+      }
+    ]
+  },
+  {
+    "id": "prod-1234abcd-5678-efgh-9012-ijklmnopqrst",
+    "name": "S-Acetyl-L-Glutathione",
+    "other_names": ["S-Acetyl Glutathione", "SAG"],
+    "cas_no": "3054-47-5",
+    "ec_number": "221-275-5",
+    "molecular_formula": "C12H19N3O7S",
+    "description": "S-Acetyl-L-Glutathione is an acetylated form of glutathione. This form is more stable in the digestive tract and has a higher bioavailability than standard L-Glutathione, allowing it to be effectively absorbed and utilized by the body's cells.",
+    "characteristics": [
+      "White to off-white powder.",
+      "Highly stable and bioavailable form of glutathione.",
+      "Effectively raises intracellular glutathione levels.",
+      "Maintains all the antioxidant benefits of glutathione."
+    ],
+    "typical_properties": [
+      { "name": "Appearance", "value": "White to off-white powder", "unit": null },
+      { "name": "Assay (Purity)", "value": 99, "unit": "%", "qualifier": "min", "test_method": "HPLC" }
+    ],
+    "packaging_options": [ "100g foil pouches", "1 kg aluminum foil bags" ],
+    "applications": [
+      {
+        "industry": "Dietary Supplements",
+        "uses": [ "High-potency antioxidant supplements", "Advanced detoxification formulas", "Premium immune support products" ]
+      }
+    ]
+  },
+  {
+    "id": "prod-4567bcde-8901-fghi-2345-jklmnopqrstu",
+    "name": "Quercetin",
+    "other_names": ["Quercetin Dihydrate"],
+    "cas_no": "6151-25-3",
+    "ec_number": "204-187-1",
+    "molecular_formula": "C15H10O7 · 2H2O",
+    "description": "Quercetin is a plant flavonoid found in many fruits, vegetables, and grains. It is a potent antioxidant with anti-inflammatory properties, known for its ability to support immune health, cardiovascular function, and a healthy inflammatory response.",
+    "characteristics": [
+      "Yellow-green crystalline powder or granule.",
+      "Powerful antioxidant and anti-inflammatory agent.",
+      "Supports immune system function.",
+      "Promotes cardiovascular health."
+    ],
+    "typical_properties": [
+      { "name": "Appearance", "value": "Yellow-green powder or granule", "unit": null },
+      { "name": "Assay (Purity)", "value": 98, "unit": "%", "qualifier": "min", "test_method": "UV/HPLC" }
+    ],
+    "packaging_options": [ "1 kg aluminum foil bags", "25 kg fiber drums" ],
+    "applications": [
+      {
+        "industry": "Dietary Supplements",
+        "uses": [ "Immune support formulas (often with Vitamin C and Zinc)", "Allergy relief supplements", "Anti-inflammatory and antioxidant capsules" ]
+      },
+      {
+        "industry": "Functional Foods",
+        "uses": [ "Fortified beverages and health bars" ]
+      }
+    ]
+  },
+  {
+    "id": "prod-11ab22cd-33ef-4455-6677-889900aabbcc",
+    "name": "Creatine Monohydrate",
+    "other_names": ["Creatine"],
+    "cas_no": "6020-87-7",
+    "ec_number": "611-954-8",
+    "molecular_formula": "C4H9N3O2·H2O",
+    "description": "Creatine is a nitrogenous organic acid that occurs naturally in vertebrates and helps to supply energy to all cells in the body, primarily muscle. It is widely used as a dietary supplement to improve muscle mass, strength, and exercise performance.",
+    "characteristics": [
+      "White crystalline powder.",
+      "Increases ATP production for short bursts of power.",
+      "Enhances physical performance in high-intensity exercise.",
+      "Most researched sports nutrition supplement."
+    ],
+    "typical_properties": [
+      { "name": "Appearance", "value": "White crystalline powder", "unit": null },
+      { "name": "Assay (Purity)", "value": 99, "unit": "%", "qualifier": "min", "test_method": "HPLC" }
+    ],
+    "packaging_options": [ "1 kg foil pouches", "25 kg fiber drums" ],
+    "applications": [
+      {
+        "industry": "Sports Nutrition & Dietary Supplements",
+        "uses": [ "Pre-workout and post-workout formulas", "Muscle growth and strength supplements", "Performance enhancement powders" ]
+      }
+    ]
+  },
+  {
+    "id": "prod-7890cdef-1234-ghij-5678-klmnopqrstuv",
+    "name": "Inositol",
+    "other_names": ["Myo-Inositol", "Vitamin B8 (unofficial)"],
+    "cas_no": "87-89-8",
+    "ec_number": "201-781-2",
+    "molecular_formula": "C6H12O6",
+    "description": "Inositol is a vitamin-like substance found in many plants and animals. It is a key component of cell membranes and plays an important role in cell signaling, helping to regulate various hormones like insulin and neurotransmitters like serotonin and dopamine.",
+    "characteristics": [
+      "White crystalline powder with a sweet taste.",
+      "Supports mental health and emotional well-being.",
+      "Promotes hormone balance, particularly in women (PCOS).",
+      "Aids in insulin signaling and metabolic health."
+    ],
+    "typical_properties": [
+      { "name": "Appearance", "value": "White crystalline powder", "unit": null },
+      { "name": "Assay (Purity)", "value": 99, "unit": "%", "qualifier": "min" }
+    ],
+    "packaging_options": [ "1 kg foil pouches", "25 kg fiber drums" ],
+    "applications": [
+      {
+        "industry": "Dietary Supplements",
+        "uses": [ "Mood and anxiety support formulas", "Supplements for Polycystic Ovary Syndrome (PCOS)", "Metabolic support capsules" ]
+      },
+      {
+        "industry": "Food & Beverage",
+        "uses": [ "Component of infant formula", "Food additive in energy drinks" ]
+      }
+    ]
+  },
+  {
+    "id": "prod-0123defg-4567-hijk-8901-lmnopqrstuvw",
+    "name": "D-chiro-inositol",
+    "other_names": ["DCI"],
+    "cas_no": "643-12-9",
+    "ec_number": "627-774-3",
+    "molecular_formula": "C6H12O6",
+    "description": "D-chiro-inositol (DCI) is an isomer of inositol that acts as a secondary messenger in insulin signal transduction. It is particularly valued for its role in supporting insulin sensitivity and is often used in combination with Myo-Inositol for metabolic and reproductive health.",
+    "characteristics": [
+      "White powder.",
+      "Supports healthy insulin function and glucose metabolism.",
+      "Often used to promote ovarian function and hormone balance.",
+      "Works synergistically with Myo-Inositol."
+    ],
+    "typical_properties": [
+      { "name": "Appearance", "value": "White powder", "unit": null },
+      { "name": "Assay (Purity)", "value": 99, "unit": "%", "qualifier": "min", "test_method": "HPLC" }
+    ],
+    "packaging_options": [ "100g foil pouches", "1 kg aluminum foil bags" ],
+    "applications": [
+      {
+        "industry": "Dietary Supplements",
+        "uses": [ "Formulas for insulin resistance and metabolic syndrome", "Supplements for Polycystic Ovary Syndrome (PCOS), often in a 40:1 ratio with Myo-Inositol" ]
+      }
+    ]
+  },
+  {
+    "id": "prod-a9b0c1d2-e3f4-a5b6-c7d8-9012a9b0c1d2",
+    "name": "Huperzine-A",
+    "other_names": ["HupA", "Huperzia serrata extract"],
+    "cas_no": "102518-79-6",
+    "ec_number": null,
+    "molecular_formula": "C15H18N2O",
+    "description": "Huperzine-A is a naturally occurring sesquiterpene alkaloid compound. It acts as a potent acetylcholinesterase (AChE) inhibitor, increasing levels of the neurotransmitter acetylcholine in the brain. It is widely used to support memory, learning, and overall cognitive function.",
+    "data_notes": "The product list specifies two available grades: a 1% extract from Huperzia serrata and a 99% pure synthetic/purified form.",
+    "grade_specific_properties": [
+      {
+        "grade": "1% Natural Extract",
+        "properties": [
+          { "name": "Appearance", "value": "Yellow-brown fine powder", "unit": null },
+          { "name": "Source", "value": "Huperzia serrata", "unit": null },
+          { "name": "Assay (Huperzine-A)", "value": 1, "unit": "%", "qualifier": "min", "test_method": "HPLC" }
+        ]
+      },
+      {
+        "grade": "99% Purified",
+        "properties": [
+          { "name": "Appearance", "value": "White to off-white crystalline powder", "unit": null },
+          { "name": "Assay (Huperzine-A)", "value": 99, "unit": "%", "qualifier": "min", "test_method": "HPLC" }
+        ]
+      }
+    ],
+    "packaging_options": [ "100g foil pouches", "1 kg aluminum foil bags" ],
+    "applications": [
+      {
+        "industry": "Dietary Supplements",
+        "uses": [ "Nootropic and cognitive enhancement formulas", "Memory support capsules", "Brain health supplements for aging populations" ]
+      }
+    ]
+  },
+  {
+    "id": "prod-d4e5f6a7-8901-2345-d4e5-f6a789012345",
+    "name": "Co-Enzyme Q-10",
+    "other_names": ["CoQ10", "Ubiquinone", "Ubidecarenone"],
+    "cas_no": "303-98-0",
+    "ec_number": "206-147-9",
+    "molecular_formula": "C59H90O4",
+    "description": "Coenzyme Q10 (CoQ10) is a vitamin-like substance found throughout the body, but especially in the heart, liver, and kidney. It is a vital component of cellular respiration, which generates energy in the form of ATP, and also functions as a powerful antioxidant.",
+    "characteristics": [
+      "Yellow to orange crystalline powder.",
+      "Essential for cellular energy production (ATP).",
+      "Powerful fat-soluble antioxidant.",
+      "Supports cardiovascular and mitochondrial health."
+    ],
+    "typical_properties": [
+      { "name": "Appearance", "value": "Yellow to orange crystalline powder", "unit": null },
+      { "name": "Assay (Purity)", "value": 98, "unit": "%", "qualifier": "min" },
+      { "name": "Melting Point", "value": 49, "unit": "°C", "qualifier": "approx." }
+    ],
+    "packaging_options": [ "1 kg aluminum foil bags", "25 kg fiber drums" ],
+    "applications": [
+      {
+        "industry": "Dietary Supplements",
+        "uses": [ "Cardiovascular support formulas", "Energy and vitality supplements", "Migraine prevention supplements", "Softgel capsules" ]
+      },
+      {
+        "industry": "Cosmetics",
+        "uses": [ "Anti-aging creams and lotions", "Antioxidant serums" ]
+      }
+    ]
+  },
+  {
+    "id": "prod-d6e7f8a9-0123-bcde-4567-f8a90123bcde",
+    "name": "Vitamin K2 MK-7",
+    "other_names": ["Menaquinone-7", "VK2 MK7"],
+    "cas_no": "2124-57-4",
+    "ec_number": "606-743-7",
+    "molecular_formula": "C46H64O2",
+    "description": "Vitamin K2 in the form of Menaquinone-7 (MK-7) is a highly bioavailable form of Vitamin K. It plays a crucial role in directing calcium to the bones and away from the arteries, thereby supporting both skeletal and cardiovascular health.",
+    "characteristics": [
+      "Supports bone mineral density.",
+      "Promotes cardiovascular health by inhibiting arterial calcification.",
+      "Long half-life in the body.",
+      "Supplied as an oil or microencapsulated powder."
+    ],
+    "typical_properties": [
+      { "name": "Appearance", "value": "Light yellow oil or off-white powder", "unit": null },
+      { "name": "Assay (Menaquinone-7)", "min_value": 0.2, "max_value": 1.0, "unit": "%", "test_method": "HPLC", "data_notes": "Refers to the concentration in a carrier oil or powder base." }
+    ],
+    "packaging_options": [ "1 kg aluminum bottles (for oil)", "25 kg fiber drums (for powder)" ],
+    "applications": [
+      {
+        "industry": "Dietary Supplements",
+        "uses": [ "Bone health formulas (often combined with Vitamin D3)", "Cardiovascular support supplements", "Multivitamin complexes" ]
+      }
+    ]
+  },
+  {
+    "id": "prod-f8a9b0c1-d2e3-f4a5-6789-b0c1d2e3f4a5",
+    "name": "Pyrroloquinoline Quinone Disodium Salt (PQQ)",
+    "other_names": ["PQQ", "Methoxatin"],
+    "cas_no": "122628-50-6",
+    "ec_number": null,
+    "molecular_formula": "C14H4N2Na2O8",
+    "description": "Pyrroloquinoline Quinone (PQQ) is a novel vitamin-like compound that functions as a redox cofactor. It is a potent antioxidant that supports mitochondrial biogenesis (the creation of new mitochondria), which is essential for cellular energy and cognitive health.",
+    "characteristics": [
+      "Reddish-brown fine powder.",
+      "Supports mitochondrial health and function.",
+      "Powerful antioxidant, protecting against oxidative stress.",
+      "Promotes cognitive function, particularly memory."
+    ],
+    "typical_properties": [
+      { "name": "Appearance", "value": "Reddish-brown powder", "unit": null },
+      { "name": "Assay (Purity)", "value": 99, "unit": "%", "qualifier": "min", "test_method": "HPLC" }
+    ],
+    "packaging_options": [ "100g foil pouches", "1 kg aluminum foil bags" ],
+    "applications": [
+      {
+        "industry": "Dietary Supplements",
+        "uses": [ "Cognitive health and nootropic formulas", "Anti-aging and longevity supplements", "Mitochondrial support capsules (often with CoQ10)" ]
+      }
+    ]
+  },
+  {
+    "id": "prod-2345cdef-6789-ghij-0123-lmnopqrstuvwx",
+    "name": "Citicoline",
+    "other_names": ["CDP-Choline", "Cytidine 5'-diphosphocholine"],
+    "cas_no": "987-78-0",
+    "ec_number": "213-582-8",
+    "molecular_formula": "C14H26N4O11P2",
+    "description": "Citicoline is a naturally occurring compound that is a precursor to both choline and cytidine. It supports brain health by enhancing the synthesis of phosphatidylcholine, a major component of brain cell membranes, and by increasing levels of key neurotransmitters.",
+    "characteristics": [
+      "White crystalline powder.",
+      "Supports memory, focus, and attention.",
+      "Promotes the formation and repair of brain cell membranes.",
+      "Enhances production of the neurotransmitter acetylcholine."
+    ],
+    "typical_properties": [
+      { "name": "Appearance", "value": "White crystalline powder", "unit": null },
+      { "name": "Assay (Purity)", "value": 99, "unit": "%", "qualifier": "min", "test_method": "HPLC" }
+    ],
+    "packaging_options": [ "1 kg aluminum foil bags", "25 kg fiber drums" ],
+    "applications": [
+      {
+        "industry": "Dietary Supplements",
+        "uses": [ "Nootropic stacks and brain health formulas", "Supplements for age-related cognitive decline", "Focus and attention support capsules" ]
+      }
+    ]
+  },
+  {
+    "id": "prod-55ef66gh-77ij-8899-0011-223344eeffgg",
+    "name": "Hydrolyzed Sponge",
+    "other_names": ["Sponge Spicules", "Spongilla Spicules", "Bio-microneedling"],
+    "cas_no": null,
+    "ec_number": null,
+    "molecular_formula": "SiO2·nH2O (primarily)",
+    "description": "Hydrolyzed Sponge refers to microscopic, needle-like spicules extracted from freshwater sponges. These are used in advanced skincare treatments as a 'bio-microneedling' agent to stimulate the dermis, promote skin renewal, and enhance absorption of active ingredients.",
+    "characteristics": [
+      "Microscopic needle-like structures of silica.",
+      "Provides physical stimulation to the skin, promoting cell turnover.",
+      "Helps clear pores and improve acne-prone skin.",
+      "Enhances penetration of other cosmetic ingredients."
+    ],
+    "data_notes": "CAS and EC numbers are not applicable as this is a biological material. The specification refers to the concentration of spicules.",
+    "typical_properties": [
+      { "name": "Appearance", "value": "White to off-white fine powder", "unit": null }
+    ],
+    "grade_specific_properties": [
+      {
+        "grade": "50% Purity",
+        "properties": [ { "name": "Assay (Spicule Content)", "value": 50, "unit": "%" } ]
+      },
+      {
+        "grade": "70% Purity",
+        "properties": [ { "name": "Assay (Spicule Content)", "value": 70, "unit": "%" } ]
+      },
+      {
+        "grade": "99% Purity",
+        "properties": [ { "name": "Assay (Spicule Content)", "value": 99, "unit": "%", "qualifier": "min" } ]
+      }
+    ],
+    "packaging_options": [ "100g foil pouches", "1 kg aluminum foil bags" ],
+    "applications": [
+      {
+        "industry": "Cosmetics & Aesthetics",
+        "uses": [ "Professional facial peels and resurfacing treatments", "Bio-microneedling therapy", "Acne treatment formulations" ]
+      }
+    ]
+  },
+  {
+    "id": "prod-e7f8a9b0-c1d2-e3f4-5678-a9b0c1d2e3f4",
+    "name": "S-Adenosyl-L-methionine Disulfate Tosylate (SAMe)",
+    "other_names": ["SAMe", "SAM-e", "Adomet"],
+    "cas_no": "99926-84-4",
+    "ec_number": null,
+    "molecular_formula": "C22H30N6O11S2 · C7H7O3S",
+    "description": "S-Adenosyl-L-methionine (SAMe) is a naturally occurring compound crucial for numerous metabolic pathways. As a supplement, it is used to support mood and emotional well-being, promote liver health, and maintain joint comfort and mobility.",
+    "characteristics": [
+      "White or yellowish powder.",
+      "Supports production of neurotransmitters like serotonin and dopamine.",
+      "Aids in the production of glutathione, a key antioxidant in the liver.",
+      "Helps maintain healthy cartilage and joint function."
+    ],
+    "typical_properties": [
+      { "name": "Appearance", "value": "White to off-white powder", "unit": null },
+      { "name": "Assay (Purity)", "value": 99, "unit": "%", "qualifier": "min", "test_method": "HPLC" }
+    ],
+    "packaging_options": [ "1 kg aluminum foil bags", "25 kg fiber drums" ],
+    "applications": [
+      {
+        "industry": "Dietary Supplements",
+        "uses": [ "Mood support formulas", "Liver health and detoxification supplements", "Joint health and osteoarthritis support" ]
+      }
+    ]
+  }
+]

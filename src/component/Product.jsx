@@ -27,6 +27,7 @@ import RubberPlasticMaterial from "../new_json_structure/upt_rubber_plastic_mate
 import SpecialityMonomers from "../new_json_structure/upt_speciality_monomers.json"
 import Vitamins from "../new_json_structure/upt_vitamins.json"
 import tableData from "../new_json_structure/table_data.json"
+import PlantExtract from "../new_json_structure/upt_plantExtract_essential_oil.json"
 
 export default function ProductListing() {
   return (
@@ -107,6 +108,9 @@ function ProductListingContent() {
     },
     "Pharma Chemicals & Intermediates": {
       data: PharmIntermediates,
+    },
+    "Plant Extract & Essential Oil": {
+      data: PlantExtract,
     },
     "Propanediol Ethers": {
       data: PropanediolEther,
