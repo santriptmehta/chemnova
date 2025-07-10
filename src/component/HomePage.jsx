@@ -81,10 +81,9 @@ export default function HomePage() {
       <section className="w-full py-12 md:py-16 lg:py-20 ">
         <div className="container mx-auto px-4 md:px-6">
           <div className="text-center mb-8 md:mb-12">
-            <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-4">Certified & Trusted</h2>
+            <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-4">Authentic & Authorized</h2>
             <p className="text-gray-600 max-w-2xl mx-auto">
-              We are proud to be certified by leading industry organizations and trusted by thousands of customers
-              worldwide.
+              All products are sourced directly from authorized sellers and certified partners, ensuring genuine quality and full warranty support.
             </p>
           </div>
 

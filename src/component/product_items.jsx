@@ -88,6 +88,14 @@ const products = [
     button: "View Trips",
   },
   {
+    name: "Plant Extract & Essential Oil",
+    description: "",
+    href: "/product/Plant_Extract_Essential_Oil",
+    bg: "",
+    tile : false,
+    button: "View Trips",
+  },
+  {
     name: "Other Trading Chemicals",
     description: "Diverse range of high-quality imported materials for industrial trading needs.",
     href: "/product/Other-Trading-Chemicals",

@@ -548,5 +548,682 @@
         "uses": [ "Mood support formulas", "Liver health and detoxification supplements", "Joint health and osteoarthritis support" ]
       }
     ]
+  },
+  {
+    "id": "prod-ext01-onion-quercetin",
+    "name": "Onion Extract Powder",
+    "other_names": ["Allium cepa extract", "Onion Bulb Extract"],
+    "cas_no": "84012-29-3",
+    "ec_number": "281-665-2",
+    "molecular_formula": "Mixture",
+    "description": "A natural extract derived from the bulb of the onion (Allium cepa), standardized for its content of the flavonoid Quercetin. It is known for its potent antioxidant and anti-inflammatory properties.",
+    "characteristics": ["Rich in flavonoids, especially Quercetin.", "Supports cardiovascular health.", "Exhibits strong antioxidant activity."],
+    "grade_specific_properties": [
+      {"grade": "5% Quercetin", "properties": [{"name": "Assay (Quercetin)", "value": 5, "unit": "%", "test_method": "UV/HPLC"}]},
+      {"grade": "20% Quercetin", "properties": [{"name": "Assay (Quercetin)", "value": 20, "unit": "%", "test_method": "UV/HPLC"}]}
+    ],
+    "packaging_options": ["1 kg aluminum foil bags", "25 kg fiber drums"],
+    "applications": [
+      {"industry": "Dietary Supplements", "uses": ["Antioxidant formulas", "Cardiovascular support supplements", "Anti-inflammatory capsules"]},
+      {"industry": "Food & Seasoning", "uses": ["Natural flavoring", "Functional food ingredient"]}
+    ]
+  },
+  {
+    "id": "prod-ext02-acerola-vitaminc",
+    "name": "Acerola Extract Powder",
+    "other_names": ["Malpighia emarginata extract", "Barbados Cherry Extract"],
+    "cas_no": null,
+    "ec_number": "223-740-4",
+    "molecular_formula": "Mixture",
+    "description": "A potent extract from the Acerola cherry fruit, one of the richest natural sources of Vitamin C. It is used to boost immune function and provide powerful antioxidant support.",
+    "characteristics": ["Extremely high in natural Vitamin C.", "Supports immune system health.", "Provides potent antioxidant protection against free radicals."],
+    "grade_specific_properties": [
+      {"grade": "17% Vitamin C", "properties": [{"name": "Assay (Vitamin C)", "value": 17, "unit": "%", "test_method": "HPLC"}]},
+      {"grade": "25% Vitamin C", "properties": [{"name": "Assay (Vitamin C)", "value": 25, "unit": "%", "test_method": "HPLC"}]}
+    ],
+    "packaging_options": ["1 kg aluminum foil bags", "25 kg fiber drums"],
+    "applications": [
+      {"industry": "Dietary Supplements", "uses": ["Natural Vitamin C supplements", "Immune support formulas"]},
+      {"industry": "Food & Beverage", "uses": ["Fortification of juices and health drinks", "Natural food preservative"]}
+    ]
+  },
+  {
+    "id": "prod-ext03-aloe-emodin",
+    "name": "Aloe Extract Powder (Anthraquinone Standardized)",
+    "other_names": ["Aloe Vera Extract", "Aloin", "Barbaloin"],
+    "cas_no": "85507-69-3",
+    "ec_number": "287-390-8",
+    "molecular_formula": "Mixture",
+    "description": "An extract from the Aloe vera plant, standardized for its content of anthraquinones like Aloin and Emodin. These compounds are known for their strong laxative effects and are used in relevant pharmaceutical preparations.",
+    "data_notes": "This refers to high-purity extracts of the laxative components, not the soothing gel.",
+    "grade_specific_properties": [
+      {"grade": "95% Emodin/Aloin", "properties": [{"name": "Assay (Total Anthraquinones)", "value": 95, "unit": "%", "test_method": "HPLC"}]},
+      {"grade": "98% Emodin/Aloin", "properties": [{"name": "Assay (Total Anthraquinones)", "value": 98, "unit": "%", "test_method": "HPLC"}]}
+    ],
+    "packaging_options": ["1 kg aluminum foil bags", "25 kg fiber drums"],
+    "applications": [
+      {"industry": "Pharmaceuticals", "uses": ["Active ingredient in laxative preparations"]},
+      {"industry": "Research", "uses": ["Study of anthraquinone compounds"]}
+    ]
+  },
+  {
+    "id": "prod-ext04-siberianginseng-eleuthero",
+    "name": "Siberian Ginseng Extract Powder",
+    "other_names": ["Eleutherococcus senticosus extract", "Eleuthero"],
+    "cas_no": "84696-12-8",
+    "ec_number": "283-632-6",
+    "molecular_formula": "Mixture",
+    "description": "An extract from the root of Siberian Ginseng, a well-known adaptogen. It is standardized for Eleutherosides B+E and is used to increase energy, reduce fatigue, and help the body adapt to stress.",
+    "characteristics": ["Functions as an adaptogen.", "Combats fatigue and boosts energy.", "Supports cognitive function."],
+    "typical_properties": [{"name": "Assay (Eleutheroside B+E)", "min_value": 0.8, "max_value": 2.0, "unit": "%", "test_method": "HPLC"}],
+    "packaging_options": ["1 kg aluminum foil bags", "25 kg fiber drums"],
+    "applications": [{"industry": "Dietary Supplements", "uses": ["Adaptogenic formulas for stress relief", "Energy and stamina boosters"]}]
+  },
+  {
+    "id": "prod-ext05-astragalus-poly",
+    "name": "Astragalus Root Extract Powder",
+    "other_names": ["Astragalus membranaceus extract", "Huang Qi Extract"],
+    "cas_no": "84687-43-4",
+    "ec_number": "283-593-3",
+    "molecular_formula": "Mixture",
+    "description": "An extract from the root of the Astragalus plant, standardized for its polysaccharide content. It is renowned for its immune-boosting, anti-aging, and cardioprotective properties.",
+    "characteristics": ["Enhances immune system function.", "Supports cardiovascular health.", "Has adaptogenic properties."],
+    "grade_specific_properties": [
+      {"grade": "10% Polysaccharide", "properties": [{"name": "Assay (Polysaccharides)", "value": 10, "unit": "%", "test_method": "UV"}]},
+      {"grade": "20% Polysaccharide", "properties": [{"name": "Assay (Polysaccharides)", "value": 20, "unit": "%", "test_method": "UV"}]},
+      {"grade": "40% Polysaccharide", "properties": [{"name": "Assay (Polysaccharides)", "value": 40, "unit": "%", "test_method": "UV"}]}
+    ],
+    "packaging_options": ["1 kg aluminum foil bags", "25 kg fiber drums"],
+    "applications": [{"industry": "Dietary Supplements", "uses": ["Immune support capsules", "Longevity and anti-aging formulas"]}]
+  },
+  {
+    "id": "prod-ext06-andrographis-andrographolide",
+    "name": "Andrographis Extract Powder",
+    "other_names": ["Andrographis paniculata extract", "King of Bitters"],
+    "cas_no": "90244-84-1",
+    "ec_number": "290-827-8",
+    "molecular_formula": "Mixture",
+    "description": "An extract from the Andrographis paniculata plant, standardized for its Andrographolide content. It is a very bitter herb used to support immune function, particularly for colds and respiratory infections.",
+    "characteristics": ["Supports a healthy immune response.", "Used for seasonal wellness.", "Strong anti-inflammatory properties."],
+    "grade_specific_properties": [
+      {"grade": "10% Andrographolide", "properties": [{"name": "Assay (Andrographolide)", "value": 10, "unit": "%", "test_method": "HPLC"}]},
+      {"grade": "20% Andrographolide", "properties": [{"name": "Assay (Andrographolide)", "value": 20, "unit": "%", "test_method": "HPLC"}]}
+    ],
+    "packaging_options": ["1 kg aluminum foil bags", "25 kg fiber drums"],
+    "applications": [{"industry": "Dietary Supplements", "uses": ["Cold and flu remedies", "Immune support formulas", "Liver support supplements"]}]
+  },
+  {
+    "id": "prod-ext07-ashwagandha-withanolide",
+    "name": "Ashwagandha Root Extract Powder",
+    "other_names": ["Withania somnifera extract", "Indian Ginseng"],
+    "cas_no": "90147-43-6",
+    "ec_number": "290-424-9",
+    "molecular_formula": "Mixture",
+    "description": "A potent extract from the root of the Ashwagandha plant, a premier adaptogen in Ayurvedic medicine. It is standardized for its content of withanolides and is used to reduce stress and anxiety.",
+    "characteristics": ["Powerful adaptogen, helps manage stress.", "Reduces cortisol levels.", "Enhances strength and stamina."],
+    "typical_properties": [{"name": "Assay (Withanolides)", "value": 5, "unit": "%", "qualifier": "min", "test_method": "HPLC"}],
+    "packaging_options": ["1 kg aluminum foil bags", "25 kg fiber drums"],
+    "applications": [{"industry": "Dietary Supplements", "uses": ["Stress and anxiety relief formulas", "Nootropic supplements", "Sleep aids"]}]
+  },
+  {
+    "id": "prod-ext08-bacopa-bacopaside",
+    "name": "Bacopa Extract Powder",
+    "other_names": ["Bacopa monnieri extract", "Brahmi"],
+    "cas_no": "93164-89-7",
+    "ec_number": "296-868-6",
+    "molecular_formula": "Mixture",
+    "description": "An extract from the Bacopa monnieri plant, standardized for bacopasides. It is a traditional Ayurvedic herb used as a nootropic to enhance memory, learning, and cognitive function.",
+    "characteristics": ["Supports memory and cognitive performance.", "Functions as a nootropic.", "Reduces anxiety."],
+    "grade_specific_properties": [
+      {"grade": "10% Bacopasides", "properties": [{"name": "Assay (Bacopasides)", "value": 10, "unit": "%", "test_method": "HPLC"}]},
+      {"grade": "20% Bacopasides", "properties": [{"name": "Assay (Bacopasides)", "value": 20, "unit": "%", "test_method": "HPLC"}]}
+    ],
+    "packaging_options": ["1 kg aluminum foil bags", "25 kg fiber drums"],
+    "applications": [{"industry": "Dietary Supplements", "uses": ["Nootropic formulas", "Memory enhancement capsules", "Brain health supplements"]}]
+  },
+  {
+    "id": "prod-ext09-bittermelon-charantin",
+    "name": "Bitter Melon Extract Powder",
+    "other_names": ["Momordica charantia extract"],
+    "cas_no": "90063-94-8",
+    "ec_number": "290-033-2",
+    "molecular_formula": "Mixture",
+    "description": "An extract from the bitter melon fruit, standardized for its content of Charantin. It is used in traditional medicine to help maintain healthy blood sugar levels already within the normal range.",
+    "characteristics": ["Supports healthy glucose metabolism.", "Rich in bioactive compounds.", "Aids in metabolic health."],
+    "typical_properties": [{"name": "Assay (Charantin)", "value": 10, "unit": "%", "qualifier": "min", "test_method": "UV"}],
+    "packaging_options": ["1 kg aluminum foil bags", "25 kg fiber drums"],
+    "applications": [{"industry": "Dietary Supplements", "uses": ["Blood sugar support formulas", "Metabolic health supplements"]}]
+  },
+  {
+    "id": "prod-ext10-feverfew-parthenolide",
+    "name": "Feverfew Extract Powder",
+    "other_names": ["Tanacetum parthenium extract"],
+    "cas_no": "84961-64-8",
+    "ec_number": "284-663-8",
+    "molecular_formula": "Mixture",
+    "description": "An extract from the leaves of the Feverfew plant, standardized for Parthenolide. It is traditionally used to prevent migraine headaches and manage inflammation.",
+    "characteristics": ["Used for migraine headache prophylaxis.", "Has anti-inflammatory properties.", "Supports head comfort."],
+    "typical_properties": [{"name": "Assay (Parthenolide)", "value": 0.8, "unit": "%", "qualifier": "min", "test_method": "HPLC"}],
+    "packaging_options": ["1 kg aluminum foil bags", "25 kg fiber drums"],
+    "applications": [{"industry": "Dietary Supplements", "uses": ["Migraine prevention formulas", "Anti-inflammatory supplements"]}]
+  },
+  {
+    "id": "prod-ext11-citrus-synephrine",
+    "name": "Citrus Extract Powder",
+    "other_names": ["Citrus aurantium extract", "Bitter Orange Extract"],
+    "cas_no": "94266-47-4",
+    "ec_number": "304-453-3",
+    "molecular_formula": "Mixture",
+    "description": "An extract from the immature fruit of the Citrus aurantium tree. It can be standardized for different active compounds like Synephrine (for weight management) or Bioflavonoids (for antioxidant support).",
+    "characteristics": ["Supports metabolism and thermogenesis.", "Rich in flavonoids.", "Used in weight management products."],
+    "grade_specific_properties": [
+      {"grade": "Synephrine Standardized", "properties": [{"name": "Assay (Synephrine)", "min_value": 6, "max_value": 98, "unit": "%", "test_method": "HPLC"}]},
+      {"grade": "Bioflavonoid Standardized", "properties": [{"name": "Assay (Bioflavonoids)", "min_value": 30, "max_value": 80, "unit": "%", "test_method": "UV"}]}
+    ],
+    "packaging_options": ["1 kg aluminum foil bags", "25 kg fiber drums"],
+    "applications": [{"industry": "Dietary Supplements", "uses": ["Weight loss and fat burner supplements", "Pre-workout formulas", "Antioxidant blends"]}]
+  },
+  {
+    "id": "prod-ext12-epimedium-icariin",
+    "name": "Epimedium Extract Powder",
+    "other_names": ["Horny Goat Weed extract", "Yin Yang Huo"],
+    "cas_no": "90045-63-9",
+    "ec_number": "290-009-4",
+    "molecular_formula": "Mixture",
+    "description": "An extract from the Epimedium plant, commonly known as Horny Goat Weed. It is standardized for its active flavonoid, Icariin, and is traditionally used to support libido and erectile function.",
+    "characteristics": ["Supports healthy libido and sexual function.", "Enhances nitric oxide production.", "Used for male vitality."],
+    "typical_properties": [{"name": "Assay (Icariins)", "min_value": 5, "max_value": 98, "unit": "%", "test_method": "HPLC"}],
+    "packaging_options": ["1 kg aluminum foil bags", "25 kg fiber drums"],
+    "applications": [{"industry": "Dietary Supplements", "uses": ["Male enhancement formulas", "Libido boosters", "Sports nutrition supplements"]}]
+  },
+  {
+    "id": "prod-ext13-ginkgo-standard",
+    "name": "Ginkgo Biloba Extract Powder",
+    "other_names": ["Ginkgo leaf extract", "GBE"],
+    "cas_no": "90045-36-6",
+    "ec_number": "289-896-4",
+    "molecular_formula": "Mixture",
+    "description": "A highly standardized extract from Ginkgo biloba leaves, with precise levels of Ginkgoflavon Glycosides and Terpene Lactones, and controlled low levels of Ginkgolic Acid. Used to support cognitive function.",
+    "characteristics": ["Improves cerebral circulation.", "Supports memory and concentration.", "Powerful antioxidant."],
+    "typical_properties": [
+      {"name": "Assay (Ginkgoflavon Glycosides)", "value": 24, "unit": "%", "qualifier": "min", "test_method": "HPLC"},
+      {"name": "Assay (Total Terpene Lactones)", "value": 6, "unit": "%", "qualifier": "min", "test_method": "HPLC"},
+      {"name": "Ginkgolic Acid", "value": 5, "unit": "ppm", "qualifier": "max"}
+    ],
+    "packaging_options": ["1 kg aluminum foil bags", "25 kg fiber drums"],
+    "applications": [{"industry": "Dietary Supplements", "uses": ["Memory and brain health supplements", "Circulatory support formulas"]}]
+  },
+  {
+    "id": "prod-ext15-ginseng-ginsenoside",
+    "name": "Ginseng Extract Powder",
+    "other_names": ["Panax ginseng extract"],
+    "cas_no": "90045-38-8",
+    "ec_number": "289-898-5",
+    "molecular_formula": "Mixture",
+    "description": "An extract from the root of the Panax ginseng plant, standardized for ginsenosides. It is a renowned adaptogen, valued for its ability to help resist stressors, improve energy, and support cognitive function.",
+    "characteristics": ["Adaptogen, improves resistance to stress.", "Supports cognitive function.", "Enhances physical stamina."],
+    "typical_properties": [{"name": "Assay (Ginsenosides)", "min_value": 5, "max_value": 80, "unit": "%", "test_method": "UV/HPLC"}],
+    "packaging_options": ["1 kg aluminum foil bags", "25 kg fiber drums"],
+    "applications": [{"industry": "Dietary Supplements", "uses": ["Energy and vitality capsules", "Cognitive support formulas", "Immune boosters"]}]
+  },
+  {
+    "id": "prod-ext16-grapeseed-proantho",
+    "name": "Grape Seed Extract Powder",
+    "other_names": ["Vitis vinifera extract"],
+    "cas_no": "84929-27-1",
+    "ec_number": "284-511-6",
+    "molecular_formula": "Mixture",
+    "description": "An extract from grape seeds, highly concentrated in Proanthocyanidins (OPCs). It is a powerful antioxidant that supports cardiovascular health, improves circulation, and protects skin collagen.",
+    "characteristics": ["Potent antioxidant activity.", "Supports cardiovascular health.", "Improves venous circulation."],
+    "typical_properties": [{"name": "Assay (Proanthocyanidins)", "value": 95, "unit": "%", "qualifier": "min", "test_method": "UV"}],
+    "packaging_options": ["1 kg aluminum foil bags", "25 kg fiber drums"],
+    "applications": [{"industry": "Dietary Supplements", "uses": ["Antioxidant supplements", "Cardiovascular formulas", "Skin health products"]}]
+  },
+  {
+    "id": "prod-ext17-pinebark-proantho",
+    "name": "Pine Bark Extract Powder",
+    "other_names": ["Pinus massoniana extract", "Pycnogenol (branded version)"],
+    "cas_no": "90106-44-0",
+    "ec_number": "290-255-0",
+    "molecular_formula": "Mixture",
+    "description": "An extract from the bark of the pine tree, standardized for Proanthocyanidins. Like grape seed extract, it is a powerful antioxidant known for supporting cardiovascular health, circulation, and skin.",
+    "characteristics": ["Strong antioxidant.", "Supports circulation and blood vessel health.", "Anti-inflammatory properties."],
+    "typical_properties": [{"name": "Assay (Proanthocyanidins)", "value": 95, "unit": "%", "qualifier": "min", "test_method": "UV"}],
+    "packaging_options": ["1 kg aluminum foil bags", "25 kg fiber drums"],
+    "applications": [{"industry": "Dietary Supplements", "uses": ["Antioxidant formulas", "Circulatory health supplements", "Joint health products"]}]
+  },
+  {
+    "id": "prod-ext18-greentea-highspec",
+    "name": "Green Tea Extract Powder (High Polyphenol)",
+    "other_names": ["Camellia sinensis extract", "GTE"],
+    "cas_no": "84650-60-2",
+    "ec_number": "283-519-7",
+    "molecular_formula": "Mixture",
+    "description": "A highly purified extract from green tea leaves, standardized for maximum levels of Tea Polyphenols, EGCG, and Catechins, with minimal caffeine. Used for potent antioxidant and metabolic support.",
+    "characteristics": ["Maximum antioxidant potency.", "Supports weight management.", "Promotes cardiovascular health."],
+    "typical_properties": [
+      {"name": "Assay (Tea Polyphenols)", "value": 98, "unit": "%", "test_method": "UV"},
+      {"name": "Assay (EGCG)", "value": 80, "unit": "%", "test_method": "HPLC"},
+      {"name": "Assay (Catechins)", "value": 70, "unit": "%", "test_method": "HPLC"},
+      {"name": "Caffeine", "value": 0.5, "unit": "%", "qualifier": "max"}
+    ],
+    "packaging_options": ["1 kg aluminum foil bags", "25 kg fiber drums"],
+    "applications": [{"industry": "Dietary Supplements", "uses": ["Weight loss formulas", "High-potency antioxidant capsules"]}]
+  },
+  {
+    "id": "prod-ext20-greentea-theanine",
+    "name": "Green Tea Extract (Theanine Standardized)",
+    "other_names": ["L-Theanine"],
+    "cas_no": "3081-61-6",
+    "ec_number": "221-379-0",
+    "molecular_formula": "C7H14N2O3",
+    "description": "A special grade of Green Tea Extract standardized for its high content of the amino acid L-Theanine. It is known for promoting relaxation without drowsiness and improving focus.",
+    "data_notes": "The CAS/EC numbers are for L-Theanine.",
+    "grade_specific_properties": [
+      {"grade": "20% Theanine", "properties": [{"name": "Assay (L-Theanine)", "value": 20, "unit": "%"}]},
+      {"grade": "40% Theanine", "properties": [{"name": "Assay (L-Theanine)", "value": 40, "unit": "%"}]}
+    ],
+    "packaging_options": ["1 kg aluminum foil bags", "25 kg fiber drums"],
+    "applications": [{"industry": "Dietary Supplements", "uses": ["Nootropic formulas", "Anxiety and stress relief supplements"]}]
+  },
+  {
+    "id": "prod-ext21-ginger-gingerol",
+    "name": "Ginger Extract Powder",
+    "other_names": ["Zingiber officinale extract"],
+    "cas_no": "84696-15-1",
+    "ec_number": "283-634-7",
+    "molecular_formula": "Mixture",
+    "description": "An extract from the rhizome of the ginger plant, standardized for its content of Gingerols. It is widely used to support digestive health, reduce nausea, and manage inflammation.",
+    "characteristics": ["Soothes digestive discomfort.", "Reduces nausea and motion sickness.", "Anti-inflammatory properties."],
+    "typical_properties": [{"name": "Assay (Gingerols)", "value": 5, "unit": "%", "qualifier": "min", "test_method": "HPLC"}],
+    "packaging_options": ["1 kg aluminum foil bags", "25 kg fiber drums"],
+    "applications": [{"industry": "Dietary Supplements", "uses": ["Digestive health formulas", "Anti-nausea supplements", "Joint health products"]}]
+  },
+  {
+    "id": "prod-ext22-mucuna-levodopa",
+    "name": "Mucuna Pruriens Extract Powder",
+    "other_names": ["Velvet Bean Extract"],
+    "cas_no": null,
+    "ec_number": null,
+    "molecular_formula": "Mixture",
+    "description": "An extract from the seeds of the Mucuna pruriens plant, a rich natural source of Levodopa (L-Dopa). L-Dopa is a direct precursor to the neurotransmitter dopamine and is used to support mood and brain health.",
+    "characteristics": ["Natural source of L-Dopa.", "Supports dopamine production.", "Used for mood enhancement and nervous system support."],
+    "typical_properties": [{"name": "Assay (Levodopa)", "value": 20, "unit": "%", "qualifier": "min", "test_method": "HPLC"}],
+    "packaging_options": ["1 kg aluminum foil bags", "25 kg fiber drums"],
+    "applications": [{"industry": "Dietary Supplements", "uses": ["Nootropic supplements", "Mood support formulas", "Male vitality products"]}]
+  },
+  {
+    "id": "prod-ext23-notoginseng-notoginsenoside",
+    "name": "Notoginseng Extract Powder",
+    "other_names": ["Panax notoginseng extract", "San Qi"],
+    "cas_no": "80756-78-9",
+    "ec_number": null,
+    "molecular_formula": "Mixture",
+    "description": "An extract from the root of Panax notoginseng, standardized for notoginsenosides. It is a prized herb in Traditional Chinese Medicine used primarily to support cardiovascular health and blood circulation.",
+    "characteristics": ["Supports healthy circulation.", "Promotes cardiovascular health.", "Used in traditional hemostatic formulas."],
+    "typical_properties": [{"name": "Assay (Notoginsenosides)", "value": 10, "unit": "%", "qualifier": "min", "test_method": "UV"}],
+    "packaging_options": ["1 kg aluminum foil bags", "25 kg fiber drums"],
+    "applications": [{"industry": "Dietary Supplements", "uses": ["Cardiovascular support supplements", "Circulatory health formulas"]}]
+  },
+  {
+    "id": "prod-ext24-oystermushroom-betaglucan",
+    "name": "Oyster Mushroom Extract Powder",
+    "other_names": ["Pleurotus ostreatus extract"],
+    "cas_no": null,
+    "ec_number": null,
+    "molecular_formula": "Mixture",
+    "description": "An extract from the Oyster mushroom, standardized for its content of Beta-D-Glucans. Beta-glucans are polysaccharides known for their powerful ability to modulate and support a healthy immune system.",
+    "characteristics": ["Rich in immune-modulating Beta-Glucans.", "Supports a healthy immune response.", "Source of antioxidants."],
+    "typical_properties": [{"name": "Assay (Beta D-Glucan)", "value": 30, "unit": "%", "qualifier": "min", "test_method": "Enzymatic Method"}],
+    "packaging_options": ["1 kg aluminum foil bags", "25 kg fiber drums"],
+    "applications": [{"industry": "Dietary Supplements", "uses": ["Immune support formulas", "Functional mushroom blends"]}]
+  },
+  {
+    "id": "prod-ext25-centella-triterpene",
+    "name": "Centella Asiatica Extract Powder",
+    "other_names": ["Gotu Kola extract", "Asiaticoside", "Madecassoside"],
+    "cas_no": "84696-21-9",
+    "ec_number": "283-640-5",
+    "molecular_formula": "Mixture",
+    "description": "An extract from the Centella asiatica herb, also known as Gotu Kola. It is standardized for its total triterpenes (e.g., asiaticoside, madecassoside), which support collagen synthesis, skin health, and cognitive function.",
+    "data_notes": "The 10%-95% specification refers to the total content of active triterpenes.",
+    "characteristics": ["Promotes collagen production and skin repair.", "Supports cognitive health and circulation.", "Used in wound healing."],
+    "typical_properties": [{"name": "Assay (Total Triterpenes)", "min_value": 10, "max_value": 95, "unit": "%", "test_method": "HPLC"}],
+    "packaging_options": ["1 kg aluminum foil bags", "25 kg fiber drums"],
+    "applications": [
+      {"industry": "Cosmetics", "uses": ["Anti-aging creams", "Wound healing ointments", "Scar reduction products"]},
+      {"industry": "Dietary Supplements", "uses": ["Cognitive support supplements", "Skin health capsules"]}
+    ]
+  },
+  {
+    "id": "prod-ext26-pomegranate-ellagicacid",
+    "name": "Pomegranate Extract Powder",
+    "other_names": ["Punica granatum extract"],
+    "cas_no": "84961-57-9",
+    "ec_number": "284-656-7",
+    "molecular_formula": "Mixture",
+    "description": "An extract from the pomegranate fruit, standardized for its content of Ellagic Acid. It is a powerful antioxidant that supports cardiovascular health and has anti-inflammatory properties.",
+    "characteristics": ["High in antioxidants.", "Supports heart and vascular health.", "Promotes healthy cellular function."],
+    "typical_properties": [{"name": "Assay (Ellagic Acid)", "value": 40, "unit": "%", "qualifier": "min", "test_method": "HPLC"}],
+    "packaging_options": ["1 kg aluminum foil bags", "25 kg fiber drums"],
+    "applications": [{"industry": "Dietary Supplements", "uses": ["Antioxidant formulas", "Cardiovascular support supplements", "Men's and women's health products"]}]
+  },
+  {
+    "id": "prod-ext27-redyeastrice-monacolin",
+    "name": "Red Yeast Rice Extract Powder",
+    "other_names": ["Monascus purpureus extract", "RYR"],
+    "cas_no": "75330-75-5",
+    "ec_number": null,
+    "molecular_formula": "Mixture",
+    "description": "An extract from rice fermented with Monascus purpureus yeast. It naturally contains Monacolin K, which is chemically identical to the statin drug lovastatin and helps support healthy cholesterol levels.",
+    "characteristics": ["Supports healthy cholesterol levels.", "Natural source of statin-like compounds.", "Used for cardiovascular health."],
+    "typical_properties": [{"name": "Assay (Monacolin K)", "min_value": 0.5, "max_value": 5.0, "unit": "%", "test_method": "HPLC"}],
+    "packaging_options": ["1 kg aluminum foil bags", "25 kg fiber drums"],
+    "applications": [{"industry": "Dietary Supplements", "uses": ["Supplements for cholesterol management", "Cardiovascular health formulas"]}]
+  },
+  {
+    "id": "prod-ext30-bilberry-multi",
+    "name": "Bilberry Extract",
+    "other_names": ["Vaccinium myrtillus extract", "European Blueberry Extract"],
+    "cas_no": "84082-34-8",
+    "ec_number": "281-983-5",
+    "molecular_formula": "Mixture",
+    "description": "An extract from the bilberry fruit, rich in two main classes of active compounds: Anthocyanidins and Proanthocyanidins. It is renowned for supporting vision health, improving circulation, and providing potent antioxidant effects.",
+    "characteristics": ["Supports eye health and night vision.", "Powerful antioxidant.", "Improves microcirculation."],
+    "grade_specific_properties": [
+      {
+        "grade": "Anthocyanidin Standardized",
+        "properties": [{"name": "Assay (Anthocyanidins)", "min_value": 5, "max_value": 25, "unit": "%", "test_method": "UV/HPLC"}]
+      },
+      {
+        "grade": "Proanthocyanidin Standardized",
+        "properties": [{"name": "Assay (Proanthocyanidins)", "min_value": 5, "max_value": 25, "unit": "%", "test_method": "UV"}]
+      }
+    ],
+    "packaging_options": ["1 kg aluminum foil bags", "25 kg fiber drums"],
+    "applications": [{"industry": "Dietary Supplements", "uses": ["Vision support formulas", "Antioxidant supplements", "Circulatory health products"]}]
+  },
+  {
+    "id": "prod-ext31-rheum-rhaponticum",
+    "name": "Rheum Rhaponticum Extract Powder",
+    "other_names": ["Siberian Rhubarb Extract", "Rhapontic Rhubarb"],
+    "cas_no": "85203-67-2",
+    "ec_number": "286-130-1",
+    "molecular_formula": "Mixture",
+    "description": "An extract from the root of Rheum rhaponticum, standardized for its content of stilbenes like rhaponticin. It is primarily used to support menopausal comfort, helping to alleviate symptoms like hot flashes.",
+    "data_notes": "The 1%-2% specification typically refers to the total content of active stilbenoids.",
+    "typical_properties": [{"name": "Assay (Total Stilbenes/Rhaponticin)", "min_value": 1, "max_value": 2, "unit": "%", "test_method": "HPLC"}],
+    "packaging_options": ["1 kg aluminum foil bags", "25 kg fiber drums"],
+    "applications": [{"industry": "Dietary Supplements", "uses": ["Menopause support formulas", "Hormonal balance supplements"]}]
+  },
+  {
+    "id": "prod-ext32-yohimbe-multi",
+    "name": "Yohimbe Bark Extract Powder",
+    "other_names": ["Pausinystalia yohimbe extract"],
+    "cas_no": "85187-25-7",
+    "ec_number": "286-049-9",
+    "molecular_formula": "Mixture",
+    "description": "An extract from the bark of the Yohimbe tree. It is available as a powder standardized for its active alkaloid, Yohimbine, or as a simple ratio extract. It is used to support male vitality and fat loss.",
+    "characteristics": ["Acts as an alpha-2 adrenergic antagonist.", "Supports fat metabolism and lipolysis.", "Used for libido enhancement."],
+    "grade_specific_properties": [
+      {"grade": "Yohimbine Standardized", "properties": [{"name": "Assay (Yohimbine)", "min_value": 8, "max_value": 98, "unit": "%", "test_method": "HPLC"}]},
+      {"grade": "10:1 Ratio Extract", "properties": [{"name": "Extract Ratio", "value": "10:1", "unit": null}]},
+      {"grade": "20:1 Ratio Extract", "properties": [{"name": "Extract Ratio", "value": "20:1", "unit": null}]}
+    ],
+    "packaging_options": ["1 kg aluminum foil bags", "25 kg fiber drums"],
+    "applications": [{"industry": "Dietary Supplements", "uses": ["Fat burner supplements", "Male performance formulas", "Pre-workout blends"]}]
+  },
+  {
+    "id": "prod-ext33-horsechestnut-aescin",
+    "name": "Horse Chestnut Extract Powder",
+    "other_names": ["Aesculus hippocastanum extract"],
+    "cas_no": "8053-39-2",
+    "ec_number": "232-488-8",
+    "molecular_formula": "Mixture",
+    "description": "An extract from the seeds of the Horse Chestnut tree, standardized for its content of the triterpene saponin, Aescin. It is widely used to support venous health, improve circulation, and reduce swelling.",
+    "characteristics": ["Supports vein and capillary integrity.", "Reduces symptoms of chronic venous insufficiency.", "Anti-inflammatory properties."],
+    "grade_specific_properties": [
+      {"grade": "20% Aescin", "properties": [{"name": "Assay (Aescin)", "value": 20, "unit": "%", "test_method": "UV/HPLC"}]},
+      {"grade": "50% Aescin", "properties": [{"name": "Assay (Aescin)", "value": 50, "unit": "%", "test_method": "UV/HPLC"}]},
+      {"grade": "90% Aescin", "properties": [{"name": "Assay (Aescin)", "value": 90, "unit": "%", "test_method": "UV/HPLC"}]},
+      {"grade": "95% Aescin", "properties": [{"name": "Assay (Aescin)", "value": 95, "unit": "%", "test_method": "HPLC"}]}
+    ],
+    "packaging_options": ["1 kg aluminum foil bags", "25 kg fiber drums"],
+    "applications": [{"industry": "Dietary Supplements", "uses": ["Varicose vein and hemorrhoid relief", "Circulatory support formulas", "Supplements for leg swelling"]}]
+  },
+  {
+    "id": "prod-ext34-hawthorn-multi",
+    "name": "Hawthorn Leaf Extract Powder",
+    "other_names": ["Crataegus extract"],
+    "cas_no": "84603-68-9",
+    "ec_number": "283-259-7",
+    "molecular_formula": "Mixture",
+    "description": "An extract from the leaves and flowers of the Hawthorn plant. It can be standardized for total Flavones or for a specific flavonoid, Vitexin. It is a premier botanical for supporting heart and cardiovascular health.",
+    "characteristics": ["Supports heart muscle function.", "Promotes healthy blood pressure and circulation.", "Rich in antioxidant flavonoids."],
+    "grade_specific_properties": [
+      {"grade": "Flavone Standardized", "properties": [{"name": "Assay (Total Flavones)", "min_value": 20, "max_value": 80, "unit": "%", "test_method": "UV"}]},
+      {"grade": "Vitexin Standardized", "properties": [{"name": "Assay (Vitexin)", "min_value": 2, "max_value": 10, "unit": "%", "test_method": "HPLC"}]}
+    ],
+    "packaging_options": ["1 kg aluminum foil bags", "25 kg fiber drums"],
+    "applications": [{"industry": "Dietary Supplements", "uses": ["Cardiovascular support formulas", "Heart health supplements", "Blood pressure support blends"]}]
+  },
+  {
+    "id": "prod-ext35-rosemary-multi",
+    "name": "Rosemary Extract Powder",
+    "other_names": ["Rosmarinus officinalis extract"],
+    "cas_no": "84604-14-8",
+    "ec_number": "283-291-9",
+    "molecular_formula": "Mixture",
+    "description": "An extract from Rosemary leaves, available in various grades standardized for different active compounds like Rosmarinic acid, Carnosic acid, or Ursolic acid. It is used as a powerful antioxidant, natural preservative, and anti-inflammatory agent.",
+    "grade_specific_properties": [
+      {"grade": "Rosmarinic Acid Standardized", "properties": [{"name": "Assay (Rosmarinic acid)", "min_value": 2.5, "max_value": 30, "unit": "%"}]},
+      {"grade": "Carnosic Acid Standardized", "properties": [{"name": "Assay (Carnosic acid)", "min_value": 5, "max_value": 90, "unit": "%"}]},
+      {"grade": "Ursolic Acid Standardized", "properties": [{"name": "Assay (Ursolic acid)", "min_value": 10, "max_value": 98, "unit": "%"}]}
+    ],
+    "packaging_options": ["1 kg aluminum foil bags", "25 kg fiber drums"],
+    "applications": [
+      {"industry": "Food Industry", "uses": ["Natural antioxidant and preservative for fats and oils"]},
+      {"industry": "Dietary Supplements", "uses": ["Antioxidant formulas", "Cognitive support supplements"]},
+      {"industry": "Cosmetics", "uses": ["Antimicrobial and antioxidant in skin care"]}
+    ]
+  },
+  {
+    "id": "prod-ext36-citrusaurantium-complex",
+    "name": "Citrus aurantium Extract Powder",
+    "other_names": ["Bitter Orange Extract", "Synephrine", "Hesperidin"],
+    "cas_no": "94266-47-4",
+    "ec_number": "304-453-3",
+    "molecular_formula": "Mixture",
+    "description": "A highly versatile extract from the Citrus aurantium fruit, available in numerous grades standardized for a wide array of active compounds. These are used for everything from weight management (Synephrine) to cardiovascular and antioxidant support (Bioflavonoids, Hesperidin, Diosmin).",
+    "grade_specific_properties": [
+      {"grade": "Citrus Bioflavonoids 30-80%", "properties": [{"name": "Assay (Bioflavonoids)", "min_value": 30, "max_value": 80, "unit": "%", "test_method": "UV"}]},
+      {"grade": "Synephrine 6-98%", "properties": [{"name": "Assay (Synephrine)", "min_value": 6, "max_value": 98, "unit": "%", "test_method": "HPLC"}]},
+      {"grade": "Hesperidin 90-95%", "properties": [{"name": "Assay (Hesperidin)", "min_value": 90, "max_value": 95, "unit": "%", "test_method": "HPLC"}]},
+      {"grade": "Diosmin 90-95%", "properties": [{"name": "Assay (Diosmin)", "min_value": 90, "max_value": 95, "unit": "%", "test_method": "HPLC"}]},
+      {"grade": "Diosmin/Hesperidin 90:10", "properties": [{"name": "Assay (Diosmin/Hesperidin)", "value": "90:10 Ratio", "unit": null}]},
+      {"grade": "Naringin >=98%", "properties": [{"name": "Assay (Naringin)", "value": 98, "unit": "%", "qualifier": "min", "test_method": "HPLC"}]},
+      {"grade": "Hesperidin Methyl Chalcone >=98%", "properties": [{"name": "Assay (Hesperidin Methyl Chalcone)", "value": 98, "unit": "%", "qualifier": "min"}]},
+      {"grade": "Methyl Hesperidin >=94%", "properties": [{"name": "Assay (Methyl Hesperidin)", "value": 94, "unit": "%", "qualifier": "min"}]}
+    ],
+    "packaging_options": ["1 kg aluminum foil bags", "25 kg fiber drums"],
+    "applications": [{"industry": "Dietary Supplements", "uses": ["Weight loss supplements", "Cardiovascular health formulas", "Vein support products"]}]
+  },
+  {
+    "id": "prod-ext37-whitewillow-salicin",
+    "name": "White Willow Bark Extract Powder",
+    "other_names": ["Salix alba extract"],
+    "cas_no": "84082-82-6",
+    "ec_number": "282-029-7",
+    "molecular_formula": "Mixture",
+    "description": "An extract from the bark of the White Willow tree, standardized for its Salicin content. Salicin is metabolized in the body into salicylic acid, the precursor to aspirin, and is used for its anti-inflammatory and pain-relieving properties.",
+    "characteristics": ["Natural source of Salicin.", "Anti-inflammatory and analgesic effects.", "Used for joint and back pain."],
+    "typical_properties": [{"name": "Assay (Salicin)", "min_value": 15, "max_value": 98, "unit": "%", "test_method": "HPLC"}],
+    "packaging_options": ["1 kg aluminum foil bags", "25 kg fiber drums"],
+    "applications": [{"industry": "Dietary Supplements", "uses": ["Natural pain relief formulas", "Joint health supplements", "Anti-inflammatory products"]}]
+  },
+  {
+    "id": "prod-ext38-oliveleaf-multi",
+    "name": "Olive Leaf Extract Powder",
+    "other_names": ["Olea europaea extract"],
+    "cas_no": "84012-28-2",
+    "ec_number": "281-664-7",
+    "molecular_formula": "Mixture",
+    "description": "An extract from the leaves of the olive tree, standardized for its content of polyphenols like Oleuropein and Hydroxytyrosol. It is known for its powerful antioxidant, immune-supporting, and cardiovascular benefits.",
+    "characteristics": ["Supports immune function.", "Promotes cardiovascular health.", "Potent antioxidant and anti-inflammatory."],
+    "grade_specific_properties": [
+      {"grade": "Oleuropein Standardized", "properties": [{"name": "Assay (Oleuropein)", "min_value": 20, "max_value": 70, "unit": "%", "test_method": "HPLC"}]},
+      {"grade": "Hydroxytyrosol Standardized", "properties": [{"name": "Assay (Hydroxytyrosol)", "min_value": 3, "max_value": 20, "unit": "%", "test_method": "HPLC"}]}
+    ],
+    "packaging_options": ["1 kg aluminum foil bags", "25 kg fiber drums"],
+    "applications": [{"industry": "Dietary Supplements", "uses": ["Immune support supplements", "Blood pressure support formulas", "Antioxidant capsules"]}]
+  },
+  {
+    "id": "prod-ext39-stevia-stevioside",
+    "name": "Stevia Leaf Extract Powder",
+    "other_names": ["Stevia rebaudiana extract", "Rebaudioside A"],
+    "cas_no": "91722-21-3",
+    "ec_number": "294-419-7",
+    "molecular_formula": "Mixture",
+    "description": "A high-purity extract from the leaves of the Stevia plant, standardized for its content of steviol glycosides (like Stevioside and Rebaudioside A). It is a popular natural, zero-calorie sweetener.",
+    "characteristics": ["Zero-calorie natural sweetener.", "200-300 times sweeter than sugar.", "Heat-stable and pH-stable."],
+    "typical_properties": [{"name": "Assay (Total Steviol Glycosides)", "value": 98, "unit": "%", "qualifier": "min"}],
+    "packaging_options": ["1 kg aluminum foil bags", "20 kg cartons"],
+    "applications": [{"industry": "Food & Beverage", "uses": ["Sugar substitute in soft drinks, baked goods, dairy products", "Tabletop sweeteners"]}]
+  },
+  {
+    "id": "prod-ext40-resveratrol-range",
+    "name": "Resveratrol",
+    "other_names": ["trans-Resveratrol", "Polygonum cuspidatum extract"],
+    "cas_no": "501-36-0",
+    "ec_number": "610-504-8",
+    "molecular_formula": "C14H12O3",
+    "description": "Resveratrol is a natural polyphenol found in several plants, most notably Japanese knotweed. It is a potent antioxidant known for its anti-aging and cardiovascular health benefits.",
+    "characteristics": ["Powerful antioxidant.", "Supports cardiovascular and metabolic health.", "Associated with healthy aging."],
+    "typical_properties": [{"name": "Assay (trans-Resveratrol)", "min_value": 50, "max_value": 99, "unit": "%", "test_method": "HPLC"}],
+    "packaging_options": ["1 kg aluminum foil bags", "25 kg fiber drums"],
+    "applications": [{"industry": "Dietary Supplements", "uses": ["Anti-aging formulas", "Cardiovascular support supplements"]}]
+  },
+  {
+    "id": "prod-ext41-spirulina-protein",
+    "name": "Spirulina Powder",
+    "other_names": ["Arthrospira platensis"],
+    "cas_no": null,
+    "ec_number": null,
+    "molecular_formula": "Biomass",
+    "description": "A nutrient-rich blue-green algae, available as a whole, dried powder. It is a complete protein and a rich source of vitamins, minerals, and the antioxidant phycocyanin.",
+    "data_notes": "The 60%-75% specification refers to the total protein content, a key quality metric for Spirulina.",
+    "typical_properties": [{"name": "Protein Content", "min_value": 60, "max_value": 75, "unit": "%"}],
+    "packaging_options": ["1 kg foil pouches", "25 kg bags"],
+    "applications": [{"industry": "Food & Dietary Supplements", "uses": ["Superfood powders and green blends", "Nutritional bars and snacks", "Natural food colorant (blue/green)"]}]
+  },
+  {
+    "id": "prod-ext42-berberine-hcl",
+    "name": "Berberine Hydrochloride",
+    "other_names": ["Berberine HCl"],
+    "cas_no": "633-65-8",
+    "ec_number": "211-195-9",
+    "molecular_formula": "C20H18ClNO4",
+    "description": "The hydrochloride salt form of Berberine, an alkaloid extracted from various plants like Coptis chinensis. It is used to support healthy blood sugar and cholesterol levels.",
+    "characteristics": ["Supports healthy glucose metabolism.", "Aids in maintaining healthy cholesterol levels.", "Antimicrobial properties."],
+    "typical_properties": [{"name": "Assay (Berberine HCl)", "min_value": 60, "max_value": 97, "unit": "%", "test_method": "HPLC"}],
+    "packaging_options": ["1 kg aluminum foil bags", "25 kg fiber drums"],
+    "applications": [{"industry": "Dietary Supplements", "uses": ["Blood sugar support formulas", "Metabolic health supplements"]}]
+  },
+  {
+    "id": "prod-ext43-greencoffee-chloro",
+    "name": "Green Coffee Bean Extract Powder",
+    "other_names": ["GCBE"],
+    "cas_no": "327-97-9",
+    "ec_number": "206-325-6",
+    "molecular_formula": "C16H18O9",
+    "description": "An extract from unroasted coffee beans, standardized for its content of Chlorogenic Acid. It is popular in weight management supplements for its ability to support healthy metabolism.",
+    "data_notes": "CAS/EC numbers refer to Chlorogenic Acid, the main active.",
+    "typical_properties": [{"name": "Assay (Chlorogenic Acid)", "value": 50, "unit": "%", "qualifier": "min", "test_method": "HPLC"}],
+    "packaging_options": ["1 kg aluminum foil bags", "25 kg fiber drums"],
+    "applications": [{"industry": "Dietary Supplements", "uses": ["Weight loss supplements", "Metabolism boosters"]}]
+  },
+  {
+    "id": "prod-ext44-senna-sennoside",
+    "name": "Senna Leaf Extract Powder",
+    "other_names": ["Cassia angustifolia extract"],
+    "cas_no": "85187-07-5",
+    "ec_number": "286-031-6",
+    "molecular_formula": "Mixture",
+    "description": "An extract from the leaves of the Senna plant, standardized for its content of Sennosides. These compounds are potent stimulant laxatives used for short-term relief of constipation.",
+    "characteristics": ["Stimulant laxative effect.", "Promotes bowel movements.", "Used for occasional constipation."],
+    "typical_properties": [{"name": "Assay (Sennosides)", "min_value": 5, "max_value": 20, "unit": "%", "test_method": "HPLC"}],
+    "packaging_options": ["1 kg aluminum foil bags", "25 kg fiber drums"],
+    "applications": [{"industry": "Pharmaceuticals & Dietary Supplements", "uses": ["Laxative tablets and teas"]}]
+  },
+  {
+    "id": "prod-ext45-lycopene-range",
+    "name": "Lycopene",
+    "other_names": [],
+    "cas_no": "502-65-8",
+    "ec_number": "207-949-1",
+    "molecular_formula": "C40H56",
+    "description": "Lycopene is a bright red carotenoid pigment and phytochemical found in tomatoes and other red fruits. It is a powerful antioxidant, particularly known for supporting prostate health and protecting skin from UV damage.",
+    "data_notes": "The 5%-98% range covers different forms, from oil suspensions/powders to pure crystalline lycopene.",
+    "typical_properties": [{"name": "Assay (Lycopene)", "min_value": 5, "max_value": 98, "unit": "%", "test_method": "UV/HPLC"}],
+    "packaging_options": ["1 kg aluminum foil bags", "25 kg fiber drums"],
+    "applications": [
+      {"industry": "Dietary Supplements", "uses": ["Prostate health formulas", "Antioxidant supplements", "Skin health products"]},
+      {"industry": "Food & Beverage", "uses": ["Natural red food colorant"]}
+    ]
+  },
+  {
+    "id": "prod-ext46-lutein-range",
+    "name": "Lutein",
+    "other_names": ["Marigold Flower Extract"],
+    "cas_no": "127-40-2",
+    "ec_number": "204-840-0",
+    "molecular_formula": "C40H56O2",
+    "description": "Lutein is a carotenoid found in high concentrations in the macula of the human eye. Extracted primarily from marigold flowers, it is used in supplements to support eye health and protect against blue light.",
+    "data_notes": "The 5%-20% range refers to the concentration of Lutein in a powder or oil base.",
+    "typical_properties": [{"name": "Assay (Lutein)", "min_value": 5, "max_value": 20, "unit": "%", "test_method": "UV/HPLC"}],
+    "packaging_options": ["1 kg aluminum foil bags", "25 kg fiber drums"],
+    "applications": [{"industry": "Dietary Supplements", "uses": ["Vision and eye health formulas", "Blue light protection supplements"]}]
+  },
+  {
+    "id": "prod-ext47-astaxanthin-spec",
+    "name": "Astaxanthin",
+    "other_names": ["Haematococcus pluvialis extract"],
+    "cas_no": "472-61-7",
+    "ec_number": "207-444-6",
+    "molecular_formula": "C40H52O4",
+    "description": "Astaxanthin is a keto-carotenoid found in microalgae like Haematococcus pluvialis. It is one of the most powerful antioxidants known and is used to support joint, skin, and eye health.",
+    "data_notes": "The 5% specification refers to the concentration of Astaxanthin in a powder or oil base.",
+    "typical_properties": [{"name": "Assay (Astaxanthin)", "value": 5, "unit": "%", "qualifier": "min"}],
+    "packaging_options": ["1 kg aluminum bottles (oil)", "25 kg fiber drums (powder)"],
+    "applications": [{"industry": "Dietary Supplements", "uses": ["Antioxidant supplements", "Joint health formulas", "Skin and eye health products"]}]
+  },
+  {
+    "id": "prod-ext48-betacarotene-spec",
+    "name": "Beta-carotene",
+    "other_names": ["β-Carotene"],
+    "cas_no": "7235-40-7",
+    "ec_number": "230-636-6",
+    "molecular_formula": "C40H56",
+    "description": "Beta-carotene is an organic, red-orange pigment abundant in plants and fruits. It is a precursor to Vitamin A (provitamin A) and is important for vision, immune function, and cellular health.",
+    "data_notes": "The 10% specification typically refers to a powder or oil suspension.",
+    "typical_properties": [{"name": "Assay (Beta-carotene)", "value": 10, "unit": "%", "qualifier": "min"}],
+    "packaging_options": ["1 kg aluminum foil bags", "25 kg fiber drums"],
+    "applications": [
+      {"industry": "Dietary Supplements", "uses": ["Vitamin A precursor supplements", "Antioxidant formulas"]},
+      {"industry": "Food & Beverage", "uses": ["Natural orange/yellow food colorant", "Fortification of foods"]}
+    ]
+  },
+  {
+    "id": "prod-ext49-curcumin-spec",
+    "name": "Curcumin Extract",
+    "other_names": ["Turmeric Extract", "Curcuminoids"],
+    "cas_no": "458-37-7",
+    "ec_number": "207-280-5",
+    "molecular_formula": "C21H20O6",
+    "description": "A highly purified extract from the rhizome of the Turmeric plant (Curcuma longa), standardized to contain a high concentration of total curcuminoids (curcumin, demethoxycurcumin, bisdemethoxycurcumin). It is a potent anti-inflammatory and antioxidant.",
+    "data_notes": "The CAS/EC numbers are for the principal curcuminoid, curcumin. The 95% spec refers to total curcuminoids.",
+    "typical_properties": [{"name": "Assay (Total Curcuminoids)", "value": 95, "unit": "%", "qualifier": "min", "test_method": "HPLC"}],
+    "packaging_options": ["1 kg aluminum foil bags", "25 kg fiber drums"],
+    "applications": [{"industry": "Dietary Supplements", "uses": ["Anti-inflammatory and joint health formulas", "Antioxidant supplements", "Liver health products"]}]
   }
 ]

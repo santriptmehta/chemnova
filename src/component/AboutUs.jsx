@@ -353,7 +353,7 @@ export default function AboutUs() {
           animate={isVisible.manufacturing ? "visible" : "hidden"}
           variants={fadeIn}
         >
-          <h2 className="text-4xl font-bold tracking-tight text-gray-900 sm:text-5xl bg-clip-text text-transparent bg-gradient-to-r from-purple-600 to-cyan-600">
+          <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-5xl bg-clip-text text-transparent bg-gradient-to-r from-purple-600 to-cyan-600">
             Our Manufacturing Capabilities
           </h2>
           <p className="mt-4 text-lg text-gray-700 max-w-3xl mx-auto">
