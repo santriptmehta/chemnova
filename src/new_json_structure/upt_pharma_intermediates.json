@@ -39,10 +39,28 @@
       "Miscible with water, soluble in most organic solvents such as ethanol and ether."
     ],
     "typical_properties": [
-      { "name": "Relative density", "value": 1.392, "unit": "g/mL", "temperature": "≥31℃" },
-      { "name": "Melting point", "min_value": 30, "max_value": 33, "unit": "℃" },
-      { "name": "Boiling point", "value": 180, "unit": "℃" },
-      { "name": "Flashing point", "value": 110, "unit": "℃" }
+      {
+        "name": "Relative density",
+        "value": 1.392,
+        "unit": "g/mL",
+        "temperature": "≥31℃"
+      },
+      {
+        "name": "Melting point",
+        "min_value": 30,
+        "max_value": 33,
+        "unit": "℃"
+      },
+      {
+        "name": "Boiling point",
+        "value": 180,
+        "unit": "℃"
+      },
+      {
+        "name": "Flashing point",
+        "value": 110,
+        "unit": "℃"
+      }
     ],
     "data_notes": "The listed properties for `Acetonitrile` seem to be copy-pasted in error from '1,3-Propane Sultone (1,3-PS)', as `Acetonitrile` is a liquid with a boiling point of 81.6°C, not 180°C, and its density is ~0.786 g/cm³.",
     "packaging_options": [
@@ -156,8 +174,16 @@
       "Flammable when near heat, open flame or oxidant."
     ],
     "typical_properties": [
-      { "name": "Boiling point", "value": 179, "unit": "℃" },
-      { "name": "Freezing point", "value": -26, "unit": "℃" }
+      {
+        "name": "Boiling point",
+        "value": 179,
+        "unit": "℃"
+      },
+      {
+        "name": "Freezing point",
+        "value": -26,
+        "unit": "℃"
+      }
     ],
     "packaging_options": [
       "200kg/drum",
@@ -252,8 +278,16 @@
       "Soluble in water with ratio 1:30 and easily soluble in alcohol, ether and chloroform."
     ],
     "typical_properties": [
-      { "name": "Boiling point", "value": 205.4, "unit": "℃" },
-      { "name": "Freezing point", "value": -15.3, "unit": "℃" }
+      {
+        "name": "Boiling point",
+        "value": 205.4,
+        "unit": "℃"
+      },
+      {
+        "name": "Freezing point",
+        "value": -15.3,
+        "unit": "℃"
+      }
     ],
     "packaging_options": [
       "210kg/iron drum",
@@ -300,8 +334,16 @@
       "Insoluble in water, but soluble in a variety of organic solvents like ethyl alcohol, ethyl ether and oils."
     ],
     "typical_properties": [
-      { "name": "Boiling point", "value": 324, "unit": "℃" },
-      { "name": "Freezing point", "value": 18, "unit": "℃" }
+      {
+        "name": "Boiling point",
+        "value": 324,
+        "unit": "℃"
+      },
+      {
+        "name": "Freezing point",
+        "value": 18,
+        "unit": "℃"
+      }
     ],
     "packaging_options": [
       "220kgs/drum",
@@ -349,8 +391,16 @@
       "Flammable when near heat, open flame or oxidant."
     ],
     "typical_properties": [
-      { "name": "Boiling point", "value": 179.6, "unit": "℃" },
-      { "name": "Freezing point", "value": -39.2, "unit": "℃" }
+      {
+        "name": "Boiling point",
+        "value": 179.6,
+        "unit": "℃"
+      },
+      {
+        "name": "Freezing point",
+        "value": -39.2,
+        "unit": "℃"
+      }
     ],
     "packaging_options": [
       "200kgs plastic drum",
@@ -415,8 +465,17 @@
       "Soluble in acetone, ethanol, diethylether, chloroform and acetic acid."
     ],
     "typical_properties": [
-      { "name": "Melting point", "min_value": 174, "max_value": 179, "unit": "°C" },
-      { "name": "Boiling point", "value": 204, "unit": "°C" }
+      {
+        "name": "Melting point",
+        "min_value": 174,
+        "max_value": 179,
+        "unit": "°C"
+      },
+      {
+        "name": "Boiling point",
+        "value": 204,
+        "unit": "°C"
+      }
     ],
     "packaging_options": [
       "25kgs/carton"
@@ -484,7 +543,12 @@
       "Soluble in water, slightly soluble in ethanol."
     ],
     "typical_properties": [
-      { "name": "Melting point", "min_value": 205, "max_value": 206, "unit": "℃" }
+      {
+        "name": "Melting point",
+        "min_value": 205,
+        "max_value": 206,
+        "unit": "℃"
+      }
     ],
     "packaging_options": [
       "25kgs/bag"
@@ -583,8 +647,16 @@
       "Soluble in water, slightly soluble in alcohol."
     ],
     "typical_properties": [
-      { "name": "Melting point", "value": 248, "unit": "℃" },
-      { "name": "Ignition temperature", "value": 450, "unit": "℃" }
+      {
+        "name": "Melting point",
+        "value": 248,
+        "unit": "℃"
+      },
+      {
+        "name": "Ignition temperature",
+        "value": 450,
+        "unit": "℃"
+      }
     ],
     "packaging_options": [
       "25kgs/bag",
@@ -732,9 +804,23 @@
       "Slightly soluble in benzene and petroleum ether, soluble in ether, acetone, chloroform, pyridine, and easily soluble in water (70°C at room temperature) and ethanol."
     ],
     "typical_properties": [
-      { "name": "Melting point", "min_value": 89, "max_value": 91, "unit": "℃" },
-      { "name": "Boiling point", "min_value": 255, "max_value": 256, "unit": "℃" },
-      { "name": "Flash point", "value": 145, "unit": "℃" }
+      {
+        "name": "Melting point",
+        "min_value": 89,
+        "max_value": 91,
+        "unit": "℃"
+      },
+      {
+        "name": "Boiling point",
+        "min_value": 255,
+        "max_value": 256,
+        "unit": "℃"
+      },
+      {
+        "name": "Flash point",
+        "value": 145,
+        "unit": "℃"
+      }
     ],
     "packaging_options": [
       "25kgs/bag"
@@ -774,8 +860,16 @@
       "Easily soluble in water, slightly soluble in ethanol, and almost insoluble in ether."
     ],
     "typical_properties": [
-      { "name": "5.48% aqueous solution", "value": "isotonic solution", "unit": null },
-      { "name": "Injection system", "value": "colorless clear liquid", "unit": null }
+      {
+        "name": "5.48% aqueous solution",
+        "value": "isotonic solution",
+        "unit": null
+      },
+      {
+        "name": "Injection system",
+        "value": "colorless clear liquid",
+        "unit": null
+      }
     ],
     "packaging_options": [
       "Powder: 25kg/drum, 25kg/carton"
@@ -892,8 +986,17 @@
       "Soluble in 10 parts of alcohol, dark red in dilute alkali solution, slightly soluble in ether, insoluble in water, odorless and tasteless."
     ],
     "typical_properties": [
-      { "name": "Melting point", "min_value": 258, "max_value": 262, "unit": "℃" },
-      { "name": "Relative density", "value": 1.27, "unit": null }
+      {
+        "name": "Melting point",
+        "min_value": 258,
+        "max_value": 262,
+        "unit": "℃"
+      },
+      {
+        "name": "Relative density",
+        "value": 1.27,
+        "unit": null
+      }
     ],
     "packaging_options": [
       "25kgs/drum"
@@ -966,8 +1069,16 @@
       "Odorless and slightly astringent."
     ],
     "typical_properties": [
-      { "name": "Relative density (d102 4)", "value": 1.0630, "unit": null },
-      { "name": "Index of refraction (nD102)", "value": 1.5050, "unit": null }
+      {
+        "name": "Relative density (d102 4)",
+        "value": 1.0630,
+        "unit": null
+      },
+      {
+        "name": "Index of refraction (nD102)",
+        "value": 1.5050,
+        "unit": null
+      }
     ],
     "data_notes": "CAS `0127-08-02` cleaned to `127-08-2`. This CAS is identical to Potassium Acetate in this dataset, which is incorrect. The correct CAS for Propyl p-Hydroxybenzoate (Propylparaben) is `94-13-3`.",
     "packaging_options": [
@@ -1213,7 +1324,11 @@
       "Solution is stable to acids and alkalis."
     ],
     "typical_properties": [
-      { "name": "Excellent chemical book storage stability", "value": "Will not decompose rapidly below 280-290℃; only 2% of active substances decompose when heated at 200℃ for 14 hours, and even only slightly decompose under long-term ultraviolet light.", "unit": null }
+      {
+        "name": "Excellent chemical book storage stability",
+        "value": "Will not decompose rapidly below 280-290℃; only 2% of active substances decompose when heated at 200℃ for 14 hours, and even only slightly decompose under long-term ultraviolet light.",
+        "unit": null
+      }
     ],
     "packaging_options": [
       "25kgs/drum"
@@ -1243,7 +1358,12 @@
       "Soluble in water and organic solvents."
     ],
     "typical_properties": [
-      { "name": "Boiling point", "value": 140, "unit": "°C", "qualifier": "~" }
+      {
+        "name": "Boiling point",
+        "value": 140,
+        "unit": "°C",
+        "qualifier": "~"
+      }
     ],
     "packaging_options": null,
     "applications": [
@@ -1277,7 +1397,12 @@
       "Immiscible with water, soluble in organic solvents."
     ],
     "typical_properties": [
-      { "name": "Boiling point", "value": 97, "unit": "°C", "qualifier": "~" }
+      {
+        "name": "Boiling point",
+        "value": 97,
+        "unit": "°C",
+        "qualifier": "~"
+      }
     ],
     "packaging_options": null,
     "applications": [
@@ -1311,7 +1436,13 @@
       "Soluble in chlorinated solvents, ethers."
     ],
     "typical_properties": [
-      { "name": "Boiling point", "min_value": 63, "max_value": 64, "unit": "°C", "qualifier": "~" }
+      {
+        "name": "Boiling point",
+        "min_value": 63,
+        "max_value": 64,
+        "unit": "°C",
+        "qualifier": "~"
+      }
     ],
     "packaging_options": null,
     "applications": [
@@ -1343,7 +1474,13 @@
       "Reactive towards water and nucleophiles."
     ],
     "typical_properties": [
-      { "name": "Boiling point", "value": 120, "unit": "°C", "qualifier": "~", "data_notes": "Decomposes." }
+      {
+        "name": "Boiling point",
+        "value": 120,
+        "unit": "°C",
+        "qualifier": "~",
+        "data_notes": "Decomposes."
+      }
     ],
     "packaging_options": null,
     "applications": [
@@ -1375,7 +1512,13 @@
       "Reactive, particularly with water and nucleophiles."
     ],
     "typical_properties": [
-      { "name": "Boiling point", "min_value": 135, "max_value": 137, "unit": "°C", "qualifier": "~" }
+      {
+        "name": "Boiling point",
+        "min_value": 135,
+        "max_value": 137,
+        "unit": "°C",
+        "qualifier": "~"
+      }
     ],
     "packaging_options": null,
     "applications": [
@@ -1406,7 +1549,13 @@
       "Insoluble in water, soluble in organic solvents."
     ],
     "typical_properties": [
-      { "name": "Melting point", "min_value": 83, "max_value": 86, "unit": "°C", "qualifier": "~" }
+      {
+        "name": "Melting point",
+        "min_value": 83,
+        "max_value": 86,
+        "unit": "°C",
+        "qualifier": "~"
+      }
     ],
     "packaging_options": null,
     "applications": [
@@ -1438,7 +1587,13 @@
       "Immiscible with water, soluble in organic solvents."
     ],
     "typical_properties": [
-      { "name": "Boiling point", "min_value": 195, "max_value": 200, "unit": "°C", "qualifier": "~" }
+      {
+        "name": "Boiling point",
+        "min_value": 195,
+        "max_value": 200,
+        "unit": "°C",
+        "qualifier": "~"
+      }
     ],
     "packaging_options": null,
     "applications": [
@@ -1470,7 +1625,13 @@
       "Insoluble in water, soluble in common organic solvents."
     ],
     "typical_properties": [
-      { "name": "Boiling point", "min_value": 175, "max_value": 177, "unit": "°C", "qualifier": "~" }
+      {
+        "name": "Boiling point",
+        "min_value": 175,
+        "max_value": 177,
+        "unit": "°C",
+        "qualifier": "~"
+      }
     ],
     "packaging_options": null,
     "applications": [
@@ -1502,7 +1663,12 @@
       "Slightly soluble in water, soluble in organic solvents."
     ],
     "typical_properties": [
-      { "name": "Boiling point", "value": 159, "unit": "°C", "qualifier": "~" }
+      {
+        "name": "Boiling point",
+        "value": 159,
+        "unit": "°C",
+        "qualifier": "~"
+      }
     ],
     "packaging_options": null,
     "applications": [
@@ -1534,7 +1700,13 @@
       "Insoluble in water, soluble in organic solvents."
     ],
     "typical_properties": [
-      { "name": "Boiling point", "min_value": 203, "max_value": 205, "unit": "°C", "qualifier": "~" }
+      {
+        "name": "Boiling point",
+        "min_value": 203,
+        "max_value": 205,
+        "unit": "°C",
+        "qualifier": "~"
+      }
     ],
     "packaging_options": null,
     "applications": [
@@ -1565,7 +1737,13 @@
       "Sparingly soluble in water, soluble in organic solvents."
     ],
     "typical_properties": [
-      { "name": "Boiling point", "min_value": 140, "max_value": 141, "unit": "°C", "qualifier": "~" }
+      {
+        "name": "Boiling point",
+        "min_value": 140,
+        "max_value": 141,
+        "unit": "°C",
+        "qualifier": "~"
+      }
     ],
     "packaging_options": null,
     "applications": [
@@ -1598,7 +1776,14 @@
       "Soluble in aprotic organic solvents."
     ],
     "typical_properties": [
-      { "name": "Boiling point", "min_value": 185, "max_value": 190, "unit": "°C", "pressure": "reduced", "qualifier": "~" }
+      {
+        "name": "Boiling point",
+        "min_value": 185,
+        "max_value": 190,
+        "unit": "°C",
+        "pressure": "reduced",
+        "qualifier": "~"
+      }
     ],
     "packaging_options": null,
     "applications": [
@@ -1631,7 +1816,13 @@
       "Soluble in many organic solvents."
     ],
     "typical_properties": [
-      { "name": "Boiling point", "min_value": 107, "max_value": 109, "unit": "°C", "qualifier": "~" }
+      {
+        "name": "Boiling point",
+        "min_value": 107,
+        "max_value": 109,
+        "unit": "°C",
+        "qualifier": "~"
+      }
     ],
     "packaging_options": null,
     "applications": [
@@ -1665,7 +1856,13 @@
       "Soluble in aprotic organic solvents."
     ],
     "typical_properties": [
-      { "name": "Boiling point", "min_value": 144, "max_value": 146, "unit": "°C", "qualifier": "~" }
+      {
+        "name": "Boiling point",
+        "min_value": 144,
+        "max_value": 146,
+        "unit": "°C",
+        "qualifier": "~"
+      }
     ],
     "packaging_options": null,
     "applications": [
@@ -1764,7 +1961,14 @@
       "Soluble in most aprotic organic solvents."
     ],
     "typical_properties": [
-      { "name": "Boiling point", "min_value": 71, "max_value": 73, "unit": "°C", "pressure": "35 mmHg", "qualifier": "~" }
+      {
+        "name": "Boiling point",
+        "min_value": 71,
+        "max_value": 73,
+        "unit": "°C",
+        "pressure": "35 mmHg",
+        "qualifier": "~"
+      }
     ],
     "packaging_options": null,
     "applications": [
@@ -1829,7 +2033,13 @@
       "Soluble in many organic solvents."
     ],
     "typical_properties": [
-      { "name": "Boiling point", "min_value": 125, "max_value": 126, "unit": "°C", "qualifier": "~" }
+      {
+        "name": "Boiling point",
+        "min_value": 125,
+        "max_value": 126,
+        "unit": "°C",
+        "qualifier": "~"
+      }
     ],
     "packaging_options": null,
     "applications": [
@@ -1865,7 +2075,13 @@
       "Chemically inert under many conditions."
     ],
     "typical_properties": [
-      { "name": "Boiling point", "min_value": 99, "max_value": 101, "unit": "°C", "qualifier": "~" }
+      {
+        "name": "Boiling point",
+        "min_value": 99,
+        "max_value": 101,
+        "unit": "°C",
+        "qualifier": "~"
+      }
     ],
     "packaging_options": null,
     "applications": [
@@ -1904,7 +2120,13 @@
       "Soluble in organic solvents."
     ],
     "typical_properties": [
-      { "name": "Boiling point", "min_value": 70, "max_value": 71, "unit": "°C", "qualifier": "~" }
+      {
+        "name": "Boiling point",
+        "min_value": 70,
+        "max_value": 71,
+        "unit": "°C",
+        "qualifier": "~"
+      }
     ],
     "packaging_options": null,
     "applications": [
@@ -1939,7 +2161,13 @@
       "Soluble in aprotic organic solvents."
     ],
     "typical_properties": [
-      { "name": "Boiling point", "min_value": 57, "max_value": 58, "unit": "°C", "qualifier": "~" }
+      {
+        "name": "Boiling point",
+        "min_value": 57,
+        "max_value": 58,
+        "unit": "°C",
+        "qualifier": "~"
+      }
     ],
     "packaging_options": null,
     "applications": [
@@ -2380,7 +2608,7 @@
       "Insoluble in water."
     ],
     "typical_properties": [],
-    "data_notes": "The CAS (54143-57-6) and molecular formula (C5H5N5O) are for Guanine. 'Leukoguanine' is not a standard pharmaceutical name for Guanine as an API. The description also mentions it could be Metoclopramide Hydrochloride, creating ambiguity.",
+    "data_notes": "The CAS (54143-57-6) and molecular formula (C5H5N5O) are for Guanine. 'Leukoguanine' is not a standard pharmaceutical name for Guanine as an API. The description also mentions it could be Metoclopramide HCl Anhydrous: antiemetic, prokinetic.",
     "packaging_options": null,
     "applications": [
       {
@@ -2753,6 +2981,1445 @@
         "industry": "General Industrial",
         "uses": [
           "Production of lubricants, hydraulic and brake fluids, paints, dyes, coatings, inks, cold resistant plastics, waxes and polishes, nylon, perfumes, soaps."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "prod-chem-58108-05-7",
+    "name": "N-Amino-3-Azabicyclo[3.3.0] Octane. HCl",
+    "other_names": [
+      "N-amino-3-azabicyclooctane hydrochloride"
+    ],
+    "cas_no": "58108-05-7",
+    "ec_number": null,
+    "molecular_formula": "C7H15ClN2",
+    "description": "A heterocyclic amine hydrochloride salt that serves as a critical starting material and key intermediate in the chemical synthesis of Gliclazide, an oral anti-diabetic drug.",
+    "characteristics": [
+      "White to off-white crystalline solid.",
+      "Key building block for Gliclazide synthesis.",
+      "Amine salt, typically soluble in water."
+    ],
+    "typical_properties": [
+      {
+        "name": "Appearance",
+        "value": "White crystalline powder",
+        "unit": null
+      }
+    ],
+    "packaging_options": [
+      "1 kg sealed bottles",
+      "25 kg fiber drums"
+    ],
+    "applications": [
+      {
+        "industry": "Pharmaceuticals",
+        "uses": [
+          "Key intermediate in the synthesis of Gliclazide."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "prod-chem-1050666-51-7",
+    "name": "2-Aminotetrahydrocyclopenta[c]pyrrole-1,3(2H,3aH)dione",
+    "other_names": [
+      "Gliclazide Intermediate 2"
+    ],
+    "cas_no": "1050666-51-7",
+    "ec_number": null,
+    "molecular_formula": "C8H10N2O2",
+    "description": "A complex organic compound that acts as an essential intermediate in the manufacturing pathway of the anti-diabetic medication Gliclazide.",
+    "characteristics": [
+      "Solid powder.",
+      "Intermediate in drug synthesis."
+    ],
+    "typical_properties": [
+      {
+        "name": "Appearance",
+        "value": "Solid powder",
+        "unit": null
+      }
+    ],
+    "packaging_options": [
+      "1 kg sealed bags",
+      "25 kg fiber drums"
+    ],
+    "applications": [
+      {
+        "industry": "Pharmaceuticals",
+        "uses": [
+          "Intermediate in the synthesis of Gliclazide."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "prod-chem-5763-44-0",
+    "name": "Cyclopentane-1,2-dicarboximide",
+    "other_names": [],
+    "cas_no": "5763-44-0",
+    "ec_number": "227-285-7",
+    "molecular_formula": "C7H9NO2",
+    "description": "An organic chemical compound used as an intermediate in the synthesis of various pharmaceutical agents, including the anti-diabetic drug Gliclazide.",
+    "characteristics": [
+      "Solid powder.",
+      "Chemical building block."
+    ],
+    "typical_properties": [
+      {
+        "name": "Appearance",
+        "value": "White powder",
+        "unit": null
+      },
+      {
+        "name": "Melting Point",
+        "value": "116-119",
+        "unit": "°C"
+      }
+    ],
+    "packaging_options": [
+      "1 kg sealed bottles",
+      "25 kg fiber drums"
+    ],
+    "applications": [
+      {
+        "industry": "Pharmaceuticals",
+        "uses": [
+          "Intermediate in the synthesis of Gliclazide."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "prod-chem-1694-06-0",
+    "name": "Para Toluene Sulphonyl Urea",
+    "other_names": [
+      "p-Toluenesulfonylurea",
+      "Tosylurea"
+    ],
+    "cas_no": "1694-06-0",
+    "ec_number": "216-904-8",
+    "molecular_formula": "C8H10N2O3S",
+    "description": "A sulfonylurea compound that serves as a fundamental building block in the synthesis of first-generation sulfonylurea drugs, such as Gliclazide and Tolbutamide, used for treating type 2 diabetes.",
+    "characteristics": [
+      "White crystalline powder.",
+      "Core structure for sulfonylurea drugs."
+    ],
+    "typical_properties": [
+      {
+        "name": "Melting Point",
+        "value": "198-201",
+        "unit": "°C"
+      }
+    ],
+    "packaging_options": [
+      "1 kg sealed bags",
+      "25 kg fiber drums"
+    ],
+    "applications": [
+      {
+        "industry": "Pharmaceuticals",
+        "uses": [
+          "Key intermediate in the synthesis of Gliclazide and other sulfonylurea drugs."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "prod-chem-3159-07-7",
+    "name": "Dibenzo[b,f][1,4]thiazepine-11(10H)-one",
+    "other_names": [
+      "Quetiapine impurity A"
+    ],
+    "cas_no": "3159-07-7",
+    "ec_number": "221-606-5",
+    "molecular_formula": "C13H9NOS",
+    "description": "A crucial chemical intermediate used in the multi-step synthesis of Quetiapine, an atypical antipsychotic medication. It serves as a core heterocyclic scaffold in the drug's structure.",
+    "characteristics": [
+      "Yellow crystalline powder.",
+      "Key building block for Quetiapine synthesis.",
+      "Heterocyclic compound containing nitrogen and sulfur."
+    ],
+    "typical_properties": [
+      {
+        "name": "Appearance",
+        "value": "Yellow crystalline powder",
+        "unit": null
+      },
+      {
+        "name": "Melting Point",
+        "value": 272,
+        "unit": "°C"
+      }
+    ],
+    "packaging_options": [
+      "1 kg sealed bottles",
+      "25 kg fiber drums"
+    ],
+    "applications": [
+      {
+        "industry": "Pharmaceuticals",
+        "uses": [
+          "Key intermediate in the synthesis of Quetiapine Fumarate."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "prod-chem-145783-14-8",
+    "name": "4,6-dichloro-5-Nitro-2-(propylthio)pyrimidine",
+    "other_names": [
+      "Ticagrelor Intermediate"
+    ],
+    "cas_no": "145783-14-8",
+    "ec_number": null,
+    "molecular_formula": "C7H7Cl2N3O2S",
+    "description": "A substituted pyrimidine derivative that functions as a key intermediate in the synthesis of Ticagrelor, an antiplatelet medication used to prevent thrombotic events.",
+    "characteristics": [
+      "Solid powder.",
+      "Essential building block for the Ticagrelor molecule."
+    ],
+    "typical_properties": [
+      {
+        "name": "Appearance",
+        "value": "Light yellow solid",
+        "unit": null
+      }
+    ],
+    "packaging_options": [
+      "1 kg sealed bags",
+      "25 kg fiber drums"
+    ],
+    "applications": [
+      {
+        "industry": "Pharmaceuticals",
+        "uses": [
+          "Key intermediate in the synthesis of Ticagrelor."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "prod-chem-145783-15-9",
+    "name": "4,6-dichloro-5-amine-2-(propylthio)pyrimidine",
+    "other_names": [
+      "4,6-Dichloro-2-(propylsulfanyl)pyrimidin-5-amine"
+    ],
+    "cas_no": "145783-15-9",
+    "ec_number": "682-358-1",
+    "molecular_formula": "C7H9Cl2N3S",
+    "description": "An aminopyrimidine compound that is a critical intermediate in the synthetic pathway for producing Ticagrelor, an antiplatelet drug.",
+    "characteristics": [
+      "Solid powder.",
+      "Important precursor in Ticagrelor manufacturing."
+    ],
+    "typical_properties": [
+      {
+        "name": "Appearance",
+        "value": "Off-white to yellow powder",
+        "unit": null
+      }
+    ],
+    "packaging_options": [
+      "1 kg sealed bags",
+      "25 kg fiber drums"
+    ],
+    "applications": [
+      {
+        "industry": "Pharmaceuticals",
+        "uses": [
+          "Key intermediate in the synthesis of Ticagrelor."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "prod-chem-4531-53-7",
+    "name": "5-Chloro-1-Methyl-H-Imidazole nitrate",
+    "other_names": [
+      "5-chloro-1-methyl-1H-imidazole nitrate"
+    ],
+    "cas_no": "4531-53-7",
+    "ec_number": null,
+    "molecular_formula": "C4H6ClN3O3",
+    "description": "The nitrate salt of a chloro-methyl-imidazole compound, used as an intermediate in the production of the immunosuppressive drug Azathioprine.",
+    "characteristics": [
+      "Solid powder.",
+      "Imidazole derivative.",
+      "Precursor for Azathioprine synthesis."
+    ],
+    "typical_properties": [
+      {
+        "name": "Appearance",
+        "value": "Solid powder",
+        "unit": null
+      }
+    ],
+    "packaging_options": [
+      "1 kg sealed bottles",
+      "25 kg fiber drums"
+    ],
+    "applications": [
+      {
+        "industry": "Pharmaceuticals",
+        "uses": [
+          "Intermediate in the synthesis of Azathioprine."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "prod-chem-4897-25-0",
+    "name": "5-Chloro-1-Methyl-4-Nitro Imidazole",
+    "other_names": [
+      "1-Methyl-4-nitro-5-chloroimidazole"
+    ],
+    "cas_no": "4897-25-0",
+    "ec_number": "225-517-7",
+    "molecular_formula": "C4H4ClN3O2",
+    "description": "A nitroimidazole derivative that is a crucial starting material and intermediate in the synthesis of various pharmaceutical compounds, including the immunosuppressant Azathioprine and the antibiotic Metronidazole.",
+    "characteristics": [
+      "Yellow crystalline solid.",
+      "Key building block in medicinal chemistry."
+    ],
+    "typical_properties": [
+      {
+        "name": "Melting Point",
+        "value": "144-147",
+        "unit": "°C"
+      }
+    ],
+    "packaging_options": [
+      "1 kg sealed bags",
+      "25 kg fiber drums"
+    ],
+    "applications": [
+      {
+        "industry": "Pharmaceuticals",
+        "uses": [
+          "Key intermediate in the synthesis of Azathioprine and Metronidazole."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "prod-chem-38932-80-8",
+    "name": "Tetra Butyl Ammonium Tribromide",
+    "other_names": [
+      "TBATB"
+    ],
+    "cas_no": "38932-80-8",
+    "ec_number": "254-198-3",
+    "molecular_formula": "C16H36Br3N",
+    "description": "A quaternary ammonium salt that serves as a stable, solid, and easy-to-handle source of bromine. It is a versatile brominating agent and mild oxidizing agent used in organic synthesis.",
+    "characteristics": [
+      "Orange-red crystalline solid.",
+      "Convenient and safe alternative to liquid bromine.",
+      "Used for bromination reactions."
+    ],
+    "typical_properties": [
+      {
+        "name": "Appearance",
+        "value": "Orange-red crystals",
+        "unit": null
+      },
+      {
+        "name": "Melting Point",
+        "value": "73-77",
+        "unit": "°C"
+      }
+    ],
+    "packaging_options": [
+      "500g bottles",
+      "5 kg pails"
+    ],
+    "applications": [
+      {
+        "industry": "Chemical Synthesis",
+        "uses": [
+          "General purpose intermediate and reagent for bromination reactions."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "prod-chem-88-14-2",
+    "name": "2-Furoic acid",
+    "other_names": [
+      "Furan-2-carboxylic acid"
+    ],
+    "cas_no": "88-14-2",
+    "ec_number": "201-803-0",
+    "molecular_formula": "C5H4O3",
+    "description": "An organic compound derived from furfural, used as a preservative, a bactericide, and as a starting material (intermediate) for the synthesis of furoate esters and other fine chemicals.",
+    "characteristics": [
+      "White to tan crystalline solid.",
+      "Used as a preservative and chemical building block."
+    ],
+    "typical_properties": [
+      {
+        "name": "Melting Point",
+        "value": "133",
+        "unit": "°C"
+      }
+    ],
+    "packaging_options": [
+      "25 kg bags",
+      "200 kg drums"
+    ],
+    "applications": [
+      {
+        "industry": "Chemical Synthesis",
+        "uses": [
+          "Intermediate for producing furoate esters, plastics, and pharmaceuticals."
+        ]
+      },
+      {
+        "industry": "Food & Beverage",
+        "uses": [
+          "Flavoring agent and preservative."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "prod-chem-95-88-5",
+    "name": "4-Chlororesorcinol",
+    "other_names": [
+      "4-Chloro-1,3-benzenediol"
+    ],
+    "cas_no": "95-88-5",
+    "ec_number": "202-462-0",
+    "molecular_formula": "C6H5ClO2",
+    "description": "An organic compound used primarily in the cosmetics industry. It acts as a coupler in permanent hair dye formulations to create various shades and is also used as an antioxidant.",
+    "characteristics": [
+      "Off-white to tan solid.",
+      "Hair dye coupler.",
+      "Antioxidant properties."
+    ],
+    "typical_properties": [
+      {
+        "name": "Melting Point",
+        "value": "87-90",
+        "unit": "°C"
+      }
+    ],
+    "packaging_options": [
+      "25 kg drums",
+      "50 kg drums"
+    ],
+    "applications": [
+      {
+        "industry": "Cosmetics & Personal Care",
+        "uses": [
+          "Component in permanent hair dye formulations.",
+          "Antioxidant in cosmetic products."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "prod-chem-77668-42-9",
+    "name": "2,3 Dichlorobenzoyl Cyanide",
+    "other_names": [],
+    "cas_no": "77668-42-9",
+    "ec_number": null,
+    "molecular_formula": "C8H3Cl2NO",
+    "description": "A dichlorinated benzoyl cyanide compound that serves as a crucial intermediate in the synthesis of the anti-epileptic drug Lamotrigine.",
+    "characteristics": [
+      "Solid powder.",
+      "Reactive chemical intermediate.",
+      "Key precursor for Lamotrigine."
+    ],
+    "typical_properties": [
+      {
+        "name": "Appearance",
+        "value": "White to pale yellow solid",
+        "unit": null
+      }
+    ],
+    "packaging_options": [
+      "1 kg sealed bottles",
+      "25 kg fiber drums"
+    ],
+    "applications": [
+      {
+        "industry": "Pharmaceuticals",
+        "uses": [
+          "Key intermediate in the synthesis of Lamotrigine."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "prod-chem-84689-20-3",
+    "name": "2-[2,3-Dichlorophenyl]-Guanidinomino Acetonitrile [Schiff base]",
+    "other_names": [
+      "Lamotrigine Schiff Base Intermediate"
+    ],
+    "cas_no": "84689-20-3",
+    "ec_number": null,
+    "molecular_formula": "C10H8Cl2N4",
+    "description": "A specific Schiff base compound that is a late-stage key intermediate in the chemical manufacturing process for the anti-epileptic and mood-stabilizing drug Lamotrigine.",
+    "characteristics": [
+      "Solid powder.",
+      "Schiff base compound.",
+      "Advanced intermediate for Lamotrigine."
+    ],
+    "typical_properties": [
+      {
+        "name": "Appearance",
+        "value": "Solid powder",
+        "unit": null
+      }
+    ],
+    "packaging_options": [
+      "1 kg sealed bags",
+      "25 kg fiber drums"
+    ],
+    "applications": [
+      {
+        "industry": "Pharmaceuticals",
+        "uses": [
+          "Advanced intermediate in the synthesis of Lamotrigine."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "prod-chem-84057-84-1",
+    "name": "Lamotrigine",
+    "other_names": [
+      "Lamictal"
+    ],
+    "cas_no": "84057-84-1",
+    "ec_number": "617-532-4",
+    "molecular_formula": "C9H7Cl2N5",
+    "description": "An Active Pharmaceutical Ingredient (API) that belongs to the phenyltriazine class. It is an anticonvulsant medication used in the treatment of epilepsy and as a mood stabilizer in bipolar disorder.",
+    "characteristics": [
+      "White to pale cream powder.",
+      "Blocks voltage-gated sodium channels.",
+      "Anti-epileptic and mood-stabilizing effects."
+    ],
+    "typical_properties": [
+      {
+        "name": "Melting Point",
+        "value": "216-218",
+        "unit": "°C"
+      }
+    ],
+    "packaging_options": [
+      "1 kg bottles",
+      "5 kg tins",
+      "25 kg drums"
+    ],
+    "applications": [
+      {
+        "industry": "Pharmaceuticals",
+        "uses": [
+          "Active Pharmaceutical Ingredient (API) for manufacturing anti-epileptic and mood-stabilizing medications."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "prod-chem-85547-56-4",
+    "name": "Pipraquine Phosphate",
+    "other_names": [
+      "Piperaquine Phosphate"
+    ],
+    "cas_no": "85547-56-4",
+    "ec_number": null,
+    "molecular_formula": "C29H32Cl2N6·4(H3PO4)",
+    "description": "The phosphate salt of Piperaquine, an antimalarial drug. It is a bisquinoline compound used in combination therapies, particularly with dihydroartemisinin, for the treatment of uncomplicated malaria.",
+    "characteristics": [
+      "White or almost white powder.",
+      "Antimalarial agent.",
+      "Used in artemisinin-based combination therapy (ACT)."
+    ],
+    "typical_properties": [
+      {
+        "name": "Appearance",
+        "value": "White powder",
+        "unit": null
+      }
+    ],
+    "packaging_options": [
+      "1 kg tins",
+      "25 kg drums"
+    ],
+    "applications": [
+      {
+        "industry": "Pharmaceuticals",
+        "uses": [
+          "Active Pharmaceutical Ingredient (API) for manufacturing anti-malarial medications."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "prod-chem-2736-23-4",
+    "name": "Lasamide",
+    "other_names": [
+      "2-Chloro-4-(N-furfurylamino)-5-sulfamoylbenzoic acid"
+    ],
+    "cas_no": "2736-23-4",
+    "ec_number": "220-358-1",
+    "molecular_formula": "C12H11ClN2O5S",
+    "description": "A chemical compound that serves as a key raw material and intermediate in the synthesis of the potent loop diuretic drug Furosemide.",
+    "characteristics": [
+      "Solid powder.",
+      "Important precursor in Furosemide synthesis."
+    ],
+    "typical_properties": [
+      {
+        "name": "Appearance",
+        "value": "Solid powder",
+        "unit": null
+      }
+    ],
+    "packaging_options": [
+      "1 kg sealed bottles",
+      "25 kg fiber drums"
+    ],
+    "applications": [
+      {
+        "industry": "Pharmaceuticals",
+        "uses": [
+          "Key intermediate in the synthesis of Furosemide."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "prod-chem-98-01-1",
+    "name": "Furfural",
+    "other_names": [
+      "Furan-2-carbaldehyde"
+    ],
+    "cas_no": "98-01-1",
+    "ec_number": "202-627-7",
+    "molecular_formula": "C5H4O2",
+    "description": "An organic compound derived from a variety of agricultural byproducts. It is a versatile industrial chemical used as a selective solvent in refining lubricating oils and as a chemical intermediate for producing other furan compounds.",
+    "characteristics": [
+      "Colorless to yellow oily liquid.",
+      "Characteristic almond-like odor.",
+      "Important renewable chemical platform."
+    ],
+    "typical_properties": [
+      {
+        "name": "Boiling Point",
+        "value": 161.7,
+        "unit": "°C"
+      }
+    ],
+    "packaging_options": [
+      "240 kg steel drums",
+      "Bulk ISO tanks"
+    ],
+    "applications": [
+      {
+        "industry": "Chemical Synthesis",
+        "uses": [
+          "Intermediate for producing furfuryl alcohol, tetrahydrofuran, and furan resins."
+        ]
+      },
+      {
+        "industry": "Petrochemicals",
+        "uses": [
+          "Selective solvent for refining lubricating oils."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "prod-chem-527-69-5",
+    "name": "2-Furoyl Chloride",
+    "other_names": [
+      "Furan-2-carbonyl chloride"
+    ],
+    "cas_no": "527-69-5",
+    "ec_number": "208-422-9",
+    "molecular_formula": "C5H3ClO2",
+    "description": "A reactive acyl chloride derived from 2-furoic acid. It is a useful chemical intermediate for introducing the furoyl group into other molecules, widely used in the synthesis of pharmaceuticals and agrochemicals.",
+    "characteristics": [
+      "Colorless to yellow liquid.",
+      "Pungent odor.",
+      "Moisture sensitive acylating agent."
+    ],
+    "typical_properties": [
+      {
+        "name": "Boiling Point",
+        "value": "173",
+        "unit": "°C"
+      }
+    ],
+    "packaging_options": [
+      "1 kg bottles",
+      "25 kg drums"
+    ],
+    "applications": [
+      {
+        "industry": "Chemical Synthesis",
+        "uses": [
+          "Intermediate for pharmaceuticals, agrochemicals, and dyes."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "prod-chem-4635-59-0",
+    "name": "4-Chloro butyryl chloride",
+    "other_names": [
+      "4-Chlorobutanoyl chloride"
+    ],
+    "cas_no": "4635-59-0",
+    "ec_number": "225-059-9",
+    "molecular_formula": "C4H6Cl2O",
+    "description": "A bifunctional organic compound containing both an acyl chloride and an alkyl chloride. It is a key intermediate in the synthesis of various pharmaceuticals, including the antihistamine drug Fexofenadine.",
+    "characteristics": [
+      "Colorless to light yellow liquid.",
+      "Reactive chemical intermediate."
+    ],
+    "typical_properties": [
+      {
+        "name": "Boiling Point",
+        "value": "174",
+        "unit": "°C"
+      }
+    ],
+    "packaging_options": [
+      "25 kg drums",
+      "200 kg drums"
+    ],
+    "applications": [
+      {
+        "industry": "Pharmaceuticals",
+        "uses": [
+          "Key intermediate in the synthesis of Fexofenadine and other APIs."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "prod-chem-106-41-2",
+    "name": "Para Bromo Phenol",
+    "other_names": [
+      "4-Bromophenol"
+    ],
+    "cas_no": "106-41-2",
+    "ec_number": "203-394-4",
+    "molecular_formula": "C6H5BrO",
+    "description": "A brominated phenol compound used as a versatile intermediate in organic synthesis for manufacturing pharmaceuticals, agrochemicals, and flame retardants.",
+    "characteristics": [
+      "White to pink crystalline solid.",
+      "General purpose chemical intermediate."
+    ],
+    "typical_properties": [
+      {
+        "name": "Melting Point",
+        "value": "63-66",
+        "unit": "°C"
+      }
+    ],
+    "packaging_options": [
+      "25 kg bags",
+      "200 kg drums"
+    ],
+    "applications": [
+      {
+        "industry": "Chemical Synthesis",
+        "uses": [
+          "Intermediate for pharmaceuticals, flame retardants, and disinfectants."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "prod-chem-106-38-7",
+    "name": "Para Bromo Toluene",
+    "other_names": [
+      "4-Bromotoluene"
+    ],
+    "cas_no": "106-38-7",
+    "ec_number": "203-391-8",
+    "molecular_formula": "C7H7Br",
+    "description": "A brominated aromatic hydrocarbon used as a chemical intermediate in the synthesis of a wide range of organic compounds, including pharmaceuticals and agrochemicals.",
+    "characteristics": [
+      "Colorless liquid or low-melting solid.",
+      "Building block for organic synthesis."
+    ],
+    "typical_properties": [
+      {
+        "name": "Boiling Point",
+        "value": "184",
+        "unit": "°C"
+      }
+    ],
+    "packaging_options": [
+      "25 kg drums",
+      "250 kg drums"
+    ],
+    "applications": [
+      {
+        "industry": "Chemical Synthesis",
+        "uses": [
+          "Intermediate for Grignard reagents, pharmaceuticals, and other fine chemicals."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "prod-chem-106-40-1",
+    "name": "Para Bromo Aniline",
+    "other_names": [
+      "4-Bromoaniline"
+    ],
+    "cas_no": "106-40-1",
+    "ec_number": "203-393-9",
+    "molecular_formula": "C6H6BrN",
+    "description": "A brominated derivative of aniline used as a common intermediate in the production of azo dyes, pharmaceuticals, and other organic chemicals.",
+    "characteristics": [
+      "White to grey crystalline solid.",
+      "Key intermediate for dyes and APIs."
+    ],
+    "typical_properties": [
+      {
+        "name": "Melting Point",
+        "value": "60-64",
+        "unit": "°C"
+      }
+    ],
+    "packaging_options": [
+      "25 kg bags",
+      "250 kg drums"
+    ],
+    "applications": [
+      {
+        "industry": "Chemical Synthesis",
+        "uses": [
+          "Intermediate for azo dyes, pharmaceuticals, and agrochemicals."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "prod-chem-104-92-7",
+    "name": "Para Bromo Anisole",
+    "other_names": [
+      "4-Bromoanisole"
+    ],
+    "cas_no": "104-92-7",
+    "ec_number": "203-252-3",
+    "molecular_formula": "C7H7BrO",
+    "description": "A brominated aromatic ether used as an intermediate in organic synthesis, particularly for producing pharmaceuticals, fragrances, and other specialty chemicals.",
+    "characteristics": [
+      "Colorless to pale yellow liquid.",
+      "Chemical building block."
+    ],
+    "typical_properties": [
+      {
+        "name": "Boiling Point",
+        "value": "215",
+        "unit": "°C"
+      }
+    ],
+    "packaging_options": [
+      "25 kg drums",
+      "200 kg drums"
+    ],
+    "applications": [
+      {
+        "industry": "Chemical Synthesis",
+        "uses": [
+          "Intermediate in the production of pharmaceuticals and fragrances."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "prod-chem-2050057-56-0",
+    "name": "Upadacitinib hemihydrate",
+    "other_names": [
+      "Rinvoq"
+    ],
+    "cas_no": "2050057-56-0",
+    "ec_number": null,
+    "molecular_formula": "C17H20F3N5O2S · 0.5H2O",
+    "description": "An Active Pharmaceutical Ingredient (API) that functions as a selective and reversible Janus kinase (JAK) inhibitor. It is used to treat various autoimmune and inflammatory conditions like rheumatoid arthritis, atopic dermatitis, and ulcerative colitis.",
+    "characteristics": [
+      "Active Pharmaceutical Ingredient (API).",
+      "JAK inhibitor.",
+      "Used for autoimmune diseases."
+    ],
+    "packaging_options": [
+      "1 kg sealed tins",
+      "5 kg drums"
+    ],
+    "applications": [
+      {
+        "industry": "Pharmaceuticals",
+        "uses": [
+          "Active Pharmaceutical Ingredient (API) for manufacturing medications to treat autoimmune disorders."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "prod-chem-171596-29-5",
+    "name": "Tadalafil",
+    "other_names": [
+      "Cialis",
+      "Adcirca"
+    ],
+    "cas_no": "171596-29-5",
+    "ec_number": "680-045-3",
+    "molecular_formula": "C22H19N3O4",
+    "description": "An Active Pharmaceutical Ingredient (API) that acts as a phosphodiesterase type 5 (PDE5) inhibitor. It is widely used to treat erectile dysfunction and benign prostatic hyperplasia (BPH).",
+    "characteristics": [
+      "Active Pharmaceutical Ingredient (API).",
+      "PDE5 inhibitor.",
+      "White crystalline solid."
+    ],
+    "packaging_options": [
+      "1 kg sealed tins",
+      "25 kg drums"
+    ],
+    "applications": [
+      {
+        "industry": "Pharmaceuticals",
+        "uses": [
+          "Active Pharmaceutical Ingredient (API) for medications treating erectile dysfunction and BPH."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "prod-chem-147098-20-2",
+    "name": "Rosuvastatin Calcium",
+    "other_names": [
+      "Crestor"
+    ],
+    "cas_no": "147098-20-2",
+    "ec_number": "682-365-5",
+    "molecular_formula": "C44H54CaF2N6O12S2",
+    "description": "The calcium salt of Rosuvastatin, an Active Pharmaceutical Ingredient (API) belonging to the statin class of drugs. It is used to lower high cholesterol and triglycerides, reducing the risk of cardiovascular disease.",
+    "characteristics": [
+      "Active Pharmaceutical Ingredient (API).",
+      "HMG-CoA reductase inhibitor (statin).",
+      "White amorphous powder."
+    ],
+    "packaging_options": [
+      "1 kg sealed tins",
+      "25 kg drums"
+    ],
+    "applications": [
+      {
+        "industry": "Pharmaceuticals",
+        "uses": [
+          "Active Pharmaceutical Ingredient (API) for manufacturing cholesterol-lowering medications."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "prod-chem-144060-53-7",
+    "name": "Febuxostat",
+    "other_names": [
+      "Uloric",
+      "Adenuric"
+    ],
+    "cas_no": "144060-53-7",
+    "ec_number": "688-299-6",
+    "molecular_formula": "C16H16N2O3S",
+    "description": "An Active Pharmaceutical Ingredient (API) that acts as a non-purine selective inhibitor of xanthine oxidase. It is used to treat hyperuricemia (high uric acid) in patients with gout.",
+    "characteristics": [
+      "Active Pharmaceutical Ingredient (API).",
+      "Xanthine oxidase inhibitor.",
+      "Used for treating gout."
+    ],
+    "packaging_options": [
+      "1 kg sealed tins",
+      "25 kg drums"
+    ],
+    "applications": [
+      {
+        "industry": "Pharmaceuticals",
+        "uses": [
+          "Active Pharmaceutical Ingredient (API) for manufacturing anti-gout medications."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "prod-chem-144701-48-4",
+    "name": "Telmisartan",
+    "other_names": [
+      "Micardis"
+    ],
+    "cas_no": "144701-48-4",
+    "ec_number": "688-298-0",
+    "molecular_formula": "C33H30N4O2",
+    "description": "An Active Pharmaceutical Ingredient (API) that is an angiotensin II receptor blocker (ARB). It is used to treat high blood pressure (hypertension), and to reduce the risk of heart attack and stroke.",
+    "characteristics": [
+      "Active Pharmaceutical Ingredient (API).",
+      "Angiotensin II receptor blocker.",
+      "White crystalline powder."
+    ],
+    "packaging_options": [
+      "1 kg sealed tins",
+      "25 kg drums"
+    ],
+    "applications": [
+      {
+        "industry": "Pharmaceuticals",
+        "uses": [
+          "Active Pharmaceutical Ingredient (API) for manufacturing anti-hypertensive medications."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "prod-chem-183321-74-6",
+    "name": "Erlotinib Hydrochloride",
+    "other_names": [
+      "Tarceva"
+    ],
+    "cas_no": "183321-74-6",
+    "ec_number": "688-693-0",
+    "molecular_formula": "C22H24ClN3O4",
+    "description": "The hydrochloride salt of Erlotinib, an Active Pharmaceutical Ingredient (API) that functions as an epidermal growth factor receptor (EGFR) inhibitor. It is used in the treatment of certain types of cancer, particularly non-small cell lung cancer.",
+    "characteristics": [
+      "Active Pharmaceutical Ingredient (API).",
+      "EGFR inhibitor / Tyrosine kinase inhibitor.",
+      "Used in oncology."
+    ],
+    "packaging_options": [
+      "100g bottles",
+      "1 kg sealed tins"
+    ],
+    "applications": [
+      {
+        "industry": "Pharmaceuticals",
+        "uses": [
+          "Active Pharmaceutical Ingredient (API) for manufacturing anti-cancer medications."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "prod-chem-857890-39-2",
+    "name": "Lenvatinib Mesylate",
+    "other_names": [
+      "Lenvima"
+    ],
+    "cas_no": "857890-39-2",
+    "ec_number": null,
+    "molecular_formula": "C22H23ClN4O7S",
+    "description": "The mesylate salt of Lenvatinib, an Active Pharmaceutical Ingredient (API) that is a multi-kinase inhibitor. It is used to treat various types of cancer, including thyroid, liver, and kidney cancer.",
+    "characteristics": [
+      "Active Pharmaceutical Ingredient (API).",
+      "Multi-kinase inhibitor.",
+      "Used in oncology."
+    ],
+    "packaging_options": [
+      "100g bottles",
+      "1 kg sealed tins"
+    ],
+    "applications": [
+      {
+        "industry": "Pharmaceuticals",
+        "uses": [
+          "Active Pharmaceutical Ingredient (API) for manufacturing anti-cancer medications."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "prod-chem-62-57-7",
+    "name": "2-Aminoisobutyric acid",
+    "other_names": [
+      "Aib",
+      "α-Aminoisobutyric acid"
+    ],
+    "cas_no": "62-57-7",
+    "ec_number": "200-544-3",
+    "molecular_formula": "C4H9NO2",
+    "description": "A non-proteinogenic amino acid containing a gem-dimethyl group at the alpha-carbon. It is used as a building block in peptide synthesis to induce stable helical conformations.",
+    "characteristics": [
+      "Unnatural amino acid.",
+      "Induces helical structure in peptides.",
+      "Building block for peptidomimetics."
+    ],
+    "packaging_options": [
+      "100g bottles",
+      "1 kg bags",
+      "25 kg drums"
+    ],
+    "applications": [
+      {
+        "industry": "Chemical Synthesis & Research",
+        "uses": [
+          "Intermediate for peptide synthesis and pharmaceutical research."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "prod-chem-5445-51-2",
+    "name": "Cyclobutane-1,1-dicarboxylic acid",
+    "other_names": [],
+    "cas_no": "5445-51-2",
+    "ec_number": "226-659-4",
+    "molecular_formula": "C6H8O4",
+    "description": "A dicarboxylic acid with a cyclobutane ring structure. It is used as a chemical intermediate and building block in the synthesis of pharmaceuticals and other specialty chemicals, such as Carboplatin.",
+    "characteristics": [
+      "White crystalline solid.",
+      "Dicarboxylic acid.",
+      "Chemical building block."
+    ],
+    "packaging_options": [
+      "1 kg bags",
+      "25 kg drums"
+    ],
+    "applications": [
+      {
+        "industry": "Chemical Synthesis",
+        "uses": [
+          "Intermediate in the synthesis of pharmaceuticals, notably the anti-cancer drug Carboplatin."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "prod-chem-94744-50-0",
+    "name": "N-[(9H-fluoren-9-ylmethoxy)carbonyl]-α-aminoisobutyric acid",
+    "other_names": [
+      "Fmoc-Aib-OH",
+      "Fmoc-2-aminoisobutyric acid"
+    ],
+    "cas_no": "94744-50-0",
+    "ec_number": "629-915-0",
+    "molecular_formula": "C19H19NO4",
+    "description": "An Fmoc-protected derivative of 2-aminoisobutyric acid. It is a key reagent used in solid-phase peptide synthesis (SPPS) for the controlled incorporation of the Aib residue into peptide chains.",
+    "characteristics": [
+      "Fmoc-protected amino acid.",
+      "Used in peptide synthesis.",
+      "White crystalline powder."
+    ],
+    "packaging_options": [
+      "100g bottles",
+      "1 kg bags"
+    ],
+    "applications": [
+      {
+        "industry": "Biotechnology & Research",
+        "uses": [
+          "Reagent for solid-phase peptide synthesis."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "prod-chem-30992-29-1",
+    "name": "2-(((tert-butoxycarbonyl)amino)-2-methylpropanoic acid",
+    "other_names": [
+      "Boc-Aib-OH",
+      "Boc-2-aminoisobutyric acid"
+    ],
+    "cas_no": "30992-29-1",
+    "ec_number": "629-646-9",
+    "molecular_formula": "C9H17NO4",
+    "description": "A Boc-protected derivative of 2-aminoisobutyric acid. It serves as an essential building block in peptide synthesis, allowing for the incorporation of the Aib residue into peptides.",
+    "characteristics": [
+      "Boc-protected amino acid.",
+      "Used in peptide synthesis.",
+      "White crystalline powder."
+    ],
+    "packaging_options": [
+      "100g bottles",
+      "1 kg bags"
+    ],
+    "applications": [
+      {
+        "industry": "Biotechnology & Research",
+        "uses": [
+          "Building block for peptide synthesis."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "prod-chem-1201186-54-0",
+    "name": "2-bromo-5-tosyl-5H-pyrrolo[2,3-b]pyrazine",
+    "other_names": [],
+    "cas_no": "1201186-54-0",
+    "ec_number": null,
+    "molecular_formula": "C13H10BrN3O2S",
+    "description": "A key heterocyclic intermediate featuring a tosyl-protected pyrrolopyrazine core. This compound is a crucial building block in the multi-step synthesis of Janus kinase (JAK) inhibitors such as Upadacitinib.",
+    "characteristics": [
+      "Tosyl-protected heterocycle.",
+      "Key intermediate.",
+      "Solid powder."
+    ],
+    "packaging_options": [
+      "100g bottles",
+      "1 kg bags"
+    ],
+    "applications": [
+      {
+        "industry": "Pharmaceuticals",
+        "uses": [
+          "Key intermediate in the synthesis of JAK inhibitors like Upadacitinib."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "prod-chem-1310726-60-3",
+    "name": "(3S,4R)-3-ethyl-4-(3H-imidazo[1,2-a]pyrrolo[2,3-e]pyrazin-8-yl)-N-(2,2,2-trifluoroethyl)pyrrolidine-1-carboxamide",
+    "other_names": [
+      "Filgotinib",
+      "Jyseleca"
+    ],
+    "cas_no": "1310726-60-3",
+    "ec_number": null,
+    "molecular_formula": "C21H23F3N6O",
+    "description": "An Active Pharmaceutical Ingredient (API) known as Filgotinib. It is a selective inhibitor of Janus kinase 1 (JAK1) used in the treatment of autoimmune diseases such as rheumatoid arthritis.",
+    "characteristics": [
+      "Active Pharmaceutical Ingredient (API).",
+      "Selective JAK1 inhibitor.",
+      "Used for autoimmune diseases."
+    ],
+    "packaging_options": [
+      "10g bottles",
+      "100g bottles"
+    ],
+    "applications": [
+      {
+        "industry": "Pharmaceuticals",
+        "uses": [
+          "Active Pharmaceutical Ingredient (API) for manufacturing medications to treat autoimmune disorders."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "prod-chem-3483-12-3",
+    "name": "DL-dithiothreitol",
+    "other_names": [
+      "DTT",
+      "Cleland's reagent"
+    ],
+    "cas_no": "3483-12-3",
+    "ec_number": "222-468-7",
+    "molecular_formula": "C4H10O2S2",
+    "description": "A powerful reducing agent commonly known as DTT or Cleland's reagent. It is used in biochemistry and molecular biology to reduce disulfide bonds in proteins and to prevent oxidation of cysteine residues.",
+    "characteristics": [
+      "Strong reducing agent.",
+      "White crystalline powder.",
+      "Soluble in water."
+    ],
+    "packaging_options": [
+      "25g bottles",
+      "100g bottles",
+      "1 kg tubs"
+    ],
+    "applications": [
+      {
+        "industry": "Biotechnology & Research",
+        "uses": [
+          "Reducing agent for proteomics and other biochemical assays.",
+          "Component of laboratory buffers."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "prod-chem-49851-31-2",
+    "name": "2-Bromo-1-phenyl-pentan-1-one",
+    "other_names": [
+      "2-Bromovalerophenone",
+      "alpha-Bromovalerophenone"
+    ],
+    "cas_no": "49851-31-2",
+    "ec_number": "610-473-7",
+    "molecular_formula": "C11H13BrO",
+    "description": "An organic chemical compound that is a brominated ketone. It serves as a versatile intermediate in organic synthesis, particularly for the production of various pharmaceuticals and specialty chemicals.",
+    "characteristics": [
+      "Light yellow to yellow liquid.",
+      "Ketone functional group.",
+      "Used as a chemical building block."
+    ],
+    "packaging_options": [
+      "1 kg bottles",
+      "25 kg drums"
+    ],
+    "applications": [
+      {
+        "industry": "Chemical Synthesis",
+        "uses": [
+          "Intermediate for the synthesis of pharmaceutical compounds and other fine chemicals."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "prod-chem-59774-06-0",
+    "name": "2-bromo-1-phenylhexan-1-one",
+    "other_names": [
+      "2-Bromohexanophenone"
+    ],
+    "cas_no": "59774-06-0",
+    "ec_number": null,
+    "molecular_formula": "C12H15BrO",
+    "description": "A chemical intermediate, specifically an alpha-bromoketone. It is used as a precursor in the synthesis of various organic molecules, including active pharmaceutical ingredients.",
+    "characteristics": [
+      "Liquid or low-melting solid.",
+      "Reactive chemical intermediate."
+    ],
+    "packaging_options": [
+      "1 kg bottles",
+      "25 kg drums"
+    ],
+    "applications": [
+      {
+        "industry": "Chemical Synthesis",
+        "uses": [
+          "Intermediate in the synthesis of pharmaceuticals."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "prod-chem-6990-06-3",
+    "name": "Fusidic acid",
+    "other_names": [
+      "Fucidin"
+    ],
+    "cas_no": "6990-06-3",
+    "ec_number": "230-256-4",
+    "molecular_formula": "C31H48O6",
+    "description": "An Active Pharmaceutical Ingredient (API) that is a bacteriostatic antibiotic. It works by inhibiting bacterial protein synthesis and is particularly effective against Gram-positive bacteria, including Staphylococcus aureus.",
+    "certifications": [
+      "EUGMP",
+      "CEP",
+      "DMF"
+    ],
+    "packaging_options": [
+      "1 kg tins",
+      "25 kg drums"
+    ],
+    "applications": [
+      {
+        "industry": "Pharmaceuticals",
+        "uses": [
+          "Active Pharmaceutical Ingredient (API) for manufacturing topical and systemic antibiotic medications."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "prod-chem-751-94-0",
+    "name": "Fusidate Sodium",
+    "other_names": [
+      "Sodium Fusidate"
+    ],
+    "cas_no": "751-94-0",
+    "ec_number": "212-030-3",
+    "molecular_formula": "C31H47NaO6",
+    "description": "The sodium salt of Fusidic Acid, an API with improved water solubility. It is a bacteriostatic antibiotic used to treat infections caused by Gram-positive bacteria.",
+    "certifications": [
+      "EUGMP",
+      "CEP",
+      "DMF"
+    ],
+    "packaging_options": [
+      "1 kg tins",
+      "25 kg drums"
+    ],
+    "applications": [
+      {
+        "industry": "Pharmaceuticals",
+        "uses": [
+          "Active Pharmaceutical Ingredient (API) for manufacturing injectable and oral antibiotic formulations."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "prod-chem-83905-01-5",
+    "name": "Azithromycin",
+    "other_names": [
+      "Zithromax"
+    ],
+    "cas_no": "83905-01-5",
+    "ec_number": "617-505-7",
+    "molecular_formula": "C38H72N2O12",
+    "description": "A broad-spectrum macrolide antibiotic (API) used to treat a wide variety of bacterial infections. It works by inhibiting bacterial protein synthesis.",
+    "certifications": [
+      "EUGMP",
+      "CEP",
+      "DMF",
+      "WC"
+    ],
+    "packaging_options": [
+      "1 kg tins",
+      "25 kg drums"
+    ],
+    "applications": [
+      {
+        "industry": "Pharmaceuticals",
+        "uses": [
+          "Active Pharmaceutical Ingredient (API) for manufacturing oral antibiotic tablets and suspensions."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "prod-chem-7704-67-8",
+    "name": "Erythromycin thiocyanate",
+    "other_names": [],
+    "cas_no": "7704-67-8",
+    "ec_number": "231-723-1",
+    "molecular_formula": "C38H68N2O13S",
+    "description": "The thiocyanate salt of Erythromycin, a macrolide antibiotic. This salt form is primarily used in veterinary medicine to treat and prevent bacterial infections in poultry and swine.",
+    "certifications": [
+      "GMP"
+    ],
+    "packaging_options": [
+      "25 kg drums"
+    ],
+    "applications": [
+      {
+        "industry": "Veterinary Medicine",
+        "uses": [
+          "Active ingredient in veterinary medications for treating infections in poultry and swine."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "prod-chem-1192491-61-4",
+    "name": "Avibactam Sodium",
+    "other_names": [],
+    "cas_no": "1192491-61-4",
+    "ec_number": null,
+    "molecular_formula": "C7H10N3NaO6S",
+    "description": "The sodium salt of Avibactam, a non-β-lactam β-lactamase inhibitor. It is co-administered with certain antibiotics to restore their efficacy against resistant bacteria.",
+    "certifications": [
+      "DMF"
+    ],
+    "packaging_options": [
+      "100g bottles",
+      "1 kg tins"
+    ],
+    "applications": [
+      {
+        "industry": "Pharmaceuticals",
+        "uses": [
+          "Active Pharmaceutical Ingredient (API) for combination antibiotic products."
         ]
       }
     ]
