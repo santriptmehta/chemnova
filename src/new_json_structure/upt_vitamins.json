@@ -2899,5 +2899,278 @@
         ]
       }
     ]
+  },
+  {
+    "id": "prod-vit-b1-hcl",
+    "name": "Vitamin B1 Thiamine Hydrochloride",
+    "other_names": ["Thiamine HCl"],
+    "cas_no": "67-03-8",
+    "ec_number": "200-641-8",
+    "molecular_formula": "C12H18Cl2N4OS",
+    "description": "The hydrochloride salt of Thiamine (Vitamin B1). It is a water-soluble vitamin essential for carbohydrate metabolism and nerve function. This form is highly soluble in water but is more sensitive to moisture than the mononitrate form.",
+    "typical_properties": [{"name": "Assay (Purity)", "value": 98, "unit": "%", "qualifier": "min"}],
+    "packaging_options": ["25kg fiber drums", "25kg cartons"],
+    "applications": [{"industry": "Food & Beverage, Dietary Supplements", "uses": ["Fortification of flour, cereals, and beverages.", "Multivitamin and B-complex supplements.", "Pharmaceutical preparations."]}]
+  },
+  {
+    "id": "prod-vit-b1-mono",
+    "name": "Vitamin B1 Thiamine Mononitrate",
+    "other_names": ["Thiamine Mononitrate"],
+    "cas_no": "532-43-4",
+    "ec_number": "208-537-4",
+    "molecular_formula": "C12H17N5O4S",
+    "description": "The mononitrate salt of Thiamine (Vitamin B1). This form is more stable and less hygroscopic than the hydrochloride salt, making it the preferred choice for fortifying dry food products like flour and cereals.",
+    "typical_properties": [{"name": "Assay (Purity)", "value": 98, "unit": "%", "qualifier": "min"}],
+    "packaging_options": ["25kg fiber drums", "25kg cartons"],
+    "applications": [{"industry": "Food & Beverage, Dietary Supplements", "uses": ["Primary form for dry food fortification.", "Tablets and capsules in multivitamin supplements."]}]
+  },
+  {
+    "id": "prod-vit-b2-ribo",
+    "name": "Vitamin B2 Riboflavin",
+    "other_names": ["Riboflavin"],
+    "cas_no": "83-88-5",
+    "ec_number": "201-507-1",
+    "molecular_formula": "C17H20N4O6",
+    "description": "An essential water-soluble vitamin (B2) that plays a key role in energy metabolism, cellular growth, and the metabolism of fats and drugs. It is known for its yellow-orange color and is used as both a nutrient and a food coloring agent.",
+    "typical_properties": [{"name": "Assay (Purity)", "value": 98, "unit": "%", "qualifier": "min"}],
+    "packaging_options": ["20kg cartons", "25kg drums"],
+    "applications": [{"industry": "Food & Beverage, Dietary Supplements", "uses": ["Food fortification.", "B-complex supplements.", "Natural yellow food colorant."]}]
+  },
+  {
+    "id": "prod-vit-b3-nico",
+    "name": "Vitamin B3 Nicotinamide",
+    "other_names": ["Niacinamide"],
+    "cas_no": "98-92-0",
+    "ec_number": "202-713-4",
+    "molecular_formula": "C6H6N2O",
+    "description": "The amide form of Vitamin B3 (Niacin). It is an essential nutrient involved in cellular metabolism and energy production. Unlike niacin, it does not cause skin flushing, making it a preferred form for supplements and skincare.",
+    "typical_properties": [{"name": "Assay (Purity)", "value": 99, "unit": "%", "qualifier": "min"}],
+    "packaging_options": ["25kg cartons"],
+    "applications": [{"industry": "Dietary Supplements, Cosmetics", "uses": ["Multivitamin supplements.", "Active ingredient in skincare for improving skin barrier and reducing inflammation."]}]
+  },
+  {
+    "id": "prod-vit-b5-calpan",
+    "name": "Vitamin B5 D-Calcium Pantothenate",
+    "other_names": ["Calcium Pantothenate"],
+    "cas_no": "137-08-6",
+    "ec_number": "205-278-9",
+    "molecular_formula": "C18H32CaN2O10",
+    "description": "The calcium salt of pantothenic acid (Vitamin B5). It is the most common and stable form of Vitamin B5 used in supplements and food fortification. It is essential for the synthesis of coenzyme A and overall metabolism.",
+    "typical_properties": [{"name": "Assay (Purity)", "value": 99, "unit": "%", "qualifier": "min"}],
+    "packaging_options": ["25kg cartons"],
+    "applications": [{"industry": "Dietary Supplements, Animal Feed", "uses": ["B-complex and multivitamin supplements.", "Fortification of animal feeds."]}]
+  },
+  {
+    "id": "prod-vit-b6-hcl",
+    "name": "Vitamin B6 Pyridoxine hydrochloride",
+    "other_names": ["Pyridoxine HCl"],
+    "cas_no": "58-56-0",
+    "ec_number": "200-386-2",
+    "molecular_formula": "C8H12ClNO3",
+    "description": "The hydrochloride salt of Pyridoxine, one of the compounds that can be called Vitamin B6. It is the most common form of B6 used in dietary supplements and food fortification for its stability and cost-effectiveness.",
+    "typical_properties": [{"name": "Assay (Purity)", "value": 99, "unit": "%", "qualifier": "min"}],
+    "packaging_options": ["25kg cartons"],
+    "applications": [{"industry": "Dietary Supplements, Food & Beverage", "uses": ["Multivitamin and B-complex supplements.", "Food fortification."]}]
+  },
+  {
+    "id": "prod-vit-b6-p5p",
+    "name": "Vitamin B6 (Pyridoxal-5-phosphate)",
+    "other_names": ["P-5-P", "PLP"],
+    "cas_no": "54-47-7",
+    "ec_number": "200-208-3",
+    "molecular_formula": "C8H10NO6P",
+    "description": "The active coenzyme form of Vitamin B6. Unlike pyridoxine HCl, P-5-P does not require conversion by the liver to be utilized by the body. It is used in premium dietary supplements for those seeking a more bioavailable form of B6.",
+    "typical_properties": [{"name": "Assay (Purity)", "value": 99, "unit": "%", "qualifier": "min"}],
+    "packaging_options": ["1kg tins", "5kg tins"],
+    "applications": [{"industry": "Dietary Supplements", "uses": ["Active or coenzymated B-complex formulas.", "Supplements for neurological and metabolic support."]}]
+  },
+  {
+    "id": "prod-vit-b7-biotin",
+    "name": "Vitamin B7 Biotin",
+    "other_names": ["Vitamin H"],
+    "cas_no": "58-85-5",
+    "ec_number": "200-399-3",
+    "molecular_formula": "C10H16N2O3S",
+    "description": "A water-soluble B vitamin (B7) that plays a vital role in metabolism and is essential for healthy hair, skin, and nails. It is commonly sold as a pure powder or as a lower concentration blend on a carrier.",
+    "grade_specific_properties": [
+      {"grade": "1% Biotin", "properties": [{"name": "Assay (Purity)", "value": 1, "unit": "%"}]},
+      {"grade": "98% Biotin", "properties": [{"name": "Assay (Purity)", "value": 98, "unit": "%", "qualifier": "min"}]}
+    ],
+    "packaging_options": ["25kg drums"],
+    "applications": [{"industry": "Dietary Supplements, Cosmetics", "uses": ["Supplements for hair, skin, and nails.", "Fortification of animal feed.", "Ingredient in shampoos and conditioners."]}]
+  },
+  {
+    "id": "prod-vit-b8-inositol",
+    "name": "Vitamin B8 Inositol",
+    "other_names": ["Myo-Inositol"],
+    "cas_no": "87-89-8",
+    "ec_number": "201-781-2",
+    "molecular_formula": "C6H12O6",
+    "description": "A vitamin-like substance (often unofficially called Vitamin B8). It is a key component of cell membranes and plays an important role in cell signaling, helping to regulate hormones and neurotransmitters.",
+    "typical_properties": [{"name": "Assay (Purity)", "value": 99, "unit": "%", "qualifier": "min"}],
+    "packaging_options": ["25kg drums"],
+    "applications": [{"industry": "Dietary Supplements", "uses": ["Supplements for mental health and mood support.", "Formulas for supporting hormonal balance (e.g., PCOS)."]}]
+  },
+  {
+    "id": "prod-vit-b9-folic",
+    "name": "Vitamin B9 Folate (Folic Acid)",
+    "other_names": ["Folic Acid"],
+    "cas_no": "59-30-3",
+    "ec_number": "200-419-0",
+    "molecular_formula": "C19H19N7O6",
+    "description": "The synthetic form of folate (Vitamin B9), an essential nutrient crucial for DNA synthesis, cell growth, and the formation of red blood cells. It is critical during pregnancy to prevent neural tube defects.",
+    "typical_properties": [{"name": "Assay (Purity)", "value": 99, "unit": "%", "qualifier": "min"}],
+    "packaging_options": ["25kg drums"],
+    "applications": [{"industry": "Dietary Supplements, Food & Beverage", "uses": ["Prenatal vitamins.", "Mandatory fortification of grain products in many countries."]}]
+  },
+  {
+    "id": "prod-vit-b12-cyano",
+    "name": "Vb12 Cyanocobalamin",
+    "other_names": ["Cyanocobalamin"],
+    "cas_no": "68-19-9",
+    "ec_number": "200-680-0",
+    "molecular_formula": "C63H88CoN14O14P",
+    "description": "The most common and stable synthetic form of Vitamin B12. It is essential for red blood cell formation, neurological function, and DNA synthesis. It is widely used in supplements and food fortification due to its stability and low cost.",
+    "grade_specific_properties": [
+      {"grade": "0.2% Cyanocobalamin", "properties": [{"name": "Assay (Purity)", "value": 0.2, "unit": "%"}]},
+      {"grade": "1% Cyanocobalamin", "properties": [{"name": "Assay (Purity)", "value": 1, "unit": "%"}]},
+      {"grade": "98% Cyanocobalamin", "properties": [{"name": "Assay (Purity)", "value": 98, "unit": "%", "qualifier": "min"}]}
+    ],
+    "packaging_options": ["1kg tins"],
+    "applications": [{"industry": "Dietary Supplements, Food & Beverage", "uses": ["Fortification of cereals and plant-based milks.", "Multivitamin and B-complex supplements."]}]
+  },
+  {
+    "id": "prod-vit-b12-meco",
+    "name": "Vb12 Mecobalamin",
+    "other_names": ["Methylcobalamin"],
+    "cas_no": "13422-55-4",
+    "ec_number": "236-535-3",
+    "molecular_formula": "C63H91CoN13O14P",
+    "description": "An active, coenzyme form of Vitamin B12. Unlike cyanocobalamin, it does not need to be converted to be used by the body. It plays a crucial role in the nervous system and is used in premium supplements.",
+    "grade_specific_properties": [
+      {"grade": "0.2% Mecobalamin", "properties": [{"name": "Assay (Purity)", "value": 0.2, "unit": "%"}]},
+      {"grade": "1% Mecobalamin", "properties": [{"name": "Assay (Purity)", "value": 1, "unit": "%"}]},
+      {"grade": "98% Mecobalamin", "properties": [{"name": "Assay (Purity)", "value": 98, "unit": "%", "qualifier": "min"}]}
+    ],
+    "packaging_options": ["1kg tins"],
+    "applications": [{"industry": "Dietary Supplements", "uses": ["Premium B12 supplements.", "Sublingual tablets and sprays for enhanced absorption.", "Formulas for nerve health."]}]
+  },
+  {
+    "id": "prod-vit-c-ascorbic",
+    "name": "Vitamin C Powder Ascorbic Acid",
+    "other_names": ["Ascorbic Acid"],
+    "cas_no": "50-81-7",
+    "ec_number": "200-066-2",
+    "molecular_formula": "C6H8O6",
+    "description": "The pure, acidic form of Vitamin C. It is a powerful antioxidant essential for immune function, collagen synthesis, and the repair of body tissues. It is widely used in food, beverages, and supplements.",
+    "typical_properties": [{"name": "Assay (Purity)", "value": 99, "unit": "%", "qualifier": "min"}],
+    "packaging_options": ["25kg cartons"],
+    "applications": [{"industry": "Food & Beverage, Dietary Supplements", "uses": ["Antioxidant and preservative in food.", "Immune support supplements.", "Ingredient in cosmetic serums."]}]
+  },
+  {
+    "id": "prod-vit-e-dl-alpha-acetate",
+    "name": "Vitamin E (DL-alpha tocopheryl Acetate)",
+    "other_names": ["Synthetic Vitamin E Acetate"],
+    "cas_no": "7695-91-2",
+    "ec_number": "231-710-0",
+    "molecular_formula": "C31H52O3",
+    "description": "The synthetic, esterified form of Vitamin E. The acetate form is more stable to oxidation than pure tocopherol, making it ideal for use in supplements and cosmetics where shelf life is important.",
+    "typical_properties": [{"name": "Assay (Purity)", "value": 98, "unit": "%", "qualifier": "min"}],
+    "packaging_options": ["25kg drums"],
+    "applications": [{"industry": "Dietary Supplements, Cosmetics", "uses": ["Multivitamin supplements.", "Skincare products for moisturizing and antioxidant benefits."]}]
+  },
+  {
+    "id": "prod-vit-e-mixed-oil",
+    "name": "Mixed Tocopherol Oil",
+    "other_names": ["Natural Vitamin E"],
+    "cas_no": "10191-41-0",
+    "description": "A natural form of Vitamin E derived from vegetable oils (like soy or sunflower). It is an oil concentrate containing a mixture of tocopherol isomers (alpha, beta, gamma, delta), which provide broad-spectrum antioxidant protection.",
+    "grade_specific_properties": [
+      {"grade": "50% Mixed Tocopherols", "properties": [{"name": "Assay (Purity)", "value": 50, "unit": "%"}]},
+      {"grade": "70% Mixed Tocopherols", "properties": [{"name": "Assay (Purity)", "value": 70, "unit": "%"}]},
+      {"grade": "90% Mixed Tocopherols", "properties": [{"name": "Assay (Purity)", "value": 90, "unit": "%"}]},
+      {"grade": "95% Mixed Tocopherols", "properties": [{"name": "Assay (Purity)", "value": 95, "unit": "%"}]}
+    ],
+    "packaging_options": ["20kg drums", "190kg drums"],
+    "applications": [{"industry": "Food & Beverage", "uses": ["Natural antioxidant to prevent rancidity in oils and fats."]},{"industry": "Dietary Supplements", "uses": ["Natural Vitamin E supplements."]}]
+  },
+  {
+    "id": "prod-vit-e-mixed-powder",
+    "name": "Mixed Tocopherol Powder",
+    "other_names": [],
+    "cas_no": "10191-41-0",
+    "description": "A spray-dried powder form of natural mixed tocopherols. This form allows for the incorporation of natural Vitamin E into dry applications like powders, tablets, and fortified foods.",
+    "grade_specific_properties": [
+      {"grade": "30% Mixed Tocopherols", "properties": [{"name": "Assay (Purity)", "value": 30, "unit": "%"}]},
+      {"grade": "50% Mixed Tocopherols", "properties": [{"name": "Assay (Purity)", "value": 50, "unit": "%"}]}
+    ],
+    "packaging_options": ["20kg cartons"],
+    "applications": [{"industry": "Dietary Supplements, Food & Beverage", "uses": ["Tablets and capsules.", "Fortification of dry food mixes."]}]
+  },
+  {
+    "id": "prod-vit-e-d-alpha-oil",
+    "name": "D-α Tocopherol Oil",
+    "other_names": ["Natural Vitamin E Oil"],
+    "cas_no": "59-02-9",
+    "description": "The most biologically active, natural form of Vitamin E (alpha-tocopherol). It is a viscous oil used in premium dietary supplements and skincare for its potent antioxidant activity.",
+    "typical_properties": [{"name": "Potency", "min_value": 1000, "max_value": 1430, "unit": "IU/g"}],
+    "packaging_options": ["20kg drums", "190kg drums"],
+    "applications": [{"industry": "Dietary Supplements, Cosmetics", "uses": ["High-potency softgel supplements.", "Topical skincare oils."]}]
+  },
+  {
+    "id": "prod-vit-e-d-alpha-powder",
+    "name": "D-α Tocopherol Powder",
+    "other_names": [],
+    "cas_no": "59-02-9",
+    "description": "A powder form of natural D-alpha-tocopherol, typically spray-dried onto a carrier. It is used for fortifying dry food products and for creating tablets or hard-shell capsules.",
+    "typical_properties": [{"name": "Potency", "value": 500, "unit": "IU/g"}],
+    "packaging_options": ["20kg cartons"],
+    "applications": [{"industry": "Dietary Supplements", "uses": ["Pressed tablets and hard-shell capsules."]}]
+  },
+  {
+    "id": "prod-vit-e-d-alpha-acetate-oil",
+    "name": "D-α Tocopheryl Acetate Oil",
+    "other_names": ["Natural Vitamin E Acetate Oil"],
+    "cas_no": "58-95-7",
+    "description": "The stabilized, esterified form of natural Vitamin E. The acetate group protects the tocopherol from oxidation, providing excellent shelf life for use in softgel supplements and cosmetic formulations.",
+    "typical_properties": [{"name": "Potency", "min_value": 1000, "max_value": 1360, "unit": "IU/g"}],
+    "packaging_options": ["20kg drums", "190kg drums"],
+    "applications": [{"industry": "Dietary Supplements, Cosmetics", "uses": ["Stable Vitamin E for softgel capsules.", "Antioxidant in creams and lotions."]}]
+  },
+  {
+    "id": "prod-vit-e-d-alpha-acetate-powder",
+    "name": "D-α Tocopheryl Acetate Powder",
+    "other_names": [],
+    "cas_no": "58-95-7",
+    "description": "A powder form of natural Vitamin E Acetate. This stable, dry form is ideal for multivitamin tablets, hard-shell capsules, and fortifying dry food products.",
+    "grade_specific_properties": [
+      {"grade": "700 IU/g", "properties": [{"name": "Potency", "value": 700, "unit": "IU/g"}]},
+      {"grade": "950 IU/g", "properties": [{"name": "Potency", "value": 950, "unit": "IU/g"}]}
+    ],
+    "packaging_options": ["20kg cartons"],
+    "applications": [{"industry": "Dietary Supplements, Food & Beverage", "uses": ["Multivitamin tablets.", "Fortification of powdered drink mixes."]}]
+  },
+  {
+    "id": "prod-vit-e-d-alpha-succinate-powder",
+    "name": "D-α Tocopheryl Succinate Powder",
+    "other_names": [],
+    "cas_no": "4345-03-3",
+    "description": "A crystalline powder form of natural Vitamin E, where the tocopherol is esterified with succinic acid. It is a highly stable form used exclusively in dry applications like tablets and hard-shell capsules.",
+    "grade_specific_properties": [
+      {"grade": "1185 IU/g", "properties": [{"name": "Potency", "value": 1185, "unit": "IU/g"}]},
+      {"grade": "1210 IU/g", "properties": [{"name": "Potency", "value": 1210, "unit": "IU/g"}]}
+    ],
+    "packaging_options": ["20kg cartons"],
+    "applications": [{"industry": "Dietary Supplements", "uses": ["High-potency Vitamin E tablets and two-piece capsules."]}]
+  },
+  {
+    "id": "prod-vit-e-tpgs",
+    "name": "Vitamin E Polyethylene Glycol Succinate (TPGS)",
+    "other_names": ["Tocofersolan"],
+    "cas_no": "9002-96-4",
+    "description": "A water-soluble derivative of natural Vitamin E. TPGS is created by esterifying D-alpha-tocopheryl succinate with polyethylene glycol. It is used as a bioavailability enhancer, emulsifier, and a source of water-soluble Vitamin E in pharmaceutical and dietary supplement formulations.",
+    "typical_properties": [{"name": "Tocopherols Content", "value": 25, "unit": "%", "qualifier": "min"}],
+    "packaging_options": ["20kg pails"],
+    "applications": [{"industry": "Pharmaceuticals, Dietary Supplements", "uses": ["Enhancing the absorption of poorly soluble drugs (e.g., cyclosporine, cannabinoids).", "Water-soluble Vitamin E source.", "Emulsifier for lipid-based formulations."]}]
   }
 ]

@@ -1386,5 +1386,909 @@
     "typical_properties": [],
     "packaging_options": [],
     "applications": []
+  },
+  {
+    "id": "prod-resin-pvc-suspension",
+    "name": "PVC Suspension Resin",
+    "other_names": ["Suspension Polyvinyl Chloride"],
+    "cas_no": "9002-86-2",
+    "ec_number": "618-338-8",
+    "molecular_formula": "(C2H3Cl)n",
+    "description": "A versatile thermoplastic polymer produced by the suspension polymerization of vinyl chloride monomer. It is the most common type of PVC, supplied as a white powder. It requires compounding with additives like plasticizers, stabilizers, and fillers before being processed into a final product. The grade (e.g., SG-5) often correlates with the K-value or degree of polymerization, determining its properties and applications.",
+    "available_grades": [
+      "SG-3", "SG-5", "SG-8", "S-1000", "S-700", "S-1300", "HS-1000R", "HS-800", "HS-1300", "WH1000F", "WH800", "DG-1000", "DG-800", "DG-1300"
+    ],
+    "packaging_options": ["25kg bags", "1000kg jumbo bags", "Bulk truckload"],
+    "applications": [
+      {"industry": "Construction", "uses": ["Pipes and fittings", "Window profiles", "Siding and flooring", "Wire and cable insulation."]},
+      {"industry": "Packaging", "uses": ["Bottles and containers", "Blister packs", "Cling film."]}
+    ]
+  },
+  {
+    "id": "prod-resin-pvc-paste",
+    "name": "PVC Paste Resin",
+    "other_names": ["PVC Emulsion Resin", "Plastisol Resin"],
+    "cas_no": "9002-86-2",
+    "ec_number": "618-338-8",
+    "molecular_formula": "(C2H3Cl)n",
+    "description": "A fine-particle size PVC resin produced by emulsion or micro-suspension polymerization. When mixed with plasticizers, it forms a liquid paste (plastisol) that can be easily spread, coated, or molded before being fused with heat. It is ideal for producing flexible goods.",
+    "available_grades": [
+      "P440", "P450", "PR440", "PR450", "TPM-31", "LF-51L", "LF-71G"
+    ],
+    "packaging_options": ["20kg bags", "25kg bags"],
+    "applications": [
+      {"industry": "Textiles & Flooring", "uses": ["Artificial leather", "Coated fabrics", "Vinyl flooring", "Conveyor belts."]},
+      {"industry": "Automotive", "uses": ["Underbody coatings", "Sealants", "Dashboard skins."]}
+    ]
+  },
+  {
+    "id": "prod-resin-pet",
+    "name": "PET Resin",
+    "other_names": ["Polyethylene Terephthalate"],
+    "cas_no": "25038-59-9",
+    "ec_number": "607-507-9",
+    "molecular_formula": "(C10H8O4)n",
+    "description": "Polyethylene terephthalate (PET) is a strong, lightweight, and clear polyester. It is widely used for producing beverage bottles, food jars, and packaging films due to its excellent barrier properties against moisture and gas. Different grades are tailored for specific applications like carbonated soft drinks, water bottles, or sheets.",
+    "available_grades": [
+      "CZ302", "CZ318", "CZ502", "WK801", "WK821", "YSW01"
+    ],
+    "packaging_options": ["1100kg jumbo bags"],
+    "applications": [
+      {"industry": "Packaging", "uses": ["Carbonated soft drink bottles", "Water and juice bottles", "Food jars (for peanut butter, etc.)", "Cosmetic containers."]},
+      {"industry": "Films & Sheets", "uses": ["Packaging films", "Thermoforming sheets."]}
+    ]
+  },
+  {
+    "id": "prod-poly-pp-b",
+    "name": "Polypropylene Block Copolymer (PP-B)",
+    "description": "A type of polypropylene that incorporates ethylene monomer, resulting in a tougher, more impact-resistant material compared to homopolymer, especially at low temperatures.",
+    "grade_specific_properties": [
+      {"grade": "EP300M-Z", "properties": [{"name": "Melt Flow Index (MFI)", "value": 9, "unit": "g/10 min"}]},
+      {"grade": "K8003", "properties": [{"name": "Melt Flow Index (MFI)", "value": 2.5, "unit": "g/10 min"}]}
+    ]
+  },
+  {
+    "id": "prod-poly-pp-h",
+    "name": "Polypropylene Homopolymer (PP-H)",
+    "description": "A semi-crystalline thermoplastic produced from the polymerization of propylene monomer. It is known for its high stiffness, heat resistance, and good chemical resistance.",
+    "grade_specific_properties": [
+      {"grade": "HP500N", "properties": [{"name": "Melt Flow Index (MFI)", "value": 12, "unit": "g/10 min"}]},
+      {"grade": "PP1714E1", "properties": [{"name": "Melt Flow Index (MFI)", "value": 12, "unit": "g/10 min"}]},
+      {"grade": "PPH-T03", "properties": [{"name": "Melt Flow Index (MFI)", "value": 12, "unit": "g/10 min"}]}
+    ]
+  },
+  {
+    "id": "prod-poly-hdpe",
+    "name": "High-Density Polyethylene (HDPE)",
+    "description": "A polyethylene thermoplastic known for its high strength-to-density ratio. It is used in a wide range of applications, with grades tailored for specific processes like blow molding (hollow), injection molding, and film extrusion.",
+    "grade_specific_properties": [
+      {"grade": "5502BN", "sub_type": "Hollow", "properties": [{"name": "Melt Flow Index (MFI)", "value": 0.35, "unit": "g/10 min"}]},
+      {"grade": "HYA800", "sub_type": "Hollow", "properties": [{"name": "Melt Flow Index (MFI)", "value": 0.7, "unit": "g/10 min"}]},
+      {"grade": "B5502A", "sub_type": "Hollow", "properties": [{"name": "Melt Flow Index (MFI)", "value": 0.2, "unit": "g/10 min"}]},
+      {"grade": "6081H", "sub_type": "Injection molding", "properties": [{"name": "Melt Flow Index (MFI)", "value": 20, "unit": "g/10 min"}]},
+      {"grade": "HMA016", "sub_type": "Injection molding", "properties": [{"name": "Melt Flow Index (MFI)", "value": 20, "unit": "g/10 min"}]},
+      {"grade": "FMA016", "sub_type": "Injection molding", "properties": [{"name": "Melt Flow Index (MFI)", "value": 20, "unit": "g/10 min"}]},
+      {"grade": "QTR-144", "sub_type": "Film", "properties": [{"name": "Melt Flow Index (MFI)", "value": 0.18, "unit": "g/10 min"}]},
+      {"grade": "5121B", "sub_type": "Film", "properties": [{"name": "Melt Flow Index (MFI)", "value": 0.05, "unit": "g/10 min"}]},
+      {"grade": "P04660", "sub_type": "Film", "properties": [{"name": "Melt Flow Index (MFI)", "value": 0.7, "unit": "g/10 min"}]},
+      {"grade": "HTA108", "sub_type": "Film", "properties": [{"name": "Melt Flow Index (MFI)", "value": 0.7, "unit": "g/10 min"}]}
+    ]
+  },
+  {
+    "id": "prod-poly-ldpe",
+    "name": "Low-Density Polyethylene (LDPE)",
+    "description": "A soft, flexible, lightweight plastic material. LDPE is noted for its toughness, flexibility, and relative transparency, making it popular for film applications like plastic bags and wraps.",
+    "grade_specific_properties": [
+      {"grade": "2420H", "properties": [{"name": "Melt Flow Index (MFI)", "value": 2, "unit": "g/10 min"}]},
+      {"grade": "HP2023JN", "properties": [{"name": "Melt Flow Index (MFI)", "value": 2, "unit": "g/10 min"}]},
+      {"grade": "LD150BW", "properties": [{"name": "Melt Flow Index (MFI)", "value": 0.75, "unit": "g/10 min"}]}
+    ]
+  },
+  {
+    "id": "prod-poly-lldpe",
+    "name": "Linear Low-Density Polyethylene (LLDPE)",
+    "description": "A substantially linear polymer with significant numbers of short branches. LLDPE has higher tensile strength and higher impact and puncture resistance than LDPE.",
+    "grade_specific_properties": [
+      {"grade": "2420K", "sub_type": "Injection molding", "properties": [{"name": "Melt Flow Index (MFI)", "value": 4, "unit": "g/10 min"}]},
+      {"grade": "LL6101RQ", "sub_type": "Injection molding", "properties": [{"name": "Melt Flow Index (MFI)", "value": 20, "unit": "g/10 min"}]},
+      {"grade": "218WJ", "sub_type": "Injection molding", "properties": [{"name": "Melt Flow Index (MFI)", "value": 2, "unit": "g/10 min"}]},
+      {"grade": "LL1002BU", "sub_type": "Film", "properties": [{"name": "Melt Flow Index (MFI)", "value": 2, "unit": "g/10 min"}]},
+      {"grade": "DFDA-7042", "sub_type": "Film", "properties": [{"name": "Melt Flow Index (MFI)", "value": 2, "unit": "g/10 min"}]},
+      {"grade": "FL201XV", "sub_type": "Film", "properties": [{"name": "Melt Flow Index (MFI)", "value": 2, "unit": "g/10 min"}]}
+    ]
+  },
+  {
+    "id": "prod-chem-dinp-dphp",
+    "name": "DINP / DPHP Plasticizers",
+    "cas_no": "28553-12-0 (DINP)",
+    "description": "High molecular weight phthalate plasticizers. DINP (Diisononyl phthalate) and DPHP (Dipropylheptyl Phthalate) are used to soften PVC and other polymers, providing flexibility, durability, and temperature resistance. They are general-purpose plasticizers for a wide range of applications.",
+    "applications": [{"industry": "Plastics & Polymers", "uses": ["Wire and cable insulation", "Automotive interiors", "Flooring", "Hoses and tubing."]}]
+  },
+  {
+    "id": "prod-chem-cpe",
+    "name": "Chlorinated Polyethylene (CPE)",
+    "cas_no": "63231-66-3",
+    "description": "An elastomer produced by the chlorination of HDPE. It is used as a thermoplastic elastomer and a high-performance impact modifier for rigid PVC products, improving their toughness and weather resistance.",
+    "applications": [{"industry": "Plastics", "uses": ["Impact modifier for PVC window profiles, pipes, and siding.", "Outer jacket for wire and cables."]},{"industry": "Rubber", "uses": ["Component in hoses, seals, and gaskets."]}]
+  },
+  {
+    "id": "prod-chem-acr",
+    "name": "ACR Processing Aid",
+    "cas_no": "25852-37-3 (example)",
+    "description": "Acrylic (ACR) processing aids are copolymers added to rigid PVC formulations. They promote faster fusion, improve melt strength and elasticity, and enhance the surface finish of the final product, leading to smoother processing and better quality.",
+    "applications": [{"industry": "Plastics", "uses": ["Processing aid for PVC extrusion and calendering (profiles, sheets, pipes)."]}]
+  },
+  {
+    "id": "prod-chem-adc-blowing",
+    "name": "ADC Blowing Agent (Azodicarbonamide)",
+    "cas_no": "123-77-3",
+    "description": "A chemical foaming agent used to create a cellular structure in polymers like PVC, PE, and EVA. When heated during processing, it decomposes to release nitrogen gas, which expands the plastic to create foam products.",
+    "applications": [{"industry": "Plastics & Rubber", "uses": ["Foaming agent for producing artificial leather, shoe soles, yoga mats, and foam insulation."]}]
+  },
+  {
+    "id": "prod-chem-tcca",
+    "name": "Trichloroisocyanuric Acid (TCCA 90%)",
+    "cas_no": "87-90-1",
+    "description": "A highly concentrated source of chlorine, used as an industrial disinfectant, bleaching agent, and a reagent in organic synthesis. It is widely used for water treatment, particularly for swimming pools and industrial water systems.",
+    "typical_properties": [{"name": "Active Chlorine Content", "value": 90, "unit": "%", "qualifier": "min"}],
+    "applications": [{"industry": "Water Treatment", "uses": ["Disinfection of swimming pools, drinking water, and industrial water.", "Algaecide."]},{"industry": "Textiles", "uses": ["Bleaching agent."]}]
+  },
+  {
+    "id": "prod-chem-sdic",
+    "name": "Sodium Dichloroisocyanurate (SDIC 56%)",
+    "cas_no": "2893-78-9",
+    "description": "A stable, water-soluble source of chlorine used for disinfection and sanitization. It releases chlorine at a controlled rate and is used in swimming pools, household disinfectants, and industrial water treatment.",
+    "typical_properties": [{"name": "Active Chlorine Content", "value": 56, "unit": "%", "qualifier": "min"}],
+    "applications": [{"industry": "Water Treatment & Sanitation", "uses": ["Swimming pool shock treatment", "Household and industrial disinfectant", "Drinking water purification."]}]
+  },
+  {
+    "id": "prod-chem-calcium-hypochlorite",
+    "name": "Calcium Hypochlorite",
+    "cas_no": "7778-54-3",
+    "description": "An inorganic compound used as a disinfectant and bleaching agent. It is a common active ingredient in commercial bleaching powders, cleaning fluids, and swimming pool chlorinators.",
+    "applications": [{"industry": "Water Treatment & Sanitation", "uses": ["Swimming pool chlorination", "Municipal water disinfection", "Bleaching agent."]}]
+  },
+  {
+    "id": "prod-chem-aluminium-sulphate",
+    "name": "Aluminium Sulphate",
+    "cas_no": "10043-01-3",
+    "description": "An industrial chemical used primarily as a flocculating agent in the purification of drinking water and wastewater treatment plants. It causes suspended impurities to coagulate into larger particles that can be easily filtered out.",
+    "applications": [{"industry": "Water Treatment", "uses": ["Flocculant and coagulant for water purification."]},{"industry": "Pulp & Paper", "uses": ["Sizing agent to improve paper properties."]}]
+  },
+  {
+    "id": "prod-chem-pac",
+    "name": "Poly Aluminium Chloride (PAC)",
+    "cas_no": "1327-41-9",
+    "description": "A high-efficiency inorganic polymer coagulant. It is more effective and requires lower dosages than traditional coagulants like aluminium sulphate for water purification and wastewater treatment.",
+    "applications": [{"industry": "Water Treatment", "uses": ["High-efficiency coagulant for drinking water and wastewater treatment."]}]
+  },
+  {
+    "id": "prod-chem-caustic-soda",
+    "name": "Caustic Soda (Flakes/Pearls)",
+    "cas_no": "1310-73-2",
+    "description": "The common name for Sodium Hydroxide (NaOH). It is a highly caustic base and alkali used in a vast range of industrial processes, including pulp and paper manufacturing, textile production, soap and detergent making, and chemical synthesis.",
+    "applications": [{"industry": "Industrial", "uses": ["Pulp and paper manufacturing", "Soap and detergent production", "pH adjustment", "Chemical manufacturing."]}]
+  },
+  {
+    "id": "prod-chem-sles",
+    "name": "Sodium Lauryl Ether Sulfate (SLES 70%)",
+    "cas_no": "68585-34-2",
+    "description": "An anionic surfactant widely used in personal care products. It is an excellent and inexpensive foaming agent, making it a primary ingredient in shampoos, body washes, soaps, and toothpastes.",
+    "typical_properties": [{"name": "Active Matter", "value": 70, "unit": "%"}],
+    "applications": [{"industry": "Personal Care & Detergents", "uses": ["Foaming agent in shampoos, body washes, and hand soaps.", "Surfactant in laundry and dishwashing detergents."]}]
+  },
+  {
+    "id": "prod-chem-stpp",
+    "name": "Sodium Tripolyphosphate (STPP)",
+    "cas_no": "7758-29-4",
+    "description": "An inorganic compound that is the sodium salt of the polyphosphate penta-anion. It is widely used as a 'builder' in commercial detergents to soften water and help surfactants work more effectively. It is also used as a food preservative.",
+    "applications": [{"industry": "Detergents", "uses": ["Water softener and builder in laundry and dishwasher detergents."]},{"industry": "Food Industry", "uses": ["Preservative and emulsifier for seafood, meats, and poultry."]}]
+  },
+  {
+    "id": "prod-chem-labsa",
+    "name": "Linear Alkyl Benzene Sulphonic Acid (LABSA 96%)",
+    "cas_no": "27176-87-0",
+    "description": "A high-volume industrial surfactant and a key raw material for the detergent industry. It is neutralized with a base (like caustic soda) to form the sulphonate, which is the active ingredient in many laundry powders, liquids, and cleaning agents.",
+    "typical_properties": [{"name": "Active Matter", "value": 96, "unit": "%"}],
+    "applications": [{"industry": "Detergents", "uses": ["Primary raw material for producing anionic surfactants used in laundry detergents and cleaning products."]}]
+  },
+  {
+    "id": "prod-chem-boric-acid",
+    "name": "Boric Acid (Flakes/Chunks)",
+    "cas_no": "10043-35-3",
+    "description": "A weak, monobasic Lewis acid of boron, often used as an antiseptic, insecticide, flame retardant, neutron absorber, or precursor to other chemical compounds.",
+    "applications": [{"industry": "Industrial", "uses": ["Insecticide (for cockroaches, ants)", "Flame retardant for cellulose insulation", "Antiseptic."]},{"industry": "Glass & Ceramics", "uses": ["Component in borosilicate glass."]}]
+  },
+  {
+    "id": "prod-chem-formic-acid",
+    "name": "Formic Acid 85%",
+    "cas_no": "64-18-6",
+    "description": "The simplest carboxylic acid, used as a preservative and antibacterial agent in livestock feed. It is also used in leather and textile processing, and as a coagulant in rubber production.",
+    "typical_properties": [{"name": "Concentration", "value": 85, "unit": "%"}],
+    "applications": [{"industry": "Agriculture", "uses": ["Preservative for livestock feed and silage."]},{"industry": "Industrial", "uses": ["Leather tanning", "Textile dyeing", "Rubber production."]}]
+  },
+  {
+    "id": "prod-chem-phosphoric-acid",
+    "name": "Phosphoric Acid 85%",
+    "cas_no": "7664-38-2",
+    "description": "A common mineral acid. In its food-grade form, it is used as an acidulant in soft drinks (particularly colas). Industrially, it is a key raw material for producing phosphate fertilizers, detergents, and is used for rust removal.",
+    "typical_properties": [{"name": "Concentration", "value": 85, "unit": "%"}],
+    "applications": [{"industry": "Food & Beverage", "uses": ["Acidulant and flavor enhancer in soft drinks."]},{"industry": "Agriculture", "uses": ["Production of phosphate fertilizers."]},{"industry": "Industrial", "uses": ["Rust removal and metal treatment."]}]
+  },
+  {
+    "id": "prod-chem-glacial-acetic-acid",
+    "name": "Glacial Acetic Acid 99.5%",
+    "cas_no": "64-19-7",
+    "description": "A highly concentrated, water-free form of acetic acid. It is a major industrial chemical used as a raw material for the synthesis of vinyl acetate monomer (VAM), purified terephthalic acid (PTA), and other chemical intermediates.",
+    "typical_properties": [{"name": "Concentration", "value": 99.5, "unit": "%"}],
+    "applications": [{"industry": "Chemical Synthesis", "uses": ["Raw material for producing VAM, PTA, acetic anhydride, and various esters."]},{"industry": "Industrial", "uses": ["Solvent in chemical reactions."]}]
+  },
+  {
+    "id": "prod-chem-melamine-powder",
+    "name": "Melamine Powder",
+    "cas_no": "108-78-1",
+    "description": "An organic-based, nitrogen-rich chemical. It is primarily used as a raw material for producing melamine-formaldehyde (MF) resins, which are durable thermosetting plastics used in laminates, dinnerware, and flame retardants.",
+    "applications": [{"industry": "Polymers & Resins", "uses": ["Production of melamine resins for high-pressure laminates (e.g., Formica), dinnerware, and adhesive systems."]},{"industry": "Coatings", "uses": ["Crosslinking agent in surface coatings."]}]
+  },
+  {
+    "id": "prod-chem-soy-wax",
+    "name": "Soy Wax",
+    "cas_no": "8016-70-4",
+    "description": "A vegetable wax made from the oil of soybeans. It is a natural, renewable resource used primarily for making container candles. It typically has a lower melting point than paraffin wax and burns cleaner.",
+    "applications": [{"industry": "Candle Making", "uses": ["Primary wax for container candles."]},{"industry": "Cosmetics", "uses": ["Ingredient in balms, lotions, and soaps."]}]
+  },
+  {
+    "id": "prod-chem-paraffin-wax",
+    "name": "Paraffin Wax",
+    "cas_no": "8002-74-2",
+    "description": "A white or colorless soft solid derived from petroleum. It is used in a wide variety of applications, including candle making, waxed paper for packaging, coatings for food products, and as a component in crayons and lubricants.",
+    "applications": [{"industry": "Consumer Goods", "uses": ["Candle making", "Crayons."]},{"industry": "Packaging", "uses": ["Coatings for waxed paper and cardboard."]},{"industry": "Cosmetics", "uses": ["Paraffin wax baths for skincare."]}]
+  },
+  {
+    "id": "prod-chem-sodium-chlorite",
+    "name": "Sodium Chlorite 80%",
+    "cas_no": "7758-19-2",
+    "description": "An inorganic salt primarily used for the on-site generation of chlorine dioxide (ClO2), a powerful disinfectant and oxidizing agent. It is used for water purification, bleaching of textiles and pulp, and industrial sanitation.",
+    "typical_properties": [{"name": "Concentration", "value": 80, "unit": "%"}],
+    "applications": [{"industry": "Water Treatment", "uses": ["Generation of chlorine dioxide for disinfection of drinking water and industrial water."]},{"industry": "Pulp & Paper", "uses": ["Bleaching agent."]}]
+  },
+  {
+    "id": "prod-chem-calcium-carbide",
+    "name": "Calcium Carbide",
+    "cas_no": "75-20-7",
+    "description": "A chemical compound used primarily for the industrial production of acetylene gas. When calcium carbide reacts with water, it produces acetylene, which is used for welding and as a precursor for other chemicals.",
+    "applications": [{"industry": "Chemical Industry", "uses": ["Production of acetylene gas."]},{"industry": "Steelmaking", "uses": ["Desulfurization agent for iron."]}]
+  },
+  {
+    "id": "prod-chem-sodium-sulfide",
+    "name": "Sodium Sulfide (Flake Yellow/Red)",
+    "cas_no": "1313-82-2",
+    "description": "An inorganic salt that is a strong reducing agent. It is used in the pulp and paper industry (Kraft process), in water treatment as an oxygen scavenger, in the leather industry for dehairing hides, and as a raw material for dyes.",
+    "applications": [{"industry": "Pulp & Paper", "uses": ["Component of the cooking liquor in the Kraft process."]},{"industry": "Leather Tanning", "uses": ["Dehairing agent for hides and skins."]},{"industry": "Mining", "uses": ["Flotation agent for ore."]},{"industry": "Dyes", "uses": ["Production of sulfur dyes."]}]
+  },
+  {
+    "id": "prod-chem-copper-sulphate",
+    "name": "Copper Sulphate",
+    "cas_no": "7758-98-7",
+    "description": "An inorganic compound, most commonly found as the bright blue pentahydrate. It has a wide range of uses, including as a fungicide in agriculture (Bordeaux mixture), an algaecide in water treatment, a catalyst, and in electroplating.",
+    "applications": [{"industry": "Agriculture", "uses": ["Fungicide and bactericide."]},{"industry": "Industrial", "uses": ["Electroplating, catalyst, mining flotation agent."]},{"industry": "Water Treatment", "uses": ["Algaecide for pools and ponds."]}]
+  },
+  {
+    "id": "prod-chem-zinc-sulphate",
+    "name": "Zinc Sulphate (Mono/Penta)",
+    "cas_no": "7733-02-0",
+    "description": "An inorganic compound, available in different hydrate forms (monohydrate, pentahydrate). It is used as a dietary supplement to treat zinc deficiency, as a coagulant in the production of rayon, and as a source of zinc in fertilizers and animal feeds.",
+    "applications": [{"industry": "Agriculture", "uses": ["Micronutrient in fertilizers and animal feeds."]},{"industry": "Industrial", "uses": ["Production of rayon and lithopone.", "Electroplating."]}]
+  },
+  {
+    "id": "prod-chem-zinc-chloride",
+    "name": "Zinc Chloride",
+    "cas_no": "7646-85-7",
+    "description": "An inorganic salt that is highly soluble in water. It is used as a flux for soldering, a wood preservative, a dehydrating agent in chemical synthesis, and in the processing of textiles.",
+    "applications": [{"industry": "Industrial", "uses": ["Soldering flux", "Wood preservative", "Textile processing", "Battery electrolyte."]}]
+  },
+  {
+    "id": "prod-chem-msg",
+    "name": "Monosodium Glutamate (MSG)",
+    "cas_no": "142-47-2",
+    "description": "The sodium salt of glutamic acid, one of the most abundant naturally occurring non-essential amino acids. MSG is widely used as a food additive and flavor enhancer with an umami taste.",
+    "applications": [{"industry": "Food & Beverage", "uses": ["Flavor enhancer in processed foods, soups, snacks, and seasonings."]}]
+  },
+  {
+    "id": "prod-chem-sodium-hydrosulfite",
+    "name": "Sodium Hydrosulfite",
+    "cas_no": "7775-14-6",
+    "description": "A powerful reducing agent, also known as sodium dithionite. It is used on a large scale in the textile industry as a dyeing agent (for vat dyes) and for reductive bleaching of mechanical pulp in the paper industry.",
+    "applications": [{"industry": "Textiles", "uses": ["Reducing agent for vat dyeing.", "Color stripping."]},{"industry": "Pulp & Paper", "uses": ["Reductive bleaching of pulp."]}]
+  },
+  {
+    "id": "prod-chem-25265-77-4",
+    "name": "Ester Alcohol C12--Texanol",
+    "other_names": ["Texanol", "2,2,4-Trimethyl-1,3-pentanediol monoisobutyrate"],
+    "cas_no": "25265-77-4",
+    "ec_number": "246-771-9",
+    "molecular_formula": "C12H24O3",
+    "description": "A high-boiling point coalescing agent used in latex paints and coatings. It promotes the formation of a uniform, durable film during the drying process, especially at low temperatures, improving properties like scrub resistance and gloss.",
+    "applications": [{"industry": "Paints & Coatings", "uses": ["Coalescing agent for latex paints.", "Solvent in inks and nail polishes."]}, {"industry": "Industrial", "uses": ["Chemical intermediate for producing plasticizers."]}]
+  },
+  {
+    "id": "prod-chem-6846-50-0",
+    "name": "Ester Alcohol C16(2,2,4-Trimethyl-1,3-Pentanediol Diisobutyrate)",
+    "other_names": ["TXIB", "TMPD Diisobutyrate"],
+    "cas_no": "6846-50-0",
+    "ec_number": "229-934-9",
+    "molecular_formula": "C16H30O4",
+    "description": "A non-phthalate plasticizer with low viscosity and excellent compatibility. It is used in PVC plastisols, adhesives, coatings, and sealants to provide flexibility and good processing characteristics.",
+    "applications": [{"industry": "Plastics & Polymers", "uses": ["Primary non-phthalate plasticizer for PVC.", "Modifier for adhesives and coatings."]}]
+  },
+  {
+    "id": "prod-chem-15630-89-4",
+    "name": "Sodium Percarbonate",
+    "other_names": ["Solid Hydrogen Peroxide", "Oxygen Bleach"],
+    "cas_no": "15630-89-4",
+    "ec_number": "239-707-6",
+    "molecular_formula": "2Na2CO3·3H2O2",
+    "description": "An adduct of sodium carbonate and hydrogen peroxide. It is a powerful, oxygen-based bleaching and cleaning agent that dissolves in water to release hydrogen peroxide. It is an eco-friendly alternative to chlorine bleach.",
+    "applications": [{"industry": "Detergents & Cleaners", "uses": ["Active ingredient in oxygen bleach powders.", "Stain remover in laundry detergents.", "Deck and wood cleaner."]}]
+  },
+  {
+    "id": "prod-chem-534-22-5",
+    "name": "2-Methylfuran",
+    "other_names": ["Sylvan"],
+    "cas_no": "534-22-5",
+    "ec_number": "208-594-5",
+    "molecular_formula": "C5H6O",
+    "description": "A flammable, water-insoluble liquid with a chocolate-like odor. It is used as a specialty solvent and as an intermediate in the synthesis of fine chemicals, pharmaceuticals, and fragrances.",
+    "applications": [{"industry": "Chemical Synthesis", "uses": ["Intermediate for producing pharmaceuticals and agrochemicals.", "Component in biofuel research."]}]
+  },
+  {
+    "id": "prod-chem-96-47-9",
+    "name": "2-Methyltetrahydrofuran",
+    "other_names": ["2-MeTHF"],
+    "cas_no": "96-47-9",
+    "ec_number": "202-507-4",
+    "molecular_formula": "C5H10O",
+    "description": "A green, bio-based solvent derived from renewable resources like corn cobs and sugarcane bagasse. It is a safer, more environmentally friendly alternative to solvents like THF and dichloromethane, used in organometallic reactions and extractions.",
+    "applications": [{"industry": "Chemical Synthesis", "uses": ["Green solvent for Grignard reactions and extractions.", "Component in advanced biofuels and battery electrolytes."]}]
+  },
+  {
+    "id": "prod-chem-1758-73-2",
+    "name": "Thiourea Dioxide(Formamidinesulfinic acid)",
+    "other_names": ["FAS"],
+    "cas_no": "1758-73-2",
+    "ec_number": "217-157-8",
+    "molecular_formula": "CH4N2O2S",
+    "description": "A stable, powerful, and safe reducing agent. It is primarily used in the textile industry for reductive bleaching of wool and silk and for reduction clearing of dyed polyester fabrics.",
+    "applications": [{"industry": "Textiles", "uses": ["Reductive bleaching agent.", "Reduction clearing after dyeing."]}, {"industry": "Pulp & Paper", "uses": ["Bleaching of mechanical pulp."]}]
+  },
+  {
+    "id": "prod-chem-98-00-0",
+    "name": "Furfuryl alcohol",
+    "other_names": [],
+    "cas_no": "98-00-0",
+    "ec_number": "202-626-1",
+    "molecular_formula": "C5H6O2",
+    "description": "An organic compound derived from furfural. It is a key raw material for producing furan resins, which are used as binders in foundry sand cores and molds due to their high thermal stability.",
+    "applications": [{"industry": "Foundry", "uses": ["Production of furan resins for sand casting."]}, {"industry": "Chemical Synthesis", "uses": ["Intermediate for producing other chemicals.", "Corrosion-resistant cements."]}]
+  },
+  {
+    "id": "prod-chem-98-01-1",
+    "name": "Furfural",
+    "other_names": ["Furan-2-carbaldehyde"],
+    "cas_no": "98-01-1",
+    "ec_number": "202-627-7",
+    "molecular_formula": "C5H4O2",
+    "description": "An organic compound derived from agricultural byproducts. It is a versatile industrial chemical used as a selective solvent in refining lubricating oils and as a chemical intermediate for producing furfuryl alcohol and other furan compounds.",
+    "applications": [{"industry": "Chemical Synthesis", "uses": ["Intermediate for producing furfuryl alcohol, tetrahydrofuran, and furan resins."]}, {"industry": "Petrochemicals", "uses": ["Selective solvent for refining lubricating oils."]}]
+  },
+  {
+    "id": "prod-chem-62-56-6",
+    "name": "Thiourea",
+    "other_names": [],
+    "cas_no": "62-56-6",
+    "ec_number": "200-543-5",
+    "molecular_formula": "CH4N2S",
+    "description": "An organosulfur compound used in a variety of industrial applications, including the production of thiourea dioxide, as a precursor to pharmaceuticals, and in ore leaching and electroplating.",
+    "applications": [{"industry": "Chemical Synthesis", "uses": ["Precursor for thiourea dioxide and pharmaceuticals."]}, {"industry": "Mining", "uses": ["Leaching of gold and silver ores."]}]
+  },
+  {
+    "id": "prod-chem-109-99-9",
+    "name": "Tetrahydrofuran",
+    "other_names": ["THF"],
+    "cas_no": "109-99-9",
+    "ec_number": "203-726-8",
+    "molecular_formula": "C4H8O",
+    "description": "A highly versatile aprotic solvent with a wide liquid range. It is used extensively in organic synthesis (e.g., for Grignard reactions), for producing polymers like polytetramethylene ether glycol (PTMEG), and as a solvent for PVC and varnishes.",
+    "applications": [{"industry": "Chemical Synthesis", "uses": ["Solvent for organometallic reactions.", "Monomer for PTMEG production."]}, {"industry": "Industrial", "uses": ["Solvent for PVC cements and coatings."]}]
+  },
+  {
+    "id": "prod-chem-6864-37-5",
+    "name": "4,4'-Methylenebis(2-methylcyclohexylamine) / MACM",
+    "other_names": [],
+    "cas_no": "6864-37-5",
+    "ec_number": "229-962-1",
+    "molecular_formula": "C15H30N2",
+    "description": "A cycloaliphatic diamine used as an epoxy curing agent. It provides excellent chemical resistance, high thermal stability, and good mechanical properties to epoxy coatings, adhesives, and composites.",
+    "applications": [{"industry": "Polymers & Coatings", "uses": ["Curing agent for high-performance epoxy systems.", "Chain extender for polyurethanes."]}]
+  },
+  {
+    "id": "prod-chem-109-55-7",
+    "name": "N,N-Dimethyl-1,3-propane diamine",
+    "other_names": ["DMAPA"],
+    "cas_no": "109-55-7",
+    "ec_number": "203-680-9",
+    "molecular_formula": "C5H16N2",
+    "description": "A diamine used as an intermediate in the synthesis of surfactants (e.g., cocamidopropyl betaine), epoxy curing agents, and corrosion inhibitors. It is also used as a catalyst in polyurethane foam production.",
+    "applications": [{"industry": "Chemical Synthesis", "uses": ["Intermediate for surfactants and epoxy hardeners."]}, {"industry": "Polymers", "uses": ["Catalyst for polyurethane foams."]}]
+  },
+  {
+    "id": "prod-chem-108-05-4",
+    "name": "Vinyl Acetate",
+    "other_names": ["Vinyl Acetate Monomer", "VAM"],
+    "cas_no": "108-05-4",
+    "ec_number": "203-545-4",
+    "molecular_formula": "C4H6O2",
+    "description": "An essential industrial monomer. It is the precursor to polyvinyl acetate (PVA) and polyvinyl alcohol (PVOH). These polymers are used to produce adhesives, paints, coatings, and films.",
+    "applications": [{"industry": "Polymers", "uses": ["Monomer for the production of polyvinyl acetate (PVA) and polyvinyl alcohol (PVOH)."]}, {"industry": "Adhesives & Coatings", "uses": ["Key component in wood glues, paints, and paper coatings."]}]
+  },
+  {
+    "id": "prod-chem-9002-89-5",
+    "name": "PolyVinyl Alcohol",
+    "other_names": ["PVOH", "PVA"],
+    "cas_no": "9002-89-5",
+    "ec_number": "618-340-9",
+    "molecular_formula": "(C2H4O)n",
+    "description": "A water-soluble synthetic polymer produced by the hydrolysis of polyvinyl acetate. It has excellent film-forming, emulsifying, and adhesive properties. It is used in paper sizing, textile warp sizing, and as a raw material for PVB films.",
+    "applications": [{"industry": "Paper & Textiles", "uses": ["Paper sizing agent.", "Warp sizing in textile manufacturing."]}, {"industry": "Adhesives", "uses": ["Component in adhesives and glues."]}]
+  },
+  {
+    "id": "prod-chem-25168-04-1",
+    "name": "Xylene",
+    "other_names": ["Xylol", "Dimethylbenzene"],
+    "cas_no": "25168-04-1",
+    "ec_number": "246-679-6",
+    "molecular_formula": "C8H10",
+    "description": "An aromatic hydrocarbon that exists as a mixture of three isomers (ortho, meta, para). It is a major industrial solvent used in paints, coatings, inks, and adhesives, and as a raw material for producing terephthalic acid (PET precursor).",
+    "applications": [{"industry": "Industrial", "uses": ["Solvent in paints, lacquers, and cleaning agents."]}, {"industry": "Chemical Synthesis", "uses": ["Feedstock for producing PTA for PET plastics."]}]
+  },
+  {
+    "id": "prod-chem-497-19-8",
+    "name": "Soda Ash",
+    "other_names": ["Sodium Carbonate"],
+    "cas_no": "497-19-8",
+    "ec_number": "207-838-8",
+    "molecular_formula": "Na2CO3",
+    "description": "A high-volume inorganic chemical used in a vast range of industrial applications. Its primary uses are in glass manufacturing, chemical production, and as a builder and water softener in detergents.",
+    "applications": [{"industry": "Glass Manufacturing", "uses": ["Primary raw material for soda-lime-silica glass."]}, {"industry": "Detergents", "uses": ["Water softener and alkalinity source in soaps and detergents."]}]
+  },
+  {
+    "id": "prod-chem-1310-73-2",
+    "name": "Caustic Soda",
+    "other_names": ["Sodium Hydroxide", "Lye"],
+    "cas_no": "1310-73-2",
+    "ec_number": "215-185-5",
+    "molecular_formula": "NaOH",
+    "description": "A highly caustic base and alkali used in numerous industrial processes, including pulp and paper manufacturing, textile production, soap and detergent making, and chemical synthesis.",
+    "applications": [{"industry": "Industrial", "uses": ["Pulp and paper manufacturing", "Soap and detergent production", "pH adjustment", "Chemical manufacturing."]}]
+  },
+  {
+    "id": "prod-chem-144-55-8",
+    "name": "Sodium Bicarbonate",
+    "other_names": ["Baking Soda", "Bicarbonate of soda"],
+    "cas_no": "144-55-8",
+    "ec_number": "205-633-8",
+    "molecular_formula": "NaHCO3",
+    "description": "A chemical salt with a wide range of uses. It is a leavening agent in baking, a component of fire extinguishers, a mild abrasive in cleaning, and a pH buffer in various applications.",
+    "applications": [{"industry": "Food & Beverage", "uses": ["Leavening agent in baking.", "Buffering agent."]}, {"industry": "Industrial", "uses": ["Flue gas desulfurization.", "Mild abrasive cleaner."]}]
+  },
+  {
+    "id": "prod-chem-5329-14-6",
+    "name": "Sulfamic acid (=Sulphamic acid)",
+    "other_names": ["Amidosulfonic acid"],
+    "cas_no": "5329-14-6",
+    "ec_number": "226-218-8",
+    "molecular_formula": "H3NO3S",
+    "description": "A strong, solid acid that is less corrosive and easier to handle than liquid mineral acids. It is used as an acidic cleaning agent for descaling metals and ceramics, and as a catalyst and precursor in chemical synthesis.",
+    "applications": [{"industry": "Cleaners", "uses": ["Descaling agent for boilers and cooling towers.", "Acidic household cleaner."]}, {"industry": "Chemical Synthesis", "uses": ["Catalyst in esterification processes."]}]
+  },
+  {
+    "id": "prod-chem-461-58-5",
+    "name": "Dicyandiamide",
+    "other_names": ["DCDA", "Cyanoguanidine"],
+    "cas_no": "461-58-5",
+    "ec_number": "207-312-8",
+    "molecular_formula": "C2H4N4",
+    "description": "An organic compound that is the dimer of cyanamide. It is a versatile intermediate for producing melamine, guanidine salts, and is widely used as a slow-release nitrogen fertilizer and as a curing agent for epoxy resins.",
+    "applications": [{"industry": "Polymers", "uses": ["Latent curing agent for epoxy resins."]}, {"industry": "Agriculture", "uses": ["Slow-release nitrogen fertilizer."]}, {"industry": "Chemical Synthesis", "uses": ["Raw material for melamine and metformin."]}]
+  },
+  {
+    "id": "prod-chem-84-51-5",
+    "name": "2-Ethyl Anthraquinone 99%Min",
+    "other_names": ["2-EAQ"],
+    "cas_no": "84-51-5",
+    "ec_number": "201-535-4",
+    "molecular_formula": "C16H12O2",
+    "description": "The primary catalyst used in the industrial production of hydrogen peroxide (the anthraquinone process). It is also used as a photoinitiator and as an intermediate for dyes.",
+    "applications": [{"industry": "Chemical Production", "uses": ["Catalyst in the Riedl-Pfleiderer process for hydrogen peroxide manufacturing."]}]
+  },
+  {
+    "id": "prod-chem-7758-29-4",
+    "name": "Sodium Tripolyphosphate ( STPP)",
+    "other_names": [],
+    "cas_no": "7758-29-4",
+    "ec_number": "231-838-7",
+    "molecular_formula": "Na5P3O10",
+    "description": "An inorganic compound widely used as a 'builder' in commercial detergents to soften water and help surfactants work more effectively. It is also used as a food preservative and emulsifier.",
+    "applications": [{"industry": "Detergents", "uses": ["Water softener and builder in laundry and dishwasher detergents."]}, {"industry": "Food Industry", "uses": ["Preservative and emulsifier for seafood, meats, and poultry."]}]
+  },
+  {
+    "id": "prod-chem-13463-67-7",
+    "name": "Titanium dioxide",
+    "other_names": ["TiO2", "Titania"],
+    "cas_no": "13463-67-7",
+    "ec_number": "236-675-5",
+    "molecular_formula": "TiO2",
+    "description": "A naturally occurring oxide of titanium. It is the most widely used white pigment due to its brightness and very high refractive index. It is found in paints, coatings, plastics, paper, foods, and sunscreens.",
+    "applications": [{"industry": "Paints & Coatings", "uses": ["White pigment providing opacity and durability."]}, {"industry": "Plastics & Paper", "uses": ["Pigment and opacifier."]}, {"industry": "Cosmetics", "uses": ["UV filter in sunscreens."]}]
+  },
+  {
+    "id": "prod-chem-7722-64-7",
+    "name": "Potassium permanganate",
+    "other_names": ["Potassium manganate(VII)"],
+    "cas_no": "7722-64-7",
+    "ec_number": "231-760-3",
+    "molecular_formula": "KMnO4",
+    "description": "A strong oxidizing agent used in a wide variety of applications. It is used in water treatment to remove iron and hydrogen sulfide, as a disinfectant, and as a reagent in organic synthesis.",
+    "applications": [{"industry": "Water Treatment", "uses": ["Oxidizing agent for removing impurities and odors."]}, {"industry": "Chemical Synthesis", "uses": ["Strong oxidant."]}, {"industry": "Medical", "uses": ["Disinfectant and antiseptic (in dilute solutions)."]}]
+  },
+  {
+    "id": "prod-chem-7757-93-9",
+    "name": "Dicalcium Phosphate",
+    "other_names": ["DCP", "Calcium monohydrogen phosphate"],
+    "cas_no": "7757-93-9",
+    "ec_number": "231-826-1",
+    "molecular_formula": "CaHPO4",
+    "description": "A calcium phosphate used in a variety of applications. It is a common dietary supplement for calcium and phosphorus, an excipient in pharmaceutical tablets, a polishing agent in toothpaste, and a supplement in animal feed.",
+    "applications": [{"industry": "Food & Feed", "uses": ["Dietary supplement.", "Animal feed supplement."]}, {"industry": "Pharmaceuticals", "uses": ["Excipient in tablet manufacturing."]}, {"industry": "Personal Care", "uses": ["Polishing agent in toothpaste."]}]
+  },
+  {
+    "id": "prod-chem-5949-29-1",
+    "name": "Citric Acid Monohydrate",
+    "other_names": [],
+    "cas_no": "5949-29-1",
+    "ec_number": "611-842-9",
+    "molecular_formula": "C6H8O7.H2O",
+    "description": "The crystalline form of citric acid that contains one molecule of water. It is a weak organic acid widely used as a natural preservative, acidulant, and flavoring agent in foods and beverages.",
+    "applications": [{"industry": "Food & Beverage", "uses": ["Acidulant and flavor enhancer in soft drinks, candies, and processed foods."]}, {"industry": "Cleaners", "uses": ["Chelating agent and descaler."]}]
+  },
+  {
+    "id": "prod-chem-16090-02-1",
+    "name": "Optical Brightener (FLUORESCENT BRIGHTENER)",
+    "other_names": ["Fluorescent Brightening Agent 113", "FWA 113"],
+    "cas_no": "16090-02-1",
+    "ec_number": "240-245-2",
+    "molecular_formula": "C40H38N12O8S2Na2",
+    "description": "A fluorescent whitening agent (FWA) that absorbs light in the UV spectrum and re-emits it in the blue region. This makes materials appear whiter and brighter. This specific type is used in detergents, paper, and textiles.",
+    "applications": [{"industry": "Detergents", "uses": ["Whitening and brightening agent in laundry detergents."]}, {"industry": "Paper & Textiles", "uses": ["Added to paper pulp and fabrics to increase whiteness."]}]
+  },
+  {
+    "id": "prod-chem-57-13-6",
+    "name": "Urea",
+    "other_names": ["Carbamide"],
+    "cas_no": "57-13-6",
+    "ec_number": "200-315-5",
+    "molecular_formula": "CH4N2O",
+    "description": "A high-volume chemical produced primarily for use as a nitrogen-release fertilizer. It is also a raw material for producing resins (urea-formaldehyde), and is used in diesel exhaust fluid (DEF/AdBlue).",
+    "applications": [{"industry": "Agriculture", "uses": ["Most common nitrogen fertilizer in the world."]}, {"industry": "Chemical Industry", "uses": ["Raw material for urea-formaldehyde resins and melamine."]}, {"industry": "Automotive", "uses": ["Key component of Diesel Exhaust Fluid (DEF)."]}]
+  },
+  {
+    "id": "prod-chem-10332-33-9",
+    "name": "Sodium perborate Monohydrate",
+    "other_names": [],
+    "cas_no": "10332-33-9",
+    "ec_number": "233-725-7",
+    "molecular_formula": "NaBO3.H2O",
+    "description": "An oxygen-based bleaching agent, similar to sodium percarbonate. It is used as a whitening agent in laundry detergents, cleaning products, and some denture cleaners.",
+    "applications": [{"industry": "Detergents & Cleaners", "uses": ["Active oxygen bleaching agent in laundry powders.", "Ingredient in denture cleaners."]}]
+  },
+  {
+    "id": "prod-chem-10486-00-7",
+    "name": "Sodium perborate Tetrahydrate",
+    "other_names": [],
+    "cas_no": "10486-00-7",
+    "ec_number": "234-390-0",
+    "molecular_formula": "NaBO3.4H2O",
+    "description": "The tetrahydrate form of sodium perborate, a stable, solid source of active oxygen for bleaching and cleaning. It is used in laundry detergents and cleaning products.",
+    "applications": [{"industry": "Detergents & Cleaners", "uses": ["Oxygen bleach in laundry detergents.", "Disinfectant."]}]
+  },
+  {
+    "id": "prod-chem-64-18-6",
+    "name": "Formic Acid",
+    "other_names": ["Methanoic acid"],
+    "cas_no": "64-18-6",
+    "ec_number": "200-579-1",
+    "molecular_formula": "HCOOH",
+    "description": "The simplest carboxylic acid, used as a preservative and antibacterial agent in livestock feed. It is also used in leather and textile processing, and as a coagulant in rubber production.",
+    "applications": [{"industry": "Agriculture", "uses": ["Preservative for livestock feed and silage."]}, {"industry": "Industrial", "uses": ["Leather tanning", "Textile dyeing", "Rubber production."]}]
+  },
+  {
+    "id": "prod-chem-15124-09-1",
+    "name": "SODIUM SULPHATE ANHYDROUS",
+    "other_names": ["Sodium sulfate", "Salt cake"],
+    "cas_no": "15124-09-1",
+    "ec_number": "231-820-9",
+    "molecular_formula": "Na2SO4",
+    "description": "An inorganic salt used as a major commodity chemical. Its primary application is as a filler in powdered home laundry detergents. It is also used in the Kraft process for paper pulping and in textile dyeing.",
+    "applications": [{"industry": "Detergents", "uses": ["Inert filler in powdered laundry detergents."]}, {"industry": "Pulp & Paper", "uses": ["Component in the Kraft process."]}, {"industry": "Textiles", "uses": ["Leveling agent to ensure even dyeing."]}]
+  },
+  {
+    "id": "prod-chem-16721-80-5",
+    "name": "Sodium hydrosulfide",
+    "other_names": ["Sodium sulfohydrate", "NaHS"],
+    "cas_no": "16721-80-5",
+    "ec_number": "240-778-0",
+    "molecular_formula": "NaHS",
+    "description": "An inorganic compound used in various industrial applications, including the Kraft process for paper making, as a flotation agent in copper mining, and in leather processing for dehairing hides.",
+    "applications": [{"industry": "Pulp & Paper", "uses": ["Component of the cooking liquor in the Kraft process."]}, {"industry": "Mining", "uses": ["Flotation agent for copper ores."]}, {"industry": "Leather Tanning", "uses": ["Dehairing agent."]}]
+  },
+  {
+    "id": "prod-chem-7664-38-2",
+    "name": "phosphoric acid",
+    "other_names": ["Orthophosphoric acid"],
+    "cas_no": "7664-38-2",
+    "ec_number": "231-633-2",
+    "molecular_formula": "H3PO4",
+    "description": "A common mineral acid. It is a key raw material for producing phosphate fertilizers, a food-grade acidulant in soft drinks (colas), and is used for rust removal and metal treatment.",
+    "applications": [{"industry": "Agriculture", "uses": ["Production of phosphate fertilizers."]}, {"industry": "Food & Beverage", "uses": ["Acidulant and flavor enhancer in soft drinks."]}, {"industry": "Industrial", "uses": ["Rust removal and metal treatment."]}]
+  },
+  {
+    "id": "prod-chem-10028-22-5",
+    "name": "Ferric Sulphate",
+    "other_names": ["Iron(III) sulfate"],
+    "cas_no": "10028-22-5",
+    "ec_number": "233-072-9",
+    "molecular_formula": "Fe2(SO4)3",
+    "description": "An inorganic salt used as a flocculant and coagulant in water and wastewater treatment. It is also used as a mordant in dyeing and as a pigment.",
+    "applications": [{"industry": "Water Treatment", "uses": ["Coagulant for water purification and sludge dewatering."]}, {"industry": "Pigments", "uses": ["Component in pigments and inks."]}]
+  },
+  {
+    "id": "prod-chem-141-53-7",
+    "name": "Sodium Formate",
+    "other_names": [],
+    "cas_no": "141-53-7",
+    "ec_number": "205-488-0",
+    "molecular_formula": "HCOONa·2H2O",
+    "description": "The sodium salt of formic acid. It is used as a de-icing agent for airport runways, in the leather tanning industry, and as a buffering agent.",
+    "applications": [{"industry": "Industrial", "uses": ["De-icing agent for airports.", "Buffering agent in textile dyeing and printing."]}, {"industry": "Oil & Gas", "uses": ["Drilling fluid component."]}]
+  },
+  {
+    "id": "prod-chem-7699-43-6",
+    "name": "Zirconium oxychloride",
+    "other_names": [],
+    "cas_no": "7699-43-6",
+    "ec_number": "231-717-9",
+    "molecular_formula": "ZrOCl2 · 8H2O",
+    "description": "An inorganic compound used as a raw material for producing other zirconium compounds, as an ingredient in antiperspirants, and as a cross-linker for oil-field fracturing fluids.",
+    "applications": [{"industry": "Chemical Production", "uses": ["Precursor to other zirconium chemicals and catalysts."]}, {"industry": "Personal Care", "uses": ["Component in antiperspirants."]}, {"industry": "Oil & Gas", "uses": ["Cross-linking agent."]}]
+  },
+  {
+    "id": "prod-chem-78-42-2",
+    "name": "TRI-ISO-OCTYL PHOSPHATE",
+    "other_names": ["Tris(2-ethylhexyl) phosphate", "TOP", "TEHP"],
+    "cas_no": "78-42-2",
+    "ec_number": "201-116-6",
+    "molecular_formula": "C24H51O4P",
+    "description": "An organophosphate compound used as a plasticizer, flame retardant, and solvent. It is particularly valued as a plasticizer for PVC and as a hydraulic fluid component.",
+    "applications": [{"industry": "Plastics & Polymers", "uses": ["Plasticizer for PVC.", "Flame retardant."]}, {"industry": "Industrial", "uses": ["Component of hydraulic fluids."]}]
+  },
+  {
+    "id": "prod-chem-79-41-4",
+    "name": "Methacrylic Acid",
+    "other_names": ["MAA"],
+    "cas_no": "79-41-4",
+    "ec_number": "201-204-4",
+    "molecular_formula": "C4H6O2",
+    "description": "An organic compound that is an unsaturated carboxylic acid. It is a key monomer used in the production of its esters (like methyl methacrylate) and for producing acrylic polymers, which are used in paints, adhesives, and textiles.",
+    "applications": [{"industry": "Polymers", "uses": ["Monomer for producing acrylic resins and polymers."]}, {"industry": "Adhesives & Coatings", "uses": ["Component in paints and adhesives."]}]
+  },
+  {
+    "id": "prod-chem-4559-86-8",
+    "name": "Tetrabutyl Urea",
+    "other_names": [],
+    "cas_no": "4559-86-8",
+    "ec_number": "224-927-2",
+    "molecular_formula": "C17H36N2O",
+    "description": "A tetra-substituted urea used as a high-boiling point, aprotic polar solvent. It is also used as an extraction solvent in some industrial processes.",
+    "applications": [{"industry": "Chemical Synthesis", "uses": ["Aprotic polar solvent.", "Extraction solvent."]}]
+  },
+  {
+    "id": "prod-chem-131-11-3",
+    "name": "Dimethyl Phthalate",
+    "other_names": ["DMP"],
+    "cas_no": "131-11-3",
+    "ec_number": "205-011-6",
+    "molecular_formula": "C10H10O4",
+    "description": "A phthalate ester used as a plasticizer for cellulose acetate and as an insect repellent. Its use as a plasticizer has declined in favor of higher molecular weight phthalates.",
+    "applications": [{"industry": "Plastics", "uses": ["Plasticizer for cellulose-based plastics."]}, {"industry": "Consumer Goods", "uses": ["Insect repellent."]}]
+  },
+  {
+    "id": "prod-chem-84-66-2",
+    "name": "Diethyl Phthalate",
+    "other_names": ["DEP"],
+    "cas_no": "84-66-2",
+    "ec_number": "201-550-6",
+    "molecular_formula": "C12H14O4",
+    "description": "A phthalate ester commonly used as a solvent and fixative for fragrances in cosmetics and personal care products. It is also used as a plasticizer for various plastics.",
+    "applications": [{"industry": "Personal Care & Cosmetics", "uses": ["Solvent and fixative in perfumes and fragrances."]}, {"industry": "Plastics", "uses": ["Plasticizer for cellulose esters and other polymers."]}]
+  },
+  {
+    "id": "prod-chem-127-68-4",
+    "name": "3-Nitrobenzenesulfonic Acid Sodium Salt",
+    "other_names": [],
+    "cas_no": "127-68-4",
+    "ec_number": "204-857-3",
+    "molecular_formula": "C6H4NNaO5S",
+    "description": "An organic salt used as a mild oxidizing agent and as a developing agent in photography. It is particularly used in the textile industry as a color-resisting agent in dyeing processes.",
+    "applications": [{"industry": "Textiles", "uses": ["Resist agent in textile dyeing.", "Mild oxidizing agent."]}]
+  },
+  {
+    "id": "prod-chem-108-80-5",
+    "name": "Cyanuric acid",
+    "other_names": [],
+    "cas_no": "108-80-5",
+    "ec_number": "203-618-0",
+    "molecular_formula": "C3H3N3O3",
+    "description": "A chemical compound used as a chlorine stabilizer in swimming pools. It protects free chlorine from being destroyed by the sun's UV rays, extending its effectiveness as a disinfectant.",
+    "applications": [{"industry": "Pool & Spa", "uses": ["Chlorine stabilizer (conditioner) for swimming pools."]}]
+  },
+  {
+    "id": "prod-chem-57-55-6",
+    "name": "Propylene Glycol",
+    "other_names": ["PG"],
+    "cas_no": "57-55-6",
+    "ec_number": "200-338-0",
+    "molecular_formula": "C3H8O2",
+    "description": "A synthetic liquid substance that absorbs water. It is used as a humectant in foods and cosmetics, a solvent for flavors and colors, and as a primary component in antifreeze and de-icing solutions.",
+    "applications": [{"industry": "Food & Personal Care", "uses": ["Humectant, solvent, and preservative."]}, {"industry": "Industrial", "uses": ["Antifreeze and de-icing fluid.", "Unsaturated polyester resin production."]}]
+  },
+  {
+    "id": "prod-chem-67-63-0",
+    "name": "Isopropyl Alcohol",
+    "other_names": ["IPA", "Isopropanol", "Rubbing alcohol"],
+    "cas_no": "67-63-0",
+    "ec_number": "200-661-7",
+    "molecular_formula": "C3H8O",
+    "description": "A common organic chemical used as a solvent and cleaning fluid. It is a major component of rubbing alcohol and is used in disinfectants, antiseptics, and detergents.",
+    "applications": [{"industry": "Industrial", "uses": ["Solvent for coatings and industrial processes."]}, {"industry": "Consumer Goods", "uses": ["Disinfectant, antiseptic, and general-purpose cleaner."]}, {"industry": "Electronics", "uses": ["Cleaning fluid for electronic components."]}]
+  },
+  {
+    "id": "prod-chem-9004-65-3",
+    "name": "Hydroxypropyl Methyl Cellulose--HPMC",
+    "other_names": ["Hypromellose"],
+    "cas_no": "9004-65-3",
+    "ec_number": "618-389-6",
+    "molecular_formula": "Mixture",
+    "description": "A non-ionic, water-soluble cellulose ether used as a thickener, binder, film-former, and water retention agent in construction materials, pharmaceuticals, and food products.",
+    "applications": [{"industry": "Construction", "uses": ["Thickener and water retention agent in mortars, putties, and tile adhesives."]}, {"industry": "Pharmaceuticals", "uses": ["Excipient in oral tablets and capsules.", "Viscosity modifier in eye drops."]}]
+  },
+  {
+    "id": "prod-chem-25155-30-0",
+    "name": "Sodium Dodecyl Benzene Sulfonate--SDBC",
+    "other_names": ["SDBS"],
+    "cas_no": "25155-30-0",
+    "ec_number": "246-680-4",
+    "molecular_formula": "C18H29NaO3S",
+    "description": "A major anionic surfactant used in the formulation of laundry detergents, dishwashing liquids, and household cleaners. It has excellent cleaning and emulsifying properties.",
+    "applications": [{"industry": "Detergents", "uses": ["Primary surfactant in laundry powders and liquids.", "Emulsifier and wetting agent."]}]
+  },
+  {
+    "id": "prod-chem-10535-57-4",
+    "name": "Tetraacetylethylenediamine--TAED",
+    "other_names": [],
+    "cas_no": "10535-57-4",
+    "ec_number": "234-123-8",
+    "molecular_formula": "C10H16N2O4",
+    "description": "A bleach activator used in laundry detergents and cleaning products. It reacts with peroxygen sources (like sodium percarbonate) to form peracetic acid, enabling effective bleaching and stain removal at lower temperatures.",
+    "applications": [{"industry": "Detergents", "uses": ["Bleach activator for low-temperature washing."]}]
+  },
+  {
+    "id": "prod-chem-7722-84-1",
+    "name": "Hydrogen Peroxide Solution",
+    "other_names": ["H2O2"],
+    "cas_no": "7722-84-1",
+    "ec_number": "231-765-0",
+    "molecular_formula": "H2O2",
+    "description": "An aqueous solution of hydrogen peroxide, a powerful oxidizing agent. It is used for bleaching paper and textiles, as a disinfectant and antiseptic, and in wastewater treatment.",
+    "applications": [{"industry": "Pulp & Paper", "uses": ["Chlorine-free bleaching agent."]}, {"industry": "Chemical Synthesis", "uses": ["Oxidizing agent."]}, {"industry": "Medical", "uses": ["Antiseptic and disinfectant."]}]
+  },
+  {
+    "id": "prod-chem-9004-95-9",
+    "name": "AEO-9",
+    "other_names": ["Polyoxyethylene (9) oleyl ether"],
+    "cas_no": "9004-95-9",
+    "ec_number": "500-016-2",
+    "molecular_formula": "RO(CH2CH2O)nH",
+    "description": "A non-ionic surfactant from the alcohol ethoxylate family. AEO-9 is a versatile emulsifier, dispersant, and wetting agent used in detergents, personal care products, and industrial formulations.",
+    "applications": [{"industry": "Detergents & Cleaners", "uses": ["Emulsifier and wetting agent in household and industrial cleaning products."]}, {"industry": "Personal Care", "uses": ["Solubilizer and emulsifier in cosmetics."]}]
+  },
+  {
+    "id": "prod-chem-6381-92-6",
+    "name": "Ethylene Diamine Tetraacetic Acid",
+    "other_names": ["EDTA"],
+    "cas_no": "6381-92-6",
+    "ec_number": "200-449-4",
+    "molecular_formula": "C10H16N2O8",
+    "description": "A widely used aminopolycarboxylic acid and its salts. EDTA is a powerful chelating agent that sequesters metal ions, preventing them from interfering with chemical processes. It is used in detergents, water treatment, and food preservation.",
+    "applications": [{"industry": "Detergents", "uses": ["Chelating agent to soften water."]}, {"industry": "Food Industry", "uses": ["Preservative and sequestrant."]}, {"industry": "Water Treatment", "uses": ["Scale prevention."]}]
+  },
+  {
+    "id": "prod-chem-25155-30-0-v2",
+    "name": "Sodium Formaldehyde Sulfoxylate--SFS",
+    "other_names": ["Rongalite"],
+    "cas_no": "149-44-0",
+    "ec_number": "205-739-4",
+    "molecular_formula": "CH3NaO3S.2H2O",
+    "description": "A powerful reducing agent primarily used in the textile industry for discharge printing and as a reducing agent for vat dyes.",
+    "applications": [{"industry": "Textiles", "uses": ["Discharge printing agent.", "Reducing agent for vat dyeing."]}]
+  },
+  {
+    "id": "prod-chem-6422-86-2",
+    "name": "Dioctyl terephthalate---DOTP",
+    "other_names": [],
+    "cas_no": "6422-86-2",
+    "ec_number": "229-176-9",
+    "molecular_formula": "C24H38O4",
+    "description": "A non-phthalate plasticizer, considered a safer alternative to traditional phthalates like DOP. It is used to provide softness and flexibility to PVC and other polymers.",
+    "applications": [{"industry": "Plastics & Polymers", "uses": ["General-purpose non-phthalate plasticizer for PVC applications like wire insulation, flooring, and films."]}]
+  },
+  {
+    "id": "prod-chem-84-74-2",
+    "name": "Dibutyl phthalate---DBP",
+    "other_names": [],
+    "cas_no": "84-74-2",
+    "ec_number": "201-557-4",
+    "molecular_formula": "C16H22O4",
+    "description": "A common plasticizer used to provide flexibility to plastics, particularly PVC. Its use has been restricted in many regions due to health concerns.",
+    "applications": [{"industry": "Plastics", "uses": ["Plasticizer for PVC, adhesives, and printing inks."]}]
+  },
+  {
+    "id": "prod-chem-26062-94-2",
+    "name": "PolyButylene Terephthalate---PBT",
+    "other_names": [],
+    "cas_no": "26062-94-2",
+    "ec_number": "607-854-3",
+    "molecular_formula": "(C12H12O4)n",
+    "description": "A high-performance engineering thermoplastic from the polyester family. It is known for its excellent mechanical and electrical properties, dimensional stability, and chemical resistance. Used in automotive and electrical components.",
+    "applications": [{"industry": "Automotive & Electronics", "uses": ["Connectors, sensors, switches, and housings.", "Appliance components."]}]
+  },
+  {
+    "id": "prod-chem-117-81-7",
+    "name": "Dioctyl phthalate---DOP",
+    "other_names": ["DEHP"],
+    "cas_no": "117-81-7",
+    "ec_number": "204-211-0",
+    "molecular_formula": "C24H38O4",
+    "description": "One of the most common plasticizers used for making PVC soft and flexible. Its use has been highly regulated and phased out in many applications due to health and environmental concerns.",
+    "applications": [{"industry": "Plastics", "uses": ["General-purpose plasticizer for PVC."]}]
+  },
+  {
+    "id": "prod-chem-62-53-3",
+    "name": "Aniline",
+    "other_names": ["Aminobenzene", "Phenylamine"],
+    "cas_no": "62-53-3",
+    "ec_number": "200-539-3",
+    "molecular_formula": "C6H7N",
+    "description": "A primary aromatic amine that is a key industrial chemical intermediate. It is primarily used to produce methylene diphenyl diisocyanate (MDI) for polyurethane foams, and is also a precursor to rubber chemicals, dyes, and pharmaceuticals.",
+    "applications": [{"industry": "Chemical Industry", "uses": ["Precursor for MDI production (polyurethanes).", "Intermediate for rubber processing chemicals, dyes, and agrochemicals."]}]
+  },
+  {
+    "id": "prod-chem-590-29-4",
+    "name": "Potassium Formate",
+    "other_names": [],
+    "cas_no": "590-29-4",
+    "ec_number": "209-677-9",
+    "molecular_formula": "HCOOK",
+    "description": "The potassium salt of formic acid. It is primarily used as a high-performance, environmentally friendly de-icing agent for airport runways and bridges. It is also used as a component in drilling and completion fluids in the oil and gas industry.",
+    "applications": [{"industry": "Industrial", "uses": ["Airport runway de-icing fluid."]}, {"industry": "Oil & Gas", "uses": ["Component of high-density completion and drilling brines."]}]
   }
 ]

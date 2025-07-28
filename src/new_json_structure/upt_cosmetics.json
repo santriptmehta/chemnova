@@ -1561,5 +1561,1151 @@
         ]
       }
     ]
+  },
+  {
+    "id": "prod-chem-497-76-7",
+    "name": "α-Arbutin",
+    "other_names": [
+      "Alpha-Arbutin"
+    ],
+    "cas_no": "84380-01-8",
+    "ec_number": "480-450-8",
+    "molecular_formula": "C12H16O7",
+    "description": "A biosynthetic active ingredient that functions as a potent skin lightening and brightening agent. It works by inhibiting the activity of tyrosinase, the enzyme responsible for melanin production, leading to a reduction in hyperpigmentation and a more even skin tone. It is a more stable and effective alternative to beta-arbutin.",
+    "characteristics": [
+      "Potent tyrosinase inhibitor",
+      "Effective for skin lightening and reducing dark spots",
+      "More stable than beta-arbutin",
+      "White crystalline powder"
+    ],
+    "typical_properties": [
+      {
+        "name": "Assay (Purity)",
+        "value": 99,
+        "unit": "%",
+        "qualifier": "min",
+        "test_method": "HPLC"
+      }
+    ],
+    "packaging_options": [
+      "1kg aluminum foil bags",
+      "25kg fiber drums"
+    ],
+    "applications": [
+      {
+        "industry": "Cosmetics & Personal Care",
+        "uses": [
+          "Skin lightening serums",
+          "Creams for treating hyperpigmentation and melasma",
+          "Brightening lotions and toners."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "prod-chem-520-36-5",
+    "name": "Apigenin",
+    "other_names": [],
+    "cas_no": "520-36-5",
+    "ec_number": "208-292-3",
+    "molecular_formula": "C15H10O5",
+    "description": "A natural flavonoid found in many plants, such as chamomile and parsley. It is known for its antioxidant, anti-inflammatory, and skin-soothing properties, making it a valuable ingredient in skincare products.",
+    "characteristics": [
+      "Natural flavonoid",
+      "Antioxidant and anti-inflammatory",
+      "Skin soothing"
+    ],
+    "typical_properties": [
+      {
+        "name": "Assay (Purity)",
+        "value": 98,
+        "unit": "%",
+        "qualifier": "min"
+      }
+    ],
+    "packaging_options": [
+      "1kg bags",
+      "25kg drums"
+    ],
+    "applications": [
+      {
+        "industry": "Cosmetics & Nutraceuticals",
+        "uses": [
+          "Anti-aging creams",
+          "Soothing products for sensitive skin",
+          "Dietary supplements for antioxidant support."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "prod-chem-1094-61-7",
+    "name": "Beta-Nicotinamide Mononucleotide(NMN)",
+    "other_names": [
+      "NMN",
+      "β-NMN"
+    ],
+    "cas_no": "1094-61-7",
+    "ec_number": "214-136-5",
+    "molecular_formula": "C11H15N2O8P",
+    "description": "A nucleotide that is a direct precursor to the essential coenzyme NAD+. It is a popular ingredient in dietary supplements and high-end cosmetics for its role in supporting cellular energy, DNA repair, and promoting healthy aging.",
+    "characteristics": [
+      "Direct precursor to NAD+",
+      "Supports cellular energy and metabolism",
+      "Anti-aging properties"
+    ],
+    "typical_properties": [
+      {
+        "name": "Assay (Purity)",
+        "value": 99,
+        "unit": "%",
+        "qualifier": "min"
+      }
+    ],
+    "packaging_options": [
+      "1kg aluminum foil bags",
+      "25kg fiber drums"
+    ],
+    "applications": [
+      {
+        "industry": "Dietary Supplements & Cosmetics",
+        "uses": [
+          "Anti-aging and longevity supplements",
+          "Cellular repair serums and creams."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "prod-chem-303-98-0",
+    "name": "Coenzyme Q10",
+    "other_names": [
+      "CoQ10",
+      "Ubiquinone"
+    ],
+    "cas_no": "303-98-0",
+    "ec_number": "206-147-9",
+    "molecular_formula": "C59H90O4",
+    "description": "A vitamin-like substance found throughout the body, essential for cellular energy production. It is a powerful antioxidant used in supplements for cardiovascular health and in cosmetics to reduce oxidative stress and signs of aging.",
+    "characteristics": [
+      "Essential for cellular energy (ATP)",
+      "Powerful fat-soluble antioxidant",
+      "Supports cardiovascular health"
+    ],
+    "typical_properties": [
+      {
+        "name": "Assay (Purity)",
+        "value": 98,
+        "unit": "%",
+        "qualifier": "min"
+      }
+    ],
+    "packaging_options": [
+      "1kg aluminum foil bags",
+      "25kg fiber drums"
+    ],
+    "applications": [
+      {
+        "industry": "Dietary Supplements & Cosmetics",
+        "uses": [
+          "Cardiovascular support supplements",
+          "Anti-aging creams and serums."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "prod-chem-hydrolyzed-sponge",
+    "name": "Hydrolyzed Sponge",
+    "other_names": [
+      "Sponge Spicules",
+      "Bio-microneedling"
+    ],
+    "cas_no": null,
+    "molecular_formula": "SiO2·nH2O (primarily)",
+    "description": "Microscopic, needle-like spicules extracted from freshwater sponges. They are used in advanced skincare treatments as a 'bio-microneedling' agent to stimulate the dermis, promote skin renewal, and enhance the absorption of other active ingredients.",
+    "characteristics": [
+      "Microscopic silica spicules",
+      "Promotes skin cell turnover",
+      "Enhances penetration of other cosmetic ingredients"
+    ],
+    "grade_specific_properties": [
+      {
+        "grade": "98% Purity",
+        "properties": [
+          {
+            "name": "Assay (Spicule Content)",
+            "value": 98,
+            "unit": "%"
+          }
+        ]
+      },
+      {
+        "grade": "99% Purity",
+        "properties": [
+          {
+            "name": "Assay (Spicule Content)",
+            "value": 99,
+            "unit": "%"
+          }
+        ]
+      }
+    ],
+    "packaging_options": [
+      "100g foil pouches",
+      "1kg aluminum foil bags"
+    ],
+    "applications": [
+      {
+        "industry": "Cosmetics & Aesthetics",
+        "uses": [
+          "Professional facial peels and resurfacing treatments",
+          "Bio-microneedling therapy."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "prod-chem-49557-75-7",
+    "name": "Copper Peptide",
+    "other_names": [
+      "GHK-Cu",
+      "Copper Tripeptide-1"
+    ],
+    "cas_no": "49557-75-7",
+    "molecular_formula": "C14H22CuN6O4",
+    "description": "A naturally occurring copper complex of the tripeptide GHK. It is a well-researched peptide known for its regenerative, anti-inflammatory, and skin-remodeling properties, promoting collagen synthesis and wound healing.",
+    "characteristics": [
+      "Copper peptide complex",
+      "Promotes collagen and elastin synthesis",
+      "Anti-inflammatory and antioxidant"
+    ],
+    "typical_properties": [
+      {
+        "name": "Assay (Purity)",
+        "value": 98,
+        "unit": "%",
+        "qualifier": "min"
+      }
+    ],
+    "packaging_options": [
+      "10g bottles",
+      "100g bottles"
+    ],
+    "applications": [
+      {
+        "industry": "Cosmetics",
+        "uses": [
+          "Skin rejuvenation serums",
+          "Anti-aging creams",
+          "Hair growth formulations."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "prod-chem-58186-27-9",
+    "name": "Idebenone",
+    "other_names": [],
+    "cas_no": "58186-27-9",
+    "ec_number": "629-673-0",
+    "molecular_formula": "C19H30O5",
+    "description": "A synthetic analogue of Coenzyme Q10. It is a powerful antioxidant that protects cells from oxidative damage. In cosmetics, it is used to reduce the appearance of fine lines and wrinkles and to protect the skin from environmental damage.",
+    "characteristics": [
+      "Synthetic CoQ10 analogue",
+      "Powerful antioxidant",
+      "Reduces signs of photoaging"
+    ],
+    "typical_properties": [
+      {
+        "name": "Assay (Purity)",
+        "value": 98.5,
+        "unit": "%"
+      }
+    ],
+    "packaging_options": [
+      "1kg bags"
+    ],
+    "applications": [
+      {
+        "industry": "Cosmetics",
+        "uses": [
+          "High-performance anti-aging serums and creams."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "prod-chem-9087-53-0",
+    "name": "Pro-Xylane Powder",
+    "other_names": [
+      "C-β-D-xylopyranoside-2-hydroxypropane"
+    ],
+    "cas_no": "9087-53-0",
+    "description": "A patented C-glycoside molecule derived from beech wood. It is a cosmetic active ingredient known for its ability to stimulate the synthesis of glycosaminoglycans (GAGs), improving skin hydration, elasticity, and firmness.",
+    "characteristics": [
+      "Patented anti-aging ingredient",
+      "Stimulates GAG synthesis",
+      "Improves skin density and elasticity"
+    ],
+    "typical_properties": [
+      {
+        "name": "Assay (Purity)",
+        "value": 98,
+        "unit": "%"
+      }
+    ],
+    "packaging_options": [
+      "1kg bags"
+    ],
+    "applications": [
+      {
+        "industry": "Cosmetics",
+        "uses": [
+          "Advanced anti-aging and firming skincare products."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "prod-chem-9004-61-9",
+    "name": "Hyaluronic Acid",
+    "other_names": [
+      "HA",
+      "Sodium Hyaluronate"
+    ],
+    "cas_no": "9004-61-9",
+    "description": "A glycosaminoglycan naturally found in the skin. It is a powerful humectant that can hold up to 1000 times its weight in water, making it a premier ingredient for hydration in skincare products. 'Complete Molecular Weight' implies a blend of different sizes for multi-level hydration.",
+    "characteristics": [
+      "Powerful humectant",
+      "Provides intense skin hydration",
+      "Available in various molecular weights"
+    ],
+    "typical_properties": [
+      {
+        "name": "Form",
+        "value": "Complete Molecular Weight",
+        "unit": null
+      }
+    ],
+    "packaging_options": [
+      "1kg bags",
+      "10kg drums"
+    ],
+    "applications": [
+      {
+        "industry": "Cosmetics",
+        "uses": [
+          "Hydrating serums, moisturizers, and facial masks."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "prod-chem-501-30-4",
+    "name": "Kojic Acid",
+    "other_names": [],
+    "cas_no": "501-30-4",
+    "ec_number": "207-922-4",
+    "molecular_formula": "C6H6O4",
+    "description": "A natural substance produced by several species of fungi. It is a popular skin-lightening agent in cosmetics that works by inhibiting the production of melanin.",
+    "characteristics": [
+      "Inhibits melanin production",
+      "Skin-lightening agent",
+      "Derived from fungi"
+    ],
+    "typical_properties": [
+      {
+        "name": "Assay (Purity)",
+        "value": 99,
+        "unit": "%"
+      }
+    ],
+    "packaging_options": [
+      "1kg bags",
+      "25kg drums"
+    ],
+    "applications": [
+      {
+        "industry": "Cosmetics",
+        "uses": [
+          "Creams, lotions, and soaps for treating dark spots and hyperpigmentation."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "prod-chem-79725-98-7",
+    "name": "Kojic Acid Dipalmitate",
+    "other_names": [],
+    "cas_no": "79725-98-7",
+    "ec_number": "616-791-6",
+    "molecular_formula": "C38H66O6",
+    "description": "An ester of Kojic Acid that is more stable in formulations than Kojic Acid itself. It is an oil-soluble skin-lightening agent that effectively inhibits tyrosinase activity to reduce hyperpigmentation.",
+    "characteristics": [
+      "Stable, oil-soluble form of Kojic Acid",
+      "Effective skin-lightening agent"
+    ],
+    "typical_properties": [
+      {
+        "name": "Assay (Purity)",
+        "value": 99,
+        "unit": "%"
+      }
+    ],
+    "packaging_options": [
+      "1kg bags",
+      "25kg drums"
+    ],
+    "applications": [
+      {
+        "industry": "Cosmetics",
+        "uses": [
+          "Premium skin-lightening and anti-aging products."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "prod-chem-70-18-8",
+    "name": "L-Glutathione",
+    "other_names": [
+      "GSH",
+      "Reduced Glutathione"
+    ],
+    "cas_no": "70-18-8",
+    "ec_number": "200-725-4",
+    "molecular_formula": "C10H17N3O6S",
+    "description": "A tripeptide that is the body's master antioxidant. In cosmetics, it is used for its skin-lightening effects by inhibiting melanin synthesis and for its powerful antioxidant properties.",
+    "characteristics": [
+      "Master antioxidant",
+      "Skin-lightening and brightening effects",
+      "Detoxifying"
+    ],
+    "typical_properties": [
+      {
+        "name": "Assay (Purity)",
+        "value": 99,
+        "unit": "%"
+      }
+    ],
+    "packaging_options": [
+      "1kg bags",
+      "25kg drums"
+    ],
+    "applications": [
+      {
+        "industry": "Cosmetics & Supplements",
+        "uses": [
+          "Skin brightening serums and creams",
+          "Antioxidant and detoxification supplements."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "prod-chem-123-76-2",
+    "name": "Natural Ferulic Acid",
+    "other_names": [],
+    "cas_no": "1135-24-6",
+    "ec_number": "214-490-0",
+    "molecular_formula": "C10H10O4",
+    "description": "A powerful antioxidant found naturally in the cell walls of plants like rice bran and oats. It helps to neutralize free radical damage from pollution and UV radiation and enhances the stability and efficacy of other antioxidants like Vitamins C and E.",
+    "characteristics": [
+      "Potent plant-based antioxidant",
+      "Stabilizes Vitamins C and E",
+      "Protects against environmental damage"
+    ],
+    "typical_properties": [
+      {
+        "name": "Assay (Purity)",
+        "value": 98,
+        "unit": "%"
+      }
+    ],
+    "packaging_options": [
+      "1kg bags",
+      "25kg drums"
+    ],
+    "applications": [
+      {
+        "industry": "Cosmetics",
+        "uses": [
+          "Anti-aging serums (often combined with Vitamin C and E)",
+          "Sun care products."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "prod-chem-127-65-1",
+    "name": "Usnic Acid",
+    "other_names": [],
+    "cas_no": "125-46-2",
+    "ec_number": "204-740-7",
+    "molecular_formula": "C18H16O7",
+    "description": "A natural compound found in several lichen species. It is known for its strong antimicrobial properties and is used in cosmetics as a natural preservative and deodorant agent.",
+    "characteristics": [
+      "Natural antimicrobial from lichens",
+      "Acts as a preservative",
+      "Deodorizing properties"
+    ],
+    "typical_properties": [
+      {
+        "name": "Assay (Purity)",
+        "value": 98,
+        "unit": "%"
+      }
+    ],
+    "packaging_options": [
+      "100g bags"
+    ],
+    "applications": [
+      {
+        "industry": "Cosmetics",
+        "uses": [
+          "Natural preservative in creams and lotions",
+          "Active ingredient in deodorants."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "prod-chem-98-92-0",
+    "name": "Nicotinamide(Vitamin B3)",
+    "other_names": [
+      "Niacinamide"
+    ],
+    "cas_no": "98-92-0",
+    "ec_number": "202-713-4",
+    "molecular_formula": "C6H6N2O",
+    "description": "The amide form of Vitamin B3. It is a very effective skin-restoring ingredient that offers multiple benefits, including improving skin barrier function, reducing redness, minimizing pore appearance, and evening out skin tone.",
+    "characteristics": [
+      "Improves skin barrier function",
+      "Anti-inflammatory and anti-acne",
+      "Visibly improves enlarged pores and uneven skin tone"
+    ],
+    "typical_properties": [
+      {
+        "name": "Assay (Purity)",
+        "min_value": 99.0,
+        "max_value": 101.5,
+        "unit": "%"
+      }
+    ],
+    "packaging_options": [
+      "1kg bags",
+      "25kg drums"
+    ],
+    "applications": [
+      {
+        "industry": "Cosmetics",
+        "uses": [
+          "Serums for all skin types",
+          "Moisturizers",
+          "Acne treatments."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "prod-chem-1341-23-7",
+    "name": "Nicotinimide Riboside",
+    "other_names": [
+      "NR",
+      "Niagen"
+    ],
+    "cas_no": "1341-23-7",
+    "molecular_formula": "C11H15N2O5+",
+    "description": "A form of vitamin B3 that functions as a precursor to NAD+. It is used in dietary supplements to boost NAD+ levels, which supports cellular energy, metabolism, and healthy aging.",
+    "characteristics": [
+      "Efficient precursor to NAD+",
+      "Supports cellular energy and metabolism",
+      "Promotes healthy aging"
+    ],
+    "typical_properties": [
+      {
+        "name": "Assay (Purity)",
+        "value": 99,
+        "unit": "%"
+      }
+    ],
+    "packaging_options": [
+      "1kg bags",
+      "25kg drums"
+    ],
+    "applications": [
+      {
+        "industry": "Dietary Supplements",
+        "uses": [
+          "Anti-aging and longevity formulas",
+          "Energy and metabolism boosters."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "prod-chem-10309-37-2",
+    "name": "Bakuchiol",
+    "other_names": [
+      "Psoralea Corylifolia Extract"
+    ],
+    "cas_no": "10309-37-2",
+    "ec_number": "685-649-3",
+    "molecular_formula": "C18H24O",
+    "description": "A meroterpene phenol found in the seeds of the Psoralea corylifolia plant. It is renowned in skincare as a natural, gentler alternative to retinol, offering similar anti-aging and skin-clearing benefits without the associated irritation.",
+    "characteristics": [
+      "Natural retinol alternative",
+      "Reduces appearance of fine lines",
+      "Improves skin elasticity"
+    ],
+    "typical_properties": [
+      {
+        "name": "Assay (Purity)",
+        "value": 99,
+        "unit": "%"
+      }
+    ],
+    "packaging_options": [
+      "1kg bottles",
+      "5kg bottles"
+    ],
+    "applications": [
+      {
+        "industry": "Cosmetics",
+        "uses": [
+          "Anti-aging serums and creams",
+          "Acne treatment products."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "prod-chem-598-63-0",
+    "name": "Pterostilbene",
+    "other_names": [],
+    "cas_no": "537-42-8",
+    "ec_number": "806-056-0",
+    "molecular_formula": "C16H16O3",
+    "description": "A stilbenoid compound that is chemically related to resveratrol, found in blueberries and grapes. It has higher bioavailability than resveratrol and is studied for its potent antioxidant and anti-inflammatory properties.",
+    "characteristics": [
+      "Analogue of resveratrol with higher bioavailability",
+      "Potent antioxidant",
+      "Supports cognitive and metabolic health"
+    ],
+    "typical_properties": [
+      {
+        "name": "Assay (Purity)",
+        "value": 98,
+        "unit": "%"
+      }
+    ],
+    "packaging_options": [
+      "1kg bags"
+    ],
+    "applications": [
+      {
+        "industry": "Dietary Supplements",
+        "uses": [
+          "Anti-aging and antioxidant supplements."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "prod-chem-501-36-0",
+    "name": "Tranexamic Acid",
+    "other_names": [],
+    "cas_no": "1197-18-8",
+    "ec_number": "214-818-2",
+    "molecular_formula": "C8H15NO2",
+    "description": "A synthetic derivative of the amino acid lysine. In cosmetics, it is a highly effective ingredient for reducing hyperpigmentation, particularly melasma and post-inflammatory hyperpigmentation, by interfering with melanin production.",
+    "characteristics": [
+      "Reduces hyperpigmentation and dark spots",
+      "Effective against melasma",
+      "Brightens overall complexion"
+    ],
+    "typical_properties": [
+      {
+        "name": "Assay (Purity)",
+        "min_value": 99.0,
+        "max_value": 101.0,
+        "unit": "%"
+      }
+    ],
+    "packaging_options": [
+      "1kg bags",
+      "25kg drums"
+    ],
+    "applications": [
+      {
+        "industry": "Cosmetics",
+        "uses": [
+          "Targeted treatments for dark spots",
+          "Serums and creams for melasma."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "prod-chem-25513-46-6",
+    "name": "γ-Polyglutamic Acid",
+    "other_names": [
+      "Gamma-Polyglutamic Acid",
+      "PGA"
+    ],
+    "cas_no": "25513-46-6",
+    "description": "A biopolymer produced by microbial fermentation. It is a powerful humectant that can hold several times more moisture than hyaluronic acid, providing intense, long-lasting hydration to the skin and improving elasticity.",
+    "characteristics": [
+      "Superior humectant",
+      "Provides long-lasting hydration",
+      "Improves skin elasticity"
+    ],
+    "typical_properties": [
+      {
+        "name": "Assay (Purity)",
+        "value": 99,
+        "unit": "%"
+      }
+    ],
+    "packaging_options": [
+      "1kg bags",
+      "10kg drums"
+    ],
+    "applications": [
+      {
+        "industry": "Cosmetics",
+        "uses": [
+          "Intense hydration serums and moisturizers."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "prod-ext-apple",
+    "name": "Apple Extract Powder",
+    "other_names": [
+      "Malus domestica extract"
+    ],
+    "molecular_formula": "Mixture",
+    "description": "An extract from apples, standardized for the flavonoid Phloretin. Phloretin is a potent antioxidant that helps protect skin from free radical damage and improves the penetration of other active ingredients.",
+    "typical_properties": [
+      {
+        "name": "Assay (Phloretin)",
+        "value": 98,
+        "unit": "%"
+      }
+    ],
+    "packaging_options": [
+      "1kg bags",
+      "25kg drums"
+    ],
+    "applications": [
+      {
+        "industry": "Cosmetics",
+        "uses": [
+          "Antioxidant serums",
+          "Anti-aging formulations."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "prod-ext-aloe",
+    "name": "Aloe Vera Gel Freeze Dried Powder",
+    "other_names": [
+      "Aloe barbadensis leaf juice powder"
+    ],
+    "cas_no": "85507-69-3",
+    "description": "A concentrated powder made by freeze-drying the inner gel of the Aloe Vera leaf. It retains the plant's natural soothing, hydrating, and anti-inflammatory properties. The ratios indicate the concentration factor (e.g., 200:1 means 1 gram of powder is equivalent to 200 grams of fresh gel).",
+    "grade_specific_properties": [
+      {
+        "grade": "50:1 Concentrate",
+        "properties": []
+      },
+      {
+        "grade": "100:1 Concentrate",
+        "properties": []
+      },
+      {
+        "grade": "200:1 Concentrate",
+        "properties": []
+      }
+    ],
+    "packaging_options": [
+      "1kg bags",
+      "20kg drums"
+    ],
+    "applications": [
+      {
+        "industry": "Cosmetics & Personal Care",
+        "uses": [
+          "Soothing gels",
+          "Moisturizers",
+          "After-sun products",
+          "Beverages."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "prod-ext-bilberry",
+    "name": "Bilberry Extract",
+    "other_names": [
+      "Vaccinium myrtillus extract"
+    ],
+    "description": "An extract from the bilberry fruit, standardized for its content of Anthocyanins. These potent antioxidants are known for supporting vision health, improving circulation, and protecting against oxidative stress.",
+    "typical_properties": [
+      {
+        "name": "Assay (Anthocyanins)",
+        "value": 25,
+        "unit": "%"
+      }
+    ],
+    "packaging_options": [
+      "1kg bags",
+      "25kg drums"
+    ],
+    "applications": [
+      {
+        "industry": "Dietary Supplements",
+        "uses": [
+          "Vision support formulas",
+          "Antioxidant supplements."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "prod-chem-68038-70-0",
+    "name": "Dipotassium Glycyrrhizinate",
+    "other_names": [],
+    "cas_no": "68797-35-3",
+    "description": "A salt of glycyrrhizic acid (from licorice root). It is a powerful anti-inflammatory and skin-soothing agent used in cosmetics to calm sensitive or irritated skin.",
+    "typical_properties": [
+      {
+        "name": "Assay (Purity)",
+        "min_value": 98,
+        "max_value": 102,
+        "unit": "%"
+      }
+    ],
+    "packaging_options": [
+      "1kg bags"
+    ],
+    "applications": [
+      {
+        "industry": "Cosmetics",
+        "uses": [
+          "Products for sensitive skin",
+          "Soothing toners and serums."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "prod-ext-greentea",
+    "name": "Green Tea Extract",
+    "other_names": [
+      "Camellia sinensis extract"
+    ],
+    "description": "An extract from green tea leaves, highly purified and standardized for Epigallocatechin gallate (EGCG). EGCG is a powerful antioxidant with anti-inflammatory properties, used in supplements and cosmetics for anti-aging and skin protection.",
+    "typical_properties": [
+      {
+        "name": "Assay (EGCG)",
+        "value": 98,
+        "unit": "%"
+      }
+    ],
+    "packaging_options": [
+      "1kg bags",
+      "25kg drums"
+    ],
+    "applications": [
+      {
+        "industry": "Dietary Supplements & Cosmetics",
+        "uses": [
+          "Antioxidant supplements",
+          "Anti-aging skincare",
+          "Weight management products."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "prod-ext-gotukola",
+    "name": "Goto Kola Extract",
+    "other_names": [
+      "Centella asiatica extract"
+    ],
+    "description": "An extract from the Gotu Kola plant, standardized for its content of triterpenoid saponins: Asiaticoside and Madecassoside. It is known for promoting wound healing, stimulating collagen synthesis, and improving circulation.",
+    "typical_properties": [
+      {
+        "name": "Assay (Asiaticoside)",
+        "value": 90,
+        "unit": "%"
+      },
+      {
+        "name": "Assay (Madecassoside)",
+        "value": 80,
+        "unit": "%"
+      }
+    ],
+    "packaging_options": [
+      "1kg bags",
+      "25kg drums"
+    ],
+    "applications": [
+      {
+        "industry": "Cosmetics & Supplements",
+        "uses": [
+          "Skin repair creams",
+          "Wound healing formulations",
+          "Supplements for cognitive and vein health."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "prod-ext-boswellia",
+    "name": "Boswellia Serrata Extract",
+    "other_names": [
+      "Frankincense Extract"
+    ],
+    "description": "An extract from the gum resin of the Boswellia serrata tree, standardized for Boswellic acids. It is a powerful natural anti-inflammatory agent used in supplements to support joint health and manage inflammatory conditions.",
+    "typical_properties": [
+      {
+        "name": "Assay (Boswellic acids)",
+        "value": 65,
+        "unit": "%"
+      }
+    ],
+    "packaging_options": [
+      "1kg bags",
+      "25kg drums"
+    ],
+    "applications": [
+      {
+        "industry": "Dietary Supplements",
+        "uses": [
+          "Joint health formulas for arthritis and inflammation."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "prod-chem-82410-32-0",
+    "name": "Methyl Hesperidin Chalcone",
+    "other_names": [],
+    "cas_no": "24222-55-1",
+    "description": "A flavonoid derivative of hesperidin. It is used in skincare to help strengthen capillaries, reduce their permeability, and improve lymphatic drainage, making it effective for reducing dark under-eye circles and puffiness.",
+    "typical_properties": [
+      {
+        "name": "Assay (Purity)",
+        "value": 94,
+        "unit": "%"
+      }
+    ],
+    "packaging_options": [
+      "1kg bags"
+    ],
+    "applications": [
+      {
+        "industry": "Cosmetics",
+        "uses": [
+          "Eye creams for dark circles and puffiness."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "prod-ext-gynostemma",
+    "name": "Gynostemma Pentaphyllum Extract",
+    "other_names": [
+      "Jiaogulan"
+    ],
+    "description": "An extract from an adaptogenic herb known as 'Southern Ginseng', standardized for its active saponins, Gypenosides. It is used in supplements for its antioxidant, anti-aging, and stress-reducing properties.",
+    "typical_properties": [
+      {
+        "name": "Assay (Gypenosides)",
+        "value": 98,
+        "unit": "%"
+      }
+    ],
+    "packaging_options": [
+      "1kg bags",
+      "25kg drums"
+    ],
+    "applications": [
+      {
+        "industry": "Dietary Supplements",
+        "uses": [
+          "Adaptogen formulas for stress",
+          "Anti-aging supplements."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "prod-ext-loquat",
+    "name": "Loquat Leaves Extract Powder",
+    "other_names": [
+      "Eriobotrya japonica extract"
+    ],
+    "description": "An extract from loquat leaves, standardized for the triterpenoid Ursolic Acid. It has anti-inflammatory, antioxidant, and skin-soothing properties.",
+    "typical_properties": [
+      {
+        "name": "Assay (Ursolic Acid)",
+        "value": 98,
+        "unit": "%"
+      }
+    ],
+    "packaging_options": [
+      "1kg bags",
+      "25kg drums"
+    ],
+    "applications": [
+      {
+        "industry": "Cosmetics & Supplements",
+        "uses": [
+          "Anti-inflammatory skincare",
+          "Supplements for metabolic health."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "prod-ext-magnolia",
+    "name": "Magnolia Bark Extract Powder",
+    "other_names": [],
+    "description": "An extract from the bark of the Magnolia tree, standardized for the bioactive biphenolic compounds Magnolol and Honokiol. It is used for its anti-inflammatory, anti-bacterial, and anti-anxiety effects.",
+    "typical_properties": [
+      {
+        "name": "Assay (Magnolol & Honokiol)",
+        "value": 98,
+        "unit": "%"
+      }
+    ],
+    "packaging_options": [
+      "1kg bags",
+      "25kg drums"
+    ],
+    "applications": [
+      {
+        "industry": "Cosmetics & Supplements",
+        "uses": [
+          "Skincare for acne-prone skin",
+          "Supplements for stress and anxiety."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "prod-ext-polygonum",
+    "name": "Polygonum Cuspidatum Extract Powder",
+    "other_names": [
+      "Japanese Knotweed Extract"
+    ],
+    "description": "A primary botanical source of trans-Resveratrol. The extract is standardized for Resveratrol, a powerful antioxidant known for its anti-aging, cardioprotective, and anti-inflammatory benefits.",
+    "typical_properties": [
+      {
+        "name": "Assay (Resveratrol)",
+        "value": 98,
+        "unit": "%"
+      }
+    ],
+    "packaging_options": [
+      "1kg bags",
+      "25kg drums"
+    ],
+    "applications": [
+      {
+        "industry": "Dietary Supplements",
+        "uses": [
+          "High-potency Resveratrol supplements for anti-aging."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "prod-ext-sophora-japonica",
+    "name": "Sophora Japonica Extract Powder",
+    "other_names": [
+      "Pagoda Tree Extract"
+    ],
+    "description": "A botanical extract from the flower buds of the Sophora japonica tree, a rich source of flavonoids, particularly Quercetin. It is used for its antioxidant and anti-inflammatory properties to support vascular health.",
+    "typical_properties": [
+      {
+        "name": "Assay (Quercetin)",
+        "value": 95,
+        "unit": "%"
+      }
+    ],
+    "packaging_options": [
+      "1kg bags",
+      "25kg drums"
+    ],
+    "applications": [
+      {
+        "industry": "Dietary Supplements",
+        "uses": [
+          "Supplements for capillary and vein health."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "prod-ext-sophora-flavescens",
+    "name": "Sophora Flavescens Extract Powder",
+    "other_names": [],
+    "description": "An extract from the root of the Sophora flavescens plant, standardized for the alkaloid Matrine. It has a long history of use in traditional Chinese medicine and is studied for its anti-inflammatory and anti-cancer properties.",
+    "typical_properties": [
+      {
+        "name": "Assay (Matrine)",
+        "value": 98,
+        "unit": "%"
+      }
+    ],
+    "packaging_options": [
+      "1kg bags",
+      "25kg drums"
+    ],
+    "applications": [
+      {
+        "industry": "Research & Traditional Medicine",
+        "uses": [
+          "Pharmacological studies",
+          "Component of herbal formulas."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "prod-ext-salvia",
+    "name": "Salvia Miltiorrhiza Extract Powder",
+    "other_names": [
+      "Danshen Extract",
+      "Red Sage Extract"
+    ],
+    "description": "An extract from the root of Salvia miltiorrhiza, standardized for the bioactive compound Tanshinone IIA. Danshen is a famous herb in traditional Chinese medicine used to support cardiovascular health and improve blood circulation.",
+    "typical_properties": [
+      {
+        "name": "Assay (Tanshinone IIA)",
+        "value": 10,
+        "unit": "%"
+      }
+    ],
+    "packaging_options": [
+      "1kg bags",
+      "25kg drums"
+    ],
+    "applications": [
+      {
+        "industry": "Dietary Supplements",
+        "uses": [
+          "Supplements for cardiovascular and circulatory support."
+        ]
+      }
+    ]
   }
 ]

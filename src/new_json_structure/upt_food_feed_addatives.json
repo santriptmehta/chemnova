@@ -2299,5 +2299,451 @@
         ]
       }
     ]
+  },
+  {
+    "id": "prod-chem-24634-61-5",
+    "name": "Potassium Sorbate",
+    "other_names": ["E202"],
+    "cas_no": "24634-61-5",
+    "ec_number": "246-376-1",
+    "molecular_formula": "C6H7KO2",
+    "description": "The potassium salt of sorbic acid, a widely used food preservative. It is highly effective at inhibiting the growth of mold, yeast, and fungi, extending the shelf life of foods, wines, and personal care products.",
+    "characteristics": [
+      "Common food and beverage preservative.",
+      "Inhibits mold and yeast growth.",
+      "Available in granular, powder, and spherical forms.",
+      "Highly soluble in water."
+    ],
+    "packaging_options": [
+      "500kg/bag",
+      "25kg/box",
+      "1kg/bag"
+    ],
+    "applications": [
+      {"industry": "Food & Beverage", "uses": ["Preservative in cheese, wine, yogurt, dried meats, and baked goods."]},
+      {"industry": "Personal Care", "uses": ["Preservative in cosmetic and skincare products."]}
+    ]
+  },
+  {
+    "id": "prod-chem-110-44-1",
+    "name": "Sorbic Acid",
+    "other_names": ["E200"],
+    "cas_no": "110-44-1",
+    "ec_number": "203-768-7",
+    "molecular_formula": "C6H8O2",
+    "description": "A natural organic compound used as a food preservative. It has antimicrobial properties and is effective against mold and yeast in a variety of food products.",
+    "characteristics": [
+      "White crystalline powder.",
+      "Antimicrobial and antifungal.",
+      "Used to preserve food and drinks."
+    ],
+    "packaging_options": [
+      "25kg/bag"
+    ],
+    "applications": [
+      {"industry": "Food & Beverage", "uses": ["Preservative for food, animal feed, and wine."]}
+    ]
+  },
+  {
+    "id": "prod-chem-520-45-6",
+    "name": "Dehydroacetic Acid",
+    "other_names": ["DHA"],
+    "cas_no": "520-45-6",
+    "ec_number": "208-293-9",
+    "molecular_formula": "C8H8O4",
+    "description": "An organic compound used as a fungicide and bactericide. It serves as a preservative in cosmetics and personal care products and as a plasticizer in synthetic resins.",
+    "characteristics": [
+      "Odorless, white crystalline powder.",
+      "Effective against fungi and bacteria.",
+      "Used as a preservative in cosmetics."
+    ],
+    "packaging_options": [
+      "25kg/bag",
+      "25kg/drum*"
+    ],
+    "applications": [
+      {"industry": "Cosmetics", "uses": ["Preservative in makeup, skincare, and sunscreens."]},
+      {"industry": "Industrial", "uses": ["Prevents pickle bloating in vegetables.", "Plasticizer for synthetic resins."]}
+    ]
+  },
+  {
+    "id": "prod-chem-4418-26-2",
+    "name": "Sodium Dehydroacetate",
+    "other_names": ["DHA-S"],
+    "cas_no": "4418-26-2",
+    "ec_number": "224-580-1",
+    "molecular_formula": "C8H7NaO4",
+    "description": "The sodium salt of dehydroacetic acid. It is a highly effective and safe food preservative and broad-spectrum antimicrobial agent, especially against yeast and mold.",
+    "characteristics": [
+      "Water-soluble form of dehydroacetic acid.",
+      "Broad-spectrum antimicrobial agent.",
+      "Used as a food preservative."
+    ],
+    "packaging_options": [
+      "25kg/bag",
+      "1kg/bag",
+      "25kg/drum*"
+    ],
+    "applications": [
+      {"industry": "Food & Beverage", "uses": ["Preservative in baked goods, beverages, and dairy products."]},
+      {"industry": "Cosmetics", "uses": ["Preservative in personal care products."]}
+    ]
+  },
+  {
+    "id": "prod-chem-64-19-7",
+    "name": "Glacial Acetic Acid (Food Grade)",
+    "other_names": ["Ethanoic acid"],
+    "cas_no": "64-19-7",
+    "ec_number": "200-580-7",
+    "molecular_formula": "C2H4O2",
+    "description": "A highly concentrated, water-free form of acetic acid. In its food-grade form, it is used as an acidulant, flavoring agent, and preservative in the food industry, most notably in pickling and salad dressings.",
+    "characteristics": [
+      "Colorless liquid with a strong, pungent odor.",
+      "Food acidulant and preservative.",
+      "Key component of vinegar."
+    ],
+    "packaging_options": [
+      "Bulk",
+      "25kg/drum",
+      "200KG/drum",
+      "IBC drum"
+    ],
+    "applications": [
+      {"industry": "Food & Beverage", "uses": ["Acidity regulator in sauces, pickles, and condiments.", "Preservative."]},
+      {"industry": "Chemical Synthesis", "uses": ["Raw material for producing vinyl acetate monomer (VAM) and other chemicals."]}
+    ]
+  },
+  {
+    "id": "prod-chem-2971-90-6",
+    "name": "Clopidol",
+    "other_names": ["Coyden 25"],
+    "cas_no": "2971-90-6",
+    "ec_number": "221-008-2",
+    "molecular_formula": "C7H7Cl2NO",
+    "description": "A chemical compound primarily used in veterinary medicine as a coccidiostat. It is added to poultry feed to prevent and control coccidiosis, a parasitic disease of the intestinal tract.",
+    "characteristics": [
+      "Veterinary drug.",
+      "Coccidiostat.",
+      "Used in poultry feed."
+    ],
+    "packaging_options": [
+      "25KG/bag"
+    ],
+    "applications": [
+      {"industry": "Veterinary Medicine", "uses": ["Anticoccidial agent in poultry feed to prevent coccidiosis."]}
+    ]
+  },
+  {
+    "id": "prod-chem-123-54-6",
+    "name": "Acetylacetone (ACAC)",
+    "other_names": ["2,4-Pentanedione", "acac"],
+    "cas_no": "123-54-6",
+    "ec_number": "204-634-0",
+    "molecular_formula": "C5H8O2",
+    "description": "An organic compound that is a common bidentate ligand, forming stable complexes (acetylacetonates) with many metal ions. It serves as a precursor to heterocyclic compounds and is used as a metal chelating agent and catalyst intermediate.",
+    "characteristics": [
+      "Colorless liquid with a pleasant odor.",
+      "Forms stable metal complexes (chelates).",
+      "Versatile chemical intermediate."
+    ],
+    "packaging_options": [
+      "200KG/drum",
+      "IBC drum"
+    ],
+    "applications": [
+      {"industry": "Chemical Synthesis", "uses": ["Precursor to heterocyclic compounds like pyrazoles and pyrimidines.", "Synthesis of metal acetylacetonate catalysts."]},
+      {"industry": "Coatings", "uses": ["Curing agent for resins."]}
+    ]
+  },
+  {
+    "id": "prod-chem-638-07-3",
+    "name": "Ethyl 4-Chloroacetoacetate",
+    "other_names": ["4-Chloro-3-oxobutanoic acid ethyl ester"],
+    "cas_no": "638-07-3",
+    "ec_number": "211-317-0",
+    "molecular_formula": "C6H9ClO3",
+    "description": "A highly reactive chemical intermediate containing both a ketone and a chloro- group. It is a valuable building block in organic synthesis, particularly for the production of pharmaceuticals, agrochemicals, and dyes.",
+    "characteristics": [
+      "Colorless to pale yellow liquid.",
+      "Reactive chemical building block.",
+      "Used in the synthesis of heterocyclic compounds."
+    ],
+    "packaging_options": [
+      "200KG/drum",
+      "IBC drum"
+    ],
+    "applications": [
+      {"industry": "Pharmaceuticals", "uses": ["Intermediate in the synthesis of various active pharmaceutical ingredients."]},
+      {"industry": "Agrochemicals", "uses": ["Precursor for manufacturing pesticides and herbicides."]}
+    ]
+  },
+  {
+    "id": "prod-chem-24634-61-5",
+    "name": "Potassium Sorbate",
+    "other_names": ["E202"],
+    "cas_no": "24634-61-5; 590-00-1",
+    "ec_number": "246-376-1",
+    "molecular_formula": "C6H7KO2",
+    "description": "The potassium salt of sorbic acid, a widely used food preservative. It has high antibacterial properties and inhibits the growth and reproduction of mold. It is considered highly safe and is one of the few preservatives allowed by the Additives Committee of the WHO.",
+    "characteristics": [
+      "Highly effective at inhibiting mold and yeast.",
+      "Available in Granular, Spherical, and Powder forms.",
+      "High safety profile for food use.",
+      "Highly soluble in water."
+    ],
+    "packaging_options": ["500kg/bag", "25kg/box", "1kg/bag"],
+    "applications": [
+      {"industry": "Food & Beverage", "uses": ["Preservative in cheese, wine, yogurt, dried meats, baked goods, and soft drinks."]},
+      {"industry": "Personal Care", "uses": ["Preservative in cosmetic and skincare products to prevent microbial growth."]}
+    ]
+  },
+  {
+    "id": "prod-chem-110-44-1",
+    "name": "Sorbic Acid",
+    "other_names": ["2,4-Hexadienoic acid", "E200"],
+    "cas_no": "110-44-1",
+    "ec_number": "203-768-7",
+    "molecular_formula": "C6H8O2",
+    "description": "A natural organic compound used as a food preservative. It exhibits high antibacterial properties by inhibiting the growth and reproduction of mold. It is a globally recognized safe food additive with strong inhibition ability against mold.",
+    "characteristics": ["White crystalline powder.", "Antimicrobial and antifungal.", "Highly safe and effective food preservative."],
+    "packaging_options": ["25kg/bag"],
+    "applications": [{"industry": "Food & Beverage", "uses": ["Preservative for food, animal feed, and wine."]}]
+  },
+  {
+    "id": "prod-chem-520-45-6",
+    "name": "Dehydroacetic Acid",
+    "other_names": ["DHA"],
+    "cas_no": "520-45-6",
+    "ec_number": "208-293-9",
+    "molecular_formula": "C8H8O4",
+    "description": "An organic compound used as a fungicide and bactericide. It serves as a preservative in cosmetics and personal care products and as a plasticizer in synthetic resins.",
+    "characteristics": ["Odorless, white crystalline powder.", "Effective against fungi and bacteria.", "Used as a preservative in cosmetics."],
+    "packaging_options": ["25kg/bag"],
+    "applications": [{"industry": "Cosmetics", "uses": ["Preservative in makeup, skincare, and sunscreens."]}, {"industry": "Industrial", "uses": ["Plasticizer for synthetic resins."]} ]
+  },
+  {
+    "id": "prod-chem-64-19-7",
+    "name": "Acetic Acid",
+    "other_names": ["Glacial Acetic Acid", "Ethanoic acid"],
+    "cas_no": "64-19-7",
+    "ec_number": "200-580-7",
+    "molecular_formula": "C2H4O2",
+    "description": "A common chemical reagent and industrial chemical. In its food-grade form, it is used as an acidulant, flavoring agent, and preservative in the food industry, most notably as the key component of vinegar.",
+    "characteristics": ["Colorless liquid with a strong, pungent odor.", "Food acidulant and preservative.", "Key industrial chemical."],
+    "packaging_options": ["Bulk", "200kg/drum"],
+    "applications": [{"industry": "Food & Beverage", "uses": ["Acidity regulator in sauces, pickles, and condiments."]},{"industry": "Chemical Synthesis", "uses": ["Raw material for producing vinyl acetate monomer (VAM) and other chemicals."]}]
+  },
+  {
+    "id": "prod-chem-4418-26-2",
+    "name": "Sodium Dehydroacetate",
+    "other_names": ["DHA-S"],
+    "cas_no": "4418-26-2",
+    "ec_number": "224-580-1",
+    "molecular_formula": "C8H7NaO4",
+    "description": "The sodium salt of dehydroacetic acid. It is a highly effective and safe food preservative and broad-spectrum antimicrobial agent, especially against yeast and mold.",
+    "characteristics": ["Water-soluble form of dehydroacetic acid.", "Broad-spectrum antimicrobial agent.", "Used as a food preservative."],
+    "packaging_options": ["25kg/bag", "1kg/bag"],
+    "applications": [{"industry": "Food & Beverage", "uses": ["Preservative in baked goods, beverages, and dairy products."]},{"industry": "Cosmetics", "uses": ["Preservative in personal care products."]}]
+  },
+  {
+    "id": "prod-chem-141-52-6",
+    "name": "Ethanol",
+    "other_names": ["Ethyl alcohol"],
+    "cas_no": "141-52-6",
+    "ec_number": "205-487-5",
+    "molecular_formula": "C2H5NaO",
+    "description": "The CAS number 141-52-6 corresponds to Sodium Ethoxide, not Ethanol. Sodium Ethoxide is a strong base used in organic synthesis, particularly for condensation and dehydrohalogenation reactions. It is typically supplied as a solid powder or a solution in ethanol.",
+    "data_notes": "The product name 'Ethanol' in the source is likely an error for the provided CAS No. 141-52-6, which is Sodium Ethoxide.",
+    "packaging_options": ["Bulk"],
+    "applications": [{"industry": "Chemical Synthesis", "uses": ["Strong base for organic reactions such as the Claisen condensation.", "Catalyst for esterification."]} ]
+  },
+  {
+    "id": "prod-chem-141-78-6",
+    "name": "Ethyl acetate",
+    "other_names": [],
+    "cas_no": "141-78-6",
+    "ec_number": "205-500-4",
+    "molecular_formula": "C4H8O2",
+    "description": "A widely used organic solvent with a characteristic sweet smell. It is used in paints, coatings, adhesives, and nail polish removers. It is also used as an extraction solvent and flavoring agent in the food industry.",
+    "packaging_options": ["Bulk"],
+    "applications": [{"industry": "Industrial", "uses": ["Solvent for paints, inks, and adhesives.", "Nail polish removers."]}, {"industry": "Food & Beverage", "uses": ["Flavoring agent.", "Extraction solvent for decaffeination."]}]
+  },
+  {
+    "id": "prod-chem-109-60-4",
+    "name": "Propyl Acetate",
+    "other_names": ["Acetic acid n-propyl ester", "n-Propyl acetate"],
+    "cas_no": "109-60-4",
+    "ec_number": "203-686-1",
+    "molecular_formula": "C5H10O2",
+    "description": "An organic solvent with a mild, fruity odor. It is used in the printing and packaging industry for flexographic and screen printing inks, as well as in coatings and as a flavoring agent.",
+    "data_notes": "The source entry 'N-BUTYLE BROMURE' is incorrect for this CAS number and has been disregarded.",
+    "packaging_options": ["Bulk"],
+    "applications": [{"industry": "Printing & Coatings", "uses": ["Solvent for printing inks and surface coatings."]}, {"industry": "Food & Fragrance", "uses": ["Flavoring agent."]}]
+  },
+  {
+    "id": "prod-chem-50-00-0",
+    "name": "Formaldehyde",
+    "other_names": ["Methanal"],
+    "cas_no": "50-00-0",
+    "ec_number": "200-001-8",
+    "molecular_formula": "CH2O",
+    "description": "A fundamental industrial chemical used to produce a wide variety of materials. It is a key raw material for manufacturing thermosetting resins like urea-formaldehyde (UF) and phenol-formaldehyde (PF), which are used in wood products, and for producing polyoxymethylene (POM) plastics.",
+    "packaging_options": ["Bulk"],
+    "applications": [{"industry": "Chemical Industry", "uses": ["Production of resins for particleboard and plywood.", "Synthesis of other chemicals like butanediol."]}, {"industry": "Medical", "uses": ["Disinfectant and preservative (in formalin solution)."]}]
+  },
+  {
+    "id": "prod-chem-108-24-7",
+    "name": "Acetic anhydride",
+    "other_names": ["Ethanoic anhydride"],
+    "cas_no": "108-24-7",
+    "ec_number": "203-564-8",
+    "molecular_formula": "C4H6O3",
+    "description": "A highly reactive chemical reagent used for acetylation reactions. It is a major industrial chemical for producing cellulose acetate (for films and fibers), aspirin, and other pharmaceuticals.",
+    "packaging_options": ["Bulk", "200kg/drum"],
+    "applications": [{"industry": "Chemical Synthesis", "uses": ["Production of cellulose acetate.", "Manufacturing of aspirin, paracetamol, and other pharmaceuticals."]}]
+  },
+  {
+    "id": "prod-chem-105-45-3",
+    "name": "Methyl acetoacetate",
+    "other_names": ["MAA"],
+    "cas_no": "105-45-3",
+    "ec_number": "203-299-8",
+    "molecular_formula": "C5H8O3",
+    "description": "An organic ester that is a versatile intermediate in organic synthesis. It is used to produce a wide range of compounds, including pharmaceuticals, agrochemicals, and pigments, via the acetoacetic ester synthesis.",
+    "packaging_options": ["Bulk", "200kg/drum"],
+    "applications": [{"industry": "Chemical Synthesis", "uses": ["Intermediate for pharmaceuticals, pesticides, and dyes."]}]
+  },
+  {
+    "id": "prod-chem-141-97-9",
+    "name": "Ethyl acetoacetate",
+    "other_names": ["EAA"],
+    "cas_no": "141-97-9",
+    "ec_number": "205-516-1",
+    "molecular_formula": "C6H10O3",
+    "description": "A key organic intermediate used extensively in the synthesis of a wide variety of products, including vitamins, pharmaceuticals, food colorants, and fragrances.",
+    "packaging_options": ["Bulk", "200kg/drum"],
+    "applications": [{"industry": "Chemical Synthesis", "uses": ["Versatile intermediate for producing pharmaceuticals, agrochemicals, pigments, and flavorings."]}]
+  },
+  {
+    "id": "prod-chem-4170-30-3",
+    "name": "Crotonaldehyde",
+    "other_names": [],
+    "cas_no": "4170-30-3",
+    "ec_number": "224-030-0",
+    "molecular_formula": "C4H6O",
+    "description": "An unsaturated aldehyde that is a highly reactive and versatile chemical intermediate. It is a precursor to many important chemicals, including sorbic acid (a food preservative) and various fine chemicals.",
+    "packaging_options": ["Bulk", "200kg/drum"],
+    "applications": [{"industry": "Chemical Synthesis", "uses": ["Intermediate for producing sorbic acid, pyridine derivatives, and other chemicals."]}]
+  },
+  {
+    "id": "prod-chem-75-07-0",
+    "name": "Acetaldehyde",
+    "other_names": ["Ethanal"],
+    "cas_no": "75-07-0",
+    "ec_number": "200-836-8",
+    "molecular_formula": "C2H4O",
+    "description": "A major industrial chemical intermediate. It is primarily used as a precursor to acetic acid, but also for producing pyridine derivatives, pentaerythritol, and other chemicals.",
+    "packaging_options": ["Bulk", "200kg/drum"],
+    "applications": [{"industry": "Chemical Synthesis", "uses": ["Raw material for producing acetic acid, pyridine, and other commodity chemicals."]}]
+  },
+  {
+    "id": "prod-chem-123-54-6",
+    "name": "2,4-Pentanedione",
+    "other_names": ["Acetylacetone", "ACAC"],
+    "cas_no": "123-54-6",
+    "ec_number": "204-634-0",
+    "molecular_formula": "C5H8O2",
+    "description": "An organic compound that is a common bidentate ligand, forming stable complexes (acetylacetonates) with many metal ions. It serves as a precursor to heterocyclic compounds and is used as a metal chelating agent.",
+    "packaging_options": ["200kg/drum"],
+    "applications": [{"industry": "Chemical Synthesis", "uses": ["Precursor to heterocyclic compounds like pyrazoles and pyrimidines.", "Synthesis of metal acetylacetonate catalysts."]}]
+  },
+  {
+    "id": "prod-chem-14024-63-6",
+    "name": "bis(pentane-2,4-dionato-O,O')zinc",
+    "other_names": ["Zinc acetylacetonate"],
+    "cas_no": "14024-63-6",
+    "ec_number": "237-859-0",
+    "molecular_formula": "C10H14O4Zn",
+    "description": "A coordination complex of zinc with acetylacetonate ligands. It is used as a catalyst, a heat stabilizer for PVC, and as a precursor for depositing zinc oxide thin films.",
+    "packaging_options": ["25kg/bag"],
+    "applications": [{"industry": "Polymers", "uses": ["Heat stabilizer for PVC.", "Catalyst for polymerization reactions."]}, {"industry": "Electronics", "uses": ["Precursor in MOCVD for zinc oxide films."]}]
+  },
+  {
+    "id": "prod-chem-19372-44-2",
+    "name": "Calcium Acetylacetonate",
+    "other_names": ["Calcium bis(2,4-pentanedionate)"],
+    "cas_no": "19372-44-2",
+    "ec_number": "243-001-3",
+    "molecular_formula": "C10H14CaO4",
+    "description": "The calcium salt of acetylacetone, used as a PVC heat stabilizer, a catalyst in various chemical reactions, and as a crosslinking agent for resins.",
+    "data_notes": "The source entry 'Calcium(III)' is chemically incorrect; Calcium is +2. This entry is for Calcium(II) acetylacetonate.",
+    "packaging_options": ["25kg/bag"],
+    "applications": [{"industry": "Polymers", "uses": ["Heat stabilizer for PVC plastics.", "Crosslinking agent and catalyst."]}]
+  },
+  {
+    "id": "prod-chem-638-07-3",
+    "name": "Ethyl 4-chloroacetoacetate",
+    "other_names": [],
+    "cas_no": "638-07-3",
+    "ec_number": "211-317-0",
+    "molecular_formula": "C6H9ClO3",
+    "description": "A highly reactive chemical intermediate containing both a ketone and a chloro- group. It is a valuable building block in organic synthesis, particularly for the production of pharmaceuticals, agrochemicals, and dyes.",
+    "packaging_options": ["200kg/drum"],
+    "applications": [{"industry": "Pharmaceuticals & Agrochemicals", "uses": ["Intermediate in the synthesis of various active ingredients."]}]
+  },
+  {
+    "id": "prod-chem-4084-38-2",
+    "name": "Benzenemethanol,2,3,5,6-tetrafluoro",
+    "other_names": ["2,3,5,6-Tetrafluorobenzyl alcohol"],
+    "cas_no": "4084-38-2",
+    "ec_number": "223-818-7",
+    "molecular_formula": "C7H4F4O",
+    "description": "A fluorinated aromatic alcohol used as a specialized building block in the synthesis of pharmaceuticals and agrochemicals, where the fluorine atoms can impart unique properties to the final molecule.",
+    "packaging_options": ["25kg/bag", "50kg/drum"],
+    "applications": [{"industry": "Chemical Synthesis", "uses": ["Intermediate for manufacturing specialty agrochemicals and pharmaceuticals."]}]
+  },
+  {
+    "id": "prod-chem-75-97-8",
+    "name": "Pinacolone",
+    "other_names": ["3,3-Dimethyl-2-butanone"],
+    "cas_no": "75-97-8",
+    "ec_number": "200-922-8",
+    "molecular_formula": "C6H12O",
+    "description": "An important ketone used as an intermediate in the synthesis of a variety of products, including fungicides (e.g., Triadimefon), herbicides, and pharmaceuticals.",
+    "packaging_options": ["Bulk", "170kg/drum"],
+    "applications": [{"industry": "Agrochemicals", "uses": ["Key intermediate for producing fungicides and herbicides."]}, {"industry": "Chemical Synthesis", "uses": ["General purpose chemical intermediate."]}]
+  },
+  {
+    "id": "prod-chem-83857-96-9",
+    "name": "2-Butyl-5-chloro-1H-imidazole-4-carboxaldehyde",
+    "other_names": ["Losartan Intermediate"],
+    "cas_no": "83857-96-9",
+    "ec_number": "629-688-4",
+    "molecular_formula": "C8H11ClN2O",
+    "description": "A key intermediate in the synthesis of Losartan, an angiotensin II receptor blocker used to treat high blood pressure.",
+    "packaging_options": ["25kg/drum"],
+    "applications": [{"industry": "Pharmaceuticals", "uses": ["Key intermediate in the manufacturing of Losartan."]}]
+  },
+  {
+    "id": "prod-chem-298-46-4",
+    "name": "Carbamazepine",
+    "other_names": ["Tegretol"],
+    "cas_no": "298-46-4",
+    "ec_number": "206-062-7",
+    "molecular_formula": "C15H12N2O",
+    "description": "An Active Pharmaceutical Ingredient (API) that is an anticonvulsant and mood-stabilizing drug. It is primarily used in the treatment of epilepsy and neuropathic pain.",
+    "packaging_options": ["250kg/bag"],
+    "applications": [{"industry": "Pharmaceuticals", "uses": ["Active Pharmaceutical Ingredient (API) for manufacturing anti-epileptic and mood-stabilizing medications."]}]
+  },
+  {
+    "id": "prod-chem-5994-61-6",
+    "name": "N-(Phosphonomethyl)iminodiacetic acid (PMIDA)",
+    "other_names": [],
+    "cas_no": "5994-61-6",
+    "ec_number": "628-912-3",
+    "molecular_formula": "C5H10NO7P",
+    "description": "A chemical intermediate primarily used in the synthesis of the broad-spectrum herbicide Glyphosate.",
+    "packaging_options": ["750kg/bag"],
+    "applications": [{"industry": "Agrochemicals", "uses": ["Key intermediate in the production of Glyphosate."]}]
   }
 ]

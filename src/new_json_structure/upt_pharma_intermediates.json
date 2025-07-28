@@ -4423,5 +4423,1211 @@
         ]
       }
     ]
+  },
+  {
+    "id": "prod-chem-865-48-5",
+    "name": "Sodium tert-butoxide (STB)",
+    "other_names": ["Sodium t-butoxide"],
+    "cas_no": "865-48-5",
+    "ec_number": "212-741-9",
+    "molecular_formula": "C4H9NaO",
+    "description": "A strong, non-nucleophilic base used extensively in organic synthesis for deprotonation, condensation, and elimination reactions, such as in cross-coupling reactions and as a catalyst for polymerization.",
+    "applications": [{"industry": "Chemical Synthesis", "uses": ["Strong base in Suzuki, Buchwald-Hartwig, and Stille cross-coupling reactions.", "Catalyst for biodiesel production."]}]
+  },
+  {
+    "id": "prod-chem-865-47-4",
+    "name": "Potassium tert-butoxide (KTB)",
+    "other_names": ["Potassium t-butoxide", "KOtBu"],
+    "cas_no": "865-47-4",
+    "ec_number": "212-740-3",
+    "molecular_formula": "C4H9KO",
+    "description": "A very strong, non-nucleophilic base widely used in organic chemistry to promote elimination reactions (e.g., dehydrohalogenation) and to deprotonate weakly acidic C-H bonds.",
+    "applications": [{"industry": "Pharmaceuticals & Chemical Synthesis", "uses": ["Reagent for elimination reactions.", "Strong base for deprotonation of carbon acids."]}]
+  },
+  {
+    "id": "prod-chem-14593-46-5",
+    "name": "Sodium tert-pentoxide (STA)",
+    "other_names": ["Sodium t-amylate", "Sodium 2-methyl-2-butoxide"],
+    "cas_no": "14593-46-5",
+    "ec_number": "238-632-8",
+    "molecular_formula": "C5H11NaO",
+    "description": "A strong, sterically hindered base used in organic synthesis. It is an alternative to sodium tert-butoxide, offering different solubility and reactivity profiles.",
+    "applications": [{"industry": "Chemical Synthesis", "uses": ["Strong base for condensation and alkylation reactions."]}]
+  },
+  {
+    "id": "prod-chem-41233-93-6",
+    "name": "Potassium tert-pentoxide",
+    "other_names": ["Potassium t-amylate", "Potassium 2-methyl-2-butoxide"],
+    "cas_no": "41233-93-6",
+    "ec_number": "255-281-7",
+    "molecular_formula": "C5H11KO",
+    "description": "A strong, non-nucleophilic base that is more soluble in organic solvents than potassium tert-butoxide, making it a preferred choice for certain homogeneous reactions.",
+    "applications": [{"industry": "Chemical Synthesis", "uses": ["Base for deprotonation, elimination, and isomerization reactions."]}]
+  },
+  {
+    "id": "prod-chem-solution-01",
+    "name": "20% Potassium tert-butoxide in THF/Toluene",
+    "other_names": ["KOtBu solution"],
+    "cas_no": null,
+    "description": "A solution of the strong base potassium tert-butoxide in a mixture of tetrahydrofuran (THF) and toluene. This liquid form is convenient for handling and dispensing in industrial-scale organic synthesis.",
+    "applications": [{"industry": "Pharmaceuticals & Chemical Synthesis", "uses": ["Convenient liquid form for large-scale deprotonation and elimination reactions."]}]
+  },
+  {
+    "id": "prod-chem-solution-02",
+    "name": "20% Potassium tert-pentoxide in THF/Toluene",
+    "other_names": ["Potassium amylate solution"],
+    "cas_no": null,
+    "description": "A solution of the strong base potassium tert-pentoxide in a tetrahydrofuran (THF) and toluene solvent blend, offering a ready-to-use format for organic reactions requiring a soluble, hindered base.",
+    "applications": [{"industry": "Chemical Synthesis", "uses": ["Ready-to-use base for industrial chemical manufacturing."]}]
+  },
+  {
+    "id": "prod-chem-24424-99-5",
+    "name": "Di-tert-butyl dicarbonate (DIBOC)",
+    "other_names": ["Boc anhydride", "Boc2O"],
+    "cas_no": "24424-99-5",
+    "ec_number": "246-240-1",
+    "molecular_formula": "C10H18O5",
+    "description": "A widely used reagent in organic synthesis for introducing the tert-butoxycarbonyl (Boc) protecting group onto amines, a crucial step in peptide synthesis and the manufacturing of many pharmaceuticals.",
+    "applications": [{"industry": "Pharmaceuticals & Biotechnology", "uses": ["Reagent for the protection of amino groups in peptide synthesis and complex molecule synthesis."]}]
+  },
+  {
+    "id": "prod-chem-6066-82-6",
+    "name": "N-Hydroxysuccinimide (HOSu/NHS)",
+    "other_names": [],
+    "cas_no": "6066-82-6",
+    "ec_number": "228-002-7",
+    "molecular_formula": "C4H5NO3",
+    "description": "An organic compound used as an activating reagent for carboxylic acids. It forms NHS esters, which are reactive towards primary amines, facilitating the formation of stable amide bonds. It is essential in peptide synthesis and bioconjugation.",
+    "applications": [{"industry": "Biotechnology & Research", "uses": ["Activating agent for creating amine-reactive esters for protein labeling and crosslinking.", "Reagent in peptide synthesis."]}]
+  },
+  {
+    "id": "prod-chem-13139-17-8",
+    "name": "N-(BenzyloxyCarbonyloxy) Succinimide (Z-Osu)",
+    "other_names": ["Cbz-OSu", "Z-NHS"],
+    "cas_no": "13139-17-8",
+    "ec_number": "236-074-6",
+    "molecular_formula": "C12H11NO5",
+    "description": "A reagent used in peptide synthesis to introduce the benzyloxycarbonyl (Cbz or Z) protecting group onto the amino group of amino acids.",
+    "applications": [{"industry": "Pharmaceuticals & Biotechnology", "uses": ["Reagent for the protection of amino groups in peptide synthesis."]}]
+  },
+  {
+    "id": "prod-chem-74124-79-1",
+    "name": "N,N'-Disuccinimidyl Carbonate(DSC)",
+    "other_names": [],
+    "cas_no": "74124-79-1",
+    "ec_number": "277-740-4",
+    "molecular_formula": "C9H8N2O7",
+    "description": "A homobifunctional crosslinking reagent. It is used in bioconjugation to link molecules containing primary amines and for activating hydroxyl groups to create amine-reactive intermediates.",
+    "applications": [{"industry": "Biotechnology & Research", "uses": ["Coupling reagent in peptide synthesis.", "Crosslinking agent for proteins and other biomolecules."]}]
+  },
+  {
+    "id": "prod-chem-82911-69-1",
+    "name": "N-(9-FluorenylmethoxyCarbonyloxy)Succinimide (Fmoc-Osu)",
+    "other_names": ["Fmoc-NHS"],
+    "cas_no": "82911-69-1",
+    "ec_number": "280-218-3",
+    "molecular_formula": "C19H15NO5",
+    "description": "A key reagent used in modern solid-phase peptide synthesis (SPPS) for introducing the base-labile fluorenylmethoxycarbonyl (Fmoc) protecting group onto amino acids.",
+    "applications": [{"industry": "Biotechnology & Pharmaceuticals", "uses": ["Essential reagent for Fmoc-based solid-phase peptide synthesis."]}]
+  },
+  {
+    "id": "prod-chem-128611-93-8",
+    "name": "2-BrZ-Osu",
+    "other_names": ["N-(2-Bromobenzyloxycarbonyloxy)succinimide"],
+    "cas_no": "128611-93-8",
+    "description": "An activating reagent used to introduce the 2-bromobenzyloxycarbonyl (2-Br-Z) protecting group onto amines, used in specialized peptide synthesis.",
+    "applications": [{"industry": "Chemical Synthesis", "uses": ["Reagent for introducing a modified Cbz protecting group."]}]
+  },
+  {
+    "id": "prod-chem-65853-65-8",
+    "name": "2-ClZ-Osu",
+    "other_names": ["N-(2-Chlorobenzyloxycarbonyloxy)succinimide"],
+    "cas_no": "65853-65-8",
+    "description": "A reagent for introducing the 2-chlorobenzyloxycarbonyl (2-Cl-Z) protecting group onto amines, which offers different cleavage conditions compared to the standard Cbz group.",
+    "applications": [{"industry": "Chemical Synthesis", "uses": ["Reagent for amine protection in multi-step synthesis."]}]
+  },
+  {
+    "id": "prod-chem-128595-07-3",
+    "name": "CPOC-Osu",
+    "other_names": ["N-(2-(4-Biphenylyl)isopropoxycarbonyloxy)succinimide"],
+    "cas_no": "128595-07-3",
+    "description": "An activating reagent for the introduction of a specialized protecting group in organic synthesis.",
+    "applications": [{"industry": "Chemical Synthesis", "uses": ["Reagent for amine protection."]}]
+  },
+  {
+    "id": "prod-chem-197244-91-0",
+    "name": "BSMOC-Osu",
+    "other_names": ["N-(1,1-Dioxobenzo[b]thiophene-2-ylmethoxycarbonyloxy)succinimide"],
+    "cas_no": "197244-91-0",
+    "description": "A reagent for introducing the Bsmoc protecting group, a base-labile group similar to Fmoc but with different cleavage properties, used in peptide and oligonucleotide synthesis.",
+    "applications": [{"industry": "Biotechnology", "uses": ["Protecting group reagent for peptide and nucleic acid synthesis."]}]
+  },
+  {
+    "id": "prod-chem-13734-34-4",
+    "name": "BOC-Phe-OH",
+    "other_names": ["Boc-L-Phenylalanine"],
+    "cas_no": "13734-34-4",
+    "description": "The amino acid L-Phenylalanine with its amino group protected by a tert-butoxycarbonyl (Boc) group. It is a fundamental building block used in Boc-strategy peptide synthesis.",
+    "applications": [{"industry": "Biotechnology & Pharmaceuticals", "uses": ["Building block for peptide synthesis."]}]
+  },
+  {
+    "id": "prod-chem-62965-35-9",
+    "name": "BOC-Tert-Leu-OH",
+    "other_names": ["Boc-L-tert-Leucine"],
+    "cas_no": "62965-35-9",
+    "description": "The unnatural, sterically hindered amino acid L-tert-Leucine, protected with a Boc group. Used to introduce conformational constraints in synthetic peptides.",
+    "applications": [{"industry": "Biotechnology & Pharmaceuticals", "uses": ["Building block for creating conformationally restricted peptides."]}]
+  },
+  {
+    "id": "prod-chem-13139-15-6",
+    "name": "BOC-Leu-OH·H2O",
+    "other_names": ["Boc-L-Leucine monohydrate"],
+    "cas_no": "13139-15-6",
+    "description": "The monohydrate form of Boc-protected L-Leucine, a common building block for peptide synthesis.",
+    "applications": [{"industry": "Biotechnology & Pharmaceuticals", "uses": ["Building block for peptide synthesis."]}]
+  },
+  {
+    "id": "prod-chem-15761-39-4",
+    "name": "BOC-Pro-OH",
+    "other_names": ["Boc-L-Proline"],
+    "cas_no": "15761-39-4",
+    "description": "The amino acid L-Proline protected with a Boc group, used as a building block in peptide synthesis.",
+    "applications": [{"industry": "Biotechnology & Pharmaceuticals", "uses": ["Building block for peptide synthesis."]}]
+  },
+  {
+    "id": "prod-chem-15761-38-3",
+    "name": "BOC-Ala-OH",
+    "other_names": ["Boc-L-Alanine"],
+    "cas_no": "15761-38-3",
+    "description": "The amino acid L-Alanine protected with a Boc group, used as a building block in peptide synthesis.",
+    "applications": [{"industry": "Biotechnology & Pharmaceuticals", "uses": ["Building block for peptide synthesis."]}]
+  },
+  {
+    "id": "prod-chem-13726-69-7",
+    "name": "BOC-4-Hydroxy-L-Proline",
+    "other_names": ["Boc-Hyp-OH"],
+    "cas_no": "13726-69-7",
+    "description": "The hydroxylated amino acid L-Hydroxyproline protected with a Boc group, a key component of collagen, used in peptide synthesis.",
+    "applications": [{"industry": "Biotechnology & Pharmaceuticals", "uses": ["Building block for synthesizing collagen-like peptides."]}]
+  },
+  {
+    "id": "prod-chem-57260-71-6",
+    "name": "N-BOC-Piperazine",
+    "other_names": ["tert-Butyl 1-piperazinecarboxylate"],
+    "cas_no": "57260-71-6",
+    "description": "A mono-Boc-protected piperazine, a valuable bifunctional building block in medicinal chemistry for creating derivatives used in drug discovery.",
+    "applications": [{"industry": "Pharmaceuticals", "uses": ["Versatile intermediate for synthesizing active pharmaceutical ingredients."]}]
+  },
+  {
+    "id": "prod-chem-870-46-2",
+    "name": "Tert-butyl carbazate",
+    "other_names": ["Boc-hydrazide"],
+    "cas_no": "870-46-2",
+    "description": "A Boc-protected hydrazine used as a key reagent in organic synthesis, particularly for the preparation of other Boc-protected compounds and as a precursor to hydrazones.",
+    "applications": [{"industry": "Chemical Synthesis", "uses": ["Reagent for synthesizing various organic compounds and pharmaceutical intermediates."]}]
+  },
+  {
+    "id": "prod-chem-1149-26-4",
+    "name": "Z-Val-OH",
+    "other_names": ["Cbz-L-Valine"],
+    "cas_no": "1149-26-4",
+    "description": "The amino acid L-Valine with its amino group protected by a benzyloxycarbonyl (Z or Cbz) group. It is a building block used in classical solution-phase peptide synthesis.",
+    "applications": [{"industry": "Biotechnology & Pharmaceuticals", "uses": ["Building block for peptide synthesis."]}]
+  },
+  {
+    "id": "prod-chem-74761-42-5",
+    "name": "MOC-L-Valine",
+    "other_names": ["Methoxycarbonyl-L-Valine"],
+    "cas_no": "74761-42-5",
+    "description": "The amino acid L-Valine protected with a methoxycarbonyl (Moc) group, used as a building block in peptide synthesis.",
+    "applications": [{"industry": "Biotechnology & Pharmaceuticals", "uses": ["Building block for peptide synthesis."]}]
+  },
+  {
+    "id": "prod-chem-24823-81-2",
+    "name": "Trimethyl Orthopropionate(TMOP)",
+    "other_names": [],
+    "cas_no": "24823-81-2",
+    "description": "An orthoester used as a chemical intermediate, particularly in the synthesis of pharmaceuticals and agrochemicals. It is a precursor for creating heterocyclic compounds.",
+    "applications": [{"industry": "Pharmaceuticals & Agrochemicals", "uses": ["Intermediate for the synthesis of sartan drugs and other active ingredients."]}]
+  },
+  {
+    "id": "prod-chem-115-80-0",
+    "name": "Triethyl Orthopropionate (TEOP)",
+    "other_names": [],
+    "cas_no": "115-80-0",
+    "description": "An orthoester used as a building block in organic synthesis, serving as a precursor to ketene acetals and as a dehydrating agent.",
+    "applications": [{"industry": "Chemical Synthesis", "uses": ["Intermediate for pharmaceuticals and specialty chemicals."]}]
+  },
+  {
+    "id": "prod-chem-401564-36-1",
+    "name": "(2S)-4-Oxo-2-(3-thiazolidinylcarbonyl)-1-pyrrolidinecarboxylic acid tert-butyl ester",
+    "other_names": ["Teneligliptin Intermediate"],
+    "cas_no": "401564-36-1",
+    "description": "A key chiral intermediate used in the multi-step synthesis of Teneligliptin, a DPP-4 inhibitor used for treating type 2 diabetes.",
+    "applications": [{"industry": "Pharmaceuticals", "uses": ["Key intermediate in the manufacturing of Teneligliptin."]}]
+  },
+  {
+    "id": "prod-chem-156928-09-5",
+    "name": "(3R,3aS,6aR)-hexahydrofuro[2,3-b]furan-3-ol",
+    "other_names": ["(3R,3aS,6aR)-Hexahydrofuro[2,3-b]furan-3-ol"],
+    "cas_no": "156928-09-5",
+    "description": "A key chiral intermediate, known as the 'bis-THF' core, used in the synthesis of several HIV protease inhibitors, most notably Darunavir.",
+    "applications": [{"industry": "Pharmaceuticals", "uses": ["Core structural intermediate for the synthesis of Darunavir and other protease inhibitors."]}]
+  },
+  {
+    "id": "prod-chem-253265-97-3",
+    "name": "1-[[((3R,3aS,6aR)-hexahydrofuro[2,3-b]furan-3-yloxy]carbonyl)oxy]pyrrolidine-2,5-dione",
+    "other_names": ["Darunavir Intermediate"],
+    "cas_no": "253265-97-3",
+    "description": "An activated form of the bis-THF intermediate, used to facilitate coupling reactions in the synthesis of the HIV drug Darunavir.",
+    "applications": [{"industry": "Pharmaceuticals", "uses": ["Activated intermediate for the synthesis of Darunavir."]}]
+  },
+  {
+    "id": "prod-chem-160232-08-6",
+    "name": "Tert-butyl((1S,2R)-1-Benzyl-2-hydroxy-3-(isobutylamino)propyl)carbamate",
+    "other_names": ["Darunavir Intermediate"],
+    "cas_no": "160232-08-6",
+    "description": "A chiral amino alcohol derivative that serves as a key side-chain intermediate in the synthesis of the HIV protease inhibitor Darunavir.",
+    "applications": [{"industry": "Pharmaceuticals", "uses": ["Side-chain intermediate for the synthesis of Darunavir."]}]
+  },
+  {
+    "id": "prod-chem-98760-08-8",
+    "name": "(2R,3S)-3-(n-boc-amino)-1-oxirane-4-phenylbutane",
+    "other_names": ["Atazanavir Intermediate"],
+    "cas_no": "98760-08-8",
+    "description": "A key chiral epoxide intermediate used in the synthesis of the HIV protease inhibitor Atazanavir.",
+    "applications": [{"industry": "Pharmaceuticals", "uses": ["Key intermediate in the synthesis of Atazanavir."]}]
+  },
+  {
+    "id": "prod-chem-198904-85-7",
+    "name": "tert-Butyl 2-(4-(pyridin-2-yl)benzyl)hydrazinecarboxylate",
+    "other_names": ["Atazanavir Intermediate"],
+    "cas_no": "198904-85-7",
+    "description": "A protected hydrazine derivative that is an essential building block for the synthesis of the HIV drug Atazanavir.",
+    "applications": [{"industry": "Pharmaceuticals", "uses": ["Key intermediate in the synthesis of Atazanavir."]}]
+  },
+  {
+    "id": "prod-chem-39262-14-1",
+    "name": "Ginsenoside CK",
+    "other_names": ["Compound K", "20-O-beta-D-glucopyranosyl-20(S)-protopanaxadiol"],
+    "cas_no": "39262-14-1",
+    "ec_number": null,
+    "molecular_formula": "C36H62O8",
+    "description": "Ginsenoside CK, or Compound K, is a key bioactive metabolite of protopanaxadiol-type ginsenosides found in ginseng. It is formed by the metabolism of ginsenosides like Rb1 by intestinal bacteria. Due to its smaller molecular size, it has superior bioavailability and is studied for its anti-inflammatory, anti-cancer, and neuroprotective effects.",
+    "characteristics": ["High bioavailability ginsenoside metabolite", "Anti-inflammatory and antioxidant properties", "Pale yellow to white powder", "Derived from ginseng"],
+    "grade_specific_properties": [
+      {"grade": "50% Purity", "properties": [{"name": "Assay (Purity)", "value": 50, "unit": "%"}]},
+      {"grade": "70% Purity", "properties": [{"name": "Assay (Purity)", "value": 70, "unit": "%"}]},
+      {"grade": "98% Purity", "properties": [{"name": "Assay (Purity)", "value": 98, "unit": "%"}]}
+    ],
+    "packaging_options": ["100g bags", "1kg bags", "Customized packaging"],
+    "applications": [{"industry": "Nutraceuticals & Health Supplements", "uses": ["Anti-aging formulas", "Cognitive support supplements", "Anti-inflammatory products."]},{"industry": "Cosmetics", "uses": ["Active ingredient in anti-aging and skin protective creams."]}]
+  },
+  {
+    "id": "prod-chem-41753-43-9",
+    "name": "Ginsenoside Rb1",
+    "other_names": [],
+    "cas_no": "41753-43-9",
+    "ec_number": "629-873-5",
+    "molecular_formula": "C54H92O23",
+    "description": "One of the most abundant and important protopanaxadiol-type saponins found in the root of Panax ginseng. It is extensively studied for its wide range of pharmacological effects, including neuroprotective, anti-inflammatory, and anti-diabetic activities.",
+    "characteristics": ["Major active component of ginseng", "Neuroprotective and adaptogenic effects", "White powder"],
+    "grade_specific_properties": [
+      {"grade": "30% Purity", "properties": [{"name": "Assay (Purity)", "value": 30, "unit": "%"}]},
+      {"grade": "98% Purity", "properties": [{"name": "Assay (Purity)", "value": 98, "unit": "%"}]}
+    ],
+    "packaging_options": ["100g bags", "1kg bags"],
+    "applications": [{"industry": "Nutraceuticals & Research", "uses": ["Dietary supplements for cognitive function and stress relief.", "Standard compound for pharmacological research."]}]
+  },
+  {
+    "id": "prod-chem-28957-04-2",
+    "name": "Oridonin",
+    "other_names": [],
+    "cas_no": "28957-04-2",
+    "ec_number": null,
+    "molecular_formula": "C20H28O6",
+    "description": "A natural diterpenoid compound isolated from the herb Rabdosia rubescens. It is a research chemical known for its significant anti-tumor, anti-inflammatory, and pro-apoptotic (induces cell death) activities.",
+    "characteristics": ["Natural diterpenoid", "Anti-cancer and anti-inflammatory properties", "White powder"],
+    "typical_properties": [{"name": "Assay (Purity)", "value": 98, "unit": "%"}],
+    "packaging_options": ["1g vials", "10g bottles"],
+    "applications": [{"industry": "Pharmaceutical Research", "uses": ["Oncology research for studying apoptosis and tumor growth inhibition.", "Development of novel anti-inflammatory agents."]}]
+  },
+  {
+    "id": "prod-chem-32619-42-4",
+    "name": "Oleuropein",
+    "other_names": [],
+    "cas_no": "32619-42-4",
+    "ec_number": "251-129-6",
+    "molecular_formula": "C25H32O13",
+    "description": "A phenolic compound that is the main active ingredient found in olive leaves. It is a powerful antioxidant with anti-inflammatory, cardioprotective, and antimicrobial properties. It is widely used in dietary supplements.",
+    "characteristics": ["Main active component of olive leaf extract", "Potent antioxidant and anti-inflammatory", "Brown to white powder"],
+    "grade_specific_properties": [
+      {"grade": "95% Purity", "properties": [{"name": "Assay (Purity)", "value": 95, "unit": "%"}]},
+      {"grade": "98% Purity", "properties": [{"name": "Assay (Purity)", "value": 98, "unit": "%"}]}
+    ],
+    "packaging_options": ["1kg bags", "25kg drums"],
+    "applications": [{"industry": "Dietary Supplements", "uses": ["Immune support formulas", "Cardiovascular health supplements", "Antioxidant capsules."]}]
+  },
+  {
+    "id": "prod-chem-483-15-8",
+    "name": "Dihydroberberine",
+    "other_names": [],
+    "cas_no": "483-15-8",
+    "ec_number": null,
+    "molecular_formula": "C20H19NO4",
+    "description": "A metabolite of the alkaloid Berberine. It is reported to have significantly higher bioavailability and absorption compared to Berberine itself. It is studied for its similar benefits in supporting metabolic health, including blood sugar and lipid management.",
+    "characteristics": ["High-bioavailability form of Berberine", "Supports metabolic health", "Yellow powder"],
+    "typical_properties": [{"name": "Assay (Purity)", "value": 97, "unit": "%"}],
+    "packaging_options": ["100g bags", "1kg bags"],
+    "applications": [{"industry": "Nutraceuticals & Research", "uses": ["Advanced dietary supplements for metabolic support.", "Research into glucose and lipid metabolism."]}]
+  },
+  {
+    "id": "prod-chem-3681-99-0",
+    "name": "Puerarin",
+    "other_names": ["Kudzu Root Extract"],
+    "cas_no": "3681-99-0",
+    "ec_number": "609-299-5",
+    "molecular_formula": "C21H20O9",
+    "description": "The major isoflavone glycoside found in the root of the Kudzu plant (Pueraria lobata). It is used in traditional Chinese medicine and modern supplements for its cardioprotective, neuroprotective, and antioxidant properties.",
+    "characteristics": ["Main active isoflavone from Kudzu root", "Cardioprotective and neuroprotective", "Brown to white powder"],
+    "typical_properties": [{"name": "Assay (Purity)", "min_value": 10, "max_value": 99, "unit": "%"}],
+    "packaging_options": ["1kg bags", "25kg drums"],
+    "applications": [{"industry": "Dietary Supplements", "uses": ["Supplements for cardiovascular support, circulation, and hangover relief."]}]
+  },
+  {
+    "id": "prod-chem-73285-50-4",
+    "name": "DNJ",
+    "other_names": ["1-Deoxynojirimycin hydrochloride", "Mulberry Leaf Extract"],
+    "cas_no": "73285-50-4",
+    "ec_number": null,
+    "molecular_formula": "C6H13NO4.HCl",
+    "description": "1-Deoxynojirimycin (DNJ) is a potent alpha-glucosidase inhibitor found in mulberry leaves. It works by slowing the breakdown of carbohydrates in the gut, which helps to manage blood sugar levels after meals. It is a popular ingredient in supplements for metabolic health.",
+    "characteristics": ["Alpha-glucosidase inhibitor", "Derived from mulberry leaves", "Supports blood sugar management", "White powder"],
+    "typical_properties": [{"name": "Assay (Purity)", "value": 99, "unit": "%"}],
+    "packaging_options": ["1kg bags", "25kg drums"],
+    "applications": [{"industry": "Dietary Supplements", "uses": ["Supplements for blood sugar control and metabolic support."]}]
+  },
+  {
+    "id": "prod-chem-none",
+    "name": "Clopiramide",
+    "other_names": [],
+    "cas_no": null,
+    "ec_number": null,
+    "molecular_formula": "C18H28Cl3N",
+    "description": "Clopiramide is an organic compound, likely used as an intermediate in chemical synthesis or as a research chemical. Its specific applications are not widely documented in common chemical databases.",
+    "data_notes": "A CAS number was not provided in the source and is not readily identifiable for this specific structure.",
+    "characteristics": ["White powder"],
+    "typical_properties": [{"name": "Assay (Purity)", "value": 98, "unit": "%"}],
+    "packaging_options": ["10g bottles", "100g bottles"],
+    "applications": [{"industry": "Chemical Synthesis & Research", "uses": ["Potential use as a chemical intermediate or research compound."]}]
+  },
+  {
+    "id": "prod-chem-906421-01-0",
+    "name": "SLX-2101",
+    "other_names": [],
+    "cas_no": "906421-01-0",
+    "ec_number": null,
+    "molecular_formula": "C25H35N7O6S",
+    "description": "SLX-2101 is a research chemical that acts as a potent and selective phosphodiesterase type 5 (PDE5) inhibitor, similar in mechanism to drugs like Sildenafil. It is studied for its potential effects on vasodilation and smooth muscle relaxation.",
+    "characteristics": ["PDE5 inhibitor", "Research chemical", "White powder"],
+    "typical_properties": [{"name": "Assay (Purity)", "value": 98, "unit": "%"}],
+    "packaging_options": ["1g vials", "10g bottles"],
+    "applications": [{"industry": "Pharmaceutical Research", "uses": ["Studying the PDE5 enzyme pathway and its effects on cardiovascular and erectile function."]}]
+  },
+  {
+    "id": "prod-chem-23110-15-8",
+    "name": "Fumagillin",
+    "other_names": [],
+    "cas_no": "23110-15-8",
+    "ec_number": "245-433-2",
+    "molecular_formula": "C26H34O7",
+    "description": "An antibiotic isolated from the fungus Aspergillus fumigatus. It is primarily used in apiculture (beekeeping) to treat and prevent Nosema disease, a common microsporidian infection in honey bees. It also has anti-angiogenic properties and is a research tool in cancer studies.",
+    "characteristics": ["Antibiotic and anti-angiogenic agent", "Used to treat Nosema disease in honey bees", "Brown to white powder"],
+    "grade_specific_properties": [
+      {"grade": "10% Purity", "properties": [{"name": "Assay (Purity)", "value": 10, "unit": "%"}]},
+      {"grade": "30% Purity", "properties": [{"name": "Assay (Purity)", "value": 30, "unit": "%"}]},
+      {"grade": "95% Purity", "properties": [{"name": "Assay (Purity)", "value": 95, "unit": "%"}]},
+      {"grade": "98% Purity", "properties": [{"name": "Assay (Purity)", "value": 98, "unit": "%"}]}
+    ],
+    "packaging_options": ["100g bags", "1kg bags"],
+    "applications": [{"industry": "Apiculture (Beekeeping)", "uses": ["Treatment for Nosema disease in honey bees."]}, {"industry": "Research", "uses": ["Studying angiogenesis (blood vessel formation) in cancer research."]}]
+  },
+  {
+    "id": "prod-chem-6019-06-3",
+    "name": "Nicotine Ditartrate Dihydrate",
+    "other_names": ["Nicotine bitartrate"],
+    "cas_no": "6019-06-3",
+    "ec_number": "211-739-9",
+    "molecular_formula": "C18H30N2O14",
+    "description": "The stable, crystalline salt form of nicotine. It is used as a standard in analytical chemistry, in research to study nicotinic acetylcholine receptors, and as a component in some smoking cessation products.",
+    "characteristics": ["Stable salt form of nicotine", "White powder", "Used as an analytical standard"],
+    "typical_properties": [{"name": "Assay (Purity)", "value": 98, "unit": "%"}],
+    "packaging_options": ["100g bottles", "1kg tubs"],
+    "applications": [{"industry": "Research & Pharmaceuticals", "uses": ["Pharmacological research on nicotinic receptors.", "Analytical standard for nicotine testing.", "Ingredient in some nicotine replacement therapies."]}]
+  },
+  {
+    "id": "prod-chem-611-59-6",
+    "name": "1,7-Dimethylxanthine",
+    "other_names": ["Paraxanthine"],
+    "cas_no": "611-59-6",
+    "ec_number": "210-276-8",
+    "molecular_formula": "C7H8N4O2",
+    "description": "The primary metabolite of caffeine in the human body. Paraxanthine is a central nervous system (CNS) stimulant with a lower toxicity and lower anxiogenic profile than caffeine. It is a research chemical studied for its psychostimulant and neuroprotective effects.",
+    "characteristics": ["Primary metabolite of caffeine", "CNS stimulant", "White powder"],
+    "typical_properties": [{"name": "Assay (Purity)", "value": 98, "unit": "%"}],
+    "packaging_options": ["100g bottles", "1kg bags"],
+    "applications": [{"industry": "Research & Nutraceuticals", "uses": ["Studying caffeine metabolism and its effects.", "Development of nootropic and energy supplements."]}]
+  },
+  {
+    "id": "prod-chem-165800-03-3",
+    "name": "Linezolid",
+    "other_names": ["Zyvox"],
+    "cas_no": "165800-03-3",
+    "ec_number": "688-690-4",
+    "molecular_formula": "C16H20FN3O4",
+    "description": "An Active Pharmaceutical Ingredient (API) that is an oxazolidinone-class antibiotic. It is used to treat serious infections caused by multi-resistant Gram-positive bacteria, including methicillin-resistant Staphylococcus aureus (MRSA) and vancomycin-resistant Enterococcus (VRE).",
+    "characteristics": ["Active Pharmaceutical Ingredient (API)", "Oxazolidinone antibiotic", "Effective against resistant Gram-positive bacteria", "White powder"],
+    "typical_properties": [{"name": "Assay (Purity)", "value": 98, "unit": "%"}],
+    "packaging_options": ["1kg tins", "5kg tins", "25kg drums"],
+    "applications": [{"industry": "Pharmaceuticals", "uses": ["Active Pharmaceutical Ingredient (API) for manufacturing medications to treat severe, drug-resistant bacterial infections."]}]
+  },
+  {
+    "id": "prod-chem-461432-26-8",
+    "name": "Dapagliflozin",
+    "other_names": ["Farxiga", "Forxiga"],
+    "cas_no": "461432-26-8",
+    "ec_number": "691-881-2",
+    "molecular_formula": "C21H25ClO6",
+    "description": "An Active Pharmaceutical Ingredient (API) that is an SGLT2 inhibitor. It is used to treat type 2 diabetes, heart failure, and chronic kidney disease by promoting the excretion of glucose in the urine.",
+    "characteristics": ["Active Pharmaceutical Ingredient (API)", "SGLT2 inhibitor", "Used for diabetes and heart failure", "White powder"],
+    "typical_properties": [{"name": "Assay (Purity)", "value": 98, "unit": "%"}],
+    "packaging_options": ["1kg tins", "5kg tins"],
+    "applications": [{"industry": "Pharmaceuticals", "uses": ["Active Pharmaceutical Ingredient (API) for manufacturing medications to treat type 2 diabetes, heart failure, and kidney disease."]}]
+  },
+  {
+    "id": "prod-chem-367-93-1",
+    "name": "IPTG",
+    "other_names": ["Isopropyl β-D-1-thiogalactopyranoside"],
+    "cas_no": "367-93-1",
+    "ec_number": "206-703-0",
+    "molecular_formula": "C9H18O5S",
+    "description": "A molecular biology reagent used as a molecular mimic of allolactose. It is used to induce the expression of genes under the control of the lac operon, making it a critical tool for protein expression in E. coli.",
+    "characteristics": ["Molecular biology reagent", "Inducer of the lac operon", "Used for protein expression", "White powder"],
+    "typical_properties": [{"name": "Assay (Purity)", "value": 98, "unit": "%"}],
+    "packaging_options": ["10g bottles", "100g bottles", "1kg tubs"],
+    "applications": [{"industry": "Biotechnology & Research", "uses": ["Inducing protein expression in recombinant E. coli systems.", "Used in blue-white screening for molecular cloning."]}]
+  },
+  {
+    "id": "prod-chem-1428450-95-6",
+    "name": "Isobutylamido thiazolyl resorcinol",
+    "other_names": ["Thiamidol"],
+    "cas_no": "1428450-95-6",
+    "ec_number": null,
+    "molecular_formula": "C13H14N2O3S",
+    "description": "A potent inhibitor of human tyrosinase, the enzyme responsible for melanin production. It is a patented active ingredient used in advanced cosmetic skincare products to reduce hyperpigmentation, dark spots, and melasma, resulting in a more even skin tone.",
+    "characteristics": ["Potent tyrosinase inhibitor", "Skin lightening and brightening agent", "Reduces hyperpigmentation", "White powder"],
+    "typical_properties": [{"name": "Assay (Purity)", "value": 98, "unit": "%"}],
+    "packaging_options": ["100g bags", "1kg bags"],
+    "applications": [{"industry": "Cosmetics & Personal Care", "uses": ["Active ingredient in serums, creams, and treatments for dark spots, melasma, and uneven skin tone."]}]
+  },
+  {
+    "id": "prod-chem-22427-39-0",
+    "name": "GINSENOSIDE RG1",
+    "other_names": ["Ginsenoside Rg1"],
+    "cas_no": "22427-39-0",
+    "ec_number": "607-013-1",
+    "molecular_formula": "C42H72O14",
+    "description": "A major protopanaxatriol-type ginsenoside saponin found in Panax ginseng. It is extensively studied for its neuroprotective, anti-inflammatory, and cardiovascular benefits, including promoting angiogenesis and improving cognitive function.",
+    "applications": [{"industry": "Nutraceuticals & Research", "uses": ["Dietary supplements for cognitive support and vitality.", "Pharmacological research on neurogenesis and cardiovascular health."]}]
+  },
+  {
+    "id": "prod-chem-52286-59-6",
+    "name": "GINSENOSIDE RE",
+    "other_names": ["Ginsenoside Re"],
+    "cas_no": "52286-59-6",
+    "ec_number": "610-853-9",
+    "molecular_formula": "C48H82O18",
+    "description": "One of the most abundant protopanaxatriol-type ginsenosides in Panax ginseng. It is known for its cardioprotective effects, including anti-arrhythmic and anti-hypertensive properties, as well as its antioxidant activities.",
+    "applications": [{"industry": "Nutraceuticals & Research", "uses": ["Supplements for cardiovascular health.", "Research into its effects on blood pressure and oxidative stress."]}]
+  },
+  {
+    "id": "prod-chem-38243-03-7",
+    "name": "20(R)-GINSENOSIDE RG3",
+    "other_names": ["(R)-Ginsenoside Rg3"],
+    "cas_no": "38243-03-7",
+    "ec_number": null,
+    "molecular_formula": "C42H72O13",
+    "description": "The 20(R) stereoisomer of Ginsenoside Rg3, a rare ginsenoside produced during the processing of ginseng. It is studied for its anti-cancer properties, particularly its ability to inhibit tumor angiogenesis and metastasis.",
+    "applications": [{"industry": "Pharmaceutical Research", "uses": ["Oncology research for its anti-angiogenic and anti-metastatic properties."]}]
+  },
+  {
+    "id": "prod-chem-14197-60-5",
+    "name": "GINSENOSIDE RG3",
+    "other_names": ["(S)-Ginsenoside Rg3"],
+    "cas_no": "14197-60-5",
+    "ec_number": "629-940-9",
+    "molecular_formula": "C42H72O13",
+    "description": "The 20(S) stereoisomer of Ginsenoside Rg3, a rare saponin found in processed ginseng (Red Ginseng). It is a well-researched compound known for its potent anti-tumor, neuroprotective, and anti-inflammatory activities.",
+    "applications": [{"industry": "Pharmaceutical Research & Nutraceuticals", "uses": ["Oncology research.", "Supplements for cognitive and immune support."]}]
+  },
+  {
+    "id": "prod-chem-126223-28-7",
+    "name": "GINSENOSIDE RG4",
+    "other_names": ["Ginsenoside Rg4"],
+    "cas_no": "126223-28-7",
+    "description": "A rare ginsenoside found in steamed or processed Panax ginseng. It is researched for its potential anti-inflammatory and anti-allergic effects.",
+    "applications": [{"industry": "Research", "uses": ["Studying its role in inflammation and allergic response modulation."]}]
+  },
+  {
+    "id": "prod-chem-186763-78-0",
+    "name": "GINSENOSIDE-RG5",
+    "other_names": ["Ginsenoside Rg5"],
+    "cas_no": "186763-78-0",
+    "molecular_formula": "C42H70O12",
+    "description": "A rare ginsenoside produced by the dehydration of Ginsenoside Rg3 during the steaming process of ginseng. It is studied for its potent anti-cancer effects, including the induction of apoptosis in cancer cells.",
+    "applications": [{"industry": "Pharmaceutical Research", "uses": ["Oncology research for its pro-apoptotic and anti-proliferative activities."]}]
+  },
+  {
+    "id": "prod-chem-78214-33-2",
+    "name": "GINSENOSIDE RH2",
+    "other_names": ["Ginsenoside Rh2"],
+    "cas_no": "78214-33-2",
+    "ec_number": "629-941-4",
+    "molecular_formula": "C36H62O8",
+    "description": "A rare protopanaxadiol-type ginsenoside found in processed ginseng. It is one of the most studied ginsenosides for its anti-cancer properties, including inhibiting proliferation, inducing apoptosis, and reversing multi-drug resistance in various cancer cell lines.",
+    "applications": [{"industry": "Pharmaceutical Research", "uses": ["Extensive research as a potential anti-cancer agent."]}]
+  },
+  {
+    "id": "prod-chem-52705-93-8",
+    "name": "GINSENOSIDE RD",
+    "other_names": ["Ginsenoside Rd"],
+    "cas_no": "52705-93-8",
+    "ec_number": "629-874-0",
+    "molecular_formula": "C48H82O18",
+    "description": "A major protopanaxadiol-type ginsenoside saponin from Panax ginseng. It is known for its significant neuroprotective effects and is studied for its potential in treating stroke and other neurodegenerative diseases.",
+    "applications": [{"industry": "Nutraceuticals & Research", "uses": ["Supplements for brain health.", "Research into stroke and neuroprotection."]}]
+  },
+  {
+    "id": "prod-chem-80418-24-2",
+    "name": "NOTOGINSENOSIDE R1",
+    "other_names": [],
+    "cas_no": "80418-24-2",
+    "ec_number": "629-839-4",
+    "molecular_formula": "C47H80O18",
+    "description": "A principal active saponin found in Panax notoginseng (Sanqi). It is known for its strong cardiovascular protective effects, including promoting blood circulation, inhibiting platelet aggregation, and protecting against myocardial ischemia.",
+    "applications": [{"industry": "Traditional Medicine & Research", "uses": ["Active ingredient in remedies for cardiovascular conditions.", "Pharmacological studies on hemostasis and thrombosis."]}]
+  },
+  {
+    "id": "prod-chem-118525-40-9",
+    "name": "ICARITIN",
+    "other_names": [],
+    "cas_no": "118525-40-9",
+    "molecular_formula": "C21H20O6",
+    "description": "A prenylflavonoid that is an aglycone of Icariin, the main active component of Horny Goat Weed (Epimedium). It exhibits higher bioavailability than Icariin and is studied for its potent estrogenic, neuroprotective, and anti-cancer activities.",
+    "applications": [{"industry": "Nutraceuticals & Research", "uses": ["Advanced supplements for bone health and libido.", "Research into its effects on hormone regulation and cancer."]}]
+  },
+  {
+    "id": "prod-chem-110642-44-9",
+    "name": "EPMEDIN C",
+    "other_names": ["Epimedin C"],
+    "cas_no": "110642-44-9",
+    "molecular_formula": "C39H50O19",
+    "description": "One of the major flavonoid glycosides found in the Epimedium genus (Horny Goat Weed), alongside Icariin and Epimedin A & B. It is believed to contribute to the overall therapeutic effects of the herb, including supporting sexual function and bone health.",
+    "applications": [{"industry": "Nutraceuticals & Research", "uses": ["Component of Horny Goat Weed extracts for male vitality.", "Marker compound for herbal product standardization."]}]
+  },
+  {
+    "id": "prod-chem-5240-95-9",
+    "name": "NOR-ICARITIN",
+    "other_names": [],
+    "cas_no": "5240-95-9",
+    "description": "A derivative of Icaritin, a flavonoid from the Epimedium species. It is studied for its biological activities.",
+    "applications": [{"industry": "Research", "uses": ["Pharmacological research on flavonoids and their derivatives."]}]
+  },
+  {
+    "id": "prod-chem-113558-15-9",
+    "name": "BAOHUOSIDE I",
+    "other_names": [],
+    "cas_no": "113558-15-9",
+    "molecular_formula": "C27H30O10",
+    "description": "A flavonoid glycoside that is a metabolite of Icariin. It exhibits various pharmacological activities and is studied for its potential therapeutic effects.",
+    "applications": [{"industry": "Research", "uses": ["Studying the metabolism and bioactivity of flavonoids from Epimedium."]}]
+  },
+  {
+    "id": "prod-chem-135293-13-9",
+    "name": "2'-O-RHAMNOSYLICARISIDE II",
+    "other_names": [],
+    "cas_no": "135293-13-9",
+    "molecular_formula": "C33H40O15",
+    "description": "A complex flavonoid glycoside isolated from plants of the Epimedium genus. It is one of the many active constituents believed to contribute to the plant's overall effects.",
+    "applications": [{"industry": "Research", "uses": ["Phytochemical research and standardization of herbal extracts."]}]
+  },
+  {
+    "id": "prod-chem-521-61-9",
+    "name": "EMODIN-3-METHYL ETHER",
+    "other_names": ["Physcion", "Parietin"],
+    "cas_no": "521-61-9",
+    "ec_number": "208-319-3",
+    "molecular_formula": "C16H12O5",
+    "description": "An anthraquinone compound found in many plants, such as rhubarb and lichens. It is studied for its anti-inflammatory, anti-fungal, and potential anti-cancer properties.",
+    "applications": [{"industry": "Research", "uses": ["Studying its pharmacological effects as an anti-inflammatory and anti-proliferative agent."]}]
+  },
+  {
+    "id": "prod-chem-481-74-3",
+    "name": "CHRYSOPHANIC ACID",
+    "other_names": ["Chrysophanol"],
+    "cas_no": "481-74-3",
+    "ec_number": "207-571-7",
+    "molecular_formula": "C15H10O4",
+    "description": "A natural anthraquinone found in the roots of rhubarb and other plants. It is known for its purgative, anti-inflammatory, and antimicrobial activities and is a key component in many traditional remedies.",
+    "applications": [{"industry": "Traditional Medicine & Research", "uses": ["Component of herbal extracts.", "Research into its anti-inflammatory and anti-cancer effects."]}]
+  },
+  {
+    "id": "prod-chem-470-17-7",
+    "name": "ISOALANTOLACTONE",
+    "other_names": [],
+    "cas_no": "470-17-7",
+    "ec_number": null,
+    "molecular_formula": "C15H20O2",
+    "description": "A sesquiterpene lactone isolated from plants like Inula helenium. It is an isomer of alantolactone and is researched for its potent anti-cancer, anti-inflammatory, and antimicrobial properties.",
+    "applications": [{"industry": "Pharmaceutical Research", "uses": ["Oncology and immunology research."]}]
+  },
+  {
+    "id": "prod-chem-73069-25-7",
+    "name": "PRAERUPTORIN A",
+    "other_names": [],
+    "cas_no": "73069-25-7",
+    "molecular_formula": "C21H22O7",
+    "description": "A pyranocoumarin compound isolated from the root of Peucedanum praeruptorum Dunn. It is studied for its vasorelaxant, anti-platelet, and calcium channel blocking activities.",
+    "applications": [{"industry": "Research", "uses": ["Pharmacological studies on cardiovascular agents."]}]
+  },
+  {
+    "id": "prod-chem-305-01-1",
+    "name": "ESCULETIN",
+    "other_names": ["Aesculetin"],
+    "cas_no": "305-01-1",
+    "ec_number": "206-163-9",
+    "molecular_formula": "C9H6O4",
+    "description": "A derivative of coumarin, found in plants like horse chestnut. It is a natural product studied for its antioxidant, anti-inflammatory, and vasoprotective properties.",
+    "applications": [{"industry": "Research", "uses": ["Studying its effects on inflammation and vascular health."]}]
+  },
+  {
+    "id": "prod-chem-58749-22-7",
+    "name": "LICOCHALCONE-A",
+    "other_names": ["Licochalcone A"],
+    "cas_no": "58749-22-7",
+    "molecular_formula": "C21H22O4",
+    "description": "A major chalconoid isolated from the root of licorice (Glycyrrhiza inflata). It is widely used in cosmetic and dermatological products for its potent anti-inflammatory, skin-soothing, and oil-controlling properties.",
+    "applications": [{"industry": "Cosmetics & Personal Care", "uses": ["Active ingredient in skincare for sensitive and acne-prone skin."]}]
+  },
+  {
+    "id": "prod-chem-15291-75-5",
+    "name": "GINKGOLIDE A",
+    "other_names": [],
+    "cas_no": "15291-75-5",
+    "ec_number": null,
+    "molecular_formula": "C20H24O9",
+    "description": "A unique trilactone diterpenoid and one of the primary active components of Ginkgo biloba extract. It is a potent antagonist of platelet-activating factor (PAF), contributing to the extract's effects on circulation and cognitive function.",
+    "applications": [{"industry": "Nutraceuticals & Research", "uses": ["Key bioactive in Ginkgo biloba supplements.", "Research into PAF antagonism."]}]
+  },
+  {
+    "id": "prod-chem-15291-77-7",
+    "name": "GINKGOLIDE B",
+    "other_names": [],
+    "cas_no": "15291-77-7",
+    "ec_number": "629-918-7",
+    "molecular_formula": "C20H24O10",
+    "description": "A bioactive terpenoid trilactone from Ginkgo biloba. Like other ginkgolides, it is a potent inhibitor of platelet-activating factor (PAF) and is a key contributor to the plant's therapeutic properties.",
+    "applications": [{"industry": "Nutraceuticals & Research", "uses": ["Marker compound and active ingredient in Ginkgo biloba extracts."]}]
+  },
+  {
+    "id": "prod-chem-33570-04-6",
+    "name": "BILOBALIDE",
+    "other_names": [],
+    "cas_no": "33570-04-6",
+    "ec_number": "629-943-5",
+    "molecular_formula": "C15H18O8",
+    "description": "A major terpene trilactone found in Ginkgo biloba leaves. While less active as a PAF antagonist than ginkgolides, it is studied for its neuroprotective effects and contributes significantly to the overall activity of Ginkgo extracts.",
+    "applications": [{"industry": "Nutraceuticals & Research", "uses": ["Major constituent of standardized Ginkgo biloba extracts.", "Research on neuroprotection."]}]
+  },
+  {
+    "id": "prod-chem-61276-17-3",
+    "name": "VERBASCOSIDE",
+    "other_names": ["Acteoside"],
+    "cas_no": "61276-17-3",
+    "ec_number": "629-928-8",
+    "molecular_formula": "C29H36O15",
+    "description": "A phenylethanoid glycoside found in a wide variety of plants. It is known for its strong antioxidant, anti-inflammatory, and neuroprotective properties.",
+    "applications": [{"industry": "Nutraceuticals & Cosmetics", "uses": ["Active ingredient in supplements and skincare products for antioxidant and anti-inflammatory benefits."]}]
+  },
+  {
+    "id": "prod-chem-63-75-2",
+    "name": "ARECOLINE",
+    "other_names": [],
+    "cas_no": "63-75-2",
+    "ec_number": "200-565-3",
+    "molecular_formula": "C8H13NO2",
+    "description": "The primary active alkaloid found in the areca nut. It is a parasympathomimetic agent that acts as an agonist at muscarinic acetylcholine receptors. It has psychoactive properties and is studied for its various pharmacological effects.",
+    "applications": [{"industry": "Research", "uses": ["Pharmacological tool for studying the cholinergic system."]}]
+  },
+  {
+    "id": "prod-chem-20283-92-5",
+    "name": "ROSMARINIC ACID",
+    "other_names": [],
+    "cas_no": "20283-92-5",
+    "ec_number": "606-486-1",
+    "molecular_formula": "C18H16O8",
+    "description": "A polyphenol and an ester of caffeic acid, found in numerous culinary herbs such as rosemary, sage, and mint. It is known for its potent antioxidant, anti-inflammatory, and antimicrobial properties.",
+    "applications": [{"industry": "Nutraceuticals & Food", "uses": ["Dietary supplements for antioxidant support.", "Natural preservative in food products."]}]
+  },
+  {
+    "id": "prod-chem-6147-11-1",
+    "name": "MANGOSTIN",
+    "other_names": ["Alpha-Mangostin"],
+    "cas_no": "6147-11-1",
+    "ec_number": "629-947-7",
+    "molecular_formula": "C24H26O6",
+    "description": "The most abundant xanthone compound isolated from the pericarp (rind) of the mangosteen fruit. It is renowned for its powerful antioxidant, anti-inflammatory, and potential anti-cancer properties.",
+    "applications": [{"industry": "Nutraceuticals & Research", "uses": ["Active ingredient in high-potency mangosteen supplements.", "Research into its broad pharmacological activities."]}]
+  },
+  {
+    "id": "prod-chem-970-74-1",
+    "name": "(-)-EPIGALLOCATECHIN",
+    "other_names": ["EGC"],
+    "cas_no": "970-74-1",
+    "ec_number": "629-875-6",
+    "molecular_formula": "C15H14O7",
+    "description": "A type of catechin, a flavonoid found abundantly in green tea. It is a powerful antioxidant and is one of the key polyphenols contributing to the health benefits of green tea.",
+    "applications": [{"industry": "Nutraceuticals & Research", "uses": ["Component of green tea extracts.", "Studied for its antioxidant and chemopreventive properties."]}]
+  },
+  {
+    "id": "prod-chem-88901-36-4",
+    "name": "MOGROSIDE V",
+    "other_names": [],
+    "cas_no": "88901-36-4",
+    "molecular_formula": "C60H102O29",
+    "description": "The primary sweet component of the monk fruit (Luo Han Guo). It is a triterpenoid glycoside used as a natural, zero-calorie, high-intensity sweetener, and is studied for its antioxidant properties.",
+    "applications": [{"industry": "Food & Beverage", "uses": ["Natural high-intensity sweetener in food products and tabletop sweeteners."]}]
+  },
+  {
+    "id": "prod-chem-16830-15-2",
+    "name": "ASIATICOSIDE",
+    "other_names": [],
+    "cas_no": "16830-15-2",
+    "ec_number": "240-851-7",
+    "molecular_formula": "C48H78O19",
+    "description": "A major triterpenoid saponin found in the plant Centella asiatica (Gotu Kola). It is widely used in cosmetics and dermatology for its potent wound-healing, collagen-stimulating, and anti-inflammatory properties.",
+    "applications": [{"industry": "Cosmetics & Personal Care", "uses": ["Active ingredient in skin repair creams, anti-aging serums, and wound healing formulations."]}]
+  },
+  {
+    "id": "prod-chem-73-03-0",
+    "name": "CORDYCEPIN",
+    "other_names": ["3'-Deoxyadenosine"],
+    "cas_no": "73-03-0",
+    "ec_number": "200-791-1",
+    "molecular_formula": "C10H13N5O3",
+    "description": "A nucleoside analogue and the primary bioactive compound found in Cordyceps mushrooms. It is a research chemical studied for its wide range of biological activities, including anti-tumor, anti-inflammatory, and immunomodulatory effects.",
+    "applications": [{"industry": "Research", "uses": ["Pharmacological studies in oncology, immunology, and inflammation."]}]
+  },
+  {
+    "id": "prod-chem-65995-63-3",
+    "name": "PUNICALAGIN",
+    "other_names": [],
+    "cas_no": "65995-63-3",
+    "ec_number": "630-128-4",
+    "molecular_formula": "C48H28O30",
+    "description": "A large polyphenol (an ellagitannin) that is the most abundant antioxidant in pomegranates. It is responsible for the majority of the fruit's antioxidant and health benefits, including cardiovascular protection and anti-inflammatory effects.",
+    "applications": [{"industry": "Nutraceuticals & Research", "uses": ["High-potency pomegranate extracts for antioxidant support.", "Research on cardiovascular health."]}]
+  },
+  {
+    "id": "prod-chem-79916-77-1",
+    "name": "FORSYTHOSIDE A",
+    "other_names": [],
+    "cas_no": "79916-77-1",
+    "molecular_formula": "C29H36O15",
+    "description": "A major phenylethanoid glycoside isolated from the fruits of Forsythia suspensa. It exhibits strong antioxidant, anti-inflammatory, and antiviral activities and is a key active component of the traditional medicine Lianqiao.",
+    "applications": [{"industry": "Traditional Medicine & Research", "uses": ["Standardization of Forsythia extracts.", "Research into its antiviral and anti-inflammatory mechanisms."]}]
+  },
+  {
+    "id": "prod-chem-482-36-0",
+    "name": "HYPEROSIDE",
+    "other_names": ["Quercetin 3-O-galactoside"],
+    "cas_no": "482-36-0",
+    "ec_number": "207-578-5",
+    "molecular_formula": "C21H20O12",
+    "description": "A flavonoid glycoside found in many plants, including St. John's Wort. It is studied for its antioxidant, anti-inflammatory, and cardioprotective effects.",
+    "applications": [{"industry": "Nutraceuticals & Research", "uses": ["Component of herbal extracts.", "Pharmacological research."]}]
+  },
+  {
+    "id": "prod-chem-7689-03-4",
+    "name": "CAMPTOTHECIN",
+    "other_names": ["CPT"],
+    "cas_no": "7689-03-4",
+    "ec_number": "628-831-7",
+    "molecular_formula": "C20H16N2O4",
+    "description": "A cytotoxic quinoline alkaloid that inhibits the DNA enzyme topoisomerase I. It is a natural product that serves as the lead compound for the synthesis of several semi-synthetic anti-cancer drugs, such as Irinotecan and Topotecan.",
+    "applications": [{"industry": "Pharmaceuticals & Research", "uses": ["Starting material for the synthesis of camptothecin-derived anti-cancer drugs.", "Research tool in oncology."]}]
+  },
+  {
+    "id": "prod-chem-512-04-9",
+    "name": "DIOSGENIN",
+    "other_names": [],
+    "cas_no": "512-04-9",
+    "ec_number": "208-134-3",
+    "molecular_formula": "C27H42O3",
+    "description": "A steroidal saponin extracted from the tubers of Dioscorea species (wild yam). It is a crucial precursor in the semi-synthesis of a vast number of steroid hormones, including progesterone and cortisone.",
+    "applications": [{"industry": "Pharmaceuticals", "uses": ["Key starting material for the industrial production of steroid hormones."]}]
+  },
+  {
+    "id": "prod-chem-65-19-0",
+    "name": "YOHIMBINE HYDROCHLORIDE",
+    "other_names": ["Yohimbine HCl"],
+    "cas_no": "65-19-0",
+    "ec_number": "200-600-4",
+    "molecular_formula": "C21H27ClN2O3",
+    "description": "The hydrochloride salt of Yohimbine, an indole alkaloid from the bark of the Yohimbe tree. It acts as an alpha-2 adrenergic antagonist and is used in supplements for fat loss and as a treatment for erectile dysfunction.",
+    "applications": [{"industry": "Dietary Supplements & Pharmaceuticals", "uses": ["Fat loss supplements.", "Medications for erectile dysfunction."]}]
+  },
+  {
+    "id": "prod-chem-65666-07-1",
+    "name": "SILIBININ",
+    "other_names": ["Silybin"],
+    "cas_no": "65666-07-1",
+    "ec_number": "245-302-5",
+    "molecular_formula": "C25H22O10",
+    "description": "The major active constituent of Silymarin, the extract from milk thistle seeds. It is a flavonolignan known for its potent hepatoprotective (liver-protecting) and antioxidant properties.",
+    "applications": [{"industry": "Nutraceuticals", "uses": ["High-potency milk thistle supplements for liver health."]}]
+  },
+  {
+    "id": "prod-chem-518-28-5",
+    "name": "PODOPHYLLOTOXIN",
+    "other_names": [],
+    "cas_no": "518-28-5",
+    "ec_number": "208-250-9",
+    "molecular_formula": "C22H22O8",
+    "description": "A lignan isolated from the roots of Podophyllum plants. It is a potent antiviral and antimitotic agent used topically to treat genital warts. It also serves as the chemical precursor for the semi-synthesis of the important anti-cancer drugs Etoposide and Teniposide.",
+    "applications": [{"industry": "Pharmaceuticals", "uses": ["Topical treatment for genital warts.", "Key precursor for the synthesis of Etoposide."]}]
+  },
+  {
+    "id": "prod-chem-52-01-7",
+    "name": "SPIRONOLACTONE",
+    "other_names": ["Aldactone"],
+    "cas_no": "52-01-7",
+    "ec_number": "200-133-6",
+    "molecular_formula": "C24H32O4S",
+    "description": "A potassium-sparing diuretic and aldosterone antagonist (API) used to treat high blood pressure, fluid retention, and heart failure. It also has antiandrogenic effects used for treating acne and hirsutism.",
+    "applications": [{"industry": "Pharmaceuticals", "uses": ["Active Pharmaceutical Ingredient (API) for medications for hypertension, heart failure, and hormonal acne."]}]
+  },
+  {
+    "id": "prod-chem-57-83-0",
+    "name": "PROGESTERONE",
+    "other_names": [],
+    "cas_no": "57-83-0",
+    "ec_number": "200-350-6",
+    "molecular_formula": "C21H30O2",
+    "description": "A naturally occurring steroid hormone involved in the menstrual cycle, pregnancy, and embryogenesis. As an API, it is used in hormone replacement therapy and to support pregnancy.",
+    "applications": [{"industry": "Pharmaceuticals", "uses": ["Active Pharmaceutical Ingredient (API) for hormone replacement therapy and fertility treatments."]}]
+  },
+  {
+    "id": "prod-chem-107868-30-4",
+    "name": "EXEMESTANE",
+    "other_names": ["Aromasin"],
+    "cas_no": "107868-30-4",
+    "ec_number": "600-863-5",
+    "molecular_formula": "C20H24O2",
+    "description": "An irreversible steroidal aromatase inhibitor (API). It is used to treat hormone-receptor-positive breast cancer in postmenopausal women.",
+    "applications": [{"industry": "Pharmaceuticals", "uses": ["Active Pharmaceutical Ingredient (API) for treating breast cancer."]}]
+  },
+  {
+    "id": "prod-chem-152-62-5",
+    "name": "DYDROGESTERONE",
+    "other_names": ["Duphaston"],
+    "cas_no": "152-62-5",
+    "ec_number": "205-809-2",
+    "molecular_formula": "C21H28O2",
+    "description": "A synthetic progestogen hormone that is structurally related to progesterone. It is used to treat a variety of gynecological conditions, including menstrual disorders and infertility.",
+    "applications": [{"industry": "Pharmaceuticals", "uses": ["Active Pharmaceutical Ingredient (API) for treating menstrual disorders and supporting pregnancy."]}]
+  },
+  {
+    "id": "prod-chem-1825352-65-5",
+    "name": "RISDIPLAM",
+    "other_names": ["Evrysdi"],
+    "cas_no": "1825352-65-5",
+    "ec_number": null,
+    "molecular_formula": "C22H23N5O3",
+    "description": "A survival of motor neuron 2 (SMN2) splicing modifier (API). It is an oral medication used to treat spinal muscular atrophy (SMA) in adults and children.",
+    "applications": [{"industry": "Pharmaceuticals", "uses": ["Active Pharmaceutical Ingredient (API) for treating spinal muscular atrophy."]}]
+  },
+  {
+    "id": "prod-chem-171596-29-5",
+    "name": "TADALAFIL",
+    "other_names": ["Cialis"],
+    "cas_no": "171596-29-5",
+    "ec_number": "680-045-3",
+    "molecular_formula": "C22H19N3O4",
+    "description": "An Active Pharmaceutical Ingredient (API) that acts as a phosphodiesterase type 5 (PDE5) inhibitor. It is widely used to treat erectile dysfunction and benign prostatic hyperplasia (BPH).",
+    "applications": [{"industry": "Pharmaceuticals", "uses": ["Active Pharmaceutical Ingredient (API) for medications treating erectile dysfunction and BPH."]}]
+  },
+  {
+    "id": "prod-chem-148553-50-8",
+    "name": "PREGABALIN",
+    "other_names": ["Lyrica"],
+    "cas_no": "148553-50-8",
+    "ec_number": "604-639-1",
+    "molecular_formula": "C8H17NO2",
+    "description": "An anticonvulsant and anxiolytic drug (API) that is a gabapentinoid. It is used to treat neuropathic pain, fibromyalgia, epilepsy, and generalized anxiety disorder.",
+    "applications": [{"industry": "Pharmaceuticals", "uses": ["Active Pharmaceutical Ingredient (API) for treating neuropathic pain, fibromyalgia, and anxiety."]}]
+  },
+  {
+    "id": "prod-chem-112809-51-5",
+    "name": "LETROZOLE",
+    "other_names": ["Femara"],
+    "cas_no": "112809-51-5",
+    "ec_number": "601-204-1",
+    "molecular_formula": "C17H11N5",
+    "description": "A non-steroidal aromatase inhibitor (API) used for the treatment of hormone-receptor-positive breast cancer in postmenopausal women.",
+    "applications": [{"industry": "Pharmaceuticals", "uses": ["Active Pharmaceutical Ingredient (API) for treating breast cancer."]}]
+  },
+  {
+    "id": "prod-chem-75747-14-7",
+    "name": "17-AAG",
+    "other_names": ["Tanespimycin", "17-(Allylamino)-17-demethoxygeldanamycin"],
+    "cas_no": "75747-14-7",
+    "ec_number": "629-689-5",
+    "molecular_formula": "C31H43N3O8",
+    "description": "A semi-synthetic derivative of the antibiotic Geldanamycin. It is a potent inhibitor of Heat Shock Protein 90 (Hsp90), a molecular chaperone critical for the stability of many cancer-promoting proteins. It is used as a research chemical in oncology.",
+    "applications": [{"industry": "Pharmaceutical Research", "uses": ["Studying Hsp90 inhibition as a therapeutic strategy for cancer.", "Oncology and cell biology research."]}]
+  },
+  {
+    "id": "prod-chem-53-19-0",
+    "name": "MITOTAN",
+    "other_names": ["Lysodren"],
+    "cas_no": "53-19-0",
+    "ec_number": "200-169-7",
+    "molecular_formula": "C14H10Cl4",
+    "description": "An adrenal cytotoxic agent (API) used in the treatment of adrenocortical carcinoma (cancer of the adrenal gland) and Cushing's syndrome. It is a derivative of the insecticide DDT.",
+    "applications": [{"industry": "Pharmaceuticals", "uses": ["Active Pharmaceutical Ingredient (API) for manufacturing medications to treat adrenal gland cancer."]}]
+  },
+  {
+    "id": "prod-chem-569351-91-3",
+    "name": "SCH 446132",
+    "other_names": [],
+    "cas_no": "569351-91-3",
+    "molecular_formula": "C23H23N7O2",
+    "description": "A research chemical that acts as a potent and selective antagonist for the adenosine A2A receptor. It is used in neuroscience research to study the role of this receptor in conditions like Parkinson's disease and in immuno-oncology.",
+    "applications": [{"industry": "Research", "uses": ["Pharmacological tool for studying the adenosine A2A receptor pathway."]}]
+  },
+  {
+    "id": "prod-chem-77191-36-7",
+    "name": "NEFIRACETAM",
+    "other_names": [],
+    "cas_no": "77191-36-7",
+    "ec_number": "629-878-2",
+    "molecular_formula": "C14H18N2O2",
+    "description": "A nootropic compound of the racetam family. It is studied for its potential cognitive-enhancing effects, particularly in improving memory and learning, by modulating various neurotransmitter systems.",
+    "applications": [{"industry": "Research & Nootropics", "uses": ["Studying cognitive enhancement and neuroprotection.", "Investigational drug for dementia."]}]
+  },
+  {
+    "id": "prod-chem-94-09-7",
+    "name": "BENZOCAINE",
+    "other_names": ["Ethyl aminobenzoate"],
+    "cas_no": "94-09-7",
+    "ec_number": "202-303-5",
+    "molecular_formula": "C9H11NO2",
+    "description": "An ester local anesthetic (API) commonly used as a topical pain reliever. It is the active ingredient in many over-the-counter anesthetic ointments, throat lozenges, and ear drops.",
+    "applications": [{"industry": "Pharmaceuticals", "uses": ["Active ingredient in topical anesthetics for sunburn, insect bites, and sore throats."]}]
+  },
+  {
+    "id": "prod-chem-14252-80-3",
+    "name": "BUPIVACAINE HYDROCHLORIDE",
+    "other_names": ["Marcaine"],
+    "cas_no": "14252-80-3",
+    "ec_number": "238-129-9",
+    "molecular_formula": "C18H29ClN2O",
+    "description": "The hydrochloride salt of Bupivacaine, a long-acting local anesthetic of the amide type. It is used to provide prolonged numbness during surgical procedures, labor (epidurals), and for postoperative pain management.",
+    "applications": [{"industry": "Pharmaceuticals", "uses": ["Active Pharmaceutical Ingredient (API) for manufacturing long-acting local and regional anesthetics."]}]
+  },
+  {
+    "id": "prod-chem-330784-47-9",
+    "name": "AVANAFIL",
+    "other_names": ["Stendra"],
+    "cas_no": "330784-47-9",
+    "ec_number": "688-297-5",
+    "molecular_formula": "C23H26ClN7O3",
+    "description": "An Active Pharmaceutical Ingredient (API) that is a phosphodiesterase type 5 (PDE5) inhibitor. It is a fast-acting medication used for the treatment of erectile dysfunction.",
+    "applications": [{"industry": "Pharmaceuticals", "uses": ["Active Pharmaceutical Ingredient (API) for manufacturing medications to treat erectile dysfunction."]}]
+  },
+  {
+    "id": "prod-chem-138112-76-2",
+    "name": "AGOMELATINE",
+    "other_names": ["Valdoxan"],
+    "cas_no": "138112-76-2",
+    "ec_number": "629-876-1",
+    "molecular_formula": "C15H17NO2",
+    "description": "An atypical antidepressant (API) that acts as a melatonergic agonist (MT1 and MT2 receptors) and a serotonergic antagonist (5-HT2C receptor). It is used to treat major depressive disorder.",
+    "applications": [{"industry": "Pharmaceuticals", "uses": ["Active Pharmaceutical Ingredient (API) for manufacturing antidepressant medications."]}]
+  },
+  {
+    "id": "prod-chem-72432-10-1",
+    "name": "ANIRACETAM",
+    "other_names": [],
+    "cas_no": "72432-10-1",
+    "ec_number": "276-724-4",
+    "molecular_formula": "C12H13NO3",
+    "description": "A fat-soluble nootropic compound of the racetam class. It is studied for its cognitive-enhancing and anxiolytic properties, believed to work by modulating the AMPA receptor.",
+    "applications": [{"industry": "Research & Nootropics", "uses": ["Studying its effects on memory, creativity, and anxiety."]}]
+  },
+  {
+    "id": "prod-chem-7491-74-9",
+    "name": "PIRACETAM",
+    "other_names": ["Nootropil"],
+    "cas_no": "7491-74-9",
+    "ec_number": "231-312-9",
+    "molecular_formula": "C6H10N2O2",
+    "description": "The original nootropic compound from which the racetam family is derived. It is used in some countries to treat cognitive impairment and is widely studied for its effects on memory and brain function.",
+    "applications": [{"industry": "Pharmaceuticals & Nootropics", "uses": ["Treatment of cognitive disorders.", "Dietary supplement for cognitive enhancement."]}]
+  },
+  {
+    "id": "prod-chem-95-25-0",
+    "name": "CHLORZOXAZONE",
+    "other_names": ["Paraflex"],
+    "cas_no": "95-25-0",
+    "ec_number": "202-403-9",
+    "molecular_formula": "C7H4ClNO2",
+    "description": "A centrally acting muscle relaxant (API) used to treat muscle spasms and the resulting pain or discomfort. It is often prescribed along with rest and physical therapy.",
+    "applications": [{"industry": "Pharmaceuticals", "uses": ["Active Pharmaceutical Ingredient (API) for manufacturing muscle relaxant medications."]}]
+  },
+  {
+    "id": "prod-chem-1134-47-0",
+    "name": "BACLOFEN",
+    "other_names": ["Lioresal"],
+    "cas_no": "1134-47-0",
+    "ec_number": "214-486-9",
+    "molecular_formula": "C10H12ClNO2",
+    "description": "A muscle relaxant and antispasmodic agent (API). It is a derivative of the neurotransmitter GABA and is used to treat spasticity from conditions like multiple sclerosis and spinal cord injuries.",
+    "applications": [{"industry": "Pharmaceuticals", "uses": ["Active Pharmaceutical Ingredient (API) for manufacturing medications to treat muscle spasticity."]}]
+  },
+  {
+    "id": "prod-chem-118-48-9",
+    "name": "ISATOIC ANHYDRIDE",
+    "other_names": [],
+    "cas_no": "118-48-9",
+    "ec_number": "204-255-0",
+    "molecular_formula": "C8H5NO3",
+    "description": "A versatile chemical intermediate used in the synthesis of a wide range of products, including anthranilate esters (flavor and fragrance), agrochemicals, and pharmaceuticals.",
+    "applications": [{"industry": "Chemical Synthesis", "uses": ["Intermediate for producing agrochemicals, dyes, and pharmaceuticals."]}]
+  },
+  {
+    "id": "prod-chem-306-08-1",
+    "name": "HOMOVANILLIC ACID",
+    "other_names": ["HVA"],
+    "cas_no": "306-08-1",
+    "ec_number": "206-179-8",
+    "molecular_formula": "C9H10O4",
+    "description": "The major catecholamine metabolite produced from the breakdown of dopamine in the brain. It is used as a laboratory reagent and its levels in cerebrospinal fluid are measured as a marker of dopamine metabolism.",
+    "applications": [{"industry": "Clinical Diagnostics & Research", "uses": ["Biomarker for measuring dopamine turnover.", "Analytical standard."]}]
+  },
+  {
+    "id": "prod-chem-298-46-4",
+    "name": "CARBAMAZEPINE",
+    "other_names": ["Tegretol"],
+    "cas_no": "298-46-4",
+    "ec_number": "206-062-7",
+    "molecular_formula": "C15H12N2O",
+    "description": "An Active Pharmaceutical Ingredient (API) that is an anticonvulsant and mood-stabilizing drug. It is primarily used in the treatment of epilepsy and neuropathic pain.",
+    "applications": [{"industry": "Pharmaceuticals", "uses": ["Active Pharmaceutical Ingredient (API) for manufacturing anti-epileptic and mood-stabilizing medications."]}]
+  },
+  {
+    "id": "prod-chem-3-METHOXY-2-METHYLBENZOIC ACID",
+    "other_names": [],
+    "cas_no": "55289-06-0",
+    "ec_number": "259-573-0",
+    "molecular_formula": "C9H10O3",
+    "description": "A substituted benzoic acid derivative used as a building block in organic synthesis, particularly for the creation of complex pharmaceutical and agrochemical molecules.",
+    "applications": [{"industry": "Chemical Synthesis", "uses": ["Intermediate for pharmaceuticals and specialty chemicals."]}]
+  },
+  {
+    "id": "prod-chem-142-83-6",
+    "name": "(E,E)-2,4-HEXADIENAL",
+    "other_names": [],
+    "cas_no": "142-83-6",
+    "ec_number": "205-564-3",
+    "molecular_formula": "C6H8O",
+    "description": "An organic compound that is a key component of the aroma of many foods. It has a powerful, green, fatty odor and is used as a flavoring agent.",
+    "applications": [{"industry": "Flavor & Fragrance", "uses": ["Food flavoring agent."]}]
+  },
+  {
+    "id": "prod-chem-14400-67-0",
+    "name": "2,5-DIMETHYL-3(2H)-FURANONE",
+    "other_names": ["Furaneol", "Strawberry furanone"],
+    "cas_no": "14400-67-0",
+    "ec_number": "238-369-6",
+    "molecular_formula": "C6H8O2",
+    "description": "A natural organic compound that is an extremely important component of the flavor and aroma of strawberries and pineapples. It is used as a potent flavoring agent in the food industry.",
+    "applications": [{"industry": "Flavor & Fragrance", "uses": ["Key component in strawberry and pineapple flavor formulations."]}]
+  },
+  {
+    "id": "prod-chem-4312-99-6",
+    "name": "1-OCTEN-3-ONE",
+    "other_names": ["Mushroom ketone"],
+    "cas_no": "4312-99-6",
+    "ec_number": "224-327-5",
+    "molecular_formula": "C8H14O",
+    "description": "An organic compound responsible for the typical metallic, mushroom-like odor of many fungi. It is used as a powerful flavoring and fragrance ingredient.",
+    "applications": [{"industry": "Flavor & Fragrance", "uses": ["Component of mushroom, cheese, and lavender flavorings and fragrances."]}]
+  },
+  {
+    "id": "prod-chem-467214-21-7",
+    "name": "17-DMAG",
+    "other_names": ["Alvespimycin"],
+    "cas_no": "467214-21-7",
+    "ec_number": "808-124-7",
+    "molecular_formula": "C32H46N4O8",
+    "description": "A more water-soluble and potent derivative of 17-AAG. It is an inhibitor of Heat Shock Protein 90 (Hsp90) and is used as a research chemical in oncology to study its anti-tumor effects.",
+    "applications": [{"industry": "Pharmaceutical Research", "uses": ["Studying Hsp90 inhibition in cancer therapy."]}]
+  },
+  {
+    "id": "prod-chem-22790-82-5",
+    "name": "5-(1-METHYL-PYRROLIDIN-2-YL)-PYRIDIN-2-YLAMINE",
+    "other_names": ["Varenicline related compound"],
+    "cas_no": "22790-82-5",
+    "description": "A chemical intermediate used in the synthesis of various pharmaceutical compounds, including those structurally related to Varenicline.",
+    "applications": [{"industry": "Pharmaceuticals", "uses": ["Intermediate in drug synthesis."]}]
+  },
+  {
+    "id": "prod-chem-4-AMINOBENZOIC ACID",
+    "other_names": ["PABA", "para-Aminobenzoic acid"],
+    "cas_no": "150-13-0",
+    "ec_number": "205-753-0",
+    "molecular_formula": "C7H7NO2",
+    "description": "An organic compound that is a component of the folic acid molecule. It was formerly used in sunscreens as a UVB filter and is used as an intermediate in the synthesis of folate, dyes, and some local anesthetics.",
+    "applications": [{"industry": "Chemical Synthesis", "uses": ["Intermediate for producing dyes and pharmaceuticals."]}, {"industry": "Dietary Supplements", "uses": ["Nutritional supplement."]}]
+  },
+  {
+    "id": "prod-pep-2023788-19-2",
+    "name": "TIRZEPATIDE",
+    "other_names": ["Mounjaro", "Zepbound"],
+    "cas_no": "2023788-19-2",
+    "ec_number": null,
+    "molecular_formula": "C225H348N48O68",
+    "description": "A dual glucose-dependent insulinotropic polypeptide (GIP) and glucagon-like peptide-1 (GLP-1) receptor agonist (API). It is used to treat type 2 diabetes and for weight loss.",
+    "applications": [{"industry": "Pharmaceuticals", "uses": ["Active Pharmaceutical Ingredient (API) for manufacturing medications for type 2 diabetes and obesity."]}]
+  },
+  {
+    "id": "prod-pep-2381089-83-2",
+    "name": "RETATRUTIDE",
+    "other_names": ["LY3437943"],
+    "cas_no": "2381089-83-2",
+    "ec_number": null,
+    "molecular_formula": "C221H343N47O67",
+    "description": "An investigational triple agonist peptide (API) that targets the GIP, GLP-1, and glucagon receptors. It is under development for the treatment of obesity and type 2 diabetes.",
+    "applications": [{"industry": "Pharmaceuticals (Investigational)", "uses": ["Development of medications for obesity and metabolic disorders."]}]
+  },
+  {
+    "id": "prod-pep-1415456-99-3",
+    "name": "CAGRILINTIDE",
+    "other_names": [],
+    "cas_no": "1415456-99-3",
+    "description": "An investigational long-acting amylin analogue. It is being studied, often in combination with GLP-1 agonists like Semaglutide, for its potential in weight management and obesity treatment.",
+    "applications": [{"industry": "Research & Development (Investigational)", "uses": ["Studies on obesity and weight management, often in combination with other metabolic peptides."]}]
   }
 ]

@@ -16,15 +16,60 @@
       "Surface activity (acts as a protective colloid, emulsion stabilizer, film-forming agent, and dispersant)."
     ],
     "typical_properties": [
-      { "name": "Appearance", "value": "White or slight off-white granular powder", "unit": null },
-      { "name": "Methoxy content", "min_value": 19, "max_value": 33, "unit": "%" },
-      { "name": "Hydroxypropoxy content", "min_value": 7, "max_value": 12, "unit": "%" },
-      { "name": "Viscosity", "min_value": 400, "max_value": 200000, "unit": "cps", "measurement_details": "measured in 2% aqueous solution at 20°C by NDJ-1 viscometer" },
-      { "name": "Moisture content", "value": 5, "unit": "%", "qualifier": "≤" },
-      { "name": "Ash content", "value": 5, "unit": "%", "qualifier": "≤" },
-      { "name": "pH Value", "min_value": 5, "max_value": 8, "unit": null },
-      { "name": "Degree of Fineness", "value": 99, "unit": "%", "qualifier": ">" },
-      { "name": "Water-insoluble", "value": 0.5, "unit": "%", "qualifier": "<" }
+      {
+        "name": "Appearance",
+        "value": "White or slight off-white granular powder",
+        "unit": null
+      },
+      {
+        "name": "Methoxy content",
+        "min_value": 19,
+        "max_value": 33,
+        "unit": "%"
+      },
+      {
+        "name": "Hydroxypropoxy content",
+        "min_value": 7,
+        "max_value": 12,
+        "unit": "%"
+      },
+      {
+        "name": "Viscosity",
+        "min_value": 400,
+        "max_value": 200000,
+        "unit": "cps",
+        "measurement_details": "measured in 2% aqueous solution at 20°C by NDJ-1 viscometer"
+      },
+      {
+        "name": "Moisture content",
+        "value": 5,
+        "unit": "%",
+        "qualifier": "≤"
+      },
+      {
+        "name": "Ash content",
+        "value": 5,
+        "unit": "%",
+        "qualifier": "≤"
+      },
+      {
+        "name": "pH Value",
+        "min_value": 5,
+        "max_value": 8,
+        "unit": null
+      },
+      {
+        "name": "Degree of Fineness",
+        "value": 99,
+        "unit": "%",
+        "qualifier": ">"
+      },
+      {
+        "name": "Water-insoluble",
+        "value": 0.5,
+        "unit": "%",
+        "qualifier": "<"
+      }
     ],
     "packaging_options": [
       "Polyethylene (PE) film bag enclosed in composite film bag waterproof",
@@ -77,12 +122,42 @@
       "Efficient water retention agent."
     ],
     "typical_properties": [
-      { "name": "Appearance", "value": "White or yellowish powder", "unit": null },
-      { "name": "Viscosity", "min_value": 50000, "max_value": 200000, "unit": "cps" },
-      { "name": "Moisture Content", "value": 5.0, "unit": "%", "qualifier": "MAX" },
-      { "name": "Ash Content", "value": 5, "unit": "%", "qualifier": "MAX" },
-      { "name": "Particle size", "value": 99, "unit": "%", "qualifier": "pass", "details": "80 mesh" },
-      { "name": "pH (1% Solution)", "min_value": 5.0, "max_value": 8.0, "unit": null }
+      {
+        "name": "Appearance",
+        "value": "White or yellowish powder",
+        "unit": null
+      },
+      {
+        "name": "Viscosity",
+        "min_value": 50000,
+        "max_value": 200000,
+        "unit": "cps"
+      },
+      {
+        "name": "Moisture Content",
+        "value": 5.0,
+        "unit": "%",
+        "qualifier": "MAX"
+      },
+      {
+        "name": "Ash Content",
+        "value": 5,
+        "unit": "%",
+        "qualifier": "MAX"
+      },
+      {
+        "name": "Particle size",
+        "value": 99,
+        "unit": "%",
+        "qualifier": "pass",
+        "details": "80 mesh"
+      },
+      {
+        "name": "pH (1% Solution)",
+        "min_value": 5.0,
+        "max_value": 8.0,
+        "unit": null
+      }
     ],
     "packaging_options": [
       "Polyethylene (PE) film bag enclosed in composite film bag waterproof",
@@ -127,12 +202,42 @@
       "Stable and anti-mildew adhesive."
     ],
     "typical_properties": [
-      { "name": "Appearance", "value": "White or yellowish powder", "unit": null },
-      { "name": "Viscosity", "min_value": 4000, "max_value": 100000, "unit": "mpa.s" },
-      { "name": "Moisture Content", "value": 7, "unit": "%", "qualifier": "max" },
-      { "name": "Ash Content", "value": 5, "unit": "%", "qualifier": "max" },
-      { "name": "Particle size", "value": 99, "unit": "%", "qualifier": "pass", "details": "80 mesh" },
-      { "name": "pH (1% Solution)", "min_value": 6.0, "max_value": 8.5, "unit": null }
+      {
+        "name": "Appearance",
+        "value": "White or yellowish powder",
+        "unit": null
+      },
+      {
+        "name": "Viscosity",
+        "min_value": 4000,
+        "max_value": 100000,
+        "unit": "mpa.s"
+      },
+      {
+        "name": "Moisture Content",
+        "value": 7,
+        "unit": "%",
+        "qualifier": "max"
+      },
+      {
+        "name": "Ash Content",
+        "value": 5,
+        "unit": "%",
+        "qualifier": "max"
+      },
+      {
+        "name": "Particle size",
+        "value": 99,
+        "unit": "%",
+        "qualifier": "pass",
+        "details": "80 mesh"
+      },
+      {
+        "name": "pH (1% Solution)",
+        "min_value": 6.0,
+        "max_value": 8.5,
+        "unit": null
+      }
     ],
     "packaging_options": [
       "Polyethylene (PE) film bag enclosed in composite film bag waterproof",
@@ -178,13 +283,47 @@
       "Great durability/abrasion resistance (improves building life)."
     ],
     "typical_properties": [
-      { "name": "Appearance", "value": "White or off-white powder", "unit": null },
-      { "name": "Solid content", "value": 99.0, "unit": "%", "qualifier": "≥" },
-      { "name": "Ash content", "value": 12, "unit": "%", "tolerance": "±2" },
-      { "name": "Bulk density", "min_value": 450, "max_value": 600, "unit": "g/l" },
-      { "name": "Average particle size", "value": 80, "unit": "µm", "qualifier": "~" },
-      { "name": "pH value", "min_value": 5, "max_value": 9, "unit": null },
-      { "name": "MFFT (Minimum film-forming temperature)", "min_value": -5, "max_value": 0, "unit": "°C" }
+      {
+        "name": "Appearance",
+        "value": "White or off-white powder",
+        "unit": null
+      },
+      {
+        "name": "Solid content",
+        "value": 99.0,
+        "unit": "%",
+        "qualifier": "≥"
+      },
+      {
+        "name": "Ash content",
+        "value": 12,
+        "unit": "%",
+        "tolerance": "±2"
+      },
+      {
+        "name": "Bulk density",
+        "min_value": 450,
+        "max_value": 600,
+        "unit": "g/l"
+      },
+      {
+        "name": "Average particle size",
+        "value": 80,
+        "unit": "µm",
+        "qualifier": "~"
+      },
+      {
+        "name": "pH value",
+        "min_value": 5,
+        "max_value": 9,
+        "unit": null
+      },
+      {
+        "name": "MFFT (Minimum film-forming temperature)",
+        "min_value": -5,
+        "max_value": 0,
+        "unit": "°C"
+      }
     ],
     "packaging_options": [
       "Polyethylene (PE) film bag enclosed in composite film bag waterproof",
@@ -220,13 +359,47 @@
       "Excellent film-forming properties: colorless, transparent film with good mechanical strength, smooth surface, good light transmittance, high moisture transmittance, non-electricity, non-absorbent dust, and good printability."
     ],
     "typical_properties": [
-      { "name": "Appearance", "value": "White or yellowish powder", "unit": null },
-      { "name": "Viscosity", "min_value": 3, "max_value": 70, "unit": null },
-      { "name": "pH value", "min_value": 4.5, "max_value": 6.5, "unit": null },
-      { "name": "Degree of alcoholysis", "min_value": 85, "max_value": 90, "unit": null },
-      { "name": "Ash content", "value": 0.5, "unit": "%", "qualifier": "≤" },
-      { "name": "Acid value", "value": 3.0, "unit": null, "qualifier": "≤" },
-      { "name": "Dry weight loss", "value": 5.0, "unit": null, "qualifier": "≤" }
+      {
+        "name": "Appearance",
+        "value": "White or yellowish powder",
+        "unit": null
+      },
+      {
+        "name": "Viscosity",
+        "min_value": 3,
+        "max_value": 70,
+        "unit": null
+      },
+      {
+        "name": "pH value",
+        "min_value": 4.5,
+        "max_value": 6.5,
+        "unit": null
+      },
+      {
+        "name": "Degree of alcoholysis",
+        "min_value": 85,
+        "max_value": 90,
+        "unit": null
+      },
+      {
+        "name": "Ash content",
+        "value": 0.5,
+        "unit": "%",
+        "qualifier": "≤"
+      },
+      {
+        "name": "Acid value",
+        "value": 3.0,
+        "unit": null,
+        "qualifier": "≤"
+      },
+      {
+        "name": "Dry weight loss",
+        "value": 5.0,
+        "unit": null,
+        "qualifier": "≤"
+      }
     ],
     "packaging_options": [
       "Polyethylene (PE) film bag enclosed in composite film bag waterproof",
@@ -263,6 +436,883 @@
       {
         "industry": "Paper-Making",
         "uses": []
+      }
+    ]
+  },
+  {
+    "id": "prod-polymer-rdp-vae",
+    "name": "Redispersible Polymer Powder (RDP / VAE)",
+    "other_names": [
+      "VAE Powder",
+      "Redispersible Latex Powder"
+    ],
+    "cas_no": "24937-78-8",
+    "ec_number": "607-457-0",
+    "molecular_formula": "(C4H6O2·C2H4)x",
+    "description": "A water-redispersible vinyl acetate-ethylene (VAE) copolymer powder, commonly used as a key additive in dry-mix mortars. It improves adhesion, flexibility, water resistance, and workability of cement-based products like tile adhesives, wall putty, and repair mortars.",
+    "characteristics": [
+      "Enhances adhesion and mechanical strength.",
+      "Improves flexibility and reduces cracking.",
+      "Increases water resistance and durability.",
+      "Good compatibility with other construction additives."
+    ],
+    "packaging_options": [
+      "Multi-layer paper bag, 25KG/bag"
+    ],
+    "grade_specific_properties": [
+      {
+        "grade": "BN-4217",
+        "properties": [
+          {
+            "name": "Ash Content",
+            "min_value": 15,
+            "max_value": 19,
+            "unit": "%"
+          },
+          {
+            "name": "Tg",
+            "min_value": 10,
+            "max_value": 30,
+            "unit": "°C"
+          },
+          {
+            "name": "Viscosity at 25°C",
+            "min_value": 1500,
+            "max_value": 2000,
+            "unit": "mPa.s"
+          }
+        ],
+        "applications": [
+          "Adhesive mortar",
+          "Plaster mortar",
+          "Insulation mortar",
+          "Repair mortar",
+          "Wall putty / Skim coat"
+        ]
+      },
+      {
+        "grade": "BN-4218",
+        "properties": [
+          {
+            "name": "Ash Content",
+            "min_value": 13,
+            "max_value": 17,
+            "unit": "%"
+          },
+          {
+            "name": "Tg",
+            "min_value": 10,
+            "max_value": 30,
+            "unit": "°C"
+          },
+          {
+            "name": "Viscosity at 25°C",
+            "min_value": 1500,
+            "max_value": 2000,
+            "unit": "mPa.s"
+          }
+        ],
+        "applications": [
+          "Adhesive mortar",
+          "Plaster mortar",
+          "Insulation mortar",
+          "Repair mortar",
+          "Wall putty / Skim coat"
+        ]
+      },
+      {
+        "grade": "BN-4219",
+        "properties": [
+          {
+            "name": "Ash Content",
+            "min_value": 8,
+            "max_value": 12,
+            "unit": "%"
+          },
+          {
+            "name": "Tg",
+            "min_value": 10,
+            "max_value": 30,
+            "unit": "°C"
+          },
+          {
+            "name": "Viscosity at 25°C",
+            "min_value": 1500,
+            "max_value": 2000,
+            "unit": "mPa.s"
+          }
+        ],
+        "applications": [
+          "Adhesive mortar",
+          "Plaster mortar",
+          "Insulation mortar",
+          "Repair mortar",
+          "Wall putty / Skim coat"
+        ]
+      },
+      {
+        "grade": "BN-5217",
+        "properties": [
+          {
+            "name": "Ash Content",
+            "min_value": 15,
+            "max_value": 19,
+            "unit": "%"
+          },
+          {
+            "name": "Tg",
+            "min_value": -12,
+            "max_value": -8,
+            "unit": "°C"
+          },
+          {
+            "name": "Viscosity at 25°C",
+            "min_value": 700,
+            "max_value": 1200,
+            "unit": "mPa.s"
+          }
+        ],
+        "applications": [
+          "Adhesive mortar",
+          "Plaster mortar",
+          "Insulation mortar",
+          "Repair mortar",
+          "Wall putty / Skim coat"
+        ]
+      },
+      {
+        "grade": "BN-5218",
+        "properties": [
+          {
+            "name": "Ash Content",
+            "min_value": 13,
+            "max_value": 17,
+            "unit": "%"
+          },
+          {
+            "name": "Tg",
+            "min_value": -12,
+            "max_value": -8,
+            "unit": "°C"
+          },
+          {
+            "name": "Viscosity at 25°C",
+            "min_value": 700,
+            "max_value": 1200,
+            "unit": "mPa.s"
+          }
+        ],
+        "applications": [
+          "Adhesive mortar",
+          "Plaster mortar",
+          "Insulation mortar",
+          "Repair mortar",
+          "Wall putty / Skim coat"
+        ]
+      },
+      {
+        "grade": "BN-5219",
+        "properties": [
+          {
+            "name": "Ash Content",
+            "min_value": 8,
+            "max_value": 12,
+            "unit": "%"
+          },
+          {
+            "name": "Tg",
+            "min_value": -12,
+            "max_value": -8,
+            "unit": "°C"
+          },
+          {
+            "name": "Viscosity at 25°C",
+            "min_value": 700,
+            "max_value": 1200,
+            "unit": "mPa.s"
+          }
+        ],
+        "applications": [
+          "Adhesive mortar",
+          "Plaster mortar",
+          "Insulation mortar",
+          "Repair mortar",
+          "Wall putty / Skim coat"
+        ]
+      },
+      {
+        "grade": "BN-6217",
+        "properties": [
+          {
+            "name": "Ash Content",
+            "min_value": 15,
+            "max_value": 19,
+            "unit": "%"
+          },
+          {
+            "name": "Tg",
+            "min_value": -5,
+            "max_value": 5,
+            "unit": "°C"
+          },
+          {
+            "name": "Viscosity at 25°C",
+            "min_value": 700,
+            "max_value": 1200,
+            "unit": "mPa.s"
+          }
+        ],
+        "applications": [
+          "Adhesive mortar",
+          "Plaster mortar",
+          "Repair mortar",
+          "Aerated concrete bond mortar",
+          "Extruded cement board",
+          "Wall putty / Skim coat"
+        ]
+      },
+      {
+        "grade": "BN-6218",
+        "properties": [
+          {
+            "name": "Ash Content",
+            "min_value": 13,
+            "max_value": 17,
+            "unit": "%"
+          },
+          {
+            "name": "Tg",
+            "min_value": -5,
+            "max_value": 5,
+            "unit": "°C"
+          },
+          {
+            "name": "Viscosity at 25°C",
+            "min_value": 700,
+            "max_value": 1200,
+            "unit": "mPa.s"
+          }
+        ],
+        "applications": [
+          "Adhesive mortar",
+          "Plaster mortar",
+          "Insulation mortar",
+          "Repair mortar",
+          "Aerated concrete bond mortar",
+          "Extruded cement board",
+          "Wall putty / Skim coat",
+          "Wall plaster",
+          "EIFS mortars",
+          "Oil drilling"
+        ]
+      },
+      {
+        "grade": "BN-6219",
+        "properties": [
+          {
+            "name": "Ash Content",
+            "min_value": 8,
+            "max_value": 12,
+            "unit": "%"
+          },
+          {
+            "name": "Tg",
+            "min_value": -5,
+            "max_value": 5,
+            "unit": "°C"
+          },
+          {
+            "name": "Viscosity at 25°C",
+            "min_value": 700,
+            "max_value": 1200,
+            "unit": "mPa.s"
+          }
+        ],
+        "applications": [
+          "Adhesive mortar",
+          "Plaster mortar",
+          "Insulation mortar",
+          "Repair mortar",
+          "Aerated concrete bond mortar",
+          "Extruded cement board",
+          "Wall putty / Skim coat",
+          "Wall plaster",
+          "EIFS mortars",
+          "Oil drilling"
+        ]
+      },
+      {
+        "grade": "BN-7217",
+        "properties": [
+          {
+            "name": "Ash Content",
+            "min_value": 15,
+            "max_value": 19,
+            "unit": "%"
+          },
+          {
+            "name": "Tg",
+            "min_value": -5,
+            "max_value": 5,
+            "unit": "°C"
+          },
+          {
+            "name": "Viscosity at 25°C",
+            "min_value": 700,
+            "max_value": 1200,
+            "unit": "mPa.s"
+          }
+        ],
+        "applications": [
+          "Hydrophobic mortar",
+          "Waterproof mortar"
+        ]
+      },
+      {
+        "grade": "BN-7218",
+        "properties": [
+          {
+            "name": "Ash Content",
+            "min_value": 13,
+            "max_value": 17,
+            "unit": "%"
+          },
+          {
+            "name": "Tg",
+            "min_value": -5,
+            "max_value": 5,
+            "unit": "°C"
+          },
+          {
+            "name": "Viscosity at 25°C",
+            "min_value": 700,
+            "max_value": 1200,
+            "unit": "mPa.s"
+          }
+        ],
+        "applications": [
+          "Hydrophobic mortar",
+          "Waterproof mortar"
+        ]
+      },
+      {
+        "grade": "BN-7219",
+        "properties": [
+          {
+            "name": "Ash Content",
+            "min_value": 8,
+            "max_value": 12,
+            "unit": "%"
+          },
+          {
+            "name": "Tg",
+            "min_value": -5,
+            "max_value": 5,
+            "unit": "°C"
+          },
+          {
+            "name": "Viscosity at 25°C",
+            "min_value": 700,
+            "max_value": 1200,
+            "unit": "mPa.s"
+          }
+        ],
+        "applications": [
+          "Hydrophobic mortar",
+          "Waterproof mortar"
+        ]
+      },
+      {
+        "grade": "BN-8217",
+        "properties": [
+          {
+            "name": "Ash Content",
+            "min_value": 15,
+            "max_value": 19,
+            "unit": "%"
+          },
+          {
+            "name": "Tg",
+            "min_value": -5,
+            "max_value": 5,
+            "unit": "°C"
+          },
+          {
+            "name": "Viscosity at 25°C",
+            "min_value": 700,
+            "max_value": 1200,
+            "unit": "mPa.s"
+          }
+        ],
+        "applications": [
+          "Tile adhesive",
+          "Adhesive mortar",
+          "Repair mortar",
+          "Interior wall putty"
+        ]
+      },
+      {
+        "grade": "BN-8218",
+        "properties": [
+          {
+            "name": "Ash Content",
+            "min_value": 13,
+            "max_value": 17,
+            "unit": "%"
+          },
+          {
+            "name": "Tg",
+            "min_value": -5,
+            "max_value": 5,
+            "unit": "°C"
+          },
+          {
+            "name": "Viscosity at 25°C",
+            "min_value": 700,
+            "max_value": 1200,
+            "unit": "mPa.s"
+          }
+        ],
+        "applications": [
+          "Tile adhesive",
+          "Adhesive mortar",
+          "Repair mortar",
+          "Interior wall putty"
+        ]
+      },
+      {
+        "grade": "BN-8219",
+        "properties": [
+          {
+            "name": "Ash Content",
+            "min_value": 8,
+            "max_value": 12,
+            "unit": "%"
+          },
+          {
+            "name": "Tg",
+            "min_value": -5,
+            "max_value": 5,
+            "unit": "°C"
+          },
+          {
+            "name": "Viscosity at 25°C",
+            "min_value": 700,
+            "max_value": 1200,
+            "unit": "mPa.s"
+          }
+        ],
+        "applications": [
+          "Tile adhesive",
+          "Adhesive mortar",
+          "Repair mortar",
+          "Interior wall putty"
+        ]
+      },
+      {
+        "grade": "BN-9217",
+        "properties": [
+          {
+            "name": "Ash Content",
+            "min_value": 15,
+            "max_value": 19,
+            "unit": "%"
+          },
+          {
+            "name": "Tg",
+            "min_value": -5,
+            "max_value": 5,
+            "unit": "°C"
+          },
+          {
+            "name": "Viscosity at 25°C",
+            "min_value": 700,
+            "max_value": 1200,
+            "unit": "mPa.s"
+          }
+        ],
+        "applications": [
+          "Water-reducing propertie mortar",
+          "Self-leveling compounds"
+        ]
+      },
+      {
+        "grade": "BN-9218",
+        "properties": [
+          {
+            "name": "Ash Content",
+            "min_value": 13,
+            "max_value": 17,
+            "unit": "%"
+          },
+          {
+            "name": "Tg",
+            "min_value": -5,
+            "max_value": 5,
+            "unit": "°C"
+          },
+          {
+            "name": "Viscosity at 25°C",
+            "min_value": 700,
+            "max_value": 1200,
+            "unit": "mPa.s"
+          }
+        ],
+        "applications": [
+          "Water-reducing propertie mortar",
+          "Self-leveling compounds"
+        ]
+      },
+      {
+        "grade": "BN-9219",
+        "properties": [
+          {
+            "name": "Ash Content",
+            "min_value": 8,
+            "max_value": 12,
+            "unit": "%"
+          },
+          {
+            "name": "Tg",
+            "min_value": -5,
+            "max_value": 5,
+            "unit": "°C"
+          },
+          {
+            "name": "Viscosity at 25°C",
+            "min_value": 700,
+            "max_value": 1200,
+            "unit": "mPa.s"
+          }
+        ],
+        "applications": [
+          "Water-reducing propertie mortar",
+          "Self-leveling compounds"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "prod-polymer-hpmc",
+    "name": "Hydroxypropyl Methyl Cellulose Ether (HPMC)",
+    "other_names": [
+      "Hypromellose"
+    ],
+    "cas_no": "9004-65-3",
+    "description": "A non-ionic, water-soluble cellulose ether used as a thickener, binder, and water retention agent in construction materials. It improves the workability, consistency, and adhesion of mortars, putties, and tile adhesives.",
+    "grade_specific_properties": [
+      {
+        "grade": "VN-5045",
+        "properties": [
+          {
+            "name": "Viscosity",
+            "min_value": 25000,
+            "max_value": 50000,
+            "unit": "mPa.s"
+          }
+        ],
+        "applications": [
+          "Self-leveling",
+          "Joint filler",
+          "General mortar",
+          "Light-weight mortar"
+        ]
+      },
+      {
+        "grade": "VN-5075",
+        "properties": [
+          {
+            "name": "Viscosity",
+            "min_value": 56000,
+            "max_value": 68000,
+            "unit": "mPa.s"
+          }
+        ],
+        "applications": [
+          "Self-leveling",
+          "Joint filler",
+          "Putty",
+          "General mortar",
+          "Light-weight mortar"
+        ]
+      },
+      {
+        "grade": "VN-5150",
+        "properties": [
+          {
+            "name": "Viscosity",
+            "min_value": 85000,
+            "max_value": 120000,
+            "unit": "mPa.s"
+          }
+        ],
+        "applications": [
+          "Joint filler",
+          "Insulation system",
+          "Putty",
+          "General mortar"
+        ]
+      },
+      {
+        "grade": "VN-5200",
+        "properties": [
+          {
+            "name": "Viscosity",
+            "min_value": 135000,
+            "max_value": 180000,
+            "unit": "mPa.s"
+          }
+        ],
+        "applications": [
+          "Insulation system",
+          "Putty",
+          "General mortar"
+        ]
+      },
+      {
+        "grade": "VN-6045",
+        "properties": [
+          {
+            "name": "Viscosity",
+            "value": "280-380",
+            "unit": "mPa.s"
+          }
+        ],
+        "applications": [
+          "Self-leveling"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "prod-polymer-hemc",
+    "name": "Hydroxyethyl Methyl Cellulose Ether (HEMC)",
+    "other_names": [
+      "MHEC"
+    ],
+    "cas_no": "9032-42-2",
+    "description": "A non-ionic cellulose ether similar to HPMC, used as a high-efficiency water retention agent, thickener, and stabilizer in construction applications. It offers good thermal stability and workability.",
+    "grade_specific_properties": [
+      {
+        "grade": "VN-6075",
+        "properties": [
+          {
+            "name": "Viscosity",
+            "min_value": 25000,
+            "max_value": 35000,
+            "unit": "mPa.s"
+          }
+        ],
+        "applications": [
+          "Self-leveling",
+          "Joint filler",
+          "General mortar"
+        ]
+      },
+      {
+        "grade": "VN-6100",
+        "properties": [
+          {
+            "name": "Viscosity",
+            "min_value": 40000,
+            "max_value": 54000,
+            "unit": "mPa.s"
+          }
+        ],
+        "applications": [
+          "Joint filler",
+          "Insulation system",
+          "Putty",
+          "General mortar"
+        ]
+      },
+      {
+        "grade": "VN-6150",
+        "properties": [
+          {
+            "name": "Viscosity",
+            "min_value": 50000,
+            "max_value": 65000,
+            "unit": "mPa.s"
+          }
+        ],
+        "applications": [
+          "Insulation system",
+          "Putty"
+        ]
+      },
+      {
+        "grade": "VN-6230",
+        "properties": [
+          {
+            "name": "Viscosity",
+            "min_value": 135000,
+            "max_value": 180000,
+            "unit": "mPa.s",
+            "qualifier": "min"
+          }
+        ],
+        "applications": [
+          "Insulation system",
+          "Putty"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "prod-fiber-pp",
+    "name": "Polypropylene Fiber",
+    "other_names": [
+      "PP Fiber"
+    ],
+    "cas_no": "9003-07-0",
+    "description": "A high-intensity, bunched monofilament fiber made from polypropylene. It is added to concrete and mortar to provide secondary reinforcement, effectively preventing micro-cracking caused by shrinkage and temperature changes, thereby improving overall durability and crack resistance.",
+    "typical_properties": [
+      {
+        "name": "Material",
+        "value": "Polypropylene",
+        "unit": null
+      },
+      {
+        "name": "Type",
+        "value": "Bunched monofilament",
+        "unit": null
+      },
+      {
+        "name": "Color",
+        "value": "nature(white)",
+        "unit": null
+      },
+      {
+        "name": "Density",
+        "min_value": 0.91,
+        "max_value": 0.93,
+        "unit": "g/cm³"
+      },
+      {
+        "name": "Diameter",
+        "value": "16/18/25/35/other",
+        "unit": "µm"
+      },
+      {
+        "name": "Length",
+        "value": "3/6/9/12/18/19/50 ± 1",
+        "unit": "mm"
+      },
+      {
+        "name": "Modulus of elasticity",
+        "min_value": 3500,
+        "unit": "MPa",
+        "qualifier": "min"
+      },
+      {
+        "name": "Tensile Strength",
+        "min_value": 450,
+        "unit": "MPa",
+        "qualifier": "min"
+      },
+      {
+        "name": "Elongation at Break",
+        "min_value": 15,
+        "unit": "%",
+        "qualifier": "min"
+      },
+      {
+        "name": "Melt Point",
+        "min_value": 160,
+        "max_value": 180,
+        "unit": "°C"
+      },
+      {
+        "name": "Alkali, Acid & Salt Resistance",
+        "value": "High",
+        "unit": null
+      }
+    ],
+    "packaging_options": [
+      "24kg plastic bag (600grams*40bags inner)",
+      "Bulk package",
+      "As clients' requested"
+    ],
+    "applications": [
+      {
+        "industry": "Construction",
+        "uses": [
+          "Concrete roads, bridges, and floors to prevent cracking.",
+          "Mortars and plasters for crack resistance.",
+          "Underground waterproof projects, pools, and walls."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "prod-chem-calcium-formate",
+    "name": "Calcium Formate",
+    "other_names": [
+      "E238"
+    ],
+    "cas_no": "544-17-2",
+    "ec_number": "208-863-7",
+    "molecular_formula": "C2H2CaO4",
+    "description": "A chemical compound that functions as a new type of early strength agent and accelerator for cement and mortar. It speeds up the hardening process, especially in low temperatures, improving early strength without damaging the final strength. It is also used in other industries like leather tanning and as a feed additive.",
+    "typical_properties": [
+      {
+        "name": "Appearance",
+        "value": "White powder with crystal, free flowing",
+        "unit": null
+      },
+      {
+        "name": "Purity",
+        "min_value": 98.0,
+        "unit": "%",
+        "qualifier": "min"
+      },
+      {
+        "name": "Ca Content",
+        "min_value": 30,
+        "unit": "%",
+        "qualifier": "min"
+      },
+      {
+        "name": "Moisture",
+        "max_value": 0.5,
+        "unit": "%",
+        "qualifier": "max"
+      },
+      {
+        "name": "Water Insoluble",
+        "max_value": 1.0,
+        "unit": "%",
+        "qualifier": "max"
+      },
+      {
+        "name": "pH value",
+        "min_value": 6.5,
+        "max_value": 7.5,
+        "unit": null
+      }
+    ],
+    "packaging_options": [
+      "25kg plastic woven bag or kraft paper bag",
+      "1000kg or 1100kg container bag"
+    ],
+    "applications": [
+      {
+        "industry": "Construction",
+        "uses": [
+          "Accelerator in tile adhesive, dry mixed mortar, and concrete.",
+          "Early strength agent for wear-resistant materials and waterproof mortar.",
+          "Component in self-leveling compounds and cement based putty."
+        ]
+      },
+      {
+        "industry": "Industrial",
+        "uses": [
+          "Leather tanning.",
+          "Release agent.",
+          "Rust inhibitor.",
+          "Manufacturing of glues and adhesives."
+        ]
       }
     ]
   }
