@@ -234,10 +234,11 @@ function ProductListingContent() {
       (product.sub_categories && product.sub_categories.some((subCat) => selectedSubCategories.includes(subCat)))
 
     const matchesSearch =
-      searchQuery === "" ||
-      (product.name && product.name.toLowerCase().includes(searchQuery.toLowerCase())) ||
-      (product.cas_number && product.cas_number.toLowerCase().includes(searchQuery.toLowerCase())) ||
-      (product.description && product.description.toLowerCase().includes(searchQuery.toLowerCase()))
+            searchQuery === "" ||
+            (product.name && product.name.toLowerCase().includes(searchQuery.toLowerCase())) ||
+            (product.cas_no && product.cas_no.toLowerCase().includes(searchQuery.toLowerCase())) || // ← FIXED
+            (product.description && product.description.toLowerCase().includes(searchQuery.toLowerCase()))
+
 
     return matchesIndustry && matchesCategory && matchesSubCategory && matchesSearch
   })
