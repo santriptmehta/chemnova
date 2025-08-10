@@ -316,7 +316,7 @@ export default function AboutUs() {
             animate={isVisible.benefits ? "visible" : "hidden"}
             variants={fadeIn}
           >
-            Why Choose Us
+            What We Deliver
           </motion.h2>
 
           <motion.div
