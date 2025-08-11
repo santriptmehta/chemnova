@@ -73,7 +73,7 @@ function ProductListingContent() {
     "Amines & Ketone": {
       data: AminesKetone,
     },
-    "Cosmetics Raw Materials": {
+    "Beauty and Cosmetics": {
       data: Beauty,
     },
     "Benzoic Acid Derivatives": {
@@ -124,7 +124,7 @@ function ProductListingContent() {
     "Speciality Monomers": {
       data: SpecialityMonomers,
     },
-    Vitamins: {
+    "Vitamins": {
       data: Vitamins,
     },
     "Other Trading Chemicals": {
