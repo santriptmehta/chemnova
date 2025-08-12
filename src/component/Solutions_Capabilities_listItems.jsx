@@ -4,24 +4,18 @@ const sol_cap_list_items = [
     description: "High-performance chemicals used across manufacturing and processing industries.",
     href: "/product/Industrial-Chemicals",
     nav_bar : true,
-    bg: "",
-    button: "",
   },
   {
     name: "CDMO/CRO/CMO & Commercial Scale-up",
     description: "High-performance chemicals used across manufacturing and processing industries.",
-    href: "/product/Industrial-Chemicals",
+    href: "/cmo_cdmo",
     nav_bar : true,
-    bg: "",
-    button: "View Trips",
   },
   {
     name: "International Sales & Business Development Support",
     description: "High-performance chemicals used across manufacturing and processing industries.",
     href: "/product/Industrial-Chemicals",
     nav_bar : true,
-    bg: "",
-    button: "",
   }
 ]
 

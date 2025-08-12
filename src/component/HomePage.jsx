@@ -20,7 +20,7 @@ export default function HomePage() {
     <>
       <div className="mx-auto max-w-2xl min-h-[100vh] flex flex-col justify-center items-center px-4">
         <div className="text-center mb-30">
-          <h1 className="text-5xl font-semibold tracking-tight text-balance text-gray-900 sm:text-6xl">
+          <h1 className="text-6xl font-semibold tracking-tight text-balance bg-clip-text text-transparent bg-gradient-to-r from-purple-600 to-cyan-600">
             Empowering Industries with Reliable Chemical Solutions
           </h1>
           <p className="mt-8 text-lg font-medium text-pretty text-gray-500 sm:text-xl/8">

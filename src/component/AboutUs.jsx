@@ -259,7 +259,7 @@ export default function AboutUs() {
           animate={isVisible.partner ? "visible" : "hidden"}
           variants={fadeIn}
         >
-          <h2 className="text-4xl font-bold tracking-tight text-gray-900 sm:text-5xl bg-clip-text text-transparent bg-gradient-to-r from-purple-600 to-cyan-600">
+          <h2 className="text-4xl font-bold text-center text-gray-800 mb-8">
             Why Partner With Chemnovaa?
           </h2>
           <p className="mt-4 text-lg text-gray-700 max-w-3xl mx-auto">
@@ -311,7 +311,7 @@ export default function AboutUs() {
       <section id="benefits" className="mt-12 py-12 rounded-xl overflow-hidden">
         <div className="container mx-auto px-4">
           <motion.h2
-            className="text-3xl font-bold text-center mb-12 bg-clip-text text-transparent bg-gradient-to-r from-purple-600 to-cyan-600"
+            className="text-3xl font-bold text-center text-gray-800 mb-8"
             initial="hidden"
             animate={isVisible.benefits ? "visible" : "hidden"}
             variants={fadeIn}
@@ -353,7 +353,7 @@ export default function AboutUs() {
           animate={isVisible.manufacturing ? "visible" : "hidden"}
           variants={fadeIn}
         >
-          <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-5xl bg-clip-text text-transparent bg-gradient-to-r from-purple-600 to-cyan-600">
+          <h2 className="text-3xl font-bold text-center text-gray-800 mb-8">
             Our Manufacturing Capabilities
           </h2>
           <p className="mt-4 text-lg text-gray-700 max-w-3xl mx-auto">

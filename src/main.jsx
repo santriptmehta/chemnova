@@ -11,6 +11,7 @@ import Footer from "./component/footer.jsx"
 import AboutUs from "./component/AboutUs.jsx"
 import Product from "./component/Product.jsx"
 import ContactUs from "./component/ContactUs.jsx"
+import CmoCdmoPage from "./component/cmo_cdmo.jsx"
 import ProductView from "./component/Product-Discription.jsx"
 
 console.log("App Version:", __APP_VERSION__)
@@ -23,6 +24,7 @@ createRoot(document.getElementById('root')).render(
         <Route path="/" element={<HeadComponent />} />
         <Route path="/about" element={<AboutUs />} />
         <Route path="/product/:category" element={<Product />} />
+        <Route path="/cmo_cdmo" element={<CmoCdmoPage />} />
         <Route path="/contact" element={<ContactUs/>} />
       </Routes>
       <Footer />
