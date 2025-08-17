@@ -15,7 +15,7 @@ export default function cmo_cdmo() {
             <span className="text-gray-900 sm:text-5xl bg-clip-text text-transparent bg-gradient-to-r from-purple-600 to-cyan-600">World-Class Chemistry Solutions</span>
           </h2>
           <p className="text-xl text-slate-700 mb-8 max-w-4xl mx-auto leading-relaxed">
-            At Creatus Lifesciences, we partner with global customers to design, identify, and advance preclinical
+            At Chemnovaa, we partner with global customers to design, identify, and advance preclinical
             candidates—from early discovery to full-scale development. Our FTE Chemistry Services deliver tailored
             synthetic chemistry solutions that drive speed, precision, and innovation.
           </p>
@@ -227,7 +227,7 @@ export default function cmo_cdmo() {
             <h3 className="text-3xl font-bold text-slate-900 mb-4">Your On-Demand Growth Partner</h3>
             <p className="text-lg text-slate-600 max-w-4xl mx-auto">
               Whether you're a mid-sized CDMO aiming to enter new markets, a specialty CMO navigating regulated
-              environments, or a startup pursuing your first international contracts, Creatus Lifesciences acts as your
+              environments, or a startup pursuing your first international contracts, Chemnovaa acts as your
               dedicated growth engine—aligned with your vision and driven by performance.
             </p>
           </div>
@@ -238,7 +238,7 @@ export default function cmo_cdmo() {
       <section className="py-20 bg-gradient-to-r bg-slate-900 text-white">
         <div className="max-w-6xl mx-auto px-6">
           <div className="text-center mb-12">
-            <h3 className="text-3xl font-bold mb-4">Why Partner with Creatus Lifesciences?</h3>
+            <h3 className="text-3xl font-bold mb-4">Why Partner with Chemnovaa?</h3>
           </div>
 
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
