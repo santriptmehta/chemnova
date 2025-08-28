@@ -19,17 +19,6 @@ export default function cmo_cdmo() {
             candidates—from early discovery to full-scale development. Our FTE Chemistry Services deliver tailored
             synthetic chemistry solutions that drive speed, precision, and innovation.
           </p>
-          <div className="flex flex-wrap justify-center gap-4">
-            <div className="bg-white px-6 py-3 rounded-full shadow-md">
-              <span className="text-slate-700 font-medium">Pharmaceutical</span>
-            </div>
-            <div className="bg-white px-6 py-3 rounded-full shadow-md">
-              <span className="text-slate-700 font-medium">Biotech</span>
-            </div>
-            <div className="bg-white px-6 py-3 rounded-full shadow-md">
-              <span className="text-slate-700 font-medium">Life Sciences</span>
-            </div>
-          </div>
         </div>
       </section>
 
@@ -243,41 +232,41 @@ export default function cmo_cdmo() {
 
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
             <div className="text-center">
-              <div className="w-16 h-16 bg-white bg-opacity-20 rounded-full flex items-center justify-center mx-auto mb-4">
+              {/* <div className="w-16 h-16 bg-white bg-opacity-20 rounded-full flex items-center justify-center mx-auto mb-4">
                 <Award className="w-8 h-8" />
-              </div>
+              </div> */}
               <h4 className="text-lg font-semibold mb-2">15+ Years Experience</h4>
               <p className="text-blue-100">Combined CDMO/CMO business development expertise</p>
             </div>
 
             <div className="text-center">
-              <div className="w-16 h-16 bg-white bg-opacity-20 rounded-full flex items-center justify-center mx-auto mb-4">
+              {/* <div className="w-16 h-16 bg-white bg-opacity-20 rounded-full flex items-center justify-center mx-auto mb-4">
                 <Globe className="w-8 h-8" />
-              </div>
+              </div> */}
               <h4 className="text-lg font-semibold mb-2">Extensive Networks</h4>
               <p className="text-blue-100">Across leading pharmaceutical and biotech companies</p>
             </div>
 
             <div className="text-center">
-              <div className="w-16 h-16 bg-white bg-opacity-20 rounded-full flex items-center justify-center mx-auto mb-4">
+              {/* <div className="w-16 h-16 bg-white bg-opacity-20 rounded-full flex items-center justify-center mx-auto mb-4">
                 <Users className="w-8 h-8" />
-              </div>
+              </div> */}
               <h4 className="text-lg font-semibold mb-2">Scientific Team</h4>
               <p className="text-blue-100">Direct experience in plant operations, QA/QC, and regulatory affairs</p>
             </div>
 
             <div className="text-center">
-              <div className="w-16 h-16 bg-white bg-opacity-20 rounded-full flex items-center justify-center mx-auto mb-4">
+              {/* <div className="w-16 h-16 bg-white bg-opacity-20 rounded-full flex items-center justify-center mx-auto mb-4">
                 <Target className="w-8 h-8" />
-              </div>
+              </div> */}
               <h4 className="text-lg font-semibold mb-2">Precision Storytelling</h4>
               <p className="text-blue-100">Mastery in technical marketing and communication</p>
             </div>
 
             <div className="text-center md:col-span-2 lg:col-span-2">
-              <div className="w-16 h-16 bg-white bg-opacity-20 rounded-full flex items-center justify-center mx-auto mb-4">
+              {/* <div className="w-16 h-16 bg-white bg-opacity-20 rounded-full flex items-center justify-center mx-auto mb-4">
                 <TrendingUp className="w-8 h-8" />
-              </div>
+              </div> */}
               <h4 className="text-lg font-semibold mb-2">Proven Track Record</h4>
               <p className="text-blue-100">Turning capabilities into long-term contracts</p>
             </div>
