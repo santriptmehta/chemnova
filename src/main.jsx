@@ -12,6 +12,7 @@ import AboutUs from "./component/AboutUs.jsx"
 import Product from "./component/Product.jsx"
 import ContactUs from "./component/ContactUs.jsx"
 import CmoCdmoPage from "./component/cmo_cdmo.jsx"
+import InternationalPage from "./component/international_page.jsx"
 import ProductView from "./component/Product-Discription.jsx"
 
 console.log("App Version:", __APP_VERSION__)
@@ -25,6 +26,7 @@ createRoot(document.getElementById('root')).render(
         <Route path="/about" element={<AboutUs />} />
         <Route path="/product/:category" element={<Product />} />
         <Route path="/cmo_cdmo" element={<CmoCdmoPage />} />
+        <Route path="/international_page" element={<InternationalPage/>}/>
         <Route path="/contact" element={<ContactUs/>} />
       </Routes>
       <Footer />

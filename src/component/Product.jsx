@@ -347,7 +347,7 @@ function ProductListingContent() {
 
   return (
     <div className="container mx-auto px-4 py-8 max-w-7xl">
-      <h1 className="text-3xl font-bold text-center mb-6">{pageTitle}</h1>
+      <h1 className="text-5xl font-bold text-center mb-6  bg-clip-text text-transparent bg-gradient-to-r from-purple-600 to-cyan-600">{pageTitle}</h1>
 
       {/* Product Categories Title Bar */}
       <div className="p-4 rounded-lg  mb-6">

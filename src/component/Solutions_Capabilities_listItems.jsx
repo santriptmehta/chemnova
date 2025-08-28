@@ -14,7 +14,7 @@ const sol_cap_list_items = [
   {
     name: "International Sales & Business Development Support",
     description: "High-performance chemicals used across manufacturing and processing industries.",
-    href: "/product/Industrial-Chemicals",
+    href: "/international_page",
     nav_bar : true,
   }
 ]

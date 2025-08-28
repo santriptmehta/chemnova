@@ -235,7 +235,7 @@ export default function cmo_cdmo() {
               {/* <div className="w-16 h-16 bg-white bg-opacity-20 rounded-full flex items-center justify-center mx-auto mb-4">
                 <Award className="w-8 h-8" />
               </div> */}
-              <h4 className="text-lg font-semibold mb-2">15+ Years Experience</h4>
+              <h4 className="text-lg font-semibold mb-2">19+ Years Experience</h4>
               <p className="text-blue-100">Combined CDMO/CMO business development expertise</p>
             </div>
 
