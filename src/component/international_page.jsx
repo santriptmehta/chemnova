@@ -8,7 +8,7 @@ export default function international_page() {
       {/* Hero */}
       <section className="py-20 px-6">
         <div className="max-w-6xl mx-auto text-center">
-          <h2 className="text-5xl font-bold bg-clip-text text-transparent bg-gradient-to-r from-purple-600 to-cyan-600">
+          <h2 className="text-5xl py-2 px-1 font-bold bg-clip-text text-transparent bg-gradient-to-r from-purple-600 to-cyan-600">
             International Sales & Business Development Support
           </h2>
           <p className="text-xl text-slate-700 mb-8 max-w-4xl mx-auto leading-relaxed">
@@ -20,7 +20,7 @@ export default function international_page() {
       </section>
 
       {/* Core Services */}
-      <section className="py-16">
+      <section className="py-1">
         <div className="max-w-6xl mx-auto px-6">
           <div className="text-center mb-12">
             <h3 className="text-4xl font-bold text-slate-900 mb-3">Our Core Services</h3>

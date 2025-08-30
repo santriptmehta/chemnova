@@ -118,7 +118,16 @@ export default function HomePage() {
             {/* Logo 4 */}
             <div className="flex items-center justify-center p-4 bg-white rounded-lg shadow-sm hover:shadow-md transition-shadow duration-300 w-full h-24 md:h-28">
               <img
-                src="/certified_logos/Logo-FSSC_blue_square-scaled.webp"
+                src="/certified_logos/halal-certification-services.png"
+                alt="Certification Logo 4"
+                className="max-w-full max-h-full object-contain opacity-70 hover:opacity-100 transition-opacity duration-300"
+              />
+            </div>
+
+            {/* Logo 5 */}
+            <div className="flex items-center justify-center p-4 bg-white rounded-lg shadow-sm hover:shadow-md transition-shadow duration-300 w-full h-24 md:h-28">
+              <img
+                src="/certified_logos/kosher-certification.jpg"
                 alt="Certification Logo 4"
                 className="max-w-full max-h-full object-contain opacity-70 hover:opacity-100 transition-opacity duration-300"
               />

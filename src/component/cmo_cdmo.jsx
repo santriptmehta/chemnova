@@ -23,7 +23,7 @@ export default function cmo_cdmo() {
       </section>
 
       {/* Value Proposition */}
-      <section className="py-16 ">
+      <section className="py-12 ">
         <div className="max-w-6xl mx-auto px-6">
           <div className="grid md:grid-cols-2 gap-12 items-center">
             <div>
