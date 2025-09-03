@@ -88,11 +88,20 @@ export default function NavBar() {
         </PopoverGroup>
 
         <div className="hidden lg:flex lg:flex-1 lg:justify-end">
-          <a href="#" className="p-2 text-gray-400 hover:text-gray-500">
+          <a
+            href="/product/Industrial-Chemicals"
+            className="group relative p-2 text-gray-400 rounded-md transition-all duration-300 hover:text-white hover:bg-gray-700"
+          >
             <span className="sr-only">Search</span>
-            {/* <MagnifyingGlassIcon aria-hidden="true" className="size-6" /> */}
+            <MagnifyingGlassIcon aria-hidden="true" className="size-6" />
+
+            {/* Tooltip */}
+            <span className="absolute bottom-full left-1/2 mb-2 -translate-x-1/2 whitespace-nowrap rounded-md bg-gray-800 px-2 py-1 text-xs text-white opacity-0 transition-opacity duration-300 group-hover:opacity-100">
+              Move to Product
+            </span>
           </a>
         </div>
+
       </nav>
       <Dialog open={mobileMenuOpen} onClose={setMobileMenuOpen} className="lg:hidden">
         <div className="fixed inset-0 z-10" />
