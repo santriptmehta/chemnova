@@ -1,6 +1,6 @@
 "use client";
 
-import {ChevronRight, Globe, Users, Award, TrendingUp, Briefcase, Target} from "lucide-react";
+import {ChevronRight, Globe, Users, Award, Briefcase, Target, TrendingUp} from "lucide-react";
 
 export default function cmo_cdmo() {
   return (
@@ -225,54 +225,54 @@ export default function cmo_cdmo() {
 
       {/* Why Partner Section */}
       <section className="py-20 bg-gradient-to-r bg-slate-900 text-white">
-        <div className="max-w-6xl mx-auto px-6">
-          <div className="text-center mb-12">
-            <h3 className="text-3xl font-bold mb-4">Why Partner with Chemnovaa?</h3>
-          </div>
+  <div className="max-w-6xl mx-auto px-6">
+    <div className="text-center mb-12">
+      <h3 className="text-3xl font-bold mb-4">Why Partner with Chemnovaa?</h3>
+    </div>
 
-          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
-            <div className="text-center">
-              {/* <div className="w-16 h-16 bg-white bg-opacity-20 rounded-full flex items-center justify-center mx-auto mb-4">
-                <Award className="w-8 h-8" />
-              </div> */}
-              <h4 className="text-lg font-semibold mb-2">19+ Years Experience</h4>
-              <p className="text-blue-100">Combined CDMO/CMO business development expertise</p>
-            </div>
-
-            <div className="text-center">
-              {/* <div className="w-16 h-16 bg-white bg-opacity-20 rounded-full flex items-center justify-center mx-auto mb-4">
-                <Globe className="w-8 h-8" />
-              </div> */}
-              <h4 className="text-lg font-semibold mb-2">Extensive Networks</h4>
-              <p className="text-blue-100">Across leading pharmaceutical and biotech companies</p>
-            </div>
-
-            <div className="text-center">
-              {/* <div className="w-16 h-16 bg-white bg-opacity-20 rounded-full flex items-center justify-center mx-auto mb-4">
-                <Users className="w-8 h-8" />
-              </div> */}
-              <h4 className="text-lg font-semibold mb-2">Scientific Team</h4>
-              <p className="text-blue-100">Direct experience in plant operations, QA/QC, and regulatory affairs</p>
-            </div>
-
-            <div className="text-center">
-              {/* <div className="w-16 h-16 bg-white bg-opacity-20 rounded-full flex items-center justify-center mx-auto mb-4">
-                <Target className="w-8 h-8" />
-              </div> */}
-              <h4 className="text-lg font-semibold mb-2">Precision Storytelling</h4>
-              <p className="text-blue-100">Mastery in technical marketing and communication</p>
-            </div>
-
-            <div className="text-center md:col-span-2 lg:col-span-2">
-              {/* <div className="w-16 h-16 bg-white bg-opacity-20 rounded-full flex items-center justify-center mx-auto mb-4">
-                <TrendingUp className="w-8 h-8" />
-              </div> */}
-              <h4 className="text-lg font-semibold mb-2">Proven Track Record</h4>
-              <p className="text-blue-100">Turning capabilities into long-term contracts</p>
-            </div>
-          </div>
+    <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+      <div className="text-center">
+        <div className="w-16 h-16 bg-opacity-20 rounded-full flex items-center justify-center mx-auto mb-4">
+          <Award className="w-8 h-8" />
         </div>
-      </section>
+        <h4 className="text-lg font-semibold mb-2">19+ Years Experience</h4>
+        <p className="text-blue-100">Combined CDMO/CMO business development expertise</p>
+      </div>
+
+      <div className="text-center">
+        <div className="w-16 h-16 bg-opacity-20 rounded-full flex items-center justify-center mx-auto mb-4">
+          <Globe className="w-8 h-8" />
+        </div>
+        <h4 className="text-lg font-semibold mb-2">Extensive Networks</h4>
+        <p className="text-blue-100">Across leading pharmaceutical and biotech companies</p>
+      </div>
+
+      <div className="text-center">
+        <div className="w-16 h-16 bg-opacity-20 rounded-full flex items-center justify-center mx-auto mb-4">
+          <Users className="w-8 h-8" />
+        </div>
+        <h4 className="text-lg font-semibold mb-2">Scientific Team</h4>
+        <p className="text-blue-100">Direct experience in plant operations, QA/QC, and regulatory affairs</p>
+      </div>
+
+      <div className="text-center">
+        <div className="w-16 h-16 bg-opacity-20 rounded-full flex items-center justify-center mx-auto mb-4">
+          <Target className="w-8 h-8" />
+        </div>
+        <h4 className="text-lg font-semibold mb-2">Precision Storytelling</h4>
+        <p className="text-blue-100">Mastery in technical marketing and communication</p>
+      </div>
+
+      <div className="text-center md:col-span-2 lg:col-span-2">
+        <div className="w-16 h-16 bg-opacity-20 rounded-full flex items-center justify-center mx-auto mb-4">
+          <TrendingUp className="w-8 h-8" />
+        </div>
+        <h4 className="text-lg font-semibold mb-2">Proven Track Record</h4>
+        <p className="text-blue-100">Turning capabilities into long-term contracts</p>
+      </div>
+    </div>
+  </div>
+</section>
     </div>
   )
 }
