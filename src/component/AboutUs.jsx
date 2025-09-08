@@ -20,7 +20,7 @@ import { motion } from "framer-motion"
 const links = [{ name: "Our values", href: "#" }]
 const stats = [
   { name: "Served Clients", value: "500+" },
-  { name: "Total Products", value: "400+" },
+  { name: "Total Products", value: "1500+" },
   { name: "Served Region", value: "20+" },
   { name: "Availability", value: "24/7" },
 ]
