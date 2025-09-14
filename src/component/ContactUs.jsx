@@ -71,7 +71,7 @@ export default function ContactUs() {
           subject: formData.subject,
           message: formData.message,
         },
-        'ieS7UQCYWheobj8fc'
+        'O1pwAOYqRAype4ua9'
       );
       console.log('Emial sent :', result.text);
       // Success
