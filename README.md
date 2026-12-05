@@ -180,7 +180,7 @@ chemnova-main/
 ## Contact
 
 - **Address:** Vadodara, Gujarat, India
-- **Phone:** +91-6355380795
+- **Phone:** +91-9512570143
 - **Email:** info@chemnovaa.com, sales@chemnovaa.com
 - **WhatsApp:** Integrated via footer button
 

@@ -4,7 +4,7 @@ import { FaWhatsapp } from "react-icons/fa"
 
 export default function Footer() {
   const openWhatsApp = () => {
-    const phoneNumber = "6355380795"
+    const phoneNumber = "+919512570143"
     const message = "Hello, I'm interested in your services!"
     window.open(`https://wa.me/${phoneNumber}?text=${encodeURIComponent(message)}`, "_blank")
   }
@@ -38,7 +38,7 @@ export default function Footer() {
                 <strong>Address:</strong> Vadodara, Gujarat, India
               </p>
               <p className="mb-2">
-                <strong>Phone:</strong> +91-6355380795
+                <strong>Phone:</strong> +91-9512570143
               </p>
               <p>
                 <strong>Email:</strong> info@chemnovaa.com, <br></br>sales@chemnovaa.com
