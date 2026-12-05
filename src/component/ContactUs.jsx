@@ -135,7 +135,7 @@ export default function ContactUs() {
                 <path d="M58.256,35.65c0.553,0,1-0.447,1-1s-0.447-1-1-1c-0.886,0-1.605-0.72-1.605-1.605 0-0.553-0.447-1-1-1s-1,0.447-1,1C54.65,34.033,56.267,35.65,58.256,35.65z" />
                 <path d="M20.002,2.992c3.691,0,6.693,3.003,6.693,6.693 0,0.553,0.448,1,1,1s1-0.447,1-1c0-4.794-3.9-8.693-8.693-8.693-0.552,0-1,0.447-1,1S19.449,2.992,20.002,2.992z" />
               </svg>
-              <span className="text-sm">+91-9512570143</span>
+              <span className="text-sm">+91-8469373834</span>
             </div>
 
             <div className="flex items-center mt-5 hover:text-indigo-400 transition-colors duration-300">
